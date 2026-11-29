@@ -1,0 +1,118 @@
+---
+cssclasses: ["type-document"]
+type: "document"
+title: "Email - Readout, Alphabet Global Election Protection Brief"
+date: "2022-12-13"
+doc_type: "Email thread"
+people: ["[[Vera Zakem]]", "[[Alexis Frisbie]]", "[[Rosarie Tucci]]", "[[Mark Billera]]", "[[Laura McKechnie]]", "[[Meral Karan]]", "[[Laurie Richardson]]", "[[Shane Huntley]]"]
+organizations: ["[[Alphabet]]", "[[Google]]", "[[State Department Global Engagement Center]]"]
+countries: []
+topics: ["[[Election Integrity]]", "[[Atrocity Prevention]]", "[[Interagency Coordination]]", "[[Platform Engagement]]"]
+source_file: "fwd-readout-12-7-alphabet-global-election-protection-lessons-learned-and-future-efforts-brief-03ba8d00e6d8.pdf"
+pages: 2
+text_extraction: "PDF text layer"
+tags: ["document", "email-thread"]
+compiled: "2026-11-27"
+---
+
+# 🟠 Email - Readout, Alphabet Global Election Protection Brief
+
+> Vera Zakem forwards State/GEC's readout of Alphabet's 7 December 2022 election-protection brief to DRG colleagues, linking it to the sub-IPC on engaging tech companies on atrocity prevention and key events.
+
+| Field | Value |
+|---|---|
+| Date | 13 Dec 2022 |
+| Document type | Email thread |
+| Original file | [[_Sources/PDFs/fwd-readout-12-7-alphabet-global-election-protection-lessons-learned-and-future-efforts-brief-03ba8d00e6d8.pdf\|fwd-readout-12-7-alphabet-global-election-protection-lessons-learned-and-future-efforts-brief-03ba8d00e6d8.pdf]] |
+| Pages | 2 |
+| Text extraction | PDF text layer |
+
+## People
+[[Vera Zakem|🔴 Vera Zakem]], [[Alexis Frisbie|🔴 Alexis Frisbie]], [[Rosarie Tucci|🔴 Rosarie Tucci]], [[Mark Billera|🔴 Mark Billera]], [[Laura McKechnie|🔴 Laura McKechnie]], [[Meral Karan|🔴 Meral Karan]], [[Laurie Richardson|🔴 Laurie Richardson]], [[Shane Huntley|🔴 Shane Huntley]]
+
+## Organizations
+[[Alphabet|🔵 Alphabet]], [[Google|🔵 Google]], [[State Department Global Engagement Center|🔵 State Department Global Engagement Center]]
+
+## Topics
+[[Election Integrity|🟣 Election Integrity]], [[Atrocity Prevention|🟣 Atrocity Prevention]], [[Interagency Coordination|🟣 Interagency Coordination]], [[Platform Engagement|🟣 Platform Engagement]]
+
+## Original document
+![[_Sources/PDFs/fwd-readout-12-7-alphabet-global-election-protection-lessons-learned-and-future-efforts-brief-03ba8d00e6d8.pdf#height=700]]
+
+## Extracted text
+
+**— Page 1 —**
+
+Fwd: Readout: 12/7 Alphabet Global Election Protection - Lessons Learned and Future Efforts Brief
+
+vzakem@usaid.gov Vera Zakem
+
+Tuesday, December 13, 2022 at 11:32:11 PM Eastern Standard Time
+
+To: rtucci@usaid.gov Rosarie Tucci, mbillera@usaid.gov Mark Billera, lakirby@usaid.gov Lauren Kirby,
+
+lmckechnie@usaid.gov Laura McKechnie, lpavlovic@usaid.gov Laura Pavlovic, mkaran@usaid.gov Meral Karan,
+
+jtaggart@usaid.gov Joseph Taggart, mmcnulty@usaid.gov Michael McNulty, gwillis@usaid.gov Garth Willis,
+
+kibrown@usaid.gov Kimberly Brown
+
+Hi All,
+
+I attended this at State last week. Sharing for a couple of reasons: 1) awareness; 2) we are engaged in a sub-IPC process right now on engaging tech co's on atrocity prevention and key events. I did ask Google to follow up with an updated list of countries they are focusing for 2023 and 2024, and also where they are scaling their localization, language, and resilience building capabilities.
+
+Please feel free to share as appropriate.
+
+Vera
+
+---------- Forwarded message ---------
+
+From: Frisbie, Alexis O \<
+
+@state.gov>
+
+Date: Fri, Dec 9, 2022 at 1:31 PM
+
+Subject: Readout: 12/7 Alphabet Global Election Protection - Lessons Learned and Future Efforts Brief
+
+To: Zakem, Vera (DDI/DRG) \<vzakem@usaid.gov>
+
+Cc: Watts, Patricia \<
+
+@state.gov>, Holmes, Corey W \<
+
+@state.gov>, Dempsey, Alex L
+
+\<
+
+@state.gov>
+
+Hi Vera
+
+My thanks to you again for attending this meeting on such short notice! I hope it was interesting/useful for you. Please see the attached document for a readout. For a BLUF, please see the below:
+
+(SBU) Alphabet Briefs Department Stakeholders on Election Protection Lessons Learned and Global Election Priorities for 2023 and 2024: On December 7, Alphabet’s Vice President of Trust & Safety Laurie Richardson and Threat Analysis Group Director Shane Huntley briefed Department seniors and expert-level representatives from GEC, CDP, DRL, INR, WHA, EUR, NEA, AF, SCA, EAP, CT, as well as USAID, and DHS. Alphabet emphasized that they had seen fewer foreign threats than expected during the 2022 U.S. and Brazil elections. Alphabet underscored the role and importance of authoritative content in protecting global elections and information consumers in general. Third parties that can support and corroborate results or information are critical to Alphabet’s Trust & Safety infrastructure. All parties agreed that resiliency building was essential. Inquiries by USAID and State on resilience-building partnership opportunities with Alphabet were raised, with company representatives concurring that this would be a great space to explore further discussion. Alphabet also noted interest in cooperative programming on critical languages. Following the meeting, Alphabet employees stated the importance of these conversations with seniors included, noting that such an event held maybe quarterly would be great. Alphabet also suggested a red teaming/threat ideation/hackathon collaboration between State, USAID, and Alphabet. GEC will work with Alphabet and Department stakeholders to coordinate.
+
+As always, if you have any questions please feel free to let me know!
+
+**— Page 2 —**
+
+Cheers, Alexis
+
+Alexis Frisbie
+
+Senior Technology Advisor
+
+Technology Engagement Team
+
+Global Engagement Center
+
+Department of State
+
+\|
+
+@state.gov
+
+SENSITIVE BUT UNCLASSIFIED
+-Vera Zakem Chief Digital Democracy and Rights Officer USAID \| www.usaid.gov/democracy
+Attachments: 12072022 Alphabet Global Election Protection Efforts and Lessons Learned.docx 46k

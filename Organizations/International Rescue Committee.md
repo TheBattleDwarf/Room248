@@ -1,0 +1,49 @@
+---
+cssclasses: ["type-org"]
+type: "organization"
+category: "Other"
+document_count: 1
+first_seen: "2022-03"
+last_seen: "2022-03"
+tags: ["organization", "other"]
+compiled: "2026-11-27"
+---
+
+# 🔵 International Rescue Committee
+
+> Named in 1 document in this collection.
+
+| Field | Value |
+|---|---|
+| Category | Other |
+| Documents | 1 |
+| Date range | Mar 2022 – Mar 2022 |
+
+## Documents
+- Mar 2022 · [[Talking Points and Asks for Google and YouTube (Ukraine Crisis, 2022)|🟠 Talking Points and Asks for Google and YouTube (Ukraine Crisis, 2022)]] — *Talking points*
+
+## People in the same documents
+- [[Ria Strasser-Galvis|🔴 Ria Strasser-Galvis]] (1)
+- [[Clement Wolf|🔴 Clement Wolf]] (1)
+- [[Josh Blumenfeld|🔴 Josh Blumenfeld]] (1)
+- [[Alexandria Walden|🔴 Alexandria Walden]] (1)
+- [[Kenneth Zoeller|🔴 Kenneth Zoeller]] (1)
+- [[Amy Malessa|🔴 Amy Malessa]] (1)
+- [[Joshua Machleder|🔴 Joshua Machleder]] (1)
+
+## Related organizations
+- [[Google|🔵 Google]] (1)
+- [[YouTube|📱 YouTube]] (1)
+- [[Google News Initiative|🔵 Google News Initiative]] (1)
+
+## Countries
+- [[Ukraine|🟢 Ukraine]] (1)
+- [[Belarus|🟢 Belarus]] (1)
+- [[Moldova|🟢 Moldova]] (1)
+- [[Russia|🟢 Russia]] (1)
+
+## Topics
+- [[Content Moderation|🟣 Content Moderation]] (1)
+- [[Platform Engagement|🟣 Platform Engagement]] (1)
+- [[Independent Media|🟣 Independent Media]] (1)
+- [[Summit for Democracy|🟣 Summit for Democracy]] (1)

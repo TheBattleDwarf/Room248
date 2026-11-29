@@ -1,0 +1,30 @@
+---
+cssclasses: ["type-country"]
+type: "country"
+region: "Europe & Eurasia"
+document_count: 1
+tags: ["country", "europe-eurasia"]
+compiled: "2026-11-27"
+---
+
+# 🟢 Hungary
+
+> Europe & Eurasia. Named in 1 document.
+
+## Documents
+- 25 Oct 2022 · [[Presentation - Democracy and Anti-Corruption, Backsliding and Opportunity (MD Conference 2022)|🟠 Presentation - Democracy and Anti-Corruption, Backsliding and Opportunity (MD Conference 2022)]] — *Presentation*
+
+## Organizations
+- [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (1)
+- [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]] (1)
+
+## People
+- —
+
+## Topics
+- [[Democratic Backsliding & Authoritarianism|🟣 Democratic Backsliding & Authoritarianism]] (1)
+- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
+- [[Summit for Democracy|🟣 Summit for Democracy]] (1)
+
+## Universities located here
+[[Central European University|🎓 Central European University]], [[National University of Public Service|🎓 National University of Public Service]], [[Obuda University|🎓 Obuda University]]

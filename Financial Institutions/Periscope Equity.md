@@ -1,0 +1,39 @@
+---
+cssclasses: ["type-finance"]
+type: "financial institution"
+finance_kind: "Private equity firm"
+country: "United States"
+headquarters: "Chicago"
+document_count: 0
+map_count: 2
+report_count: 0
+documents: []
+mind_maps: ["[[Dominion Software Systems 7]]", "[[GA VOTE FRAUD Update]]"]
+reports: []
+tags: ["financial-institution", "finance/private-equity-firm"]
+generated_by: "add_financial"
+compiled: "2026-11-29"
+---
+
+# 🏦 Periscope Equity
+
+> Private equity firm, Chicago. Referenced in 2 mind maps.
+
+| Field | Value |
+|---|---|
+| Kind | Private equity firm |
+| Country | [[United States|🟢 United States]] |
+| Headquarters | Chicago |
+| Documents | 0 |
+| Mind maps | 2 |
+| Reports | 0 |
+
+## References in the collection
+Each entry shows the number of matches and the first matching passage. Matches use the institution's names and aliases.
+
+### Mind maps
+
+- [[Dominion Software Systems 7|⚪ Dominion Software Systems 7]] — 1 match
+    - *…vine Leichtman Capital Partners, McCarthy Capital, Millpond Equity, NexPhase Capital, O2 Investment Partners, Periscope Equity, Primus Capital, Rockbridge Growth Equity, Rotunda Capital Partners, \Representative Clients Include:\ AE I…*
+- [[GA VOTE FRAUD Update|⚪ GA VOTE FRAUD Update]] — 1 match
+    - *…vine Leichtman Capital Partners, McCarthy Capital, Millpond Equity, NexPhase Capital, O2 Investment Partners, Periscope Equity, Primus Capital, Rockbridge Growth Equity, Rotunda Capital Partners, \Representative Clients Include:\ AE I…*

@@ -1,2 +1,145 @@
-# Room248
-Complete Obsidian Vault
+---
+type: "index"
+tags: ["index"]
+compiled: "2026-11-27"
+---
+
+# README
+
+## Source
+- Built from the `usaid-files` release: 242 PDFs, 3 spreadsheets and 3 videos.
+- PDFs, spreadsheets and the three videos (about 900 MB) are copied into `_Sources/` (`PDFs/`, `Spreadsheets/`, `Videos/`), so each document note can embed or open its original. The video notes play their recording in Obsidian.
+
+## Structure
+- `Documents/`: one note per source file, with frontmatter (date, type, people, organizations, countries, topics), a summary, links to entity notes, the embedded original PDF, and the full extracted text. Obsidian search covers the full text.
+- `People/`: one note per named person, with role (where the documents state it), a chronological document list, and the people, organizations and topics that appear with them.
+- `Organizations/`: companies, USAID offices, US government bodies, NGOs and implementers.
+- `Countries/`: countries named in the documents, grouped by region on [[Home]].
+- `Topics/`: thematic notes with chronological document lists.
+- [[Timeline]]: every document in date order.
+
+## Color key
+- 🟠 Documents · 🔴 People · 🔵 Organizations · 🟢 Countries · 🟣 Topics · ⚪ Maps · 🎓 Universities · 📑 Reports · 📰 Media · 🗽 U.S. states · 🏦 Financial institutions · 📱 Social media
+- The `type-colors` CSS snippet (enabled in `.obsidian/appearance.json`) colors headings and file-explorer entries. Graph color groups are set by folder.
+
+## Maps group
+- `Mind Maps/` holds the original SimpleMind `.smmx` files. They are zip archives of XML (not OPML), and Obsidian cannot open them directly; clicking one opens it in SimpleMind.
+- `Maps/` has one ⚪ note per mind map with a summary, its ties to vault notes and documents, and the full node outline including attached node notes. Phone numbers, email addresses and street addresses are redacted in these notes.
+- Ties were found by searching every node title and node note at all levels for the names of vault people, organizations, countries and topics. Document text was also searched for distinctive names from the maps. Each match was then reviewed by hand; false matches (e.g., the US state of Georgia) and passing mentions are listed on the map notes but not tagged.
+- Each tied note has a `#map/<map-name>` tag, a `mind_maps` property and a "Mind maps" section linking to the map note.
+- Regenerating the vault re-applies the map tags automatically.
+
+## Universities group
+- `Universities/` has one 🎓 note (dark blue, `#1e3a8a`) per university or college referenced anywhere in the collection: document text, document summaries, and mind map nodes and node notes.
+- Matching uses a curated list of names and aliases. Schools and centers are counted under their parent university (e.g., Kennedy School, Belfer Center and Shorenstein Center under Harvard; Hoover Institution under Stanford; Tow Center under Columbia; SAIS and the SNF Agora Institute under Johns Hopkins; the Oxford Internet Institute under Oxford). Citations of a university press are counted and marked 📚.
+- Not counted: Cambridge Analytica, "USAID University" (an internal training program), Meta's "University Challenge" programs, Learfield IMG College (a company), and email-address domains (e.g., `@georgetown.edu` in a CC list).
+- Document and map notes have a `universities` property and a "Universities" section. Country notes list the universities located there.
+- `University of Washington` was previously an organization note; it now lives in `Universities/`, so existing links to it still resolve.
+
+## Reports group
+- `Reports/` holds 9 PDFs added on 28 Nov 2026 and one 📑 note (teal, `#14b8a6`) for each. They are not part of the USAID release:
+    - six threat reports from Dec 2020 to Jan 2021, marked FOUO//LIMDIS, whose issuing station is redacted
+    - a China Entrepreneur Club member brochure (c. 2015)
+    - a 2019 *Security Journal* article on botnets and cyber espionage
+    - a PDF export of the Solar Winds mind map
+- Each note has a summary, the report's key claims, the people and organizations it names, its cited sources, ties to vault notes, the embedded PDF and the full extracted text.
+- The threat reports make claims that their own sources do not support. Where public records clearly contradict a claim, the note says so under "Notes on the claims". That section is added by the compiler and is not part of the report.
+- Reports 001-301220 and 291220 attach a screenshot of a 2011 email that OCR could not read. It was transcribed by hand and is marked "transcribed from image".
+- Ties work like the map ties. Each tied person, organization, country, topic and map note has a `reports` property, a `#reports/<slug>` tag and a "Reports" section ("Related reports" on map notes). University notes have a `reports` property, a `report_count` and a "Reports" section that quotes the passage.
+- 17 universities named only in the reports got new notes, and their countries' "Universities located here" lists include them.
+- Phone numbers in the SILVER LAKE outline's text are redacted, as on the map notes.
+- `_Sources/Scripts/add_reports.py` builds all of this and is safe to re-run. Regenerating the vault overwrites the report ties on entity notes, Home and this README; run the script again afterwards (`python -I _Sources/Scripts/add_reports.py .` from the vault folder), then restore the Reports sections of Home and README.
+
+## Media group
+- `Media/` has one 📰 note (rose, `#fda4af`) for each news or media organization, journalist and media personality referenced in the documents, mind maps or reports: 241 in all. The group's graph path is `path:Media`.
+- Kinds (the `media_kind` property and a `#media/<kind>` tag): news outlet, broadcaster, magazine, news agency, state-affiliated media, partisan or fringe site, fact-checker, journalism organization, media company, journalist, and commentator or media personality.
+- Matching uses a curated list of names, aliases and web domains. A link to an outlet's website (as in footnotes and map node notes) counts as a reference; email addresses do not. Each media note quotes the first matching passage in each document, map and report.
+- People are included only when the collection itself presents them as journalists, editors, hosts, bloggers or commentators, and their role is taken from that text. Peter Pomerantsev and Claire Wardle appear only as an author and a researcher, so they stay in `People/`. Authors bylined in footnotes are not added.
+- Not counted:
+    - tech platforms (Facebook, YouTube, Google News, Medium, Parler)
+    - academic journals and university presses
+    - think tanks and research centers (Reuters Institute, Duke Reporters' Lab, Tow Center)
+    - media-development implementers that don't produce news (Internews, IREX, BBC Media Action)
+    - press-release services (PR Newswire)
+    - the transcription company Mendip Media Group
+- 18 organization notes (Zerkalo, Nasha Niva, Belsat, Euroradio, Meduza, TV Rain, RT, OCCRP, Vera Files, StopFake, VoxCheck, Detector Media, Texty.org, Press Club Belarus, Institute of Mass Information, Media Institute of the Caribbean, European Journalism Centre, International Fact-Checking Network) and 2 people notes (Volodymyr Yermolenko, Kiran Maharaj) moved into `Media/`. They keep their original content plus a `moved_from` property, and links to them still resolve.
+- Document, map and report notes have a `media` property and a "Media" section. Country notes have a "Media based here" list.
+- `_Sources/Scripts/add_media.py` builds all of this and is safe to re-run. Its `--dry` option lists every entity's matches without writing anything. Regenerating the vault would recreate the moved notes in `Organizations/` and `People/` and drop the media sections, so run the script again afterwards and restore the Media section of Home. Run `add_reports.py` before `add_media.py`, because the reports script rewrites report notes.
+
+## U.S. states group
+- `States/` has one 🗽 note (mint, `#6ee7b7`) for each U.S. state referenced in the documents, mind maps or reports, 45 in all, plus Washington, D.C. The group's graph path is `path:States`. Each note gives the census region and postal code, links the universities located there, and quotes the first matching passage in each document, map and report.
+- What counts:
+    - the state's name, including state offices ("Georgia secretary of state") and court cases (*Missouri v. Biden*)
+    - postal codes in addresses ("Arlington, VA", "CA 94115")
+    - party-state tags ("R-FL")
+    - AP abbreviations ("Greensburg, Pa.", "N.D. Ga.")
+    - In the VA Elections and Georgia election maps, a bare "VA" or "GA" also counts.
+- Georgia and Washington count only where the text clearly means the U.S. state, such as "U.S. state of Georgia", "Georgia (US)", "Seattle, Washington" or a list of U.S. states. Their notes are named `Georgia (U.S. state)` and `Washington (state)` so they don't clash with the country note `Georgia`, which now links to the state note.
+- `Washington, D.C.` is a federal district, not a state, but it has a note in this group because it is the seat of the federal government. It counts:
+    - "Washington, D.C.", "Washington DC", "District of Columbia" and "DC 20523"-style addresses
+    - office names such as "USAID/Washington"
+    - a bare "Washington" when it means the capital ("our colleagues in Washington")
+    - Not counted: George Washington, the *Washington Post* and *Washington Times*, Washington and Lee University, University of Washington, and every "Washington" that the state rules claim.
+    - Georgetown University and National Defense University have D.C. as their `state`.
+- Not counted:
+    - state names that are part of another name: universities (University of Texas, Ohio State University), companies (Texas Instruments), publications (*Texas National Security Review*), media (Utah Public Radio, Virginia Scope), the Federal Reserve Bank of New York and similar bodies
+    - publisher places in citations ("New York: Oxford University Press")
+    - calendar time-zone labels ("Eastern Time - New York")
+    - USAID's "1300 Pennsylvania Ave" address
+    - Veterans Affairs ("Secretary of VA")
+    - Baja California
+- "New York" usually means New York City. City mentions count toward the state because the name is the same; other cities named without their state (Boston, Chicago) don't count.
+- Three states (Kansas, New Hampshire, Oklahoma) are not named in the text and are listed only for their universities.
+- Document, map and report notes have a `states` property and a "U.S. states" section. U.S. university notes have a `state` property and a State row. The United States note lists the states by region, with D.C. on its own line. The Concordia College in the CEC brochure can't be identified, so it has no state.
+- `_Sources/Scripts/add_states.py` builds all of this and is safe to re-run. Its `--dry` option lists every state's matches without writing anything. Regenerating the vault drops these sections from documents, countries and Home, so run the script again afterwards. The script also rewrites the U.S. states section and color-key line of Home.
+
+## Financial institutions group
+- `Financial Institutions/` has one 🏦 note (gold, `#facc15`) for each bank or other financial institution named in the documents, mind maps or reports: 153 in all. The group's graph path is `path:"Financial Institutions"`.
+- Kinds (the `finance_kind` property and a `#finance/<kind>` tag): central bank; multilateral or development finance institution; commercial bank; investment bank or securities firm; broker or trading firm; stock exchange; asset manager; hedge fund; insurer; sovereign or public fund; payments company; leasing company; financial or investment holding company; private equity firm; venture capital firm. Private-equity and venture-capital firms are included and tagged so they can be filtered out.
+- Matching uses a curated list of names and aliases (e.g., "JP Morgan", "J.P. Morgan" and "JPMorgan" under JPMorgan Chase; "HKEx" and "Hong Kong Stock Exchange" under Hong Kong Exchanges and Clearing; "ADB" under Asian Development Bank). Links to worldbank.org, imf.org and afdb.org count. Each note gives the kind, country and headquarters and quotes the first matching passage in each document, map and report.
+- Not counted:
+    - a bare "bank" or "banking" ("investment banking", "a Swiss bank", "the bank's"), and generic phrases such as "a Chinese Investment Bank"
+    - places and people: West Bank, W.BANKGAZA, Theresa Banks, Eubanks
+    - "IMF" meaning Internews' Initiative for Media Freedom, and "CAF" meaning Central America Forward
+    - a bare "Sequoia" in the Dominion maps, which means Sequoia Voting Systems
+    - Vanguard Field Strategies (a political firm, not the asset manager)
+    - conglomerates whose finance arms the collection doesn't describe (Fosun, Legend Holdings, Tsinghua Holdings, Yintai, Delong), industry associations (Beijing Private Equity Association, China Venture Capital Association), regulators (CSRC, U.S. Treasury) and rating agencies
+- Subsidiaries are counted under their parent where the text treats them as one (China Construction Bank Investment under China Construction Bank; UBS Group AG, UBS AG, UBS Asset Management and Union Bank of Switzerland under UBS; Morgan Stanley Capital Partners under Morgan Stanley). UBS Securities has its own note. The maps use that name for both UBS's U.S. broker-dealer and its Beijing joint venture, and the note says so.
+- World Bank and Asian Development Bank moved here from `Organizations/`. They keep their original content plus a `moved_from` property, and links to them still resolve.
+- Document, map and report notes have a `financial_institutions` property and a "Financial institutions" section. Country notes have a "Financial institutions based here" list. Multilateral institutions are listed as "International".
+- `_Sources/Scripts/add_financial.py` builds all of this and is safe to re-run. Its `--dry` option lists every institution's matches without writing anything. Regenerating the vault would recreate World Bank and Asian Development Bank in `Organizations/` and drop these sections, so delete those two recreated notes and run the script again afterwards.
+
+## Social media group
+- `Social Media/` has 63 📱 notes (cyan, `#22d3ee`). The group's graph path is `path:"Social Media"`. The `social_kind` property and `#social-media/<family>` and `#social-media/<kind>` tags sort them into six families:
+    - **Platforms (27):** social networks, video platforms, messaging apps, microblogging, professional, forum, livestreaming and blogging platforms, and CrowdTangle (an analytics tool).
+    - **Influencers (1):** Anatoly Shariy, the only influencer the collection names. Other passages mention influencers and creators without naming them, such as the 1,121 influencers OTI trained in Ethiopia and the two creators YouTube's CEO introduced at Davos.
+    - **Named accounts and channels (4):** the "Bitter Truth" (Ачуу чындык) Telegram channel, the Mutya Bautista sock-puppet account, China Daily's Media Unlocked TikTok account, and the BlueSky_Report Twitter account that the Dominion maps cite.
+    - **Named programs and campaigns (27), counted only where the text itself ties them to social media:**
+        - platform programs: Meta's Trusted Partner, Third-Party Fact-Checking and Cross Check programs; ThreatExchange; We Think Digital and its University Challenge; Boost Your Cause; MetaDay; YouTube Creator Cohorts, Trusted Flagger and Partner programs; Twitter Birdwatch
+        - USAID and partner programs: the Second Summit for Democracy influencer campaign, El Kul, Fruits of Heroism, United Against Coronavirus, Anti-Viral Media Squad, Media-Gorod, MIPS, MPU, Unscammed, AML, the Flower Speech campaign, and Administrator Power's Twitter Spaces event
+    - **Influence operations (3):** Internet Research Agency, Dragonbridge and the Myanmar Military Network.
+    - **Index:** the "Social Media Use Index" note collects every passage that explicitly refers to using social media: posting, boosting, ad buys, paid promotion, campaigns, pages, accounts and channels, and hashtags. It covers unnamed activities too, such as the 2022 ad-buy campaign in Kenya. It is broader than the named-program notes and is meant as a starting point for review.
+- Matching uses names and aliases ("FB", "YT", "tweet", "TPP", "WTD", "GIIP"). Email addresses such as `@fb.com` don't count, and neither does a bare "LINE", "imo" or "Medium" (only the messaging-app chart labels and medium.com links).
+- Not counted as named programs, because their text doesn't tie them to social media: PitchUA, "Disinformation Dishonors Our Heroes", Learn to Discern, the Voices Initiative, the Redirect Method (described only as online advertising) and #KeepItOn (cited only for its shutdown data). The Weeknd appears only as a possible guest at a Tigray event, so he isn't counted as an influencer.
+- Nine platform notes moved here from `Organizations/` (Facebook, Instagram, WhatsApp, Twitter, TikTok, YouTube, Telegram, Signal and CrowdTangle), and Anatoly Shariy moved from `Media/`. They keep their original content plus a `moved_from` property, and links to them still resolve. Meta, Google, Alphabet and Jigsaw are companies, so they stay in `Organizations/`.
+- Document, map and report notes have a `social_media` property and a "Social media" section, which lists platforms first and then programs, accounts and uses. Country notes have a "Social media" list of platforms based there and of the programs, accounts and influencers active there.
+- `_Sources/Scripts/add_social.py` builds all of this and is safe to re-run. Its `--dry` option lists every entity's matches without writing anything. `add_media.py` now skips any entity that has moved to `Social Media/`. Run `add_social.py` after `add_media.py` and `add_financial.py`. Regenerating the vault would recreate the moved notes in `Organizations/`, so delete those and run the scripts again afterwards.
+
+## How the text was extracted
+- Text-layer PDFs: `pdftotext` (Poppler).
+- Scanned and image-only pages: the Windows 11 built-in OCR engine (`Windows.Media.Ocr`) on pages rendered with `Windows.Data.Pdf`. 120 documents contain some OCR text, and each one has an `OCR` note and per-page `· OCR` markers.
+- OCR misreads characters, particularly in names, email addresses, headers and tables. Check the embedded original before quoting.
+- The `text_extraction` property on each document records which method was used.
+
+## How the metadata was produced
+- Claude (an AI model) read each document to write its title, date, type, summary, and lists of people, organizations, countries and topics.
+- Summaries are short descriptions, not substitutes for the originals. They can contain mistakes.
+- Dates are the document's own date (email sent, memo date) where shown. Where only a month or year could be determined, the `date` property is partial (e.g., `2022-08`). Unknown dates are blank.
+- Facebook and Meta are separate notes because the documents use both names (the company renamed itself in October 2021). The same applies to Google, YouTube and Alphabet. Each of those notes links to the others.
+- Roles on people notes come only from what the documents state, such as signature blocks and introductions. People without a stated role have none recorded.
+- Email addresses and phone numbers that appear in the source documents are kept in the extracted text, exactly as released.
+
+## Conventions
+- Each generated note has `compiled: 2026-11-27`.
+- Frontmatter properties hold links, so Obsidian Bases or Dataview can query them (e.g., all documents where `organizations` contains `[[Meta]]`).
+- Regenerating the vault overwrites `Documents`, `People`, `Organizations`, `Countries`, `Topics`, `Home.md`, `Timeline.md` and this README. Put your own notes in other folders.

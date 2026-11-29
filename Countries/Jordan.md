@@ -1,0 +1,47 @@
+---
+cssclasses: ["type-country"]
+type: "country"
+region: "Middle East & North Africa"
+document_count: 3
+tags: ["country", "middle-east-north-africa"]
+compiled: "2026-11-27"
+---
+
+# 🟢 Jordan
+
+> Middle East & North Africa. Named in 3 documents.
+
+## Documents
+- 21 Apr 2021 · [[Email - Introductions (USAID Jordan and Facebook)|🟠 Email - Introductions (USAID Jordan and Facebook)]] — *Email thread*
+- 16 Nov 2021 · [[Email - Facebook Training (USAID Jordan Health)|🟠 Email - Facebook Training (USAID Jordan Health)]] — *Email thread*
+- 2023 · [[Draft - USAID-Meta Engagement Reset (Categories of Asks)|🟠 Draft - USAID-Meta Engagement Reset (Categories of Asks)]] — *Policy draft*
+
+## Organizations
+- [[Facebook|📱 Facebook]] (2)
+- [[USAID Jordan|🔵 USAID Jordan]] (2)
+- [[Meta|🔵 Meta]] (2)
+- [[FHI 360|🔵 FHI 360]] (1)
+- [[UNICEF|🔵 UNICEF]] (1)
+- [[WhatsApp|📱 WhatsApp]] (1)
+- [[USAID DRG Bureau|🔵 USAID DRG Bureau]] (1)
+
+## People
+- [[Kenana Amin|🔴 Kenana Amin]] (1)
+- [[Anna Karmandarian|🔴 Anna Karmandarian]] (1)
+- [[Jessica Morrison|🔴 Jessica Morrison]] (1)
+- [[Tara Fischbach|🔴 Tara Fischbach]] (1)
+- [[Mariam Abdoh|🔴 Mariam Abdoh]] (1)
+- [[Whittney Tom|🔴 Whittney Tom]] (1)
+- [[Ahmad Shehada|🔴 Ahmad Shehada]] (1)
+
+## Topics
+- [[Platform Engagement|🟣 Platform Engagement]] (3)
+- [[Platform Regulation|🟣 Platform Regulation]] (1)
+- [[COVID-19 Information|🟣 COVID-19 Information]] (1)
+- [[Gendered Disinformation|🟣 Gendered Disinformation]] (1)
+- [[Migration & Human Smuggling|🟣 Migration & Human Smuggling]] (1)
+- [[Media & Digital Literacy|🟣 Media & Digital Literacy]] (1)
+- [[Staff & Partner Security|🟣 Staff & Partner Security]] (1)
+
+## Social media
+- **Programs, accounts and influencers here:** [[Facebook for Health Behavior Change|📱 Facebook for Health Behavior Change]]

@@ -1,0 +1,26 @@
+---
+cssclasses: ["type-university"]
+type: "university"
+country: "China"
+document_count: 0
+map_count: 1
+documents: []
+mind_maps: ["[[China Entrepreneur Club AKA China Inc]]"]
+tags: ["university"]
+compiled: "2026-11-27"
+---
+
+# 🎓 Beihang University
+
+> China. Referenced in 1 mind map.
+
+| Field | Value |
+|---|---|
+| Country | [[China|🟢 China]] |
+| Documents | 0 |
+| Mind maps | 1 |
+
+## Mind maps
+
+- [[China Entrepreneur Club AKA China Inc|⚪ China Entrepreneur Club AKA China Inc]] — 1 node: Jeffrey LI
+

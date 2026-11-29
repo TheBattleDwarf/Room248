@@ -1,0 +1,102 @@
+---
+cssclasses: ["type-topic"]
+type: "topic"
+document_count: 28
+tags: ["topic", "map/dominion-software-systems", "map/eric", "map/ga-vote-fraud", "map/hootan-yaghoobzadeh"]
+compiled: "2026-11-27"
+mind_maps: ["[[Dominion Software Systems 7]]", "[[ERIC]]", "[[GA VOTE FRAUD Update]]", "[[Hootan Yaghoobzadeh]]"]
+---
+
+# 🟣 Election Integrity
+
+> Platform and USAID work around elections: Philippines 2022, Guatemala 2023, Alphabet election protection, and election cybersecurity.
+
+**28 documents**, Aug 2019 – 16 Aug 2024
+
+## Documents (chronological)
+- Aug 2019 · [[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)|🟠 IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]] — *Report*
+- 25 Feb 2020 · [[IFES Presentation - Countering Disinformation, Hate Speech and Incitement During Elections (Asia, Feb 2020)|🟠 IFES Presentation - Countering Disinformation, Hate Speech and Incitement During Elections (Asia, Feb 2020)]] — *Presentation*
+- 2021 · [[Consolidated Q&A - Confirmation Hot Topics (DRG Input)|🟠 Consolidated Q&A - Confirmation Hot Topics (DRG Input)]] — *Talking points*
+- 8 Jul 2021 · [[Email - Email Addresses (Facebook Philippines and USAID Elections)|🟠 Email - Email Addresses (Facebook Philippines and USAID Elections)]] — *Email thread*
+- 13 Jul 2021 · [[Email - USAID x Facebook (Philippines Collaboration Menu)|🟠 Email - USAID x Facebook (Philippines Collaboration Menu)]] — *Email thread*
+- 26 Jul 2021 · [[Email - USAID Libya Desk- Re Libya! (Facebook Meeting)|🟠 Email - USAID Libya Desk: Re Libya! (Facebook Meeting)]] — *Email thread*
+- 27 Jul 2021 · [[Email - Exploring Collaboration with FB (ASOG, July 27)|🟠 Email - Exploring Collaboration with FB (ASOG, July 27)]] — *Email thread*
+- 6 Aug 2021 · [[ASOG-PARTICIPATE and Facebook Exploratory Meeting Notes|🟠 ASOG-PARTICIPATE and Facebook Exploratory Meeting Notes]] — *Meeting notes*
+- 6 Aug 2021 · [[Email - Exploring Collaboration with FB (ASOG, Aug 6)|🟠 Email - Exploring Collaboration with FB (ASOG, Aug 6)]] — *Email thread*
+- 22 Oct 2021 · [[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)|🟠 IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]] — *Report*
+- 12 Nov 2021 · [[Email - USAID Comments on Electoral Cybersecurity Paper|🟠 Email - USAID Comments on Electoral Cybersecurity Paper]] — *Email thread*
+- 26 Apr 2022 · [[Email - FB Response to Atty Vic (Marcos Spokesperson Account)|🟠 Email - FB Response to Atty Vic (Marcos Spokesperson Account)]] — *Email thread*
+- 26 Jul 2022 · [[Email - Connecting with Twitter on the Voices Initiative (Central America)|🟠 Email - Connecting with Twitter on the Voices Initiative (Central America)]] — *Email thread*
+- 5 Aug 2022 · [[Meta 2022 Philippines Election by the Numbers (Press Handout)|🟠 Meta 2022 Philippines Election by the Numbers (Press Handout)]] — *Press material*
+- 7 Aug 2022 · [[Email - Meta Report Copy, Post-Elections 2022 (Philippines)|🟠 Email - Meta Report Copy, Post-Elections 2022 (Philippines)]] — *Email thread*
+- 22 Sep 2022 · [[Email - Meeting with a Meta Representative (Georgia)|🟠 Email - Meeting with a Meta Representative (Georgia)]] — *Email thread*
+- 7 Oct 2022 · [[Email - You May Be Interested (OSTP on Negative Attention to MDM Research)|🟠 Email - You May Be Interested (OSTP on Negative Attention to MDM Research)]] — *Email thread*
+- 7 Dec 2022 · [[Alphabet Global Election Protection - Lessons Learned Brief (Dec 2022)|🟠 Alphabet Global Election Protection - Lessons Learned Brief (Dec 2022)]] — *Meeting notes*
+- 7 Dec 2022 · [[Room Update - Alphabet Brief- Election Security and Lessons Learned|🟠 Room Update - Alphabet Brief: Election Security and Lessons Learned]] — *Calendar invite*
+- 13 Dec 2022 · [[Email - Readout, Alphabet Global Election Protection Brief|🟠 Email - Readout, Alphabet Global Election Protection Brief]] — *Email thread*
+- 17 Dec 2022 · [[Email - Call with Meta on Monday (Dec 2022)|🟠 Email - Call with Meta on Monday (Dec 2022)]] — *Email thread*
+- 24 Feb 2023 · [[Email - Elections Coordination, Meta and USAID Guatemala (Feb 2023)|🟠 Email - Elections Coordination, Meta and USAID Guatemala (Feb 2023)]] — *Email thread*
+- 21 Jan 2024 · [[Readout - A-AID Meeting with YouTube CEO Neal Mohan (Davos 2024)|🟠 Readout - A-AID Meeting with YouTube CEO Neal Mohan (Davos 2024)]] — *Meeting notes*
+- 8 Apr 2024 · [[Email - OJO- Any Asks of Meta- (Guilarte Meeting, Apr 2024)|🟠 Email - OJO: Any Asks of Meta? (Guilarte Meeting, Apr 2024)]] — *Email thread*
+- 9 Apr 2024 · [[Briefer - DAA Guilarte Meeting with Meta (Central America)|🟠 Briefer - DAA Guilarte Meeting with Meta (Central America)]] — *Briefer*
+- 9 Apr 2024 · [[Readout - DAA Guilarte Meeting with Meta (Apr 2024)|🟠 Readout - DAA Guilarte Meeting with Meta (Apr 2024)]] — *Meeting notes*
+- 16 Aug 2024 · [[Email - Meta Contacts (USAID Georgia, Aug 2024)|🟠 Email - Meta Contacts (USAID Georgia, Aug 2024)]] — *Email thread*
+- Undated · [[Fact Sheet - Anti-Viral Media Squad (Moldova)|🟠 Fact Sheet - Anti-Viral Media Squad (Moldova)]] — *Fact sheet*
+
+## Organizations
+- [[Facebook|📱 Facebook]] (10)
+- [[Meta|🔵 Meta]] (9)
+- [[USAID Philippines|🔵 USAID Philippines]] (6)
+- [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (5)
+- [[IFES|🔵 IFES]] (4)
+- [[USAID LAC Bureau|🔵 USAID LAC Bureau]] (4)
+- [[Ateneo School of Government|🔵 Ateneo School of Government]] (4)
+- [[Google|🔵 Google]] (4)
+- [[Internews|🔵 Internews]] (3)
+- [[Alphabet|🔵 Alphabet]] (3)
+- [[State Department Global Engagement Center|🔵 State Department Global Engagement Center]] (3)
+- [[COMELEC|🔵 COMELEC]] (2)
+
+## People
+- [[Vera Zakem|🔴 Vera Zakem]] (8)
+- [[Clare Amador|🔴 Clare Amador]] (5)
+- [[Joey Mendoza|🔴 Joey Mendoza]] (5)
+- [[Gerardo Porta|🔴 Gerardo Porta]] (3)
+- [[Michael McNulty|🔴 Michael McNulty]] (3)
+- [[Samantha Power|🔴 Samantha Power]] (3)
+- [[Laurie Richardson|🔴 Laurie Richardson]] (3)
+- [[Shane Huntley|🔴 Shane Huntley]] (3)
+- [[Íñigo Fernández|🔴 Íñigo Fernández]] (3)
+- [[Mileydi Guilarte|🔴 Mileydi Guilarte]] (3)
+- [[Mercy Ria Orca|🔴 Mercy Ria Orca]] (2)
+- [[Greg Kehailia|🔴 Greg Kehailia]] (2)
+
+## Countries
+- [[Philippines|🟢 Philippines]] (8)
+- [[Guatemala|🟢 Guatemala]] (6)
+- [[Honduras|🟢 Honduras]] (4)
+- [[El Salvador|🟢 El Salvador]] (4)
+- [[Georgia|🟢 Georgia]] (2)
+- [[United States|🟢 United States]] (2)
+- [[Moldova|🟢 Moldova]] (2)
+- [[Russia|🟢 Russia]] (2)
+- [[Mexico|🟢 Mexico]] (2)
+- [[India|🟢 India]] (1)
+- [[Indonesia|🟢 Indonesia]] (1)
+- [[Uganda|🟢 Uganda]] (1)
+
+## Related topics
+- [[Platform Engagement|🟣 Platform Engagement]] (18)
+- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (8)
+- [[Independent Media|🟣 Independent Media]] (4)
+- [[Content Moderation|🟣 Content Moderation]] (4)
+- [[Hate Speech & Harmful Speech|🟣 Hate Speech & Harmful Speech]] (3)
+- [[Fact-Checking|🟣 Fact-Checking]] (3)
+- [[Inauthentic Behavior|🟣 Inauthentic Behavior]] (3)
+- [[Interagency Coordination|🟣 Interagency Coordination]] (3)
+
+## Mind maps
+- [[Dominion Software Systems 7|⚪ Dominion Software Systems 7]]
+- [[ERIC|⚪ ERIC]]
+- [[GA VOTE FRAUD Update|⚪ GA VOTE FRAUD Update]]
+- [[Hootan Yaghoobzadeh|⚪ Hootan Yaghoobzadeh]]

@@ -1,0 +1,57 @@
+---
+cssclasses: ["type-org"]
+type: "organization"
+category: "NGO / implementer"
+document_count: 5
+first_seen: "2019-08"
+last_seen: "2021-11-12"
+tags: ["organization", "ngo-implementer"]
+compiled: "2026-11-27"
+---
+
+# 🔵 IFES
+
+> International Foundation for Electoral Systems.
+
+| Field | Value |
+|---|---|
+| Category | NGO / implementer |
+| Documents | 5 |
+| Date range | Aug 2019 – 12 Nov 2021 |
+
+## Documents
+- Aug 2019 · [[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)|🟠 IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]] — *Report*
+- 2020 · [[Draft Outline - Disinformation Primer ('Disinformation for Dummies')|🟠 Draft Outline - Disinformation Primer ('Disinformation for Dummies')]] — *Policy draft*
+- 25 Feb 2020 · [[IFES Presentation - Countering Disinformation, Hate Speech and Incitement During Elections (Asia, Feb 2020)|🟠 IFES Presentation - Countering Disinformation, Hate Speech and Incitement During Elections (Asia, Feb 2020)]] — *Presentation*
+- 22 Oct 2021 · [[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)|🟠 IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]] — *Report*
+- 12 Nov 2021 · [[Email - USAID Comments on Electoral Cybersecurity Paper|🟠 Email - USAID Comments on Electoral Cybersecurity Paper]] — *Email thread*
+
+## People in the same documents
+- [[Michael McNulty|🔴 Michael McNulty]] (2)
+- [[Beata Martin-Rozumiłowicz|🔴 Beata Martin-Rozumiłowicz]] (1)
+- [[Rasťo Kužel|🔴 Rasťo Kužel]] (1)
+- [[Lisa Reppell|🔴 Lisa Reppell]] (1)
+- [[Claire Wardle|🔴 Claire Wardle]] (1)
+- [[Elisa Choi|🔴 Elisa Choi]] (1)
+- [[Caroline Sahley|🔴 Caroline Sahley]] (1)
+- [[Ambar Zobairi|🔴 Ambar Zobairi]] (1)
+
+## Related organizations
+- [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (3)
+- [[Oxford Internet Institute|🔵 Oxford Internet Institute]] (1)
+- [[Facebook|📱 Facebook]] (1)
+- [[USAID Asia Bureau|🔵 USAID Asia Bureau]] (1)
+
+## Countries
+- [[Russia|🟢 Russia]] (1)
+- [[India|🟢 India]] (1)
+- [[Indonesia|🟢 Indonesia]] (1)
+
+## Topics
+- [[Election Integrity|🟣 Election Integrity]] (4)
+- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (3)
+- [[Cybersecurity|🟣 Cybersecurity]] (2)
+- [[Platform Regulation|🟣 Platform Regulation]] (1)
+- [[Disinformation Primer|🟣 Disinformation Primer]] (1)
+- [[Hate Speech & Harmful Speech|🟣 Hate Speech & Harmful Speech]] (1)
+- [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]] (1)

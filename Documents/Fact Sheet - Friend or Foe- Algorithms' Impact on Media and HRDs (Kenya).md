@@ -1,0 +1,79 @@
+---
+cssclasses: ["type-document"]
+type: "document"
+title: "Fact Sheet - Friend or Foe? Algorithms' Impact on Media and HRDs (Kenya)"
+date: ""
+doc_type: "Fact sheet"
+people: []
+organizations: ["[[USAID DDI-DRG]]"]
+countries: ["[[Kenya]]"]
+topics: ["[[Platform Accountability]]", "[[Independent Media]]", "[[Human Rights Defenders & Civic Space]]", "[[Mis-Dis-Malinformation (MDM)]]"]
+source_file: "friend-or-foe-one-pager-30c8dde11599.pdf"
+pages: 2
+text_extraction: "PDF text layer"
+tags: ["document", "fact-sheet"]
+compiled: "2026-11-27"
+states: ["[[Washington, D.C.]]"]
+social_media: ["[[Social Media Use Index]]"]
+---
+
+# 🟠 Fact Sheet - Friend or Foe? Algorithms' Impact on Media and HRDs (Kenya)
+
+> USAID DRG fact sheet on 'Friend or Foe?', an Advancing Integrity in Media pilot in Kenya that researches how platform algorithms privilege disinformation and builds a civil-society coalition to press platforms on algorithmic accountability.
+
+| Field | Value |
+|---|---|
+| Date | Undated |
+| Document type | Fact sheet |
+| Original file | [[_Sources/PDFs/friend-or-foe-one-pager-30c8dde11599.pdf\|friend-or-foe-one-pager-30c8dde11599.pdf]] |
+| Pages | 2 |
+| Text extraction | PDF text layer |
+
+## Organizations
+[[USAID DDI-DRG|🔵 USAID DDI/DRG]]
+
+## Countries
+[[Kenya|🟢 Kenya]]
+
+## Topics
+[[Platform Accountability|🟣 Platform Accountability]], [[Independent Media|🟣 Independent Media]], [[Human Rights Defenders & Civic Space|🟣 Human Rights Defenders & Civic Space]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]]
+
+## U.S. states
+[[Washington, D.C.|🗽 Washington, D.C.]]
+
+## Social media
+**Programs, accounts and uses:** [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Original document
+![[_Sources/PDFs/friend-or-foe-one-pager-30c8dde11599.pdf#height=700]]
+
+## Extracted text
+
+**— Page 1 —**
+
+DEMOCRACY, HUMAN RIGHTS, AND GOVERNANCE ALGORITHMS IMPACT ON MEDIA AND HUMAN RIGHTS DEFENDERS
+A new activity under USAID’s Broad Agency Announcement Addendum “Advancing Integrity in Media.”
+An algorithm is a process or a set of rules designed to be followed in calculations or other problemsolving operations. Digital and social media platforms use algorithms to control newsfeeds, rank websites in search engines, and otherwise automate content moderation. Algorithms are increasingly contributing to the spread and amplification of malicious information, as well as the removal of legitimate and credible information.
+FRIEND OR FOE?
+Friend or Foe? Algorithms Impact on Media and Human Rights Defenders is an activity developed under USAID’s Broad Agency Announcement “Advancing Integrity in Media” that is being piloted in Kenya. This activity seeks to examine why the social networks are privileging disinformation over fact-based information. It is looking under the hood of social media platforms – examining the design of algorithms and how they are moderated – to find the answers. That research is then forming
+
+USAID.GOV
+
+ALGORITHMS IMPACT ON MEDIA AND HUMAN RIGHTS DEFENDERS FACT SHEET 1
+
+**— Page 2 —**
+
+the basis of a dialogue by local civil society groups with social media platforms on increasing the accountability for algorithmic decision-making.
+IMPLEMENTATION
+The project’s main objective is to counter disinformation efforts and support independent journalism through improving the signals that drive algorithmic decision-making in online platforms and that moderate or censor content. It is developing tools to identify disinformation; counter it and amplify quality information on social media platforms; and building a coalition of techsavvy democracy and human rights activists to provide local context, highlight problems, and advocate for social media platforms at the national level to address the role of algorithmic decision-making.
+Friend or Foe? is focusing on multi-stakeholder collaboration by bringing together local civil society and media partners with social media and technology companies for a transformative engagement.
+FRIEND OR FOE? is being piloted in Kenya in 2018-2019. It is being implemented by a consortium of organizations led by Article 19, and including Meedan Labs, National Democratic Institute, and Graphika.
+
+FOR MORE INFORMATION, CONTACT:
+Josh Machleder, Civil Society and Media (CSM) Division Center of Excellence on Democracy, Human Rights and Governance U.S. Agency for International Development Washington, D.C. 20523 Email: jmachleder@usaid.gov Internal Website: https://pages.usaid.gov/DCHA/DRG/csm-mechanisms-and-programs
+
+USAID.GOV
+
+ALGORITHMS IMPACT ON MEDIA AND HUMAN RIGHTS DEFENDERS FACT SHEET
+
+2

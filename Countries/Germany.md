@@ -1,0 +1,50 @@
+---
+cssclasses: ["type-country"]
+type: "country"
+region: "Europe & Eurasia"
+document_count: 2
+tags: ["country", "europe-eurasia", "map/ga-vote-fraud", "reports/botnets"]
+reports: ["[[Cyber Espionage Through Botnets (Security Journal)]]"]
+compiled: "2026-11-27"
+mind_maps: ["[[GA VOTE FRAUD Update]]"]
+---
+
+# 🟢 Germany
+
+> Europe & Eurasia. Named in 2 documents.
+
+## Documents
+- 27 Oct 2021 · [[Email - ACAN Bankrolling Bigotry in Germany (GDI-ISD)|🟠 Email - ACAN Bankrolling Bigotry in Germany (GDI-ISD)]] — *Email thread*
+- Aug 2022 · [[GDI Concept Note for USAID (Aug 2022)|🟠 GDI Concept Note for USAID (Aug 2022)]] — *Concept note*
+
+## Organizations
+- [[Global Disinformation Index|🔵 Global Disinformation Index]] (2)
+- [[Institute for Strategic Dialogue|🔵 Institute for Strategic Dialogue]] (1)
+- [[ACAN|🔵 ACAN]] (1)
+- [[Integral Ad Science|🔵 Integral Ad Science]] (1)
+- [[Oracle|🔵 Oracle]] (1)
+
+## People
+- [[Daniel Rogers|🔴 Daniel Rogers]] (1)
+
+## Topics
+- [[Advertising & Demonetization|🟣 Advertising & Demonetization]] (2)
+- [[Hate Speech & Harmful Speech|🟣 Hate Speech & Harmful Speech]] (1)
+- [[Research & Monitoring|🟣 Research & Monitoring]] (1)
+- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
+
+## Mind maps
+- [[GA VOTE FRAUD Update|⚪ GA VOTE FRAUD Update]]
+
+## Universities located here
+[[Johannes Gutenberg University Mainz|🎓 Johannes Gutenberg University Mainz]], [[University of Cologne|🎓 University of Cologne]], [[University of Konstanz|🎓 University of Konstanz]], [[University of Siegen|🎓 University of Siegen]]
+
+## Reports
+
+- 24 Sep 2019 · [[Cyber Espionage Through Botnets (Security Journal)|📑 Cyber Espionage Through Botnets (Security Journal)]] — Academic article (peer-reviewed, open access)
+
+## Financial institutions based here
+[[Allianz|🏦 Allianz]], [[Deutsche Bundesbank|🏦 Deutsche Bundesbank]]
+
+## Media based here
+[[Deutsche Welle|📰 Deutsche Welle]], [[Die Zeit|📰 Die Zeit]]

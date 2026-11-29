@@ -1,0 +1,153 @@
+/* Type colors: document orange, person red, organization blue, country green, topic purple */
+
+.type-document { --tc: #f59e0b; }
+.type-document .inline-title,
+.type-document h1, .type-document h2, .type-document h3,
+.type-document .cm-header { color: #f59e0b; }
+.type-document h1, .type-document h2 { border-bottom: 2px solid #f59e0b55; padding-bottom: 2px; }
+.type-document blockquote, .type-document .cm-quote { border-left: 4px solid #f59e0b; }
+.type-document th { background: #f59e0b22; border-bottom: 2px solid #f59e0b; }
+.type-document .metadata-container { border-left: 4px solid #f59e0b; padding-left: 8px; }
+.nav-folder-title[data-path="Documents"] .nav-folder-title-content { color: #f59e0b; font-weight: 600; }
+.nav-file-title[data-path^="Documents/"] { border-left: 3px solid #f59e0b; border-radius: 0; }
+.nav-file-title[data-path^="Documents/"] .nav-file-title-content { color: #f59e0b; }
+
+.type-person { --tc: #e5484d; }
+.type-person .inline-title,
+.type-person h1, .type-person h2, .type-person h3,
+.type-person .cm-header { color: #e5484d; }
+.type-person h1, .type-person h2 { border-bottom: 2px solid #e5484d55; padding-bottom: 2px; }
+.type-person blockquote, .type-person .cm-quote { border-left: 4px solid #e5484d; }
+.type-person th { background: #e5484d22; border-bottom: 2px solid #e5484d; }
+.type-person .metadata-container { border-left: 4px solid #e5484d; padding-left: 8px; }
+.nav-folder-title[data-path="People"] .nav-folder-title-content { color: #e5484d; font-weight: 600; }
+.nav-file-title[data-path^="People/"] { border-left: 3px solid #e5484d; border-radius: 0; }
+.nav-file-title[data-path^="People/"] .nav-file-title-content { color: #e5484d; }
+
+.type-org { --tc: #3b82f6; }
+.type-org .inline-title,
+.type-org h1, .type-org h2, .type-org h3,
+.type-org .cm-header { color: #3b82f6; }
+.type-org h1, .type-org h2 { border-bottom: 2px solid #3b82f655; padding-bottom: 2px; }
+.type-org blockquote, .type-org .cm-quote { border-left: 4px solid #3b82f6; }
+.type-org th { background: #3b82f622; border-bottom: 2px solid #3b82f6; }
+.type-org .metadata-container { border-left: 4px solid #3b82f6; padding-left: 8px; }
+.nav-folder-title[data-path="Organizations"] .nav-folder-title-content { color: #3b82f6; font-weight: 600; }
+.nav-file-title[data-path^="Organizations/"] { border-left: 3px solid #3b82f6; border-radius: 0; }
+.nav-file-title[data-path^="Organizations/"] .nav-file-title-content { color: #3b82f6; }
+
+.type-country { --tc: #22c55e; }
+.type-country .inline-title,
+.type-country h1, .type-country h2, .type-country h3,
+.type-country .cm-header { color: #22c55e; }
+.type-country h1, .type-country h2 { border-bottom: 2px solid #22c55e55; padding-bottom: 2px; }
+.type-country blockquote, .type-country .cm-quote { border-left: 4px solid #22c55e; }
+.type-country th { background: #22c55e22; border-bottom: 2px solid #22c55e; }
+.type-country .metadata-container { border-left: 4px solid #22c55e; padding-left: 8px; }
+.nav-folder-title[data-path="Countries"] .nav-folder-title-content { color: #22c55e; font-weight: 600; }
+.nav-file-title[data-path^="Countries/"] { border-left: 3px solid #22c55e; border-radius: 0; }
+.nav-file-title[data-path^="Countries/"] .nav-file-title-content { color: #22c55e; }
+
+.type-topic { --tc: #a855f7; }
+.type-topic .inline-title,
+.type-topic h1, .type-topic h2, .type-topic h3,
+.type-topic .cm-header { color: #a855f7; }
+.type-topic h1, .type-topic h2 { border-bottom: 2px solid #a855f755; padding-bottom: 2px; }
+.type-topic blockquote, .type-topic .cm-quote { border-left: 4px solid #a855f7; }
+.type-topic th { background: #a855f722; border-bottom: 2px solid #a855f7; }
+.type-topic .metadata-container { border-left: 4px solid #a855f7; padding-left: 8px; }
+.nav-folder-title[data-path="Topics"] .nav-folder-title-content { color: #a855f7; font-weight: 600; }
+.nav-file-title[data-path^="Topics/"] { border-left: 3px solid #a855f7; border-radius: 0; }
+.nav-file-title[data-path^="Topics/"] .nav-file-title-content { color: #a855f7; }
+
+/* Maps (white) */
+.type-map { --tc: #FFFFFF; }
+.type-map .inline-title,
+.type-map h1, .type-map h2, .type-map h3,
+.type-map .cm-header { color: #FFFFFF; }
+.type-map h1, .type-map h2 { border-bottom: 2px solid #FFFFFF55; padding-bottom: 2px; }
+.type-map blockquote, .type-map .cm-quote { border-left: 4px solid #FFFFFF; }
+.type-map th { background: #FFFFFF22; border-bottom: 2px solid #FFFFFF; }
+.type-map .metadata-container { border-left: 4px solid #FFFFFF; padding-left: 8px; }
+.nav-folder-title[data-path="Maps"] .nav-folder-title-content,
+.nav-folder-title[data-path="Mind Maps"] .nav-folder-title-content { color: #FFFFFF; font-weight: 600; }
+.nav-file-title[data-path^="Maps/"], .nav-file-title[data-path^="Mind Maps/"] { border-left: 3px solid #FFFFFF; border-radius: 0; }
+.nav-file-title[data-path^="Maps/"] .nav-file-title-content, .nav-file-title[data-path^="Mind Maps/"] .nav-file-title-content { color: #FFFFFF; }
+
+/* Universities (dark blue) */
+.type-university { --tc: #1e3a8a; }
+.type-university .inline-title,
+.type-university h1, .type-university h2, .type-university h3,
+.type-university .cm-header { color: #1e3a8a; }
+.type-university h1, .type-university h2 { border-bottom: 2px solid #1e3a8a88; padding-bottom: 2px; }
+.type-university blockquote, .type-university .cm-quote { border-left: 4px solid #1e3a8a; }
+.type-university th { background: #1e3a8a33; border-bottom: 2px solid #1e3a8a; }
+.type-university .metadata-container { border-left: 4px solid #1e3a8a; padding-left: 8px; }
+.nav-folder-title[data-path="Universities"] .nav-folder-title-content { color: #1e3a8a; font-weight: 600; }
+.nav-file-title[data-path^="Universities/"] { border-left: 3px solid #1e3a8a; border-radius: 0; }
+.nav-file-title[data-path^="Universities/"] .nav-file-title-content { color: #1e3a8a; }
+
+/* Reports (teal) */
+.type-report { --tc: #14b8a6; }
+.type-report .inline-title,
+.type-report h1, .type-report h2, .type-report h3,
+.type-report .cm-header { color: #14b8a6; }
+.type-report h1, .type-report h2 { border-bottom: 2px solid #14b8a655; padding-bottom: 2px; }
+.type-report blockquote, .type-report .cm-quote { border-left: 4px solid #14b8a6; }
+.type-report th { background: #14b8a622; border-bottom: 2px solid #14b8a6; }
+.type-report .metadata-container { border-left: 4px solid #14b8a6; padding-left: 8px; }
+.nav-folder-title[data-path="Reports"] .nav-folder-title-content { color: #14b8a6; font-weight: 600; }
+.nav-file-title[data-path^="Reports/"] { border-left: 3px solid #14b8a6; border-radius: 0; }
+.nav-file-title[data-path^="Reports/"] .nav-file-title-content { color: #14b8a6; }
+
+/* Media (rose) */
+.type-media { --tc: #fda4af; }
+.type-media .inline-title,
+.type-media h1, .type-media h2, .type-media h3,
+.type-media .cm-header { color: #fda4af; }
+.type-media h1, .type-media h2 { border-bottom: 2px solid #fda4af66; padding-bottom: 2px; }
+.type-media blockquote, .type-media .cm-quote { border-left: 4px solid #fda4af; }
+.type-media th { background: #fda4af33; border-bottom: 2px solid #fda4af; }
+.type-media .metadata-container { border-left: 4px solid #fda4af; padding-left: 8px; }
+.nav-folder-title[data-path="Media"] .nav-folder-title-content { color: #fda4af; font-weight: 600; }
+.nav-file-title[data-path^="Media/"] { border-left: 3px solid #fda4af; border-radius: 0; }
+.nav-file-title[data-path^="Media/"] .nav-file-title-content { color: #fda4af; }
+
+/* U.S. states (mint) */
+.type-state { --tc: #6ee7b7; }
+.type-state .inline-title,
+.type-state h1, .type-state h2, .type-state h3,
+.type-state .cm-header { color: #6ee7b7; }
+.type-state h1, .type-state h2 { border-bottom: 2px solid #6ee7b766; padding-bottom: 2px; }
+.type-state blockquote, .type-state .cm-quote { border-left: 4px solid #6ee7b7; }
+.type-state th { background: #6ee7b733; border-bottom: 2px solid #6ee7b7; }
+.type-state .metadata-container { border-left: 4px solid #6ee7b7; padding-left: 8px; }
+.nav-folder-title[data-path="States"] .nav-folder-title-content { color: #6ee7b7; font-weight: 600; }
+.nav-file-title[data-path^="States/"] { border-left: 3px solid #6ee7b7; border-radius: 0; }
+.nav-file-title[data-path^="States/"] .nav-file-title-content { color: #6ee7b7; }
+
+/* Financial institutions (gold) */
+.type-finance { --tc: #facc15; }
+.type-finance .inline-title,
+.type-finance h1, .type-finance h2, .type-finance h3,
+.type-finance .cm-header { color: #facc15; }
+.type-finance h1, .type-finance h2 { border-bottom: 2px solid #facc1566; padding-bottom: 2px; }
+.type-finance blockquote, .type-finance .cm-quote { border-left: 4px solid #facc15; }
+.type-finance th { background: #facc1533; border-bottom: 2px solid #facc15; }
+.type-finance .metadata-container { border-left: 4px solid #facc15; padding-left: 8px; }
+.nav-folder-title[data-path="Financial Institutions"] .nav-folder-title-content { color: #facc15; font-weight: 600; }
+.nav-file-title[data-path^="Financial Institutions/"] { border-left: 3px solid #facc15; border-radius: 0; }
+.nav-file-title[data-path^="Financial Institutions/"] .nav-file-title-content { color: #facc15; }
+
+/* Social media (cyan) */
+.type-social { --tc: #22d3ee; }
+.type-social .inline-title,
+.type-social h1, .type-social h2, .type-social h3,
+.type-social .cm-header { color: #22d3ee; }
+.type-social h1, .type-social h2 { border-bottom: 2px solid #22d3ee66; padding-bottom: 2px; }
+.type-social blockquote, .type-social .cm-quote { border-left: 4px solid #22d3ee; }
+.type-social th { background: #22d3ee33; border-bottom: 2px solid #22d3ee; }
+.type-social .metadata-container { border-left: 4px solid #22d3ee; padding-left: 8px; }
+.nav-folder-title[data-path="Social Media"] .nav-folder-title-content { color: #22d3ee; font-weight: 600; }
+.nav-file-title[data-path^="Social Media/"] { border-left: 3px solid #22d3ee; border-radius: 0; }
+.nav-file-title[data-path^="Social Media/"] .nav-file-title-content { color: #22d3ee; }
