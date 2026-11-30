@@ -692,7 +692,7 @@ report("okppp",
     related=["mdppp"], passing=["Pandemic Response Accountability Committee, SBA, HUD (no vault notes)", "Missouri (Mid-States Organized Crime Information Center)"])
 
 report("mdppp",
-    pdf="District of Maryland _ Sisters Facing Federal Charges For Fraudulently Obtaining Covid-19 Cares Act Paycheck Protection Program And Economic Injury Disaster Loans _ United States Department of Justice.mhtml",
+    pdf="District of Maryland _ Sisters Facing Federal Charges For Fraudulently Obtaining Covid-19 Cares Act.mhtml",
     number="USAO-MD press release, 22 Sep 2023",
     url="https://www.justice.gov/usao-md/pr/sisters-facing-federal-charges-fraudulently-obtaining-covid-19-cares-act-paycheck",
     title="DOJ Press Release - Maryland Sisters Charged With COVID-19 Loan Fraud, Sep 2023",
