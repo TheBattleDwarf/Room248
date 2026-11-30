@@ -3,7 +3,8 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Middle East & North Africa"
 document_count: 1
-tags: ["country", "middle-east-north-africa", "map/hootan-yaghoobzadeh"]
+tags: ["country", "middle-east-north-africa", "map/hootan-yaghoobzadeh", "oig/oes-q2-2026", "oig/oir-q2-2026", "oig/oes-q3-2026", "oig/oir-q3-2026"]
+oig_reports: ["[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[Hootan Yaghoobzadeh]]"]
 ---
@@ -31,3 +32,10 @@ mind_maps: ["[[Hootan Yaghoobzadeh]]"]
 
 ## Media based here
 [[ABNA News|📰 ABNA News]], [[Islamic Republic News Agency|📰 Islamic Republic News Agency]], [[Press TV|📰 Press TV]]
+
+## OIG reports
+
+- Jan–Mar 2026 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]] — Lead Inspector General quarterly report to Congress
+- Jan–Mar 2026 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]] — Lead Inspector General quarterly report to Congress
+- Apr–Jun 2026 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]] — Lead Inspector General quarterly report to Congress
+- Apr–Jun 2026 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026]] — Lead Inspector General quarterly report to Congress

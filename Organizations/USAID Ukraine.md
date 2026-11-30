@@ -5,7 +5,8 @@ category: "USAID unit"
 document_count: 1
 first_seen: "2022-05-11"
 last_seen: "2022-05-11"
-tags: ["organization", "usaid-unit"]
+tags: ["organization", "usaid-unit", "oig/third-party-monitoring"]
+oig_reports: ["[[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]]"]
 compiled: "2026-11-27"
 ---
 
@@ -41,3 +42,7 @@ compiled: "2026-11-27"
 - [[Fact-Checking|🟣 Fact-Checking]] (1)
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
 - [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (1)
+
+## OIG reports
+
+- 29 Oct 2026 · [[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future|🔍 E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]] — Information brief (lessons learned)

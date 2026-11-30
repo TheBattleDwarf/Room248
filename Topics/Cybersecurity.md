@@ -2,8 +2,9 @@
 cssclasses: ["type-topic"]
 type: "topic"
 document_count: 2
-tags: ["topic", "map/solarwinds", "reports/botnets", "reports/silver-lake", "reports/cec-report"]
+tags: ["topic", "map/solarwinds", "reports/botnets", "reports/silver-lake", "reports/cec-report", "oig/oar-q2-2026", "oig/fisma-2026"]
 reports: ["[[Cyber Espionage Through Botnets (Security Journal)]]", "[[SILVER LAKE Outline (Solar Winds Map Export)]]", "[[Report 291220 - China Entrepreneur Club]]"]
+oig_reports: ["[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[A-000-27-001-M - FISMA Evaluation of USAID Information Security, FY 2026]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[Solar Winds]]"]
 ---
@@ -42,3 +43,8 @@ mind_maps: ["[[Solar Winds]]"]
 - 24 Sep 2019 · [[Cyber Espionage Through Botnets (Security Journal)|📑 Cyber Espionage Through Botnets (Security Journal)]] — Academic article (peer-reviewed, open access)
 - Dec 2020 · [[SILVER LAKE Outline (Solar Winds Map Export)|📑 SILVER LAKE Outline (Solar Winds Map Export)]] — Mind map outline (PDF export)
 - 29 Dec 2020 · [[Report 291220 - China Entrepreneur Club|📑 Report 291220 - China Entrepreneur Club]] — Threat report
+
+## OIG reports
+
+- Jan–Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — Special Inspector General quarterly report to Congress
+- 23 Nov 2026 · [[A-000-27-001-M - FISMA Evaluation of USAID Information Security, FY 2026|🔍 A-000-27-001-M - FISMA Evaluation of USAID Information Security, FY 2026]] — Evaluation (FISMA)

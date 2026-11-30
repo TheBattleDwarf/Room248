@@ -3,7 +3,8 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Europe & Eurasia"
 document_count: 2
-tags: ["country", "europe-eurasia"]
+tags: ["country", "europe-eurasia", "oig/oar-q3-2026"]
+oig_reports: ["[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
 compiled: "2026-11-27"
 ---
 
@@ -37,3 +38,7 @@ compiled: "2026-11-27"
 - [[Independent Media|🟣 Independent Media]] (2)
 - [[Platform Engagement|🟣 Platform Engagement]] (2)
 - [[Tech Sanctions & Access|🟣 Tech Sanctions & Access]] (2)
+
+## OIG reports
+
+- Apr–Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — Special Inspector General quarterly report to Congress

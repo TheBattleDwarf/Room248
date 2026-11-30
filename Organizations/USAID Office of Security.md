@@ -5,7 +5,8 @@ category: "USAID unit"
 document_count: 12
 first_seen: "2021-11-23"
 last_seen: "2022-01-13"
-tags: ["organization", "usaid-unit"]
+tags: ["organization", "usaid-unit", "oig/wbg-vetting"]
+oig_reports: ["[[8-294-26-003-P - West Bank and Gaza Partner Vetting]]"]
 compiled: "2026-11-27"
 ---
 
@@ -60,3 +61,7 @@ compiled: "2026-11-27"
 - [[Interagency Coordination|🟣 Interagency Coordination]] (1)
 - [[Disinformation Primer|🟣 Disinformation Primer]] (1)
 - [[Staff & Partner Security|🟣 Staff & Partner Security]] (1)
+
+## OIG reports
+
+- 14 May 2026 · [[8-294-26-003-P - West Bank and Gaza Partner Vetting|🔍 8-294-26-003-P - West Bank and Gaza Partner Vetting]] — Audit (performance)

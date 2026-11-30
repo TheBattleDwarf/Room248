@@ -2,7 +2,8 @@
 cssclasses: ["type-topic"]
 type: "topic"
 document_count: 11
-tags: ["topic"]
+tags: ["topic", "oig/oar-q3-2026"]
+oig_reports: ["[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
 compiled: "2026-11-27"
 ---
 
@@ -76,3 +77,7 @@ compiled: "2026-11-27"
 - [[Migration & Human Smuggling|🟣 Migration & Human Smuggling]] (2)
 - [[Disinformation Primer|🟣 Disinformation Primer]] (1)
 - [[Gendered Disinformation|🟣 Gendered Disinformation]] (1)
+
+## OIG reports
+
+- Apr–Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — Special Inspector General quarterly report to Congress

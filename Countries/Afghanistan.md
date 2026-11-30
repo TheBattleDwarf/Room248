@@ -3,7 +3,8 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Asia"
 document_count: 3
-tags: ["country", "asia"]
+tags: ["country", "asia", "oig/oes-q2-2026", "oig/oes-q3-2026", "oig/nfa-questioned-costs", "oig/third-party-monitoring"]
+oig_reports: ["[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]]", "[[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]]", "[[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]]"]
 compiled: "2026-11-27"
 ---
 
@@ -50,3 +51,10 @@ compiled: "2026-11-27"
 
 ## Media based here
 [[Afghan Voice Agency|📰 Afghan Voice Agency]]
+
+## OIG reports
+
+- Jan–Mar 2026 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]] — Lead Inspector General quarterly report to Congress
+- Apr–Jun 2026 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]] — Lead Inspector General quarterly report to Congress
+- 24 Aug 2026 · [[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs|🔍 8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]] — Information brief
+- 29 Oct 2026 · [[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future|🔍 E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]] — Information brief (lessons learned)

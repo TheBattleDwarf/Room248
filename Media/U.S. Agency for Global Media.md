@@ -10,8 +10,9 @@ documents: ["[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Info Memo -
 mind_maps: []
 reports: []
 domains: ["usagm.gov"]
-tags: ["media", "media/broadcaster"]
+tags: ["media", "media/broadcaster", "oig/oes-q2-2026", "oig/oes-q3-2026"]
 generated_by: "add_media"
+oig_reports: ["[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]]"]
 compiled: "2026-11-28"
 ---
 
@@ -39,3 +40,8 @@ Each entry shows the number of matches and the first matching passage. Matches i
     - *…Historical—The U.S. Information Agency – DoS/Global Engagement Center (GEC) – DoS/GPA Social Media Presence – U.S. Agency for Global Media (USAGM) USAID.GOV DISINFORMATION PRIMER │ 76 — Page 148 — FOR INTERNAL USE ONLY ANNEX 6: SECTION-BY-S…*
 - Dec 2022 · [[Authoritarianism Reading List (Dec 2022)|🟠 Authoritarianism Reading List (Dec 2022)]] — 2 matches
     - *…ssessment of current (as of 2020) EU, US, UN, NATO, and European states’ efforts to counter disinformation. ● U.S. Agency for Global Media, Addressing Disinformation Insights and Best Practices, Clearly delineates the differences among disinformati…*
+
+## OIG reports
+
+- Jan–Mar 2026 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]] — Lead Inspector General quarterly report to Congress
+- Apr–Jun 2026 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]] — Lead Inspector General quarterly report to Congress

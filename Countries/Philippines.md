@@ -3,7 +3,8 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Asia"
 document_count: 15
-tags: ["country", "asia", "map/dominion-software-systems", "map/ga-vote-fraud", "map/hootan-yaghoobzadeh"]
+tags: ["country", "asia", "map/dominion-software-systems", "map/ga-vote-fraud", "map/hootan-yaghoobzadeh", "oig/severance"]
+oig_reports: ["[[1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[Dominion Software Systems 7]]", "[[GA VOTE FRAUD Update]]", "[[Hootan Yaghoobzadeh]]"]
 ---
@@ -82,3 +83,7 @@ mind_maps: ["[[Dominion Software Systems 7]]", "[[GA VOTE FRAUD Update]]", "[[Ho
 
 ## Social media
 - **Programs, accounts and influencers here:** [[Mutya Bautista|📱 Mutya Bautista]]
+
+## OIG reports
+
+- 22 Sep 2026 · [[1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff|🔍 1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff]] — Management advisory

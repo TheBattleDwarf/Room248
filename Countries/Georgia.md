@@ -3,8 +3,9 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Europe & Eurasia"
 document_count: 5
-tags: ["country", "europe-eurasia", "map/dominion-software-systems", "map/ga-vote-fraud", "reports/botnets"]
+tags: ["country", "europe-eurasia", "map/dominion-software-systems", "map/ga-vote-fraud", "reports/botnets", "oig/nfa-questioned-costs"]
 reports: ["[[Cyber Espionage Through Botnets (Security Journal)]]"]
+oig_reports: ["[[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[Dominion Software Systems 7]]", "[[GA VOTE FRAUD Update]]"]
 ---
@@ -70,3 +71,7 @@ mind_maps: ["[[Dominion Software Systems 7]]", "[[GA VOTE FRAUD Update]]"]
 
 ## Social media
 - **Programs, accounts and influencers here:** [[Fruits of Heroism|📱 Fruits of Heroism]], [[Georgia Information Integrity Project|📱 Georgia Information Integrity Project]]
+
+## OIG reports
+
+- 24 Aug 2026 · [[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs|🔍 8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]] — Information brief

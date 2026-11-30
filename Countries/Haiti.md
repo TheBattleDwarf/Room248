@@ -3,7 +3,8 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Latin America & Caribbean"
 document_count: 1
-tags: ["country", "latin-america-caribbean"]
+tags: ["country", "latin-america-caribbean", "oig/nfa-questioned-costs", "oig/third-party-monitoring"]
+oig_reports: ["[[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]]", "[[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]]"]
 compiled: "2026-11-27"
 ---
 
@@ -29,3 +30,8 @@ compiled: "2026-11-27"
 - [[Inauthentic Behavior|🟣 Inauthentic Behavior]] (1)
 - [[Hate Speech & Harmful Speech|🟣 Hate Speech & Harmful Speech]] (1)
 - [[Staff & Partner Security|🟣 Staff & Partner Security]] (1)
+
+## OIG reports
+
+- 24 Aug 2026 · [[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs|🔍 8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]] — Information brief
+- 29 Oct 2026 · [[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future|🔍 E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]] — Information brief (lessons learned)

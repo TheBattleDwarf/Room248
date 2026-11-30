@@ -3,7 +3,8 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Europe & Eurasia"
 document_count: 5
-tags: ["country", "europe-eurasia"]
+tags: ["country", "europe-eurasia", "oig/oar-q2-2026", "oig/oar-q3-2026"]
+oig_reports: ["[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
 compiled: "2026-11-27"
 ---
 
@@ -55,3 +56,8 @@ compiled: "2026-11-27"
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
 - [[Internet Freedom|🟣 Internet Freedom]] (1)
 - [[Tech Sanctions & Access|🟣 Tech Sanctions & Access]] (1)
+
+## OIG reports
+
+- Jan–Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — Special Inspector General quarterly report to Congress
+- Apr–Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — Special Inspector General quarterly report to Congress

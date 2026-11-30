@@ -19,7 +19,7 @@ compiled: "2026-11-27"
 - [[Timeline]]: every document in date order.
 
 ## Color key
-- 🟠 Documents · 🔴 People · 🔵 Organizations · 🟢 Countries · 🟣 Topics · ⚪ Maps · 🎓 Universities · 📑 Reports · 📰 Media · 🗽 U.S. states · 🏦 Financial institutions · 📱 Social media
+- 🟠 Documents · 🔴 People · 🔵 Organizations · 🟢 Countries · 🟣 Topics · ⚪ Maps · 🎓 Universities · 📑 Reports · 🔍 OIG reports · 📰 Media · 🗽 U.S. states · 🏦 Financial institutions · 📱 Social media
 - The `type-colors` CSS snippet (enabled in `.obsidian/appearance.json`) colors headings and file-explorer entries. Graph color groups are set by folder.
 
 ## Maps group
@@ -50,6 +50,16 @@ compiled: "2026-11-27"
 - Phone numbers in the SILVER LAKE outline's text are redacted, as on the map notes.
 - `_Sources/Scripts/add_reports.py` builds all of this and is safe to re-run. Regenerating the vault overwrites the report ties on entity notes, Home and this README; run the script again afterwards (`python -I _Sources/Scripts/add_reports.py .` from the vault folder), then restore the Reports sections of Home and README.
 
+## OIG reports group
+- `OIG Reports/` holds 20 PDFs from the USAID Office of Inspector General, added on 29 Nov 2026, and one 🔍 note (lime, `#84cc16`) for each. They are dated April to November 2026, after USAID's functions moved to the State Department on 1 Jul 2025, and are not part of the USAID release:
+    - 14 audits, evaluations, management advisories, information briefs and memos addressed to the official performing the duties of Administrator
+    - 6 quarterly reports to Congress from the Lead IG agencies (DoW, State and USAID OIGs): Operation Enduring Sentinel (Afghanistan), Operation Inherent Resolve (Iraq and Syria) and Operation Atlantic Resolve (Ukraine), each for Jan–Mar and Apr–Jun 2026
+- Each note has a summary, the findings and recommendations, who the report is addressed to and from, the people it names, ties to vault notes, the embedded PDF and the full extracted text. The summaries were written by Claude from the reports and can contain mistakes; check the original before quoting.
+- The quarterly reports' files do not state a release date, so their `date` is the last day of the reporting period.
+- Ties are curated per report from the text, and only where a vault note already exists. 43 notes are tied. The State Department is tied wherever a report discusses it. Countries without a vault note (Syria, Israel, West Bank and Gaza, Mozambique, South Africa, Egypt, Somalia, Peru and others) are listed under "Passing mentions". So are incidental matches: endnote citations of news outlets, OIG's own social-media links, and passing names.
+- No people notes were created. None of the OIG officials or the people the reports name had a vault note, so each report lists them under "People named".
+- Each tied note has an `oig_reports` property, an `#oig/<slug>` tag and an "OIG reports" section.
+- `_Sources/Scripts/add_oig.py` builds all of this and is safe to re-run. It also updates Home, this section, the color key, the CSS snippet and the graph color group. Run it after the other `add_*.py` scripts, because some of them rewrite the notes it adds sections to.
 ## Media group
 - `Media/` has one 📰 note (rose, `#fda4af`) for each news or media organization, journalist and media personality referenced in the documents, mind maps or reports: 241 in all. The group's graph path is `path:Media`.
 - Kinds (the `media_kind` property and a `#media/<kind>` tag): news outlet, broadcaster, magazine, news agency, state-affiliated media, partisan or fringe site, fact-checker, journalism organization, media company, journalist, and commentator or media personality.

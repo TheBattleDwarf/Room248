@@ -5,8 +5,9 @@ category: "Other"
 document_count: 1
 first_seen: "2022-07-22"
 last_seen: "2022-07-22"
-tags: ["organization", "other", "reports/botnets"]
+tags: ["organization", "other", "reports/botnets", "oig/oir-q2-2026", "oig/oar-q2-2026", "oig/oar-q3-2026"]
 reports: ["[[Cyber Espionage Through Botnets (Security Journal)]]"]
+oig_reports: ["[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
 compiled: "2026-11-27"
 ---
 
@@ -42,3 +43,9 @@ compiled: "2026-11-27"
 ## Reports
 
 - 24 Sep 2019 · [[Cyber Espionage Through Botnets (Security Journal)|📑 Cyber Espionage Through Botnets (Security Journal)]] — Academic article (peer-reviewed, open access)
+
+## OIG reports
+
+- Jan–Mar 2026 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]] — Lead Inspector General quarterly report to Congress
+- Jan–Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — Special Inspector General quarterly report to Congress
+- Apr–Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — Special Inspector General quarterly report to Congress

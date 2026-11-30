@@ -3,7 +3,8 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Sub-Saharan Africa"
 document_count: 3
-tags: ["country", "sub-saharan-africa"]
+tags: ["country", "sub-saharan-africa", "oig/sudan", "oig/key-lessons"]
+oig_reports: ["[[E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
 compiled: "2026-11-27"
 ---
 
@@ -38,3 +39,8 @@ compiled: "2026-11-27"
 - [[Platform Engagement|🟣 Platform Engagement]] (2)
 - [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (1)
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
+
+## OIG reports
+
+- 1 Jun 2026 · [[E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State|🔍 E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State]] — Evaluation
+- 3 Nov 2026 · [[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards|🔍 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]] — Evaluation

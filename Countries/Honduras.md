@@ -3,7 +3,8 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Latin America & Caribbean"
 document_count: 17
-tags: ["country", "latin-america-caribbean"]
+tags: ["country", "latin-america-caribbean", "oig/nfa-g2g"]
+oig_reports: ["[[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]]"]
 compiled: "2026-11-27"
 ---
 
@@ -69,3 +70,7 @@ compiled: "2026-11-27"
 - [[Staff & Partner Security|🟣 Staff & Partner Security]] (2)
 - [[Independent Media|🟣 Independent Media]] (2)
 - [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (1)
+
+## OIG reports
+
+- 17 Sep 2026 · [[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards|🔍 8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]] — Information brief

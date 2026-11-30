@@ -2,8 +2,9 @@
 cssclasses: ["type-topic"]
 type: "topic"
 document_count: 10
-tags: ["topic", "reports/secular-democrats", "reports/chicom-intentions", "reports/cec-report", "reports/biden-cec", "reports/indiana-governor"]
+tags: ["topic", "reports/secular-democrats", "reports/chicom-intentions", "reports/cec-report", "reports/biden-cec", "reports/indiana-governor", "oig/oar-q2-2026"]
 reports: ["[[T-REP 002-181220 - Secular Democrats of America and CHICOM Language]]", "[[Report 211220 - Possible CHICOM Intentions in the USA]]", "[[Report 291220 - China Entrepreneur Club]]", "[[T-REP 001-301220 - Biden Family and China Entrepreneur Club Ties]]", "[[T-REP 001-010121 - Indiana Governor, CCP-Tied Donations and China Trip]]"]
+oig_reports: ["[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]"]
 compiled: "2026-11-27"
 ---
 
@@ -84,3 +85,7 @@ compiled: "2026-11-27"
 - 29 Dec 2020 · [[Report 291220 - China Entrepreneur Club|📑 Report 291220 - China Entrepreneur Club]] — Threat report
 - 30 Dec 2020 · [[T-REP 001-301220 - Biden Family and China Entrepreneur Club Ties|📑 T-REP 001-301220 - Biden Family and China Entrepreneur Club Ties]] — Threat report (T-REP)
 - 1 Jan 2021 · [[T-REP 001-010121 - Indiana Governor, CCP-Tied Donations and China Trip|📑 T-REP 001-010121 - Indiana Governor, CCP-Tied Donations and China Trip]] — Threat report (T-REP)
+
+## OIG reports
+
+- Jan–Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — Special Inspector General quarterly report to Congress

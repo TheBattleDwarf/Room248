@@ -3,7 +3,8 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Latin America & Caribbean"
 document_count: 2
-tags: ["country", "latin-america-caribbean"]
+tags: ["country", "latin-america-caribbean", "oig/key-lessons"]
+oig_reports: ["[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
 compiled: "2026-11-27"
 ---
 
@@ -41,3 +42,7 @@ compiled: "2026-11-27"
 
 ## Media based here
 [[teleSUR|📰 teleSUR]]
+
+## OIG reports
+
+- 3 Nov 2026 · [[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards|🔍 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]] — Evaluation

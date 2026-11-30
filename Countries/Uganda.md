@@ -3,7 +3,8 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Sub-Saharan Africa"
 document_count: 1
-tags: ["country", "sub-saharan-africa"]
+tags: ["country", "sub-saharan-africa", "oig/nfa-g2g"]
+oig_reports: ["[[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]]"]
 compiled: "2026-11-27"
 ---
 
@@ -30,3 +31,7 @@ compiled: "2026-11-27"
 - [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (1)
 - [[Election Integrity|🟣 Election Integrity]] (1)
 - [[Human Rights Defenders & Civic Space|🟣 Human Rights Defenders & Civic Space]] (1)
+
+## OIG reports
+
+- 17 Sep 2026 · [[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards|🔍 8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]] — Information brief

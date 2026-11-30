@@ -3,8 +3,9 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Europe & Eurasia"
 document_count: 2
-tags: ["country", "europe-eurasia", "map/ga-vote-fraud", "reports/botnets"]
+tags: ["country", "europe-eurasia", "map/ga-vote-fraud", "reports/botnets", "oig/oar-q2-2026", "oig/oar-q3-2026"]
 reports: ["[[Cyber Espionage Through Botnets (Security Journal)]]"]
+oig_reports: ["[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[GA VOTE FRAUD Update]]"]
 ---
@@ -48,3 +49,8 @@ mind_maps: ["[[GA VOTE FRAUD Update]]"]
 
 ## Media based here
 [[Deutsche Welle|📰 Deutsche Welle]], [[Die Zeit|📰 Die Zeit]]
+
+## OIG reports
+
+- Jan–Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — Special Inspector General quarterly report to Congress
+- Apr–Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — Special Inspector General quarterly report to Congress

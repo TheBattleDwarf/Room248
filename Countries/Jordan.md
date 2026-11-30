@@ -3,7 +3,8 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Middle East & North Africa"
 document_count: 3
-tags: ["country", "middle-east-north-africa"]
+tags: ["country", "middle-east-north-africa", "oig/oir-q2-2026", "oig/oir-q3-2026"]
+oig_reports: ["[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026]]"]
 compiled: "2026-11-27"
 ---
 
@@ -45,3 +46,8 @@ compiled: "2026-11-27"
 
 ## Social media
 - **Programs, accounts and influencers here:** [[Facebook for Health Behavior Change|📱 Facebook for Health Behavior Change]]
+
+## OIG reports
+
+- Jan–Mar 2026 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]] — Lead Inspector General quarterly report to Congress
+- Apr–Jun 2026 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026]] — Lead Inspector General quarterly report to Congress

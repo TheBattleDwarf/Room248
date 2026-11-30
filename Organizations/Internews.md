@@ -5,7 +5,8 @@ category: "NGO / implementer"
 document_count: 22
 first_seen: "2021-07-08"
 last_seen: "2024-05-03"
-tags: ["organization", "ngo-implementer"]
+tags: ["organization", "ngo-implementer", "oig/oar-q2-2026"]
+oig_reports: ["[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]"]
 compiled: "2026-11-27"
 ---
 
@@ -95,3 +96,7 @@ compiled: "2026-11-27"
 - [[Platform Accountability|🟣 Platform Accountability]] (2)
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (2)
 - [[Human Rights Defenders & Civic Space|🟣 Human Rights Defenders & Civic Space]] (2)
+
+## OIG reports
+
+- Jan–Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — Special Inspector General quarterly report to Congress

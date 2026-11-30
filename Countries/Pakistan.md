@@ -3,7 +3,8 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Asia"
 document_count: 1
-tags: ["country", "asia", "map/kavtech"]
+tags: ["country", "asia", "map/kavtech", "oig/oes-q2-2026", "oig/oes-q3-2026", "oig/nfa-questioned-costs", "oig/nfa-g2g", "oig/third-party-monitoring", "oig/key-lessons"]
+oig_reports: ["[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]]", "[[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]]", "[[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]]", "[[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[Kavtech]]"]
 ---
@@ -44,3 +45,12 @@ mind_maps: ["[[Kavtech]]"]
 
 ## Media based here
 [[The Express Tribune|📰 The Express Tribune]]
+
+## OIG reports
+
+- Jan–Mar 2026 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]] — Lead Inspector General quarterly report to Congress
+- Apr–Jun 2026 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]] — Lead Inspector General quarterly report to Congress
+- 24 Aug 2026 · [[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs|🔍 8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]] — Information brief
+- 17 Sep 2026 · [[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards|🔍 8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]] — Information brief
+- 29 Oct 2026 · [[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future|🔍 E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]] — Information brief (lessons learned)
+- 3 Nov 2026 · [[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards|🔍 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]] — Evaluation

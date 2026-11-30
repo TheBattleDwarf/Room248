@@ -3,7 +3,8 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Middle East & North Africa"
 document_count: 1
-tags: ["country", "middle-east-north-africa"]
+tags: ["country", "middle-east-north-africa", "oig/oir-q2-2026", "oig/oir-q3-2026", "oig/third-party-monitoring"]
+oig_reports: ["[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026]]", "[[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]]"]
 compiled: "2026-11-27"
 ---
 
@@ -31,3 +32,9 @@ compiled: "2026-11-27"
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
 - [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (1)
 - [[Research & Monitoring|🟣 Research & Monitoring]] (1)
+
+## OIG reports
+
+- Jan–Mar 2026 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]] — Lead Inspector General quarterly report to Congress
+- Apr–Jun 2026 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026]] — Lead Inspector General quarterly report to Congress
+- 29 Oct 2026 · [[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future|🔍 E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]] — Information brief (lessons learned)

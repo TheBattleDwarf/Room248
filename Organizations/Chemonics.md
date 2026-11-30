@@ -5,7 +5,8 @@ category: "NGO / implementer"
 document_count: 2
 first_seen: "2022-08-16"
 last_seen: "2022-10-06"
-tags: ["organization", "ngo-implementer"]
+tags: ["organization", "ngo-implementer", "oig/interest-payments", "oig/oir-q3-2026", "oig/oar-q3-2026"]
+oig_reports: ["[[1-000-26-002-A - Interest Payments to Vendors in 2025]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
 compiled: "2026-11-27"
 ---
 
@@ -44,3 +45,9 @@ compiled: "2026-11-27"
 - [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (1)
 - [[Platform Engagement|🟣 Platform Engagement]] (1)
 - [[Independent Media|🟣 Independent Media]] (1)
+
+## OIG reports
+
+- 5 May 2026 · [[1-000-26-002-A - Interest Payments to Vendors in 2025|🔍 1-000-26-002-A - Interest Payments to Vendors in 2025]] — Management advisory
+- Apr–Jun 2026 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026]] — Lead Inspector General quarterly report to Congress
+- Apr–Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — Special Inspector General quarterly report to Congress

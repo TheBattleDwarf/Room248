@@ -5,7 +5,8 @@ category: "USAID unit"
 document_count: 7
 first_seen: "2023"
 last_seen: "2024-06-14"
-tags: ["organization", "usaid-unit"]
+tags: ["organization", "usaid-unit", "oig/fs-2026"]
+oig_reports: ["[[0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements]]"]
 compiled: "2026-11-27"
 ---
 
@@ -72,3 +73,7 @@ compiled: "2026-11-27"
 - [[Atrocity Prevention|🟣 Atrocity Prevention]] (1)
 - [[Election Integrity|🟣 Election Integrity]] (1)
 - [[Migration & Human Smuggling|🟣 Migration & Human Smuggling]] (1)
+
+## OIG reports
+
+- 16 Nov 2026 · [[0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements|🔍 0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements]] — Audit (financial statements)

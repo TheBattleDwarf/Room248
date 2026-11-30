@@ -5,7 +5,8 @@ category: "US Government"
 document_count: 2
 first_seen: "2022-10-07"
 last_seen: "2022-12-07"
-tags: ["organization", "us-government", "map/va-elections"]
+tags: ["organization", "us-government", "map/va-elections", "oig/oes-q2-2026"]
+oig_reports: ["[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[VA Elections]]"]
 ---
@@ -67,3 +68,7 @@ mind_maps: ["[[VA Elections]]"]
 
 ## Mind maps
 - [[VA Elections|⚪ VA Elections]]
+
+## OIG reports
+
+- Jan–Mar 2026 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]] — Lead Inspector General quarterly report to Congress

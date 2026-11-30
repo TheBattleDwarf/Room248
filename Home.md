@@ -17,6 +17,7 @@ Entry point for the vault: 248 source files (PDFs, spreadsheets and videos) from
 - ⚪ Maps (10)
 - 🎓 Universities (128)
 - 📑 Reports (9)
+- 🔍 OIG reports (20)
 - 📰 Media (240)
 - 🗽 U.S. states (45, plus Washington, D.C.)
 - 🏦 Financial institutions (153)
@@ -60,6 +61,36 @@ Nine PDFs added in `Reports/` (28 Nov 2026). They are not USAID records: six are
 **Background**
 - [[Cyber Espionage Through Botnets (Security Journal)|📑 Cyber Espionage Through Botnets (Security Journal)]] (2019): peer-reviewed article on botnets used for espionage, with case studies of Russia's APT28 and the VPNFilter botnet.
 
+## OIG reports
+20 USAID Office of Inspector General products added in `OIG Reports/` (29 Nov 2026), dated April to November 2026. They cover USAID after its functions moved to the State Department on 1 Jul 2025: audits, evaluations, advisories and briefs, plus six quarterly Lead IG and Special IG reports to Congress on Afghanistan, Iraq and Syria, and Ukraine. Each has a 🔍 note with a summary, findings and recommendations, ties to vault notes, the embedded PDF and its full text. Tied notes carry an `#oig/...` tag.
+
+**Transition and closeout**
+- [[4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards|🔍 4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards]] (22 Apr 2026): Audit finding that USAID Southern Africa hadn't approved disposition plans for 30 of 51 terminated awards holding $28.7 million in assets, as of 1 May 2025.
+- [[1-000-26-002-A - Interest Payments to Vendors in 2025|🔍 1-000-26-002-A - Interest Payments to Vendors in 2025]] (5 May 2026): Advisory warning that USAID paid more than $8.9 million in late-payment interest to vendors in 2025, over six times its total for the previous 10 years.
+- [[E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State|🔍 E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State]] (1 Jun 2026): Evaluation finding that USAID finished only 11 of 21 planned site visits for $1.04 billion in Sudan humanitarian awards in early 2025.
+- [[1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff|🔍 1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff]] (22 Sep 2026): Advisory warning that USAID's records of about $10 million in severance paid directly to terminated local staff in Mozambique and the Philippines are incomplete, and that it never gave the State Department supporting documents for 179 of the 249 staff.
+- [[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards|🔍 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]] (3 Nov 2026): Evaluation finding that about $40.7 billion in awards USAID used to manage are still active, almost all now run by the State Department, and 89 percent of it is for health, disaster and humanitarian programs.
+
+**Monitoring, vetting and audits of foreign assistance**
+- [[8-294-26-003-P - West Bank and Gaza Partner Vetting|🔍 8-294-26-003-P - West Bank and Gaza Partner Vetting]] (14 May 2026): Audit of partner vetting for four of USAID's 18 humanitarian awards ($650 million) in West Bank and Gaza, 2023–24.
+- [[9-000-26-002-P - West Bank and Gaza Cash Assistance and Fraud Risk|🔍 9-000-26-002-P - West Bank and Gaza Cash Assistance and Fraud Risk]] (21 May 2026): Audit finding that USAID's Bureau for Humanitarian Assistance (BHA) never assessed the key fraud risks of about $36 million in FY 2024 multipurpose cash assistance in West Bank and Gaza, including diversion to terrorist groups.
+- [[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs|🔍 8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]] (24 Aug 2026): Information brief on USAID's non-Federal audit (NFA) program from October 2023 to March 2026: 605 audits of $2.92 billion in expenditures found $50.6 million in questioned costs.
+- [[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards|🔍 8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]] (17 Sep 2026): Information brief showing that audits of USAID's government-to-government (G2G) awards were 6 percent of all non-Federal audits but found 57 percent of the questioned costs ($29.1 million).
+- [[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future|🔍 E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]] (29 Oct 2026): Four-page brief drawing six lessons on third-party monitoring from 38 OIG reports (2015–2026), for the State Department as it oversees $9.4 billion in global health and $5.4 billion in humanitarian aid in FY 2026.
+
+**USAID finances and compliance**
+- [[0-000-26-001-P - Travel Card Program, FY 2024|🔍 0-000-26-001-P - Travel Card Program, FY 2024]] (30 Jun 2026): Audit finding that USAID's $83.2 million FY 2024 travel card program was low risk and complied with the Charge Card Act, except that USAID never prepared the risk profile OMB Circular A-123 requires.
+- [[0-000-26-009-C - Payment Integrity Review, FY 2025|🔍 0-000-26-009-C - Payment Integrity Review, FY 2025]] (29 Jul 2026): One-page memo stating that USAID did not comply with the Payment Integrity Information Act for FY 2025 because it issued no Annual Financial Report.
+- [[0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements|🔍 0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements]] (16 Nov 2026): Williams, Adley & Company-DC LLP, under contract to OIG, issued a disclaimer of opinion on USAID's FY 2026 financial statements: USAID could not support the amounts in them.
+- [[A-000-27-001-M - FISMA Evaluation of USAID Information Security, FY 2026|🔍 A-000-27-001-M - FISMA Evaluation of USAID Information Security, FY 2026]] (23 Nov 2026): OIG could not determine whether USAID's information security program was effective in FY 2026.
+
+**Quarterly reports to Congress (Lead IG and Special IG)**
+- [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]] (Jan–Mar 2026): no U.S. humanitarian aid since January 2025; ISIS-K, AQIS and the TTP still operating; more than 1,100 Afghans waiting at Camp as-Sayliyah in Qatar.
+- [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]] (Jan–Mar 2026): the last Syria base closed and 5,704 ISIS detainees moved to Iraq; Iran-aligned militias attacked U.S. sites during Operation Epic Fury.
+- [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] (Jan–Mar 2026): stalled peace talks, Russian sabotage and cyber attacks in Europe, $195 billion appropriated since 2022, and a USAID OIG audit of Internews Ukraine.
+- [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]] (Apr–Jun 2026): no development or humanitarian aid during the quarter; ISIS-K camps in Pakistan; Camp as-Sayliyah unlikely to close by September 2026.
+- [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026]] (Apr–Jun 2026): CJTF-OIR moved to Jordan and OIR will end by 30 Sep 2026; State ran $163 million in Iraq awards and $468 million in Syria.
+- [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] (Apr–Jun 2026): peace talks suspended during the Iran war, $196.43 billion made available since 2022, and 8 misconduct allegations to USAID OIG.
 ## Media
 241 news and media organizations, journalists and media personalities are referenced across the documents, mind maps and reports, by name or by a link to their website. Counts are the number of documents, maps and reports that reference each one. Each 📰 note quotes the passages, and document, map and report notes have a `media` property and a Media section.
 

@@ -3,7 +3,8 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Asia"
 document_count: 2
-tags: ["country", "asia"]
+tags: ["country", "asia", "oig/third-party-monitoring"]
+oig_reports: ["[[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]]"]
 compiled: "2026-11-27"
 ---
 
@@ -42,3 +43,7 @@ compiled: "2026-11-27"
 
 ## Media based here
 [[Federation of Nepali Journalists|📰 Federation of Nepali Journalists]], [[Kanak Mani Dixit|📰 Kanak Mani Dixit]], [[Nepal Fact Check|📰 Nepal Fact Check]], [[Press Council of Nepal|📰 Press Council of Nepal]], [[Rudra Pangeni|📰 Rudra Pangeni]], [[The Kathmandu Post|📰 The Kathmandu Post]]
+
+## OIG reports
+
+- 29 Oct 2026 · [[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future|🔍 E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]] — Information brief (lessons learned)

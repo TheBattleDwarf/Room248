@@ -3,7 +3,8 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Sub-Saharan Africa"
 document_count: 3
-tags: ["country", "sub-saharan-africa"]
+tags: ["country", "sub-saharan-africa", "oig/nfa-questioned-costs", "oig/nfa-g2g"]
+oig_reports: ["[[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]]", "[[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]]"]
 compiled: "2026-11-27"
 ---
 
@@ -45,3 +46,8 @@ compiled: "2026-11-27"
 
 ## Media based here
 [[Media Institute of Southern Africa|📰 Media Institute of Southern Africa]]
+
+## OIG reports
+
+- 24 Aug 2026 · [[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs|🔍 8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]] — Information brief
+- 17 Sep 2026 · [[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards|🔍 8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]] — Information brief

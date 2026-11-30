@@ -69,6 +69,13 @@
         "a": 1,
         "rgb": 2282478
       }
+    },
+    {
+      "query": "path:\"OIG Reports\"",
+      "color": {
+        "a": 1,
+        "rgb": 8702998
+      }
     }
   ],
   "collapse-display": true,

@@ -3,7 +3,8 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Middle East & North Africa"
 document_count: 5
-tags: ["country", "middle-east-north-africa"]
+tags: ["country", "middle-east-north-africa", "oig/third-party-monitoring"]
+oig_reports: ["[[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]]"]
 compiled: "2026-11-27"
 ---
 
@@ -55,3 +56,7 @@ compiled: "2026-11-27"
 
 ## Social media
 - **Programs, accounts and influencers here:** [[El Kul|📱 El Kul]], [[United Against Coronavirus|📱 United Against Coronavirus]]
+
+## OIG reports
+
+- 29 Oct 2026 · [[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future|🔍 E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]] — Information brief (lessons learned)

@@ -3,7 +3,8 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Sub-Saharan Africa"
 document_count: 4
-tags: ["country", "sub-saharan-africa"]
+tags: ["country", "sub-saharan-africa", "oig/key-lessons"]
+oig_reports: ["[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
 compiled: "2026-11-27"
 ---
 
@@ -48,3 +49,7 @@ compiled: "2026-11-27"
 - [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]] (1)
 - [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (1)
 - [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (1)
+
+## OIG reports
+
+- 3 Nov 2026 · [[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards|🔍 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]] — Evaluation

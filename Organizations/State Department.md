@@ -5,8 +5,9 @@ category: "US Government"
 document_count: 10
 first_seen: "2021-11-29"
 last_seen: "2023-10"
-tags: ["organization", "us-government", "reports/indiana-governor"]
+tags: ["organization", "us-government", "reports/indiana-governor", "oig/oes-q2-2026", "oig/oir-q2-2026", "oig/oar-q2-2026", "oig/southern-africa-assets", "oig/interest-payments", "oig/wbg-vetting", "oig/wbg-cash", "oig/sudan", "oig/oes-q3-2026", "oig/oir-q3-2026", "oig/oar-q3-2026", "oig/travel-card", "oig/nfa-questioned-costs", "oig/nfa-g2g", "oig/severance", "oig/third-party-monitoring", "oig/key-lessons", "oig/fs-2026", "oig/fisma-2026"]
 reports: ["[[T-REP 001-010121 - Indiana Governor, CCP-Tied Donations and China Trip]]"]
+oig_reports: ["[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards]]", "[[1-000-26-002-A - Interest Payments to Vendors in 2025]]", "[[8-294-26-003-P - West Bank and Gaza Partner Vetting]]", "[[9-000-26-002-P - West Bank and Gaza Cash Assistance and Fraud Risk]]", "[[E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]", "[[0-000-26-001-P - Travel Card Program, FY 2024]]", "[[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]]", "[[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]]", "[[1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff]]", "[[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]", "[[0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements]]", "[[A-000-27-001-M - FISMA Evaluation of USAID Information Security, FY 2026]]"]
 compiled: "2026-11-27"
 ---
 
@@ -82,3 +83,25 @@ compiled: "2026-11-27"
 ## Reports
 
 - 1 Jan 2021 · [[T-REP 001-010121 - Indiana Governor, CCP-Tied Donations and China Trip|📑 T-REP 001-010121 - Indiana Governor, CCP-Tied Donations and China Trip]] — Threat report (T-REP)
+
+## OIG reports
+
+- Jan–Mar 2026 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]] — Lead Inspector General quarterly report to Congress
+- Jan–Mar 2026 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]] — Lead Inspector General quarterly report to Congress
+- Jan–Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — Special Inspector General quarterly report to Congress
+- 22 Apr 2026 · [[4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards|🔍 4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards]] — Audit (performance)
+- 5 May 2026 · [[1-000-26-002-A - Interest Payments to Vendors in 2025|🔍 1-000-26-002-A - Interest Payments to Vendors in 2025]] — Management advisory
+- 14 May 2026 · [[8-294-26-003-P - West Bank and Gaza Partner Vetting|🔍 8-294-26-003-P - West Bank and Gaza Partner Vetting]] — Audit (performance)
+- 21 May 2026 · [[9-000-26-002-P - West Bank and Gaza Cash Assistance and Fraud Risk|🔍 9-000-26-002-P - West Bank and Gaza Cash Assistance and Fraud Risk]] — Audit (performance)
+- 1 Jun 2026 · [[E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State|🔍 E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State]] — Evaluation
+- Apr–Jun 2026 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]] — Lead Inspector General quarterly report to Congress
+- Apr–Jun 2026 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026]] — Lead Inspector General quarterly report to Congress
+- Apr–Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — Special Inspector General quarterly report to Congress
+- 30 Jun 2026 · [[0-000-26-001-P - Travel Card Program, FY 2024|🔍 0-000-26-001-P - Travel Card Program, FY 2024]] — Audit (Charge Card Act)
+- 24 Aug 2026 · [[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs|🔍 8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]] — Information brief
+- 17 Sep 2026 · [[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards|🔍 8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]] — Information brief
+- 22 Sep 2026 · [[1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff|🔍 1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff]] — Management advisory
+- 29 Oct 2026 · [[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future|🔍 E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]] — Information brief (lessons learned)
+- 3 Nov 2026 · [[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards|🔍 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]] — Evaluation
+- 16 Nov 2026 · [[0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements|🔍 0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements]] — Audit (financial statements)
+- 23 Nov 2026 · [[A-000-27-001-M - FISMA Evaluation of USAID Information Security, FY 2026|🔍 A-000-27-001-M - FISMA Evaluation of USAID Information Security, FY 2026]] — Evaluation (FISMA)

@@ -5,8 +5,9 @@ category: "US Government"
 document_count: 3
 first_seen: "2021-04-26"
 last_seen: "2023-10"
-tags: ["organization", "us-government", "map/china-entrepreneur-club", "map/solarwinds", "reports/silver-lake", "reports/cec-report", "reports/biden-cec"]
+tags: ["organization", "us-government", "map/china-entrepreneur-club", "map/solarwinds", "reports/silver-lake", "reports/cec-report", "reports/biden-cec", "oig/southern-africa-assets", "oig/oes-q3-2026"]
 reports: ["[[SILVER LAKE Outline (Solar Winds Map Export)]]", "[[Report 291220 - China Entrepreneur Club]]", "[[T-REP 001-301220 - Biden Family and China Entrepreneur Club Ties]]"]
+oig_reports: ["[[4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[China Entrepreneur Club AKA China Inc]]", "[[Solar Winds]]"]
 ---
@@ -62,3 +63,8 @@ mind_maps: ["[[China Entrepreneur Club AKA China Inc]]", "[[Solar Winds]]"]
 - Dec 2020 · [[SILVER LAKE Outline (Solar Winds Map Export)|📑 SILVER LAKE Outline (Solar Winds Map Export)]] — Mind map outline (PDF export)
 - 29 Dec 2020 · [[Report 291220 - China Entrepreneur Club|📑 Report 291220 - China Entrepreneur Club]] — Threat report
 - 30 Dec 2020 · [[T-REP 001-301220 - Biden Family and China Entrepreneur Club Ties|📑 T-REP 001-301220 - Biden Family and China Entrepreneur Club Ties]] — Threat report (T-REP)
+
+## OIG reports
+
+- 22 Apr 2026 · [[4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards|🔍 4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards]] — Audit (performance)
+- Apr–Jun 2026 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]] — Lead Inspector General quarterly report to Congress

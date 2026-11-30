@@ -3,8 +3,9 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Europe & Eurasia"
 document_count: 23
-tags: ["country", "europe-eurasia", "map/black-rock", "reports/botnets"]
+tags: ["country", "europe-eurasia", "map/black-rock", "reports/botnets", "oig/oar-q2-2026", "oig/oar-q3-2026", "oig/nfa-questioned-costs", "oig/third-party-monitoring", "oig/key-lessons"]
 reports: ["[[Cyber Espionage Through Botnets (Security Journal)]]"]
+oig_reports: ["[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]", "[[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]]", "[[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[Black Rock]]"]
 ---
@@ -90,3 +91,11 @@ mind_maps: ["[[Black Rock]]"]
 
 ## Social media
 - **Programs, accounts and influencers here:** [[Anatoly Shariy|📱 Anatoly Shariy]], [[Media Program in Ukraine (MPU)|📱 Media Program in Ukraine (MPU)]], [[Twitter Spaces Event with Administrator Power (May 2022)|📱 Twitter Spaces Event with Administrator Power (May 2022)]], [[Unscammed|📱 Unscammed]]
+
+## OIG reports
+
+- Jan–Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — Special Inspector General quarterly report to Congress
+- Apr–Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — Special Inspector General quarterly report to Congress
+- 24 Aug 2026 · [[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs|🔍 8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]] — Information brief
+- 29 Oct 2026 · [[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future|🔍 E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]] — Information brief (lessons learned)
+- 3 Nov 2026 · [[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards|🔍 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]] — Evaluation

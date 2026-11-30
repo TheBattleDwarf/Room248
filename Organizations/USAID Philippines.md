@@ -5,7 +5,8 @@ category: "USAID unit"
 document_count: 7
 first_seen: "2021-07-08"
 last_seen: "2022-08-07"
-tags: ["organization", "usaid-unit"]
+tags: ["organization", "usaid-unit", "oig/severance"]
+oig_reports: ["[[1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff]]"]
 compiled: "2026-11-27"
 ---
 
@@ -69,3 +70,7 @@ compiled: "2026-11-27"
 - [[Research & Monitoring|🟣 Research & Monitoring]] (1)
 - [[Content Moderation|🟣 Content Moderation]] (1)
 - [[Inauthentic Behavior|🟣 Inauthentic Behavior]] (1)
+
+## OIG reports
+
+- 22 Sep 2026 · [[1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff|🔍 1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff]] — Management advisory

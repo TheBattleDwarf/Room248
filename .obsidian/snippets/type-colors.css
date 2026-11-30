@@ -151,3 +151,16 @@
 .nav-folder-title[data-path="Social Media"] .nav-folder-title-content { color: #22d3ee; font-weight: 600; }
 .nav-file-title[data-path^="Social Media/"] { border-left: 3px solid #22d3ee; border-radius: 0; }
 .nav-file-title[data-path^="Social Media/"] .nav-file-title-content { color: #22d3ee; }
+
+/* OIG reports (lime) */
+.type-oig { --tc: #84cc16; }
+.type-oig .inline-title,
+.type-oig h1, .type-oig h2, .type-oig h3,
+.type-oig .cm-header { color: #84cc16; }
+.type-oig h1, .type-oig h2 { border-bottom: 2px solid #84cc1655; padding-bottom: 2px; }
+.type-oig blockquote, .type-oig .cm-quote { border-left: 4px solid #84cc16; }
+.type-oig th { background: #84cc1622; border-bottom: 2px solid #84cc16; }
+.type-oig .metadata-container { border-left: 4px solid #84cc16; padding-left: 8px; }
+.nav-folder-title[data-path="OIG Reports"] .nav-folder-title-content { color: #84cc16; font-weight: 600; }
+.nav-file-title[data-path^="OIG Reports/"] { border-left: 3px solid #84cc16; border-radius: 0; }
+.nav-file-title[data-path^="OIG Reports/"] .nav-file-title-content { color: #84cc16; }
