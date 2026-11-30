@@ -13,8 +13,9 @@ documents: ["[[Email - FW- Facebook Communication (OTI Country Engagement, 2013)
 mind_maps: ["[[Black Rock]]", "[[China Entrepreneur Club AKA China Inc]]", "[[Dominion Software Systems 7]]", "[[ERIC]]", "[[GA VOTE FRAUD Update]]", "[[Solar Winds]]"]
 reports: ["[[China Entrepreneur Club Member Brochure]]", "[[Cyber Espionage Through Botnets (Security Journal)]]", "[[SILVER LAKE Outline (Solar Winds Map Export)]]"]
 universities: ["[[Georgetown University]]", "[[National Defense University]]"]
-tags: ["us-state", "us-state/federal-district"]
+tags: ["us-state", "us-state/federal-district", "oig/doj-pci-settlement", "oig/doj-souktel-settlement", "oig/doj-graham-plea", "oig/doj-graham-sentence"]
 generated_by: "add_states"
+oig_reports: ["[[DOJ Press Release - Project Concern International Settles False Claims Act Case, Mar 2022]]", "[[DOJ Press Release - Former Souktel CEO Settles False Claims Act Case, Sep 2022]]", "[[DOJ Press Release - Carleena Graham Pleads Guilty to Defrauding World Learning, Jun 2023]]", "[[DOJ Press Release - Carleena Graham Sentenced for Defrauding World Learning, Mar 2024]]"]
 compiled: "2026-11-28"
 ---
 
@@ -184,3 +185,10 @@ Each entry shows the number of matches and the first matching passage. Matches i
     - *…ssed 15 July 2018. Feily, M., A. Shahrestani, and S. Ramadass. 2009. A Survey of Botnet and Botnet Detection. Washington, DC, USA, s.n. Ferguson, R., 2010. The Botnet Chronicles A Journey to Infamy. http://www.trend​micro​.co.kr/cloud…*
 - Dec 2020 · [[SILVER LAKE Outline (Solar Winds Map Export)|📑 SILVER LAKE Outline (Solar Winds Map Export)]] — 2 matches
     - *…e also has been a practicing attorney specializing in regulated industries as a Partner with Sidley Austin in Washington, DC and Chicago, and later oversaw that firm’s Asian offices. Mitchell is the former Chairman of The Chicago Stoc…*
+
+## OIG reports
+
+- 10 Mar 2022 · [[DOJ Press Release - Project Concern International Settles False Claims Act Case, Mar 2022|🔍 DOJ Press Release - Project Concern International Settles False Claims Act Case, Mar 2022]] — DOJ press release (civil settlement)
+- 1 Sep 2022 · [[DOJ Press Release - Former Souktel CEO Settles False Claims Act Case, Sep 2022|🔍 DOJ Press Release - Former Souktel CEO Settles False Claims Act Case, Sep 2022]] — DOJ press release (civil settlement)
+- 23 Jun 2023 · [[DOJ Press Release - Carleena Graham Pleads Guilty to Defrauding World Learning, Jun 2023|🔍 DOJ Press Release - Carleena Graham Pleads Guilty to Defrauding World Learning, Jun 2023]] — DOJ press release (guilty plea)
+- 8 Mar 2024 · [[DOJ Press Release - Carleena Graham Sentenced for Defrauding World Learning, Mar 2024|🔍 DOJ Press Release - Carleena Graham Sentenced for Defrauding World Learning, Mar 2024]] — DOJ press release (sentencing)

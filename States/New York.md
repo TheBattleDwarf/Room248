@@ -13,8 +13,9 @@ documents: ["[[Email - Communications Training with YouTube (LAC)]]", "[[Session
 mind_maps: ["[[China Entrepreneur Club AKA China Inc]]", "[[Dominion Software Systems 7]]", "[[GA VOTE FRAUD Update]]", "[[Solar Winds]]"]
 reports: ["[[China Entrepreneur Club Member Brochure]]", "[[SILVER LAKE Outline (Solar Winds Map Export)]]", "[[Report 291220 - China Entrepreneur Club]]", "[[T-REP 001-301220 - Biden Family and China Entrepreneur Club Ties]]"]
 universities: ["[[Barnard College]]", "[[Columbia University]]", "[[Cornell University]]", "[[Fordham University]]", "[[Iona College]]", "[[New York University]]", "[[SUNY Maritime College]]"]
-tags: ["us-state", "us-state/northeast"]
+tags: ["us-state", "us-state/northeast", "oig/doj-ms13-arrest"]
 generated_by: "add_states"
+oig_reports: ["[[DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023]]"]
 compiled: "2026-11-28"
 ---
 
@@ -66,3 +67,7 @@ Each entry shows the number of matches and the first matching passage. Matches i
     - *…ime and we would have good access to them for any deal in the future. The China Entrepreneurs Club will be in New York on the week of the 7th of November for meetings with American Captains of industry which will culminate with…*
 - 30 Dec 2020 · [[T-REP 001-301220 - Biden Family and China Entrepreneur Club Ties|📑 T-REP 001-301220 - Biden Family and China Entrepreneur Club Ties]] — 1 match
     - *…ime and we would have good access to them for any deal in the future. The China Entrepreneurs Club will be in New York on the week of the 7th of November for meetings with American Captains of industry which will culminate with…*
+
+## OIG reports
+
+- 15 Nov 2023 · [[DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023|🔍 DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023]] — DOJ press release (arrest)

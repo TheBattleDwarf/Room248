@@ -3,7 +3,8 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Europe & Eurasia"
 document_count: 1
-tags: ["country", "europe-eurasia"]
+tags: ["country", "europe-eurasia", "oig/inv-psc-misconduct"]
+oig_reports: ["[[Investigative Summary - Sexual Misconduct by a USAID Personal Services Contractor]]"]
 compiled: "2026-11-27"
 ---
 
@@ -28,3 +29,7 @@ compiled: "2026-11-27"
 
 ## Universities located here
 [[Central European University|🎓 Central European University]], [[National University of Public Service|🎓 National University of Public Service]], [[Obuda University|🎓 Obuda University]]
+
+## OIG reports
+
+- Undated · [[Investigative Summary - Sexual Misconduct by a USAID Personal Services Contractor|🔍 Investigative Summary - Sexual Misconduct by a USAID Personal Services Contractor]] — Investigative summary

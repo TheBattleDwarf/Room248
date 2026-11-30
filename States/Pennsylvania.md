@@ -13,8 +13,9 @@ documents: ["[[Info Memo - USAID Initial Response to Disinformation (DDI-DRG, Ju
 mind_maps: ["[[ERIC]]"]
 reports: []
 universities: ["[[Carnegie Mellon University]]", "[[Rosemont College]]", "[[University of Pennsylvania]]", "[[Villanova University]]"]
-tags: ["us-state", "us-state/northeast"]
+tags: ["us-state", "us-state/northeast", "oig/doj-maryland-ppp"]
 generated_by: "add_states"
+oig_reports: ["[[DOJ Press Release - Maryland Sisters Charged With COVID-19 Loan Fraud, Sep 2023]]"]
 compiled: "2026-11-28"
 ---
 
@@ -47,3 +48,7 @@ Each entry shows the number of matches and the first matching passage. Matches i
 
 - [[ERIC|⚪ ERIC]] — 13 matches
     - *…linois, Iowa, Kentucky, Louisiana, Maryland, Michigan, Minnesota, Missouri, Nevada, New Mexico, Ohio, Oregon, Pennsylvania, Rhode Island, South Carolina, Utah, Vermont, Virginia, Washington, West Virginia, and Wisconsin. The Distric…*
+
+## OIG reports
+
+- 22 Sep 2023 · [[DOJ Press Release - Maryland Sisters Charged With COVID-19 Loan Fraud, Sep 2023|🔍 DOJ Press Release - Maryland Sisters Charged With COVID-19 Loan Fraud, Sep 2023]] — DOJ press release (indictment)

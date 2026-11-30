@@ -3,9 +3,9 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Europe & Eurasia"
 document_count: 23
-tags: ["country", "europe-eurasia", "map/black-rock", "reports/botnets", "oig/oar-q2-2026", "oig/oar-q3-2026", "oig/nfa-questioned-costs", "oig/third-party-monitoring", "oig/key-lessons"]
+tags: ["country", "europe-eurasia", "map/black-rock", "reports/botnets", "oig/alert-ukraine-coi", "oig/ukraine-budget-support", "oig/oar-q2-2026", "oig/oar-q3-2026", "oig/nfa-questioned-costs", "oig/third-party-monitoring", "oig/key-lessons"]
 reports: ["[[Cyber Espionage Through Botnets (Security Journal)]]"]
-oig_reports: ["[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]", "[[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]]", "[[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
+oig_reports: ["[[Fraud Alert - Conflicts of Interest in USAID's Ukraine Response, Dec 2023]]", "[[9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]", "[[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]]", "[[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[Black Rock]]"]
 ---
@@ -94,6 +94,8 @@ mind_maps: ["[[Black Rock]]"]
 
 ## OIG reports
 
+- Dec 2023 · [[Fraud Alert - Conflicts of Interest in USAID's Ukraine Response, Dec 2023|🔍 Fraud Alert - Conflicts of Interest in USAID's Ukraine Response, Dec 2023]] — Fraud alert
+- 3 Mar 2026 · [[9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund|🔍 9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund]] — Audit (performance)
 - Jan–Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — Special Inspector General quarterly report to Congress
 - Apr–Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — Special Inspector General quarterly report to Congress
 - 24 Aug 2026 · [[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs|🔍 8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]] — Information brief

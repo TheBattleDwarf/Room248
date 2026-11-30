@@ -5,7 +5,8 @@ category: "Other"
 document_count: 2
 first_seen: "2021"
 last_seen: "2021-06-15"
-tags: ["organization", "other"]
+tags: ["organization", "other", "oig/dashboard-1806", "oig/dashboard-1809", "oig/dashboard-1812", "oig/dashboard-1903", "oig/dashboard-1906"]
+oig_reports: ["[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2018]]", "[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Sep 2018]]", "[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Dec 2018]]", "[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Mar 2019]]", "[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2019]]"]
 compiled: "2026-11-27"
 ---
 
@@ -46,3 +47,11 @@ compiled: "2026-11-27"
 - [[COVID-19 Information|🟣 COVID-19 Information]] (2)
 - [[Platform Engagement|🟣 Platform Engagement]] (2)
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
+
+## OIG reports
+
+- 1 Jul 2018 · [[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2018|🔍 USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2018]] — Investigations dashboard (Iraq–Syria)
+- 1 Oct 2018 · [[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Sep 2018|🔍 USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Sep 2018]] — Investigations dashboard (Iraq–Syria)
+- 1 Jan 2019 · [[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Dec 2018|🔍 USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Dec 2018]] — Investigations dashboard (Iraq–Syria)
+- 31 Mar 2019 · [[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Mar 2019|🔍 USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Mar 2019]] — Investigations dashboard (Iraq–Syria)
+- 30 Jun 2019 · [[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2019|🔍 USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2019]] — Investigations dashboard (Iraq–Syria)

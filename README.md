@@ -51,15 +51,21 @@ compiled: "2026-11-27"
 - `_Sources/Scripts/add_reports.py` builds all of this and is safe to re-run. Regenerating the vault overwrites the report ties on entity notes, Home and this README; run the script again afterwards (`python -I _Sources/Scripts/add_reports.py .` from the vault folder), then restore the Reports sections of Home and README.
 
 ## OIG reports group
-- `OIG Reports/` holds 20 PDFs from the USAID Office of Inspector General, added on 29 Nov 2026, and one 🔍 note (lime, `#84cc16`) for each. They are dated April to November 2026, after USAID's functions moved to the State Department on 1 Jul 2025, and are not part of the USAID release:
-    - 14 audits, evaluations, management advisories, information briefs and memos addressed to the official performing the duties of Administrator
+- `OIG Reports/` holds 47 files from or about the USAID Office of Inspector General (40 PDFs and 7 saved web pages), added on 29–30 Nov 2026, and 46 🔍 notes (lime, `#84cc16`). They are not part of the USAID release:
+    - 18 audits, evaluations, management advisories, information briefs and memos from 2026, addressed to the official performing the duties of Administrator
     - 6 quarterly reports to Congress from the Lead IG agencies (DoW, State and USAID OIGs): Operation Enduring Sentinel (Afghanistan), Operation Inherent Resolve (Iraq and Syria) and Operation Atlantic Resolve (Ukraine), each for Jan–Mar and Apr–Jun 2026
-- Each note has a summary, the findings and recommendations, who the report is addressed to and from, the people it names, ties to vault notes, the embedded PDF and the full extracted text. The summaries were written by Claude from the reports and can contain mistakes; check the original before quoting.
-- The quarterly reports' files do not state a release date, so their `date` is the last day of the reporting period.
-- Ties are curated per report from the text, and only where a vault note already exists. 43 notes are tied. The State Department is tied wherever a report discusses it. Countries without a vault note (Syria, Israel, West Bank and Gaza, Mozambique, South Africa, Egypt, Somalia, Peru and others) are listed under "Passing mentions". So are incidental matches: endnote citations of news outlets, OIG's own social-media links, and passing names.
-- No people notes were created. None of the OIG officials or the people the reports name had a vault note, so each report lists them under "People named".
+    - 4 fraud alerts and referral memos from 2023. The Ukraine conflict-of-interest alert and its Ukrainian translation share one note.
+    - 5 OIG investigative summaries from 2023–2024
+    - 8 Justice Department press releases (2022–2024) on cases USAID OIG investigated or supported
+    - 5 quarterly Iraq–Syria investigations dashboards, June 2018 to June 2019
+- Each note has a summary, the key findings or case facts, who the document is addressed to and from, the people it names, ties to vault notes, the original document and its full extracted text. PDFs are embedded. Saved web pages (.mhtml) can't be displayed in Obsidian, so their notes give the source URL and the article text. The summaries were written by Claude from the documents and can contain mistakes; check the original before quoting.
+- Dates: the quarterly reports' files state no release date, so their `date` is the last day of the period. Documents dated only by month use the first of the month, or the PDF's creation date where that falls in the month. The two numbered investigative summaries are undated and use the PDF's creation date. One web page is undated. A `date_note` property explains each case.
+- Press releases about people charged with crimes describe charges, not convictions, and say so.
+- Ties are curated per document from the text, and only where a vault note already exists. 65 notes are tied, including U.S. state, social media and financial institution notes. The State Department is tied wherever a document discusses it. Countries and organizations without a vault note (Syria, Lebanon, Yemen, Israel, West Bank and Gaza, Liberia, Mozambique, South Africa, World Learning, Project Concern International and others) are listed under "Passing mentions", as are incidental matches.
+- No people notes were created. None of the people named had a vault note, so each note lists them under "People named".
 - Each tied note has an `oig_reports` property, an `#oig/<slug>` tag and an "OIG reports" section.
 - `_Sources/Scripts/add_oig.py` builds all of this and is safe to re-run. It also updates Home, this section, the color key, the CSS snippet and the graph color group. Run it after the other `add_*.py` scripts, because some of them rewrite the notes it adds sections to.
+
 ## Media group
 - `Media/` has one 📰 note (rose, `#fda4af`) for each news or media organization, journalist and media personality referenced in the documents, mind maps or reports: 241 in all. The group's graph path is `path:Media`.
 - Kinds (the `media_kind` property and a `#media/<kind>` tag): news outlet, broadcaster, magazine, news agency, state-affiliated media, partisan or fringe site, fact-checker, journalism organization, media company, journalist, and commentator or media personality.

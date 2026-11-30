@@ -13,8 +13,9 @@ documents: []
 mind_maps: []
 reports: []
 universities: ["[[Oklahoma State University]]", "[[University of Oklahoma]]"]
-tags: ["us-state", "us-state/south"]
+tags: ["us-state", "us-state/south", "oig/doj-oklahoma-ppp"]
 generated_by: "add_states"
+oig_reports: ["[[DOJ Press Release - Six Oklahomans Charged With COVID-19 Loan Fraud, Sep 2023]]"]
 compiled: "2026-11-28"
 ---
 
@@ -34,3 +35,7 @@ compiled: "2026-11-28"
 
 ## Universities located here
 [[Oklahoma State University|🎓 Oklahoma State University]], [[University of Oklahoma|🎓 University of Oklahoma]]
+
+## OIG reports
+
+- 1 Sep 2023 · [[DOJ Press Release - Six Oklahomans Charged With COVID-19 Loan Fraud, Sep 2023|🔍 DOJ Press Release - Six Oklahomans Charged With COVID-19 Loan Fraud, Sep 2023]] — DOJ press release (indictment)

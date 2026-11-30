@@ -1,7 +1,8 @@
 """Add the USAID OIG reports in OIG Reports/ to the vault.
 
-Creates one 🔍 note per PDF in OIG Reports/, then ties each report to existing
-vault notes (oig_reports property, #oig/<slug> tag, "OIG reports" section).
+Creates one 🔍 note per PDF or saved web page (.mhtml) in OIG Reports/, then
+ties each report to existing vault notes (oig_reports property, #oig/<slug>
+tag, "OIG reports" section).
 Also updates Home, README, the type-colors CSS snippet and the graph color
 groups. Safe to re-run: earlier OIG additions are removed first. Needs
 pdftotext (Poppler) on PATH.
@@ -17,7 +18,13 @@ VAULT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.pa
 ODIR = os.path.join(VAULT, "OIG Reports")
 COMPILED = "2026-11-29"
 COLOR = "#84cc16"
-EMOJI = {"People": "🔴", "Organizations": "🔵", "Countries": "🟢", "Topics": "🟣", "Media": "📰", "OIG Reports": "🔍"}
+EMOJI = {"People": "🔴", "Organizations": "🔵", "Countries": "🟢", "Topics": "🟣", "Media": "📰", "OIG Reports": "🔍",
+         "States": "🗽", "Social Media": "📱", "Financial Institutions": "🏦"}
+FOLDERS = ["People", "Organizations", "Countries", "Topics", "Media", "States", "Social Media", "Financial Institutions"]
+# (label, report key, frontmatter property)
+TIE_KEYS = [("Organizations", "orgs", "organizations"), ("Countries", "countries", "countries"), ("U.S. states", "states", "us_states"),
+            ("Topics", "topics", "topics"), ("Media", "media", "media"), ("Social media", "social", "social_media"),
+            ("Financial institutions", "fin", "financial_institutions")]
 STATE_PAT = r"Department of State|State Department|\(State\)"
 
 R = {}
@@ -25,6 +32,8 @@ R = {}
 
 def report(key, **kw):
     kw["key"] = key
+    for k in ["orgs", "countries", "topics", "media", "states", "social", "fin", "extra", "people_named", "related", "passing"]:
+        kw.setdefault(k, [])
     R[key] = kw
 
 
@@ -176,7 +185,7 @@ report("fisma",
 - Two new recommendations: provide information on the security program, and address identified weaknesses. All 11 are open and unresolved. USAID gave only technical comments.""",
     people_named=["Bill Woolf", "Gabriele Tonsil"],
     orgs=["USAID Office of the Chief Information Officer"], countries=[], topics=["Cybersecurity"], media=[],
-    related=["fs26"], passing=[])
+    related=["fisma25", "fs26"], passing=[])
 
 report("wbgcash",
     pdf="Audit of USAID Cash Assistance to West Bank Gaza  (9-000-26-002-P).pdf", number="9-000-26-002-P",
@@ -382,7 +391,8 @@ report("oarq3",
 - """ + QNOTE,
     people_named=["Platte B. Moring III", "Arne B. Baker", "Van Nguyen", "Pete Hegseth"],
     orgs=["NATO", "European Union", "Chemonics", "UNICEF"], countries=["Ukraine", "Russia", "Poland", "Germany", "Lithuania"], topics=["Media & Digital Literacy"], media=[],
-    related=["oarq2", "tpm"], passing=["Netherlands, Slovakia, Hungary, Bulgaria, Moldova, Belarus and others (exercises, aid flows)", "U.S. International Development Finance Corporation, World Bank (funding tables)"])
+    fin=["World Bank"],
+    related=["oarq2", "dbs", "tpm"], passing=["Netherlands, Slovakia, Hungary, Bulgaria, Moldova, Belarus and others (exercises, aid flows)", "U.S. International Development Finance Corporation (funding tables)"])
 
 report("oarq2",
     home='stalled peace talks, Russian sabotage and cyber attacks in Europe, $195 billion appropriated since 2022, and a USAID OIG audit of Internews Ukraine.',
@@ -404,7 +414,8 @@ report("oarq2",
 - """ + QNOTE,
     people_named=["Platte B. Moring III", "Arne B. Baker", "Van Nguyen", "Volodymyr Zelenskyy"],
     orgs=["NATO", "European Union", "Internews", "UNICEF"], countries=["Ukraine", "Russia", "Poland", "Germany"], topics=["Foreign Malign Influence", "Cybersecurity"], media=[],
-    related=["oarq3", "tpm"], passing=["Netherlands, Slovakia, Hungary, Lithuania, United Kingdom and others", "Media outlets cited in endnotes (Reuters, Associated Press, Politico and others)"])
+    fin=["World Bank"],
+    related=["oarq3", "dbs", "tpm"], passing=["Netherlands, Slovakia, Hungary, Lithuania, United Kingdom and others", "Media outlets cited in endnotes (Reuters, Associated Press, Politico and others)"])
 
 # ---------------------------------------------------------------------------
 report("travel",
@@ -481,9 +492,422 @@ report("assets",
 USAID did not comment on the draft.""",
     people_named=["Eric Ueland", "Gabriele Tonsil"],
     orgs=["White House"], countries=[], topics=[], media=[],
-    related=["keylessons", "interest"], passing=["South Africa and the other Southern Africa countries (no vault notes)"])
+    related=["phassets", "thassets", "keylessons", "interest"], passing=["South Africa and the other Southern Africa countries (no vault notes)"])
 
-ORDER = sorted(R, key=lambda k: R[k]["date"])
+# ---------------------------------------------------------------------------
+# Second batch (added 30 Nov 2026): more 2026 audits, plus earlier OIG
+# investigations, fraud alerts, DOJ press releases and Iraq-Syria dashboards
+TONSIL = "Gabriele Tonsil, Acting Assistant Inspector General for Audits, Inspections, and Evaluations"
+UELAND = "Eric Ueland, Performing the Duties of Administrator and Chief Operating Officer"
+OI = "USAID OIG Office of Investigations"
+DOJ = "U.S. Department of Justice (U.S. Attorney's Office, {})"
+PRESUMED = "Charges are allegations; the defendants are presumed innocent unless proven guilty."
+
+report("phassets",
+    pdf="5-000-26-001-P_0.pdf", number="5-000-26-001-P",
+    title="5-000-26-001-P - Philippines Asset Disposition for Terminated Awards",
+    slug="philippines-assets", date="2026-03-09", date_disp="9 Mar 2026", rtype="Audit (performance)",
+    to=UELAND, frm=TONSIL,
+    summary="Audit finding that USAID Philippines approved disposition plans for eight sampled terminated awards and that implementers were disposing of the assets, mostly by donating them. Of 297 assets worth about $1.3 million, 253 (85 percent) were approved for donation. It is one of eight OIG audits of asset disposition at USAID missions.",
+    body="""## Background
+- USAID Philippines managed 33 programmatic awards worth about $600 million in January 2025. On State's instruction, it terminated 30 of them ($518 million) between 20 Jan and 25 Mar 2025.
+- OIG sampled 8 of the 30 awards and 297 assets, and visited seven implementer offices in Metro Manila in April and May 2025. It reviewed disposition activity through 31 Aug 2025.
+
+## Findings
+- The mission approved disposition plans for all eight sampled awards, covering about $1.5 million in assets (IT equipment, vehicles, laboratory equipment).
+- Approved methods for the 297 assets: **253 donated** (85%), 39 sold, 2 transferred to other USAID programs, 2 to be destroyed and 1 reported stolen. Because USAID was closing and U.S. aid was shrinking, keeping assets within USAID or moving them to another agency was not feasible.
+- Three implementers said the mission's guidance on 32 high-value or security-sensitive assets was too vague: two vehicles and 30 pieces of IT and communications equipment worth $626,444. After OIG raised it, the mission moved the vehicles to another USAID program and approved donating the IT equipment to a local university.
+
+## Outcome
+- No recommendations. USAID did not comment on the draft.""",
+    people_named=["Eric Ueland", "Gabriele Tonsil"],
+    orgs=["USAID Philippines"], countries=["Philippines"],
+    related=["thassets", "assets"], passing=["Egypt, El Salvador, Haiti, Pakistan, Ukraine (missions covered by the other audits in the series)"])
+
+report("thassets",
+    pdf="5-000-26-002-P_1.pdf", number="5-000-26-002-P",
+    title="5-000-26-002-P - Thailand Asset Disposition for Terminated Awards",
+    slug="thailand-assets", date="2026-03-11", date_disp="11 Mar 2026", rtype="Audit (performance)",
+    to=UELAND, frm=TONSIL,
+    summary="Audit finding that the USAID Regional Development Mission for Asia approved disposition plans for 7 of 10 sampled terminated awards in Thailand, and that implementers finished disposing of the assets by September 2025. They donated 310 of 388 assets ($196,542 of IT equipment) to local universities and NGOs and sold the other 78 ($18,517).",
+    body="""## Background
+- USAID/RDMA managed 136 awards worth about $666 million across Asia in January 2025. OIG looked only at Thailand: 17 programmatic awards ($214 million) terminated between 20 Jan and 26 Feb 2025, of which it reviewed 10.
+- OIG inspected assets worth over $1,000 and visited two implementer sites in Bangkok. It reviewed activity through 14 Nov 2025.
+
+## Findings
+- **Plans:** the mission approved plans for 7 of the 10 awards. The other three, run by public international organizations, were reactivated by State in August 2025, so no plans were needed.
+- **Inventory gaps:** three inventory lists understated assets by $5,204 in total ($3,905, $1,037 and $260). The implementers explained the differences after the mission asked.
+- **Disposition:** 310 assets (80%) donated and 78 (20%) sold. The assets OIG inspected were working. Two laptops could not be checked because staff were using them remotely.
+
+## Outcome
+- No recommendations. USAID did not comment.
+
+## About the report
+- The "Report in Brief" page still shows the draft placeholder number 5-000-26-00X-P and date "Month XX, 2026".""",
+    people_named=["Eric Ueland", "Gabriele Tonsil"],
+    orgs=["USAID RDMA"], countries=["Thailand"],
+    related=["phassets", "assets"], passing=["Egypt, El Salvador, Haiti, Pakistan, Southern Africa, Ukraine, Philippines (missions covered by the other audits in the series)"])
+
+report("fisma25",
+    pdf="A-000-26-004-M_0.pdf", number="A-000-26-004-M",
+    title="A-000-26-004-M - FISMA Evaluation of USAID Information Security, FY 2025",
+    slug="fisma-2025", date="2026-03-04", date_disp="4 Mar 2026", rtype="Evaluation (FISMA)",
+    to=UELAND, frm=TONSIL,
+    summary="OIG found that USAID ran an effective information security program in FY 2025 up to 14 Apr 2025, the last day its staff gave OIG information before functions moved to State. It still found gaps: missing risk and security-control assessments for two of six sampled systems, and no evidence of formal cybersecurity duties, data-inventory policies or network monitoring. OIG made five new recommendations.",
+    body="""## Findings
+- **Effective through 14 Apr 2025:** secure system configurations, compliant administrative accounts, working incident-response and contingency processes, and effective patching of software vulnerabilities.
+- OIG could not assess the full fiscal year, and could not learn why some required actions were missed, because the responsible staff were no longer available.
+- **Gaps:** no risk assessments and no security-control assessments for two of the six systems sampled (from 56 in USAID's inventory); no evidence that cybersecurity duties were in position descriptions and performance plans, that data and metadata inventory policies existed, or that the network detected and isolated noncompliant devices.
+- **Prior recommendations:** four of eight earlier FISMA recommendations, on disabling network accounts and keeping records for departed staff, were still open.
+
+## Recommendations (to the Office of the Chief Information Officer; all open, unresolved)
+1. Update risk assessments for the two systems.
+2. Perform security-control assessments for them.
+3. Put cybersecurity duties in position descriptions and performance plans.
+4. Adopt policies for data and metadata inventories, including third-party data.
+5. Implement network monitoring and enforcement for noncompliant devices.
+
+USAID did not comment on the draft.""",
+    people_named=["Eric Ueland", "Gabriele Tonsil"],
+    orgs=["USAID Office of the Chief Information Officer"], topics=["Cybersecurity"],
+    related=["fisma"], passing=[])
+
+report("dbs",
+    pdf="Audit of Direct Budget Support to Ukraine (9-121-26-001-P)_0.pdf", number="9-121-26-001-P",
+    title="9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund",
+    slug="ukraine-budget-support", date="2026-03-03", date_disp="3 Mar 2026", rtype="Audit (performance)",
+    to=UELAND, frm=TONSIL,
+    summary="Audit finding that oversight of USAID's $25.9 billion in contributions to the World Bank's PEACE fund for Ukraine gave only limited assurance. The contractors hired to check the Government of Ukraine, Deloitte and KPMG, delivered late or not at all. The money also reimbursed some duplicate payments to displaced people and payments to people who had moved abroad.",
+    body="""## Background
+- Congress appropriated and USAID obligated about $30.7 billion in direct budget support for Ukraine in FY 2022–2024. $25.9 billion (84%) went to the World Bank's multidonor Public Expenditures for Administrative Capacity Endurance (PEACE) fund, part of which paid living allowances to internally displaced persons (IDPs). About 3.8 million Ukrainians had been displaced as of April 2025.
+- USAID/Ukraine hired Deloitte (spot checks, gap analyses, funding flowcharts) and KPMG (audits) for extra oversight on top of the World Bank's.
+
+## Findings
+- **Late deliverables:** Deloitte delivered nearly a third of its products late. Its July 2023 interim gap analysis, which flagged weak IDP eligibility checks, arrived four months late, after USAID had released another $2.5 billion, including about $500 million for IDP payments.
+- **No audits:** KPMG submitted none of its six required audit reports on time or at all. It cited difficulty getting accurate, timely information from the Government of Ukraine, and missed the extended deadlines too. When State took over on 1 Jul 2025, it was unclear when KPMG would deliver.
+- **Eligible recipients:** a sample of 26 of 207,508 IDPs were eligible when they applied.
+- **Duplicate payments:** Ukraine confirmed USAID-funded duplicate payments to four IDPs ($164 each, $656 in all) but had not measured the problem across the whole population.
+- **IDPs abroad:** a July 2023 inspection found 109,008 IDPs receiving payments who had been abroad for more than 30 days. Revoking their status saved about $6 million a month. Payments to IDPs living permanently abroad were never fully verified.
+
+## Recommendations (to USAID or other responsible U.S. officials; open, unresolved)
+1. Get KPMG to a plan for submitting the required oversight deliverables.
+2. Include the IDP expenditure category (June 2022–December 2023) in future audits to confirm controls against duplicate payments.
+3. Work with Ukraine to find payments to IDPs living permanently abroad (June 2022–July 2023) and recover ineligible amounts through the World Bank's reconciliation process.""",
+    people_named=["Eric Ueland", "Gabriele Tonsil"],
+    orgs=["USAID Ukraine"], countries=["Ukraine", "Russia"], fin=["World Bank"],
+    related=["oarq2", "oarq3"], passing=["Deloitte, KPMG (oversight contractors; no vault notes)", "Ukraine's Ministry of Finance and Ministry of Social Policy (no vault notes)"])
+
+# --- DOJ press releases on USAID OIG cases --------------------------------
+report("vent",
+    pdf="Department of Justice USAO-SDFL Press Release.pdf", number="USAO-SDFL press release, 4 Feb 2022",
+    title="DOJ Press Release - Miami Men Sentenced for Stealing USAID Ventilators Bound for El Salvador, Feb 2022",
+    slug="doj-ventilator-theft", date="2022-02-04", date_disp="4 Feb 2022", rtype="DOJ press release (sentencing)",
+    issuer=DOJ.format("Southern District of Florida"), to="",
+    frm="Juan Antonio Gonzalez, U.S. Attorney, Southern District of Florida",
+    summary="Two Miami men were each sentenced to 41 months in prison for stealing a tractor-trailer carrying 192 USAID-owned medical ventilators, worth about $3 million, that were bound for a COVID-19 intensive-care facility in El Salvador. Most of the ventilators were recovered. FBI Miami and USAID OIG investigated.",
+    body="""## Case
+- On 9 Aug 2020 the two men stole the trailer from a lot where the driver had left it overnight, on its way to Miami International Airport. USAID had bought the ventilators for the Government of El Salvador's COVID-19 response.
+- Both pleaded guilty to theft of government property. One was sentenced in December 2021 and the other in the week of this release. Case 20-cr-20252 (S.D. Fla.).
+- Announced with FBI Miami and Thomas J. Ullom, Acting Inspector General of USAID OIG.""",
+    people_named=["Yoelvis Denis Hernandez", "Luis Urra Montero", "Juan Antonio Gonzalez", "George L. Piro", "Thomas J. Ullom", "Marcia G. Cooke"],
+    countries=["El Salvador"], states=["Florida"],
+    related=[], passing=["FBI and local Florida police departments (no vault notes)"])
+
+report("pci",
+    pdf="DOJ Press Release Project Concern International_0.pdf", number="USAO-DC press release 22-61",
+    title="DOJ Press Release - Project Concern International Settles False Claims Act Case, Mar 2022",
+    slug="doj-pci-settlement", date="2022-03-10", date_disp="10 Mar 2022", rtype="DOJ press release (civil settlement)",
+    issuer=DOJ.format("District of Columbia"), to="",
+    frm="Matthew M. Graves, U.S. Attorney for the District of Columbia",
+    summary="Project Concern International, a San Diego global-health nonprofit, agreed to pay $537,500 to settle allegations that it knowingly submitted false claims to USAID. A whistleblower reported that in 2014–2016 PCI shifted costs between grants, billing staff time to unrelated USAID projects that still had money and sometimes using grant funds to cover privately funded work.",
+    body="""## Case
+- Once one project's funding ran out, PCI supervisors told employees to charge time and costs to other USAID grants they did not work on, and PCI certified the charges as allowable.
+- The settlement covers $215,000 in mis-charged costs plus a $322,500 False Claims Act penalty, and PCI paid the whistleblower's attorney's fees. PCI cooperated and settled without any finding of liability.
+- *United States ex rel. Seims v. Project Concern International, Inc.*, No. 1:20-cv-0389 (D.D.C.). USAID OIG (Special Agent in Charge Mark Day) and the U.S. Attorney's Office investigated.""",
+    people_named=["Matthew M. Graves", "Mark Day", "Darrell Valdez"],
+    states=["California", "Washington, D.C."],
+    related=["souktel"], passing=["Project Concern International (no vault note)"])
+
+report("souktel",
+    pdf="DOJ Press Release Souktel False Claims Act 9-1-22_0.pdf", number="USAO-DC press release 22-271",
+    title="DOJ Press Release - Former Souktel CEO Settles False Claims Act Case, Sep 2022",
+    slug="doj-souktel-settlement", date="2022-09-01", date_disp="1 Sep 2022", rtype="DOJ press release (civil settlement)",
+    issuer=DOJ.format("District of Columbia"), to="",
+    frm="Matthew M. Graves, U.S. Attorney for the District of Columbia",
+    summary="Jacob Korenblum, former CEO of the digital consulting firm Souktel, agreed to pay $100,000 to settle allegations that he caused staff to submit false claims to USAID. From February 2014 to January 2017 Souktel sent at least 55 invoices with false or speculative labor hours, backed by fabricated timesheets, to five prime awardees.",
+    body="""## Case
+- Souktel, based in Delaware with offices in Washington, Toronto and Ramallah, built mobile-phone software for USAID-funded projects under subgrants and subcontracts from 2013. It self-disclosed the overbilling to USAID OIG in 2019, repaid slightly more than $90,000 and dissolved in 2021.
+- Korenblum cooperated and settled before any finding of liability. USAID OIG (Special Agent in Charge Vanessa Freeman) and the U.S. Attorney's Office investigated.""",
+    people_named=["Jacob Korenblum", "Matthew M. Graves", "Vanessa Freeman", "John C. Truong"],
+    states=["Delaware", "Washington, D.C."],
+    related=["pci"], passing=["Souktel (no vault note)", "Canada, West Bank (Souktel offices; no vault notes)"])
+
+report("grahamplea",
+    pdf="District of Vermont _ Carleena Graham Pleads Guilty to Defrauding Federal Program Funding Recipient _ United States Department of Justice.mhtml",
+    number="USAO-VT press release, 23 Jun 2023",
+    url="https://www.justice.gov/usao-vt/pr/carleena-graham-pleads-guilty-defrauding-federal-program-funding-recipient",
+    title="DOJ Press Release - Carleena Graham Pleads Guilty to Defrauding World Learning, Jun 2023",
+    slug="doj-graham-plea", date="2023-06-23", date_disp="23 Jun 2023", rtype="DOJ press release (guilty plea)",
+    issuer=DOJ.format("District of Vermont"), to="", frm="U.S. Attorney's Office, District of Vermont",
+    summary="Carleena Graham, a former vice president of human resources at World Learning, pleaded guilty to wire fraud. From about 2016 to mid-2022 she had the nonprofit, which received millions from State and USAID, pay about $425,000 for goods and services delivered to other organizations she was involved with, using falsified invoices and the company credit card.",
+    body="""## Case
+- World Learning, headquartered in Brattleboro, Vermont and Washington, D.C., runs exchange and training programs funded by State and USAID. Graham joined in 2014 as Director of Human Resources.
+- She agreed to a $425,000 forfeiture money judgment. The parties estimated a guideline range of 27–33 months; the maximum was 20 years. Sentencing was set for 15 Dec 2023.
+- Investigated by the State and USAID OIGs (USAID OIG Acting Special Agent in Charge Eric del Valle; State OIG Special Agent in Charge Chris Hileman).""",
+    people_named=["Carleena Graham", "Geoffrey W. Crawford", "Eric del Valle", "Chris Hileman", "Gregory Waples"],
+    states=["Vermont", "Maryland", "Washington, D.C."],
+    related=["grahamsent"], passing=["World Learning (no vault note)"])
+
+report("grahamsent",
+    pdf="District of Vermont _ Carleena Graham Sentenced For Defrauding Federal Program Funding Recipient _ United States Department of Justice.mhtml",
+    number="USAO-VT press release, 8 Mar 2024",
+    url="https://www.justice.gov/usao-vt/pr/carleena-graham-sentenced-defrauding-federal-program-funding-recipient",
+    title="DOJ Press Release - Carleena Graham Sentenced for Defrauding World Learning, Mar 2024",
+    slug="doj-graham-sentence", date="2024-03-08", date_disp="8 Mar 2024", rtype="DOJ press release (sentencing)",
+    issuer=DOJ.format("District of Vermont"), to="", frm="Nikolas P. Kerest, U.S. Attorney, District of Vermont",
+    summary="Carleena Graham was sentenced to four years of probation for defrauding World Learning of $419,000, and ordered to pay the final $209,000 of restitution within 60 days, on top of $210,000 already paid.",
+    body="""## Case
+- Same scheme as in the June 2023 plea: from about 2016 to mid-2022 Graham had World Learning pay for goods and services delivered to third-party organizations, falsifying vendor invoices and misusing the company credit card.
+- USAID OIG Special Agent in Charge Jason Donnelly and State OIG's Chris Hileman: the result "demonstrates the significant consequences for individuals who defraud organizations responsible for implementing critical U.S. foreign assistance programs".""",
+    people_named=["Carleena Graham", "Geoffrey W. Crawford", "Nikolas P. Kerest", "Jason Donnelly", "Chris Hileman", "Gregory Waples"],
+    states=["Vermont", "Maryland", "Washington, D.C."],
+    related=["grahamplea"], passing=["World Learning (no vault note)"])
+
+report("okppp",
+    pdf="Western District of Oklahoma _ Six Oklahomans Charged with Cares Act Fraud _ United States Department of Justice.mhtml",
+    number="USAO-WDOK press release, 1 Sep 2023",
+    url="https://www.justice.gov/usao-wdok/pr/six-oklahomans-charged-cares-act-fraud",
+    title="DOJ Press Release - Six Oklahomans Charged With COVID-19 Loan Fraud, Sep 2023",
+    slug="doj-oklahoma-ppp", date="2023-09-01", date_disp="1 Sep 2023", rtype="DOJ press release (indictment)",
+    issuer=DOJ.format("Western District of Oklahoma"), to="", frm="Robert J. Troester, U.S. Attorney, Western District of Oklahoma",
+    summary="A 28-count indictment charged six Oklahoma residents with obtaining nearly $1 million in Paycheck Protection Program loans through fictitious businesses and fake bank, identity and tax records. USAID OIG took part through the Pandemic Response Accountability Committee (PRAC) Fraud Task Force. " + PRESUMED,
+    body="""## Case
+- Returned sealed on 16 Aug 2023 and unsealed on 29 Aug 2023. Charges include conspiracy to commit wire fraud, wire fraud, money laundering and false statements. One defendant was also charged over false statements for HUD housing benefits; another was a fugitive.
+- PRAC data analytics flagged the cluster. Investigating agencies included the PRAC, SSA OIG, SBA OIG, USAID OIG, HUD OIG, IRS-CI, the Postal Inspection Service and Oklahoma police.
+- """ + PRESUMED,
+    people_named=["Marquita Deshawn Shaw", "Amie Street", "Corey Donta Shaw", "Eric Dewayne Shaw", "Marqus Dejuan Shaw", "Shatara Marie Brevelle", "Robert J. Troester", "Steve Hanson"],
+    states=["Oklahoma"],
+    related=["mdppp"], passing=["Pandemic Response Accountability Committee, SBA, HUD (no vault notes)", "Missouri (Mid-States Organized Crime Information Center)"])
+
+report("mdppp",
+    pdf="District of Maryland _ Sisters Facing Federal Charges For Fraudulently Obtaining Covid-19 Cares Act Paycheck Protection Program And Economic Injury Disaster Loans _ United States Department of Justice.mhtml",
+    number="USAO-MD press release, 22 Sep 2023",
+    url="https://www.justice.gov/usao-md/pr/sisters-facing-federal-charges-fraudulently-obtaining-covid-19-cares-act-paycheck",
+    title="DOJ Press Release - Maryland Sisters Charged With COVID-19 Loan Fraud, Sep 2023",
+    slug="doj-maryland-ppp", date="2023-09-22", date_disp="22 Sep 2023", rtype="DOJ press release (indictment)",
+    issuer=DOJ.format("District of Maryland"), to="", frm="Erek L. Barron, U.S. Attorney, District of Maryland",
+    summary="Two sisters from Maryland and Pennsylvania were indicted for wire fraud over more than 25 Paycheck Protection Program and 15 Economic Injury Disaster Loan applications with false payroll, employee and IRS information. USAID OIG investigated with TIGTA and IRS-CI as part of the PRAC Fraud Task Force. " + PRESUMED,
+    body="""## Case
+- Indictment returned 8 Aug 2023 and unsealed on the defendants' arrest. Each count carries up to 30 years.
+- The District of Maryland Strike Force is one of five DOJ COVID-19 fraud strike forces. The PRAC's Pandemic Analytics Center of Excellence supported the case.
+- USAID OIG Special Agent in Charge Joe Aiosa joined the announcement.
+- """ + PRESUMED,
+    people_named=["Dinara Sosa", "Elza Lipartiya", "Erek L. Barron", "Joe Aiosa", "Andrew McKay", "Kareem A. Carter"],
+    states=["Maryland", "Pennsylvania"],
+    related=["okppp"], passing=["Pandemic Response Accountability Committee, SBA, TIGTA, IRS-CI (no vault notes)"])
+
+report("ms13",
+    pdf="Canales-Rivera MS-13 Arrest Press Release.pdf", number="USAO-EDNY press release, 15 Nov 2023",
+    title="DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023",
+    slug="doj-ms13-arrest", date="2023-11-15", date_disp="15 Nov 2023", rtype="DOJ press release (arrest)",
+    issuer=DOJ.format("Eastern District of New York"), to="", frm="Breon Peace, U.S. Attorney, Eastern District of New York",
+    summary="Elmer Canales-Rivera, a senior leader of MS-13's Ranfla Nacional, was arrested in Houston after Mexican authorities caught him, and ordered moved to New York on terrorism and narco-terrorism charges from a December 2020 indictment. USAID OIG is listed as a partner in Joint Task Force Vulcan, which brought the case. " + PRESUMED,
+    body="""## Case
+- Charged with conspiracy to provide material support to terrorists, acts of terrorism transcending national boundaries, terrorism financing and narco-terrorism. 27 MS-13 leaders have been charged in this and a related indictment.
+- The indictment alleges the Ranfla Nacional directed violence in El Salvador and the United States, ran military-style training camps, and from about 2012 negotiated benefits from the Government of El Salvador while using violence and manipulating elections there.
+- El Salvador released Canales-Rivera in November 2021 despite a U.S. extradition request; he entered Guatemala unlawfully and was caught in Mexico on 7 Nov 2023. El Salvador has not extradited 11 co-defendants.
+- Announced by Attorney General Merrick B. Garland, FBI Director Christopher A. Wray and Homeland Security Secretary Alejandro N. Mayorkas. State's Bureau of International Narcotics and Law Enforcement Affairs and Treasury's OFAC also helped.
+- """ + PRESUMED,
+    people_named=["Elmer Canales-Rivera", "Merrick B. Garland", "Breon Peace", "Christopher A. Wray", "Alejandro N. Mayorkas", "John J. Durham", "Borromeo Enrique Henriquez"],
+    orgs=["Department of Homeland Security"], countries=["El Salvador", "Mexico", "Guatemala"], states=["New York", "Texas"],
+    related=[], passing=["FBI, Treasury OFAC, DEA, ATF, U.S. Marshals (no vault notes)", "U.S. Attorney's Offices in other states (members of Joint Task Force Vulcan)", "Migration & Human Smuggling (MS-13's alleged human smuggling; not tied)"])
+
+# --- OIG investigative summaries ------------------------------------------
+report("inv170186",
+    pdf="Investigative Summary 17-0186_0.pdf", number="Investigative summary 17-0186",
+    title="Investigative Summary 17-0186 - Falsified Records and Conflicts of Interest at a USAID Implementer in Africa",
+    slug="inv-17-0186", date="2023-07-18", date_disp="Jul 2023, file date", rtype="Investigative summary",
+    date_note="The document is undated. The `date` property is the PDF's creation date.",
+    to="", frm=OI,
+    summary="OIG investigated a tip of bribery, conflicts of interest and procurement fraud under a $4.7 million USAID project in Africa, and that the NGO's leaders hid the allegations and narrowed their internal investigation. OIG found conflicts of interest between the chief of party and consultants, weak segregation of duties, ignored procurement policy, and falsified records used to justify payments.",
+    body="""## Outcome
+- Criminal prosecution was declined. OIG sent an interim report to the responsible USAID mission in Africa.
+- OIG's misconduct findings use the preponderance-of-the-evidence standard.""",
+    people_named=[], related=["inv220646"], passing=[])
+
+report("inv220646",
+    pdf="Investigative Summary 22-0646_0.pdf", number="Investigative summary 22-0646",
+    title="Investigative Summary 22-0646 - MCC Senior Executive Failed to Report Robbery and Extortion",
+    slug="inv-22-0646", date="2023-07-18", date_disp="Jul 2023, file date", rtype="Investigative summary",
+    date_note="The document is undated. The `date` property is the PDF's creation date.",
+    to="", frm=OI,
+    summary="A Millennium Challenge Corporation senior executive was robbed of a wallet and personal phone during temporary duty in Kenya. The robbers used compromising photos on the phone to try to extort the executive, who reported none of it to the embassy security officer, MCC, USAID OIG or local police, as Kenya Chief of Mission policy requires.",
+    body="""## Outcome
+- Criminal prosecution was declined. OIG sent its report to MCC for action. (USAID OIG also oversees MCC.)""",
+    people_named=[], countries=["Kenya"],
+    related=["inv170186"], passing=["Millennium Challenge Corporation (no vault note)"])
+
+report("liberia",
+    pdf="Findings of Improper Use of Nonofficial Electronic Messaging by the USAID Mission to Liberia _ Office of Inspector General.mhtml",
+    number="Investigative summary (oig.usaid.gov/node/6509)", url="https://oig.usaid.gov/node/6509",
+    title="Investigative Summary - Improper Use of Nonofficial Email by USAID Liberia, Jan 2024",
+    slug="inv-liberia-email", date="2024-01-03", date_disp="3 Jan 2024", rtype="Investigative summary",
+    to="", frm=OI,
+    summary="OIG traced a Yahoo email address on the USAID Liberia Facebook page to the mission itself, which had probably created it to set up the page. USAID policy (ADS 545.3.21.1(c)) bars personal or commercial accounts such as Gmail and Yahoo for official information, so OIG referred possible security and records violations to USAID's Chief Information Security Officer.",
+    body="", people_named=[], topics=["Cybersecurity"], social=["Facebook"],
+    related=["fisma25"], passing=["Liberia (no vault note)", "Yahoo, Gmail (examples of nonofficial accounts)", "USAID Chief Information Security Officer (not tied)"])
+
+report("psc",
+    pdf="INVESTIGATIVE SUMMARY_ Findings of Sexual Misconduct by a USAID Personal Services Contractor _ Office of Inspector General.mhtml",
+    number="Investigative summary (oig.usaid.gov/node/8028)", url="https://oig.usaid.gov/node/8028",
+    title="Investigative Summary - Sexual Misconduct by a USAID Personal Services Contractor",
+    slug="inv-psc-misconduct", date="", date_disp="Undated", rtype="Investigative summary",
+    date_note="The page gives no date.",
+    to="", frm=OI,
+    summary="Acting on a referral from State's Diplomatic Security Service, OIG found that a USAID personal services contractor on temporary duty in Budapest had unwanted sexual contact with a colleague in December 2017, and identified a second victim from 2015. OIG also found a history of possible USAID complacency in handling sexual misconduct allegations.",
+    body="""## Outcome
+- Criminal prosecution was declined.
+- The contractor agreed to resign instead of being terminated and not to reapply to USAID for 10 years.
+- USAID said it was adding language to personal services contracts making sexual misconduct grounds for termination for cause.""",
+    people_named=[], countries=["Hungary"],
+    related=["sea"], passing=[])
+
+report("sea",
+    pdf="INVESTIGATIVE SUMMARY_ Findings of sexual exploitation and abuse by a USAID grantee employee in Southern Africa _ Office of Inspector General.mhtml",
+    number="Investigative summary (oig.usaid.gov/node/6627)", url="https://oig.usaid.gov/node/6627",
+    title="Investigative Summary - Sexual Exploitation and Abuse by a USAID Grantee Employee in Southern Africa, Feb 2024",
+    slug="inv-sea-southern-africa", date="2024-02-23", date_disp="23 Feb 2024", rtype="Investigative summary",
+    to="", frm=OI,
+    summary="OIG corroborated that a community school program facilitator, employed by a grantee on a USAID and PEPFAR program to reduce HIV risk for adolescent girls and young women, impregnated his 13-year-old niece, a program beneficiary. USAID debarred him from federal awards for seven years.",
+    body="", people_named=[],
+    related=["psc"], passing=["PEPFAR (no vault note)", "Southern Africa (country not named)"])
+
+# --- Fraud alerts and referrals --------------------------------------------
+report("bec",
+    pdf="Fraud Alert - Business Email Compromise Scheme.pdf", number="Fraud alert, Sep 2023",
+    title="Fraud Alert - Business Email Compromise Schemes, Sep 2023",
+    slug="alert-bec", date="2023-09-01", date_disp="Sep 2023", rtype="Fraud alert",
+    date_note="The alert is dated 'Sept 2023' without a day; the PDF file itself was created on 27 Feb 2023.",
+    to="USAID offices, awardees and beneficiaries", frm=OI,
+    summary="OIG alert on business email compromise: scammers use hacked or spoofed email to trick USAID awardees and staff into wiring money to new bank accounts. Examples include a fake host-government request under a government-to-government award, spoofed subgrantee emails, and a hacked executive account used to change an awardee's SAM.gov banking details.",
+    body="""## Cases OIG cites
+- Under a government-to-government award, USAID got an email supposedly from a host-government agency asking it to send project funds to a new account in a third country.
+- Beneficiaries got emails from a Gmail account impersonating USAID staff, promising hundreds of thousands of dollars in COVID-19 relief, and text and WhatsApp messages from people posing as U.S. officials seeking personal information.
+- A U.S. awardee paid a scammer posing as its overseas subgrantee.
+- After malware compromised an awardee executive's email, fraudsters had the finance team change its SAM.gov details, and USAID paid the scammer.
+
+## Red flags and mitigation
+- Red flags: emailed requests to change bank details, pressure to act fast, look-alike addresses, odd wording, requests for cryptocurrency or gift cards.
+- Mitigation: confirm changes by phone using known numbers, don't click links in unsolicited messages, tighten payment procedures, keep IT security and staff training current.""",
+    people_named=[], topics=["Cybersecurity"], social=["WhatsApp"],
+    related=[], passing=["Gmail, SAM.gov (named in the examples)"])
+
+report("fx",
+    pdf="Situation Alert - Currency Exchange Transactions.pdf", number="Referral memorandum, 27 Sep 2023",
+    title="Referral Memo - Currency Exchange Arbitrage in Complex Emergencies, Sep 2023",
+    slug="alert-currency-arbitrage", date="2023-09-27", date_disp="27 Sep 2023", rtype="Referral memorandum (situation alert)",
+    to="Sarah Charles, Assistant to the Administrator, USAID Bureau for Humanitarian Assistance", frm="USAID OIG (sender's name redacted)",
+    summary="OIG update to USAID's humanitarian bureau on currency arbitrage: implementers in complex emergencies such as Syria, Yemen and Libya convert dollars at black-market rates up to 2–10 times the official rate and keep the gains undisclosed. One Yemen implementer kept $461,340 this way, and in another case the gains allegedly went to Ansar Allah (the Houthis).",
+    body="""## Cases cited
+1. A Yemen implementer paid social-security contributions at the official rate (about 250 rials per dollar) but converted USAID dollars at about 580, keeping $461,340 in undeclared gains.
+2. A preliminary inquiry into another Yemen implementer whose arbitrage gains allegedly went to Ansar Allah, a former U.S.-designated terrorist organization.
+3. A Lebanon subawardee employee who restated invoices at the official rate of 1,500 pounds per dollar, then exchanged at about 12,500 and kept more than $33,000.
+4. A similar complaint in Lebanon.
+
+## Policy gaps
+- ADS 303 (Mandatory Reference M15) puts the burden on the implementer's chief of party to ask the Mission Director for exchange procedures. Some Middle East missions had never been asked, did not ban black-market rates, or relied on guidance more than 35 years old.
+- Syria, Yemen and Libya have no formally designated Mission Directors, so the rule may never apply there.
+- The provision covers only U.S. NGOs and only the first conversion, has no enforcement, and does not require implementers to disclose the rate used on invoices.
+- OIG first warned about this in a fraud alert of 7 Apr 2021 and asked BHA to report its actions within 30 days.
+
+## About the document
+- It is marked "For Official Use Only" and sensitive law-enforcement material; public release was "to be determined".""",
+    people_named=["Sarah Charles"], countries=["Libya"],
+    related=["gaza"], passing=["Syria, Yemen, Lebanon (no vault notes)", "Afghanistan, Ethiopia, Iraq, Pakistan, Philippines, Sudan, Ukraine and others (only in USAID's list of designated complex emergencies)", "Foundation for Defense of Democracies (cited research; no vault note)"])
+
+report("gaza",
+    pdf="Situational Alert - Diversion and Material Support_0.pdf", number="Fraud awareness alert, Nov 2023",
+    title="Fraud Awareness - Diversion of Gaza Aid to Hamas and Other Terrorist Groups, Nov 2023",
+    slug="alert-gaza-diversion", date="2023-11-01", date_disp="Nov 2023", rtype="Fraud awareness alert",
+    date_note="The alert is dated 'November 2023' without a day.",
+    to="UN agencies, NGOs and contractors working in Gaza and the West Bank", frm=OI,
+    summary="After the U.S. announced $100 million in humanitarian aid for Gaza and the West Bank on 18 Oct 2023, OIG called the area high-risk for diversion to Hamas and other foreign terrorist organizations, and said it expects prompt reporting of misuse. It cites two earlier False Claims Act settlements over grantees' false anti-terrorism certifications.",
+    body="""## Key points
+- Diversion patterns OIG has seen where terrorist groups operate: coercion of aid workers, taxes and fees on awardees and beneficiaries, and control over who gets aid and how displacement camps are run.
+- Grant applicants must certify they have not given material support to sanctioned entities in the past three years. Settlements cited:
+    - *United States v. Norwegian People's Aid* (S.D.N.Y. 2018): over $2 million, for concealing support to Iran, and to Hamas, the PFLP and the DFLP during the award.
+    - *United States v. American University of Beirut* (S.D.N.Y. 2017): $700,000, for concealing support to three Hezbollah-linked organizations.
+- Risk indicators in nonpermissive environments: vendors limited to those armed groups approve; monitors threatened or accompanied by armed men; resistance to beneficiary checks; pressure to add names to beneficiary lists; beneficiary receipts that look doctored; payments through unlicensed money-transfer agents.""",
+    people_named=[],
+    related=["wbgvetting", "wbgcash", "fx"], passing=["West Bank and Gaza, Lebanon (no vault notes)", "Iran (as a past recipient of support in the Norwegian People's Aid case)", "Norwegian People's Aid, American University of Beirut (no vault notes)"])
+
+report("ukcoi",
+    pdf="Fraud Alert Ukraine Dec 2023.pdf", number="Fraud alert, Dec 2023",
+    extra=[("Fraud Alert Ukraine Conflict of Interest Dec 2023 (Ukrainian).pdf", "Ukrainian translation")],
+    title="Fraud Alert - Conflicts of Interest in USAID's Ukraine Response, Dec 2023",
+    slug="alert-ukraine-coi", date="2023-12-22", date_disp="Dec 2023", rtype="Fraud alert",
+    date_note="The alert is dated 'December 2023'. The `date` property is the PDF's creation date.",
+    to="USAID grantees and contractors in Ukraine", frm=OI,
+    summary="OIG alert, in English and Ukrainian, on undisclosed conflicts of interest in USAID's Ukraine response. A subawardee employee checking cash-assistance eligibility was also a registered beneficiary; a procurement official had a personal relationship with a bidder; and an awardee's quality-control employee also worked for the subawardee being checked.",
+    body="""## Detection and mitigation
+- All three cases were caught by prime awardees doing due diligence: comparing beneficiary lists with staff lists, reviewing staff and vendor rosters, and visiting sites.
+- OIG recommends conflict-of-interest policies with training on reporting to OIG, regular reviews of beneficiary lists and rosters, site visits and inspections, and OIG fraud-awareness briefings (OIGLegAffairs@usaid.gov).
+
+## About the files
+- This note covers both the English alert and its Ukrainian translation. Both are embedded below, followed by both texts.""",
+    people_named=[], countries=["Ukraine"],
+    related=["dbs"], passing=[])
+
+# --- Iraq-Syria investigations dashboards ----------------------------------
+DASH_FOOT = """
+## About the dashboard
+- A quarterly report from USAID OIG's Office of Investigations on its Iraq–Syria complex-crisis work since January 2015: one page of figures, then several pages of case narratives. Figures are cumulative. "Costs avoided" are USAID funds preserved for other uses after OIG referrals, tracked from January 2018.
+- The narratives carry over from one dashboard to the next. Only the ones new in this edition are summarized here; the full text is below."""
+
+
+def dash(key, pdf, period, date, date_disp, stats, cats, new, people, orgs, related, passing):
+    alleg, opn, avoided, saved, brief = stats
+    rows = "\n".join(f"| {a} | {b} |" for a, b in [("Allegations received", alleg), ("Open cases", opn), ("Costs avoided (since Jan 2018)", avoided), ("Savings and recoveries", saved), ("Fraud-awareness briefings (attendees)", brief)])
+    report(key, pdf=pdf, number=f"Investigations dashboard, {period}",
+        title=f"USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, {period}",
+        slug=f"dashboard-{key[3:]}", date=date, date_disp=date_disp, rtype="Investigations dashboard (Iraq–Syria)",
+        to="", frm=OI,
+        summary=f"Cumulative snapshot of OIG's investigations into Iraq and Syria crisis programs from January 2015: {alleg} allegations, {opn} open cases and {avoided} in costs avoided. Leading item new in this edition: {new[0][0][0].lower() + new[0][0][1:]}.",
+        home=f"{alleg} allegations and {opn} open cases. New in this edition: " + "; ".join(h for h, _ in new) + ".",
+        body="## Headline figures (cumulative)\n| Measure | Value |\n|---|---|\n" + rows + f"\n\nAllegations by type: {cats}.\n\n## New in this edition\n" + "\n".join(f"- **{h}.** {t}" for h, t in new) + "\n" + DASH_FOOT,
+        people_named=people, orgs=orgs, countries=["Iraq", "Jordan", "Turkey"],
+        related=related, passing=["Syria, Lebanon (no vault notes)"] + passing)
+
+
+DPASS = ["UK DFID (predecessor of the UK FCDO; not tied)", "UN agencies (UNDP, WFP, UNHCR and others), Mercy Corps (no vault notes)", "Germany, Egypt (OIG offices in Frankfurt and Cairo)"]
+dash("oir1806", "oir_dashboard_June_2018.pdf", "Jan 2015-Jun 2018", "2018-07-01", "1 Jul 2018",
+     ("276", "20", "$180,211,689", "$20,185,161", "69 (1,700)"), "fraud 116, theft 64, armed-group involvement or diversion 47, bribery and kickbacks 13, other 36",
+     [("USAID bills an NGO $610,782 over a Turkish vendor fraud ring", "A bid-rigging and kickback investigation of four NGOs in southeast Turkey led USAID to bill one NGO $610,782 in May 2018 and debar three people in June."),
+      ("27 fired over aid diverted to HTS", "From March to May 2018 an NGO fired 27 people after OIG found its staff in Syria diverted USAID food kits to Hay'at Tahrir al-Sham, a designated terrorist group, and falsified beneficiary lists. USAID had suspended the $44.6 million program in February 2018."),
+      ("Fifth Syria Investigations Working Group", "OIG co-hosted it with WFP in Rome in May 2018, with 41 members from 18 donors and international organizations.")],
+     ["Tone Skogen"], ["WHO", "European Commission"], ["oir1809"], DPASS + ["Norway, Italy (workshop and meeting venues; no vault notes)"])
+dash("oir1809", "oir_dashboard_Sept_2018.pdf", "Jan 2015-Sep 2018", "2018-10-01", "1 Oct 2018",
+     ("312", "27", "$184,533,479", "$20,185,161", "77 (2,018)"), "fraud 124, theft 72, armed-group involvement or diversion 51, bribery and kickbacks 15, other 50",
+     [("Briefings on armed-group diversion in Syria", "In August and September 2018 OIG briefed senior USAID and State officials, including David M. Satterfield and Brett McGurk, and National Security Council staff on diversions to HTS in Idlib. USAID suspended one implementer's work in HTS-controlled areas, affecting about $4.3 million."),
+      ("Outreach to northeast Syria programs", "A July 2018 roundtable with 130 people from 54 implementers, and trips to Amman, Baghdad and Erbil as stabilization programming grew."),
+      ("Pharmaceutical bid-rigging debarments", "Two people and four companies were debarred in September 2018 for rigging pharmaceutical tenders on an OFDA Syria cross-border program.")],
+     ["David M. Satterfield", "Brett McGurk"], ["National Security Council", "WHO", "European Commission"], ["oir1806", "oir1812"], DPASS + ["Salboud Company, Yara Pharmacy, AlHmouz Pharmacy, Al Muzn for Medical Consumables (debarred companies; no vault notes)"])
+dash("oir1812", "oir_dashboard_Dec_2018.pdf", "Jan 2015-Dec 2018", "2019-01-01", "1 Jan 2019",
+     ("333", "27", "$184,533,479", "$20,185,161", "82 (2,178)"), "fraud 129, theft 78, armed-group involvement or diversion 54, bribery and kickbacks 17, other 55",
+     [("Sixth Syria Investigations Working Group", "Hosted by the European Anti-Fraud Office (OLAF) in Brussels in November 2018, with more than 50 attendees from donors, UN agencies and the World Bank. USAID OIG's Jonathan Schofield gave opening and closing remarks."),
+      ("OIG team visits Syria", "A trip in late November and early December 2018 for training, oversight and limited investigative work. Bad weather stopped all planned activities.")],
+     ["Jonathan Schofield", "David M. Satterfield", "Brett McGurk"], ["National Security Council", "WHO", "European Commission"], ["oir1809", "oir1903"], DPASS + ["World Bank, Global Fund, IOM, Irish Aid (working-group attendees; not tied)"])
+dash("oir1903", "oir-dashboard-Mar-2019.pdf", "Jan 2015-Mar 2019", "2019-03-31", "31 Mar 2019",
+     ("358", "28", "$272,473,205", "$20,185,161", "83 (2,188)"), "fraud 137, theft 85, armed-group involvement or diversion 57, bribery and kickbacks 19, other 60",
+     [("$87.9 million in northwest Syria programs resumes", "USAID had suspended the programs over terrorist diversion of food aid. It resumed them after adding post-award vetting, more third-party monitoring, risk-mitigation plans and restrictive award language, and after Treasury's OFAC issued a license in November 2018.")],
+     ["Jonathan Schofield", "David M. Satterfield", "Brett McGurk"], ["National Security Council", "WHO", "European Commission"], ["oir1812", "oir1906"], DPASS + ["Treasury OFAC (no vault note)", "World Bank (working-group attendee; not tied)"])
+dash("oir1906", "oir-dashboard-June-2019.pdf", "Jan 2015-Jun 2019", "2019-06-30", "30 Jun 2019",
+     ("372", "27", "$272,473,205", "$20,562,187", "87 (2,309)"), "fraud 142, theft 86, armed-group involvement or diversion 60, bribery and kickbacks 19, other 65",
+     [("Two debarred over falsified documents", "In March 2019 USAID debarred two former staff of the Jordan Health Aid Society, an International Medical Corps subawardee in southern Syria, for three years. Its finance manager faked payment vouchers and contracts for nonexistent hospital jobs, and its transport manager faked beneficiary lists and stole or diverted relief kits.")],
+     ["Muhammed Abdel Raheem Tabib", "Mahmoud Abdallah Mahmoud", "Jonathan Schofield", "David M. Satterfield", "Brett McGurk"], ["National Security Council", "WHO", "European Commission"], ["oir1903"], DPASS + ["Jordan Health Aid Society, International Medical Corps (no vault notes)", "World Bank (working-group attendee; not tied)"])
+
+
+ORDER = sorted(R, key=lambda k: R[k]["date"] or "9999")
 
 
 # ---------------------------------------------------------------------------
@@ -495,6 +919,35 @@ def pdftext(pdf):
     return pages
 
 
+def mhtml_text(path):
+    """Article text of a saved web page: decode the HTML part, strip markup and site chrome."""
+    import email, html
+    from email import policy
+    msg = email.message_from_binary_file(open(path, "rb"), policy=policy.default)
+    h = next(p.get_payload(decode=True).decode("utf-8", "replace") for p in msg.walk() if p.get_content_type() == "text/html")
+    h = re.sub(r"<(script|style|noscript|svg)[^>]*>.*?</\1>", " ", h, flags=re.S | re.I)
+    h = re.sub(r"<(br|/p|/div|/h\d|/li|/tr|/section|/article)[^>]*>", "\n", h, flags=re.I)
+    h = re.sub(r"<li[^>]*>", "\n- ", h, flags=re.I)
+    h = html.unescape(re.sub(r"<[^>]+>", " ", h))
+    lines = [re.sub(r"[ \t\u00a0]+", " ", l).strip() for l in h.splitlines()]
+    lines = [l for l in lines if l and l not in ("-", "Share", "Facebook", "X", "LinkedIn", "Email", "Breadcrumb")]
+    if "Press Releases" in lines:                      # justice.gov
+        lines = lines[lines.index("Press Releases") + 1:]
+    elif "Search" in lines:                            # oig.usaid.gov: content follows the search box
+        lines = lines[len(lines) - lines[::-1].index("Search"):]
+    for end in ("Related Content", "Browse by Topic"):
+        if end in lines:
+            lines = lines[:lines.index(end)]
+    while lines and lines[-1] == "Recommendations":
+        lines.pop()
+    return ["\n\n".join(lines)]
+
+
+def source_text(name):
+    path = os.path.join(ODIR, name)
+    return mhtml_text(path) if name.lower().endswith(".mhtml") else pdftext(path)
+
+
 def clean_text(pg):
     txt = "\n".join(l.strip() for l in pg.splitlines())
     txt = re.sub(r"\n{3,}", "\n\n", txt).strip()
@@ -503,7 +956,7 @@ def clean_text(pg):
 
 
 def folder_of(name):
-    for folder in ["People", "Organizations", "Countries", "Topics", "Media"]:
+    for folder in FOLDERS:
         if os.path.exists(os.path.join(VAULT, folder, name + ".md")):
             return folder
     raise SystemExit(f"No vault note named {name!r}")
@@ -525,41 +978,71 @@ def esc(s):
 def write_notes():
     for k in ORDER:
         r = R[k]
-        r["pages_text"] = pdftext(os.path.join(ODIR, r["pdf"]))
+        web = r["pdf"].lower().endswith(".mhtml")
+        r["pages_text"] = source_text(r["pdf"])
+        r["extra_text"] = [(f, label, source_text(f)) for f, label in r["extra"]]
         full = re.sub(r"\s+", " ", " ".join(r["pages_text"]))
         if re.search(STATE_PAT, full) and "State Department" not in r["orgs"]:
             r["orgs"] = ["State Department"] + r["orgs"]
+        quarterly = k.startswith(("oesq", "oirq", "oarq"))
         fm = {
-            "cssclasses": ["type-oig"], "type": "oig-report", "title": r["title"], "date": r["date"],
-            "report_type": r["rtype"], "report_number": r["number"], "issued_by": "USAID Office of Inspector General" if not k.startswith(("oes", "oir", "oar")) else "Lead IG agencies (DoW, State and USAID OIGs)",
-            "addressed_to": r["to"], "from": r["frm"],
-            "organizations": [f"[[{x}]]" for x in r["orgs"]], "countries": [f"[[{x}]]" for x in r["countries"]],
-            "topics": [f"[[{x}]]" for x in r["topics"]], "media": [f"[[{x}]]" for x in r["media"]],
+            "cssclasses": ["type-oig"], "type": "oig-report", "title": r["title"], "date": r["date"], "date_note": r.get("date_note"),
+            "report_type": r["rtype"], "report_number": r["number"],
+            "issued_by": r.get("issuer") or ("Lead IG agencies (DoW, State and USAID OIGs)" if quarterly else "USAID Office of Inspector General"),
+            "addressed_to": r["to"], "from": r["frm"]}
+        fm.update({prop: [f"[[{x}]]" for x in r[key]] for _, key, prop in TIE_KEYS if r[key] or key in ("orgs", "countries", "topics", "media")})
+        fm.update({
             "people_named": r["people_named"], "related_oig_reports": [f"[[{R[x]['title']}]]" for x in r["related"]],
-            "source_file": "OIG Reports/" + r["pdf"], "pages": len(r["pages_text"]), "text_extraction": "PDF text layer (pdftotext)",
+            "source_file": "OIG Reports/" + r["pdf"], "source_url": r.get("url"),
+            "companion_files": ["OIG Reports/" + f for f, _ in r["extra"]] or None,
+            "pages": None if web else len(r["pages_text"]) + sum(len(x[2]) for x in r["extra_text"]),
+            "text_extraction": "Saved web page (MHTML), article text" if web else "PDF text layer (pdftotext)",
             "tags": ["oig-reports", f"oig/{r['slug']}"], "compiled": COMPILED,
-        }
+        })
         out = ["---"] + [f"{a}: {json.dumps(b, ensure_ascii=False)}" for a, b in fm.items() if b not in ("", None)] + ["---", ""]
+        npages = len(r["pages_text"]) + sum(len(x[2]) for x in r["extra_text"])
         out += [f"# 🔍 {r['title']}", "", f"> {r['summary']}", "", "| Field | Value |", "|---|---|",
                 f"| Date | {r['date_disp']} |", f"| Report type | {esc(r['rtype'])} |", f"| Report number | {esc(r['number'])} |"]
         if r["to"]:
             out.append(f"| To | {esc(r['to'])} |")
         out.append(f"| From | {esc(r['frm'])} |")
-        out += [f"| Original file | [[OIG Reports/{r['pdf']}\\|{r['pdf']}]] |", f"| Pages | {len(r['pages_text'])} |", f"| Tag | `#oig/{r['slug']}` |", "", r["body"].rstrip()]
+        if r.get("date_note"):
+            out.append(f"| Date note | {esc(r['date_note'])} |")
+        out.append(f"| Original file | [[OIG Reports/{r['pdf']}\\|{r['pdf']}]] |")
+        for f, label, _ in r["extra_text"]:
+            out.append(f"| {label} | [[OIG Reports/{f}\\|{f}]] |")
+        if r.get("url"):
+            out.append(f"| Source page | {r['url']} |")
+        if not web:
+            out.append(f"| Pages | {npages} |")
+        out += [f"| Tag | `#oig/{r['slug']}` |", ""]
+        if r["body"].strip():
+            out.append(r["body"].rstrip())
         if r["people_named"]:
             out += ["", "## People named", "No vault notes exist for these people; they are listed here for search.", "", ", ".join(r["people_named"])]
         out += ["", "## Ties to vault notes", f"Each linked note is tagged `#oig/{r['slug']}` and lists this report in its OIG reports section.", ""]
-        for label, key, folder in [("Organizations", "orgs", "Organizations"), ("Countries", "countries", "Countries"), ("Topics", "topics", "Topics"), ("Media", "media", "Media")]:
+        for label, key, _ in TIE_KEYS:
             if r[key]:
-                names = ", ".join(link(x, folder_of(x), topic_alias(x) if folder == "Topics" else None) for x in r[key])
+                names = ", ".join(link(x, folder_of(x), topic_alias(x) if key == "topics" else None) for x in r[key])
                 out.append(f"**{label}:** {names}  ")
         if r["related"]:
             out.append("**Related OIG reports:** " + ", ".join(link(R[x]["title"], "OIG Reports") for x in r["related"]) + "  ")
         if r["passing"]:
             out += ["", "## Passing mentions (not tagged)"] + [f"- {p}" for p in r["passing"]]
-        out += ["", "## Original document", f"![[OIG Reports/{r['pdf']}#height=700]]", "", "## Extracted text", ""]
-        for i, pg in enumerate(r["pages_text"], 1):
-            out += [f"**— Page {i} —**", "", clean_text(pg), ""]
+        if web:
+            out += ["", "## Original document", "A saved web page (MHTML). Obsidian can't display it; open the file in a browser"
+                    + (f", or see the source page: {r['url']}" if r.get("url") else "") + ".", "", "## Extracted text", "", clean_text(r["pages_text"][0]), ""]
+        else:
+            out += ["", "## Original document", f"![[OIG Reports/{r['pdf']}#height=700]]"]
+            for f, label, _ in r["extra_text"]:
+                out += ["", f"**{label}**", "", f"![[OIG Reports/{f}#height=700]]"]
+            out += ["", "## Extracted text", ""]
+            for i, pg in enumerate(r["pages_text"], 1):
+                out += [f"**— Page {i} —**", "", clean_text(pg), ""]
+            for f, label, pages in r["extra_text"]:
+                out += [f"### {label}", ""]
+                for i, pg in enumerate(pages, 1):
+                    out += [f"**— Page {i} —**", "", clean_text(pg), ""]
         open(os.path.join(ODIR, r["title"] + ".md"), "w", encoding="utf-8", newline="\n").write("\n".join(out).rstrip() + "\n")
 
 
@@ -591,21 +1074,35 @@ def update_entity(path, keys):
 def replace_section(text, heading, new, before):
     pat = re.compile(rf"\n## {re.escape(heading)}\n.*?(?=\n## |\Z)", re.S)
     if pat.search(text):
-        return pat.sub(lambda m: "\n" + new.rstrip("\n"), text, count=1)
+        return pat.sub(lambda m: "\n" + new.rstrip("\n") + "\n", text, count=1)
     i = text.index(f"\n## {before}\n")
     return text[:i] + "\n" + new.rstrip("\n") + "\n" + text[i:]
 
 
+GROUPS = [("Transition and closeout", ["keylessons", "severance", "sudan", "assets", "phassets", "thassets", "interest"]),
+          ("Monitoring, vetting and audits of foreign assistance", ["wbgvetting", "wbgcash", "nfa", "g2g", "tpm", "dbs"]),
+          ("USAID finances and compliance", ["travel", "piia25", "fs26", "fisma25", "fisma"]),
+          ("Quarterly reports to Congress (Lead IG and Special IG)", ["oesq2", "oesq3", "oirq2", "oirq3", "oarq2", "oarq3"]),
+          ("Fraud alerts and referrals (2023)", ["bec", "fx", "gaza", "ukcoi"]),
+          ("OIG investigative summaries (2023–2024)", ["inv170186", "inv220646", "liberia", "sea", "psc"]),
+          ("Prosecutions and settlements: Justice Department press releases (2022–2024)", ["vent", "pci", "souktel", "grahamplea", "okppp", "mdppp", "ms13", "grahamsent"]),
+          ("Iraq–Syria investigations dashboards (2018–2019)", ["oir1806", "oir1809", "oir1812", "oir1903", "oir1906"])]
+assert sorted(k for _, ks in GROUPS for k in ks) == sorted(R), set(R) ^ {k for _, ks in GROUPS for k in ks}
+
+
+def n_files():
+    return sum(1 + len(R[k]["extra"]) for k in R)
+
+
 def home_section():
-    groups = [("Transition and closeout", ["keylessons", "severance", "sudan", "assets", "interest"]),
-              ("Monitoring, vetting and audits of foreign assistance", ["wbgvetting", "wbgcash", "nfa", "g2g", "tpm"]),
-              ("USAID finances and compliance", ["travel", "piia25", "fs26", "fisma"]),
-              ("Quarterly reports to Congress (Lead IG and Special IG)", ["oesq2", "oesq3", "oirq2", "oirq3", "oarq2", "oarq3"])]
     lines = ["## OIG reports",
-             f"{len(R)} USAID Office of Inspector General products added in `OIG Reports/` (29 Nov 2026), dated April to November 2026. They cover USAID after its functions moved to the State Department on 1 Jul 2025: audits, evaluations, advisories and briefs, plus six quarterly Lead IG and Special IG reports to Congress on Afghanistan, Iraq and Syria, and Ukraine. Each has a 🔍 note with a summary, findings and recommendations, ties to vault notes, the embedded PDF and its full text. Tied notes carry an `#oig/...` tag.", ""]
-    for label, keys in groups:
+             f"{len(R)} documents from or about the USAID Office of Inspector General ({n_files()} files) in `OIG Reports/`, added 29–30 Nov 2026. "
+             "Most are from 2026 and cover USAID after its functions moved to the State Department on 1 Jul 2025: audits, evaluations, advisories and six quarterly Lead IG and Special IG reports to Congress. "
+             "The rest are earlier investigative material from 2018–2024: Iraq–Syria investigations dashboards, fraud alerts, investigative summaries and Justice Department press releases on cases OIG worked. "
+             "Each has a 🔍 note with a summary, ties to vault notes, the original document and its full text. Tied notes carry an `#oig/...` tag.", ""]
+    for label, keys in GROUPS:
         lines.append(f"**{label}**")
-        for k in sorted(keys, key=lambda x: R[x]["date"]):
+        for k in sorted(keys, key=lambda x: R[x]["date"] or "9999"):
             # first sentence; "U.S." and similar abbreviations don't end one
             first = R[k].get("home") or re.split(r"(?<=[a-z0-9)\]]\.)\s(?=[A-Z])", R[k]["summary"])[0]
             lines.append(f"- {link(R[k]['title'], 'OIG Reports')} ({R[k]['date_disp']}): {first}")
@@ -614,14 +1111,22 @@ def home_section():
 
 
 def readme_section(tied):
+    cnt = {label: len(keys) for label, keys in GROUPS}
+    web = sum(R[k]["pdf"].lower().endswith(".mhtml") for k in R)
+    first4 = sum(list(cnt.values())[:3])
     return f"""## OIG reports group
-- `OIG Reports/` holds {len(R)} PDFs from the USAID Office of Inspector General, added on 29 Nov 2026, and one 🔍 note (lime, `{COLOR}`) for each. They are dated April to November 2026, after USAID's functions moved to the State Department on 1 Jul 2025, and are not part of the USAID release:
-    - 14 audits, evaluations, management advisories, information briefs and memos addressed to the official performing the duties of Administrator
+- `OIG Reports/` holds {n_files()} files from or about the USAID Office of Inspector General ({n_files() - web} PDFs and {web} saved web pages), added on 29–30 Nov 2026, and {len(R)} 🔍 notes (lime, `{COLOR}`). They are not part of the USAID release:
+    - {first4} audits, evaluations, management advisories, information briefs and memos from 2026, addressed to the official performing the duties of Administrator
     - 6 quarterly reports to Congress from the Lead IG agencies (DoW, State and USAID OIGs): Operation Enduring Sentinel (Afghanistan), Operation Inherent Resolve (Iraq and Syria) and Operation Atlantic Resolve (Ukraine), each for Jan–Mar and Apr–Jun 2026
-- Each note has a summary, the findings and recommendations, who the report is addressed to and from, the people it names, ties to vault notes, the embedded PDF and the full extracted text. The summaries were written by Claude from the reports and can contain mistakes; check the original before quoting.
-- The quarterly reports' files do not state a release date, so their `date` is the last day of the reporting period.
-- Ties are curated per report from the text, and only where a vault note already exists. {tied} notes are tied. The State Department is tied wherever a report discusses it. Countries without a vault note (Syria, Israel, West Bank and Gaza, Mozambique, South Africa, Egypt, Somalia, Peru and others) are listed under "Passing mentions". So are incidental matches: endnote citations of news outlets, OIG's own social-media links, and passing names.
-- No people notes were created. None of the OIG officials or the people the reports name had a vault note, so each report lists them under "People named".
+    - {cnt["Fraud alerts and referrals (2023)"]} fraud alerts and referral memos from 2023. The Ukraine conflict-of-interest alert and its Ukrainian translation share one note.
+    - {cnt["OIG investigative summaries (2023–2024)"]} OIG investigative summaries from 2023–2024
+    - {cnt["Prosecutions and settlements: Justice Department press releases (2022–2024)"]} Justice Department press releases (2022–2024) on cases USAID OIG investigated or supported
+    - {cnt["Iraq–Syria investigations dashboards (2018–2019)"]} quarterly Iraq–Syria investigations dashboards, June 2018 to June 2019
+- Each note has a summary, the key findings or case facts, who the document is addressed to and from, the people it names, ties to vault notes, the original document and its full extracted text. PDFs are embedded. Saved web pages (.mhtml) can't be displayed in Obsidian, so their notes give the source URL and the article text. The summaries were written by Claude from the documents and can contain mistakes; check the original before quoting.
+- Dates: the quarterly reports' files state no release date, so their `date` is the last day of the period. Documents dated only by month use the first of the month, or the PDF's creation date where that falls in the month. The two numbered investigative summaries are undated and use the PDF's creation date. One web page is undated. A `date_note` property explains each case.
+- Press releases about people charged with crimes describe charges, not convictions, and say so.
+- Ties are curated per document from the text, and only where a vault note already exists. {tied} notes are tied, including U.S. state, social media and financial institution notes. The State Department is tied wherever a document discusses it. Countries and organizations without a vault note (Syria, Lebanon, Yemen, Israel, West Bank and Gaza, Liberia, Mozambique, South Africa, World Learning, Project Concern International and others) are listed under "Passing mentions", as are incidental matches.
+- No people notes were created. None of the people named had a vault note, so each note lists them under "People named".
 - Each tied note has an `oig_reports` property, an `#oig/<slug>` tag and an "OIG reports" section.
 - `_Sources/Scripts/add_oig.py` builds all of this and is safe to re-run. It also updates Home, this section, the color key, the CSS snippet and the graph color group. Run it after the other `add_*.py` scripts, because some of them rewrite the notes it adds sections to.
 """
@@ -671,13 +1176,14 @@ def update_css_graph():
 
 
 def main():
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     write_notes()
     ties = {}
     for k in ORDER:
-        for name in R[k]["orgs"] + R[k]["countries"] + R[k]["topics"] + R[k]["media"]:
+        for name in [n for _, key, _ in TIE_KEYS for n in R[k][key]]:
             ties.setdefault(name, []).append(k)
     seen = set()
-    for folder in ["People", "Organizations", "Countries", "Topics", "Media"]:
+    for folder in FOLDERS:
         for f in os.listdir(os.path.join(VAULT, folder)):
             if not f.endswith(".md"):
                 continue

@@ -13,8 +13,9 @@ documents: ["[[NORC Program Review of USAID Information Resilience and Integrity
 mind_maps: ["[[ERIC]]", "[[VA Elections]]"]
 reports: ["[[Cyber Espionage Through Botnets (Security Journal)]]"]
 universities: ["[[Johns Hopkins University]]", "[[University of Maryland]]"]
-tags: ["us-state", "us-state/south"]
+tags: ["us-state", "us-state/south", "oig/doj-graham-plea", "oig/doj-maryland-ppp", "oig/doj-graham-sentence"]
 generated_by: "add_states"
+oig_reports: ["[[DOJ Press Release - Carleena Graham Pleads Guilty to Defrauding World Learning, Jun 2023]]", "[[DOJ Press Release - Maryland Sisters Charged With COVID-19 Loan Fraud, Sep 2023]]", "[[DOJ Press Release - Carleena Graham Sentenced for Defrauding World Learning, Mar 2024]]"]
 compiled: "2026-11-28"
 ---
 
@@ -54,3 +55,9 @@ Each entry shows the number of matches and the first matching passage. Matches i
 
 - 24 Sep 2019 · [[Cyber Espionage Through Botnets (Security Journal)|📑 Cyber Espionage Through Botnets (Security Journal)]] — 1 match
     - *…-milit​ary-gover​nment​. Accessed 18 Feb 2019. Szor, P. 2005. The Art of Computer Virus Research and Defense. Hagerstown, MD: Addison Wesley Professional. Trend Micro, 2012. Trend Micro Inc., Russian Underground 101 (Research Paper 20…*
+
+## OIG reports
+
+- 23 Jun 2023 · [[DOJ Press Release - Carleena Graham Pleads Guilty to Defrauding World Learning, Jun 2023|🔍 DOJ Press Release - Carleena Graham Pleads Guilty to Defrauding World Learning, Jun 2023]] — DOJ press release (guilty plea)
+- 22 Sep 2023 · [[DOJ Press Release - Maryland Sisters Charged With COVID-19 Loan Fraud, Sep 2023|🔍 DOJ Press Release - Maryland Sisters Charged With COVID-19 Loan Fraud, Sep 2023]] — DOJ press release (indictment)
+- 8 Mar 2024 · [[DOJ Press Release - Carleena Graham Sentenced for Defrauding World Learning, Mar 2024|🔍 DOJ Press Release - Carleena Graham Sentenced for Defrauding World Learning, Mar 2024]] — DOJ press release (sentencing)

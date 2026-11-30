@@ -5,8 +5,8 @@ category: "USAID unit"
 document_count: 1
 first_seen: "2021-04-26"
 last_seen: "2021-04-26"
-tags: ["organization", "usaid-unit", "oig/fisma-2026"]
-oig_reports: ["[[A-000-27-001-M - FISMA Evaluation of USAID Information Security, FY 2026]]"]
+tags: ["organization", "usaid-unit", "oig/fisma-2025", "oig/fisma-2026"]
+oig_reports: ["[[A-000-26-004-M - FISMA Evaluation of USAID Information Security, FY 2025]]", "[[A-000-27-001-M - FISMA Evaluation of USAID Information Security, FY 2026]]"]
 compiled: "2026-11-27"
 ---
 
@@ -44,4 +44,5 @@ compiled: "2026-11-27"
 
 ## OIG reports
 
+- 4 Mar 2026 · [[A-000-26-004-M - FISMA Evaluation of USAID Information Security, FY 2025|🔍 A-000-26-004-M - FISMA Evaluation of USAID Information Security, FY 2025]] — Evaluation (FISMA)
 - 23 Nov 2026 · [[A-000-27-001-M - FISMA Evaluation of USAID Information Security, FY 2026|🔍 A-000-27-001-M - FISMA Evaluation of USAID Information Security, FY 2026]] — Evaluation (FISMA)

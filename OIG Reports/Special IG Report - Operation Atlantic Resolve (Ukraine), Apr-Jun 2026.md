@@ -12,8 +12,9 @@ organizations: ["[[State Department]]", "[[NATO]]", "[[European Union]]", "[[Che
 countries: ["[[Ukraine]]", "[[Russia]]", "[[Poland]]", "[[Germany]]", "[[Lithuania]]"]
 topics: ["[[Media & Digital Literacy]]"]
 media: []
+financial_institutions: ["[[World Bank]]"]
 people_named: ["Platte B. Moring III", "Arne B. Baker", "Van Nguyen", "Pete Hegseth"]
-related_oig_reports: ["[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]]"]
+related_oig_reports: ["[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund]]", "[[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]]"]
 source_file: "OIG Reports/OAR_Q3_Jun2026_Final_508.pdf"
 pages: 64
 text_extraction: "PDF text layer (pdftotext)"
@@ -59,11 +60,12 @@ Each linked note is tagged `#oig/oar-q3-2026` and lists this report in its OIG r
 **Organizations:** [[State Department|🔵 State Department]], [[NATO|🔵 NATO]], [[European Union|🔵 European Union]], [[Chemonics|🔵 Chemonics]], [[UNICEF|🔵 UNICEF]]  
 **Countries:** [[Ukraine|🟢 Ukraine]], [[Russia|🟢 Russia]], [[Poland|🟢 Poland]], [[Germany|🟢 Germany]], [[Lithuania|🟢 Lithuania]]  
 **Topics:** [[Media & Digital Literacy|🟣 Media & Digital Literacy]]  
-**Related OIG reports:** [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]], [[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future|🔍 E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]]  
+**Financial institutions:** [[World Bank|🏦 World Bank]]  
+**Related OIG reports:** [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]], [[9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund|🔍 9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund]], [[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future|🔍 E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]]  
 
 ## Passing mentions (not tagged)
 - Netherlands, Slovakia, Hungary, Bulgaria, Moldova, Belarus and others (exercises, aid flows)
-- U.S. International Development Finance Corporation, World Bank (funding tables)
+- U.S. International Development Finance Corporation (funding tables)
 
 ## Original document
 ![[OIG Reports/OAR_Q3_Jun2026_Final_508.pdf#height=700]]

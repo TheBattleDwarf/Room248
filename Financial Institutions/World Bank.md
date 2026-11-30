@@ -10,7 +10,8 @@ report_count: 1
 documents: ["[[Email - Alliance for Advancing Health Online (Facebook, June 15)]]", "[[Email - Alliance for Advancing Health Online (Global Health, June 18)]]", "[[DDI Digital Development Topic Brief]]", "[[Talking Points and Asks for Google and YouTube (Ukraine Crisis, 2022)]]", "[[Email - Meeting Request- Ayesha Hashem, Head of Meta's Afghanistan Policy]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]"]
 mind_maps: ["[[China Entrepreneur Club AKA China Inc]]", "[[Dominion Software Systems 7]]", "[[GA VOTE FRAUD Update]]"]
 reports: ["[[China Entrepreneur Club Member Brochure]]"]
-tags: ["financial-institution", "finance/multilateral-or-development-finance-institution", "map/china-entrepreneur-club"]
+tags: ["financial-institution", "finance/multilateral-or-development-finance-institution", "map/china-entrepreneur-club", "oig/ukraine-budget-support", "oig/oar-q2-2026", "oig/oar-q3-2026"]
+oig_reports: ["[[9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
 compiled: "2026-11-29"
 moved_from: "Organizations"
 first_seen: "2021-06-15"
@@ -100,3 +101,9 @@ Each entry shows the number of matches and the first matching passage. Matches u
 
 - Mar 2015 · [[China Entrepreneur Club Member Brochure|📑 China Entrepreneur Club Member Brochure]] — 1 match
     - *…conomist at Merrill Lynch Asia Pacific based in Hong Kong from 1997 to 1998. He worked as a consultant of the World Bank in Washington DC in 1996. Xu was appointed Assistant Professor of Amherst College, Massachusetts, from 1991 t…*
+
+## OIG reports
+
+- 3 Mar 2026 · [[9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund|🔍 9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund]] — Audit (performance)
+- Jan–Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — Special Inspector General quarterly report to Congress
+- Apr–Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — Special Inspector General quarterly report to Congress

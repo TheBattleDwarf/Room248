@@ -9,7 +9,8 @@ report_count: 1
 documents: ["[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[Draft Outline - Disinformation Primer ('Disinformation for Dummies')]]", "[[IFES Presentation - Countering Disinformation, Hate Speech and Incitement During Elections (Asia, Feb 2020)]]", "[[Concept Note - COVID-19 Vaccine Information via Facebook and WhatsApp]]", "[[Meta Northern Triangle Deep Dive Follow-Up]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Email - USAID and WhatsApp (Business API Partnership)]]", "[[Email - Time to Chat with USAID re COVID Response]]", "[[AEO Presentation - How Information Disorder Destabilizes Democracy (Asia-Pacific)]]", "[[Spreadsheet - Tech and Human Rights Defenders Mapping (Working Draft 1)]]", "[[Spreadsheet - Tech and Human Rights Defenders Mapping (Working Draft)]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Email - YouTube Trusted Flagger Program (Internews Position)]]", "[[Email - META-FB Points of Contact and Trainings (Nicaragua)]]", "[[Email - Escobari-Meta Follow-Up (Guatemala Event and LAC POC List)]]", "[[Response to Administrator's Questions on Disinformation IM (Nov 2022)]]", "[[Draft - USAID-Meta Engagement Reset (Categories of Asks)]]", "[[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]]", "[[Email - Follow Up on Trusted Partners Program (Aug 2023)]]", "[[Briefer - DAA Guilarte Meeting with Meta (Central America)]]", "[[Email - Meta Contacts (USAID Georgia, Aug 2024)]]", "[[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]]"]
 mind_maps: ["[[China Entrepreneur Club AKA China Inc]]", "[[Solar Winds]]"]
 reports: ["[[SILVER LAKE Outline (Solar Winds Map Export)]]"]
-tags: ["social-media", "social-media/platform", "social-media/messaging-app", "tech-company"]
+tags: ["social-media", "social-media/platform", "social-media/messaging-app", "tech-company", "oig/alert-bec"]
+oig_reports: ["[[Fraud Alert - Business Email Compromise Schemes, Sep 2023]]"]
 compiled: "2026-11-29"
 moved_from: "Organizations"
 first_seen: "2021"
@@ -144,3 +145,7 @@ Each entry shows the number of matches and the first matching passage.
 
 - Dec 2020 · [[SILVER LAKE Outline (Solar Winds Map Export)|📑 SILVER LAKE Outline (Solar Winds Map Export)]] — 1 match
     - *…ogle, Oracle, Nvidia, GitHub, PayPal, LinkedIn, Stripe, Bird, YouTube, Instagram, Yahoo!, PicsArt, Klarna and WhatsApp. The combined current public market value for these companies is over $1.4 trillion, equivalent to 22 percent…*
+
+## OIG reports
+
+- Sep 2023 · [[Fraud Alert - Business Email Compromise Schemes, Sep 2023|🔍 Fraud Alert - Business Email Compromise Schemes, Sep 2023]] — Fraud alert

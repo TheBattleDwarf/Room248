@@ -13,8 +13,9 @@ documents: ["[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 20
 mind_maps: ["[[Appen Company HQ NSW AU]]", "[[China Entrepreneur Club AKA China Inc]]", "[[Dominion Software Systems 7]]", "[[ERIC]]", "[[GA VOTE FRAUD Update]]", "[[Solar Winds]]"]
 reports: ["[[China Entrepreneur Club Member Brochure]]", "[[SILVER LAKE Outline (Solar Winds Map Export)]]"]
 universities: ["[[California State University, Fresno]]", "[[Claremont McKenna College]]", "[[Stanford University]]", "[[University of California (other campuses)]]", "[[University of California, Berkeley]]", "[[University of Southern California]]"]
-tags: ["us-state", "us-state/west"]
+tags: ["us-state", "us-state/west", "oig/doj-pci-settlement"]
 generated_by: "add_states"
+oig_reports: ["[[DOJ Press Release - Project Concern International Settles False Claims Act Case, Mar 2022]]"]
 compiled: "2026-11-28"
 ---
 
@@ -68,3 +69,7 @@ Each entry shows the number of matches and the first matching passage. Matches i
     - *…hD in economics from the Southwest University of Finance, and an Honorary PhD from the University of Southern California. He concurrently serves as the Chairman of the Board of Directors for CIGNA & CMC life Insurance Company Ltd.…*
 - Dec 2020 · [[SILVER LAKE Outline (Solar Winds Map Export)|📑 SILVER LAKE Outline (Solar Winds Map Export)]] — 14 matches
     - *…cal Center and Mount Sinai Hospital as well as similar donations to hospitals in Chicago, Boston, New Jersey, California and elsewhere in the United States.^[56][57]^ The Coalition of Asian-American IPA (CAIPA) accepted 7,000 N9…*
+
+## OIG reports
+
+- 10 Mar 2022 · [[DOJ Press Release - Project Concern International Settles False Claims Act Case, Mar 2022|🔍 DOJ Press Release - Project Concern International Settles False Claims Act Case, Mar 2022]] — DOJ press release (civil settlement)

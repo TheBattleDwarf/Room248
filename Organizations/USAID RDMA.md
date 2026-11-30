@@ -5,7 +5,8 @@ category: "USAID unit"
 document_count: 8
 first_seen: "2022"
 last_seen: "2022-09-23"
-tags: ["organization", "usaid-unit"]
+tags: ["organization", "usaid-unit", "oig/thailand-assets"]
+oig_reports: ["[[5-000-26-002-P - Thailand Asset Disposition for Terminated Awards]]"]
 compiled: "2026-11-27"
 ---
 
@@ -74,3 +75,7 @@ compiled: "2026-11-27"
 - [[Democratic Openings & Bright Spots|🟣 Democratic Openings & Bright Spots]] (1)
 - [[Media & Digital Literacy|🟣 Media & Digital Literacy]] (1)
 - [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]] (1)
+
+## OIG reports
+
+- 11 Mar 2026 · [[5-000-26-002-P - Thailand Asset Disposition for Terminated Awards|🔍 5-000-26-002-P - Thailand Asset Disposition for Terminated Awards]] — Audit (performance)

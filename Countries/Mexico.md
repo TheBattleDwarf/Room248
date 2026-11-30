@@ -3,7 +3,8 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Latin America & Caribbean"
 document_count: 4
-tags: ["country", "latin-america-caribbean"]
+tags: ["country", "latin-america-caribbean", "oig/doj-ms13-arrest"]
+oig_reports: ["[[DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023]]"]
 compiled: "2026-11-27"
 ---
 
@@ -54,3 +55,7 @@ compiled: "2026-11-27"
 
 ## Social media
 - **Programs, accounts and influencers here:** [[MetaDay|📱 MetaDay]]
+
+## OIG reports
+
+- 15 Nov 2023 · [[DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023|🔍 DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023]] — DOJ press release (arrest)

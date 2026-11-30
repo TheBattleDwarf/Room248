@@ -3,8 +3,8 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Sub-Saharan Africa"
 document_count: 4
-tags: ["country", "sub-saharan-africa", "oig/nfa-questioned-costs", "oig/nfa-g2g"]
-oig_reports: ["[[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]]", "[[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]]"]
+tags: ["country", "sub-saharan-africa", "oig/inv-22-0646", "oig/nfa-questioned-costs", "oig/nfa-g2g"]
+oig_reports: ["[[Investigative Summary 22-0646 - MCC Senior Executive Failed to Report Robbery and Extortion]]", "[[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]]", "[[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]]"]
 compiled: "2026-11-27"
 ---
 
@@ -47,5 +47,6 @@ compiled: "2026-11-27"
 
 ## OIG reports
 
+- Jul 2023, file date · [[Investigative Summary 22-0646 - MCC Senior Executive Failed to Report Robbery and Extortion|🔍 Investigative Summary 22-0646 - MCC Senior Executive Failed to Report Robbery and Extortion]] — Investigative summary
 - 24 Aug 2026 · [[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs|🔍 8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]] — Information brief
 - 17 Sep 2026 · [[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards|🔍 8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]] — Information brief

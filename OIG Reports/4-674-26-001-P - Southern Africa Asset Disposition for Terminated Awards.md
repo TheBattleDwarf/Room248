@@ -13,7 +13,7 @@ countries: []
 topics: []
 media: []
 people_named: ["Eric Ueland", "Gabriele Tonsil"]
-related_oig_reports: ["[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]", "[[1-000-26-002-A - Interest Payments to Vendors in 2025]]"]
+related_oig_reports: ["[[5-000-26-001-P - Philippines Asset Disposition for Terminated Awards]]", "[[5-000-26-002-P - Thailand Asset Disposition for Terminated Awards]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]", "[[1-000-26-002-A - Interest Payments to Vendors in 2025]]"]
 source_file: "OIG Reports/USAID Southern Africa Asset Disposition Audit Final Report No. 4-674-26-001-P.pdf"
 pages: 25
 text_extraction: "PDF text layer (pdftotext)"
@@ -60,7 +60,7 @@ Eric Ueland, Gabriele Tonsil
 Each linked note is tagged `#oig/southern-africa-assets` and lists this report in its OIG reports section.
 
 **Organizations:** [[State Department|🔵 State Department]], [[White House|🔵 White House]]  
-**Related OIG reports:** [[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards|🔍 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]], [[1-000-26-002-A - Interest Payments to Vendors in 2025|🔍 1-000-26-002-A - Interest Payments to Vendors in 2025]]  
+**Related OIG reports:** [[5-000-26-001-P - Philippines Asset Disposition for Terminated Awards|🔍 5-000-26-001-P - Philippines Asset Disposition for Terminated Awards]], [[5-000-26-002-P - Thailand Asset Disposition for Terminated Awards|🔍 5-000-26-002-P - Thailand Asset Disposition for Terminated Awards]], [[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards|🔍 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]], [[1-000-26-002-A - Interest Payments to Vendors in 2025|🔍 1-000-26-002-A - Interest Payments to Vendors in 2025]]  
 
 ## Passing mentions (not tagged)
 - South Africa and the other Southern Africa countries (no vault notes)

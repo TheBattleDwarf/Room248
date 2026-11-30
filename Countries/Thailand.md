@@ -3,7 +3,8 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Asia"
 document_count: 9
-tags: ["country", "asia"]
+tags: ["country", "asia", "oig/thailand-assets"]
+oig_reports: ["[[5-000-26-002-P - Thailand Asset Disposition for Terminated Awards]]"]
 compiled: "2026-11-27"
 ---
 
@@ -57,3 +58,7 @@ compiled: "2026-11-27"
 - [[Human Rights Defenders & Civic Space|🟣 Human Rights Defenders & Civic Space]] (1)
 - [[Democratic Openings & Bright Spots|🟣 Democratic Openings & Bright Spots]] (1)
 - [[Media & Digital Literacy|🟣 Media & Digital Literacy]] (1)
+
+## OIG reports
+
+- 11 Mar 2026 · [[5-000-26-002-P - Thailand Asset Disposition for Terminated Awards|🔍 5-000-26-002-P - Thailand Asset Disposition for Terminated Awards]] — Audit (performance)

@@ -13,8 +13,9 @@ documents: ["[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 20
 mind_maps: ["[[ERIC]]", "[[VA Elections]]"]
 reports: []
 universities: ["[[New College of Florida]]"]
-tags: ["us-state", "us-state/south"]
+tags: ["us-state", "us-state/south", "oig/doj-ventilator-theft"]
 generated_by: "add_states"
+oig_reports: ["[[DOJ Press Release - Miami Men Sentenced for Stealing USAID Ventilators Bound for El Salvador, Feb 2022]]"]
 compiled: "2026-11-28"
 ---
 
@@ -51,3 +52,7 @@ Each entry shows the number of matches and the first matching passage. Matches i
     - *…ember 2022 - 📝 Current ERIC member states include Alabama, Alaska, Arizona, Colorado, Connecticut, Delaware, Florida, Georgia, Illinois, Iowa, Kentucky, Louisiana, Maryland, Michigan, Minnesota, Missouri, Nevada, New Mexico, O…*
 - [[VA Elections|⚪ VA Elections]] — 1 match
     - *…- Communications Director - Matt Wolking - Trump 2020 campaign - Bill Cassidy (R-LA) campaign - Marco Rubio (R-FL) campaign - Posts critical of Islam, from 2008, noticed by left-wing media - 📝 https://americanindependent.c…*
+
+## OIG reports
+
+- 4 Feb 2022 · [[DOJ Press Release - Miami Men Sentenced for Stealing USAID Ventilators Bound for El Salvador, Feb 2022|🔍 DOJ Press Release - Miami Men Sentenced for Stealing USAID Ventilators Bound for El Salvador, Feb 2022]] — DOJ press release (sentencing)

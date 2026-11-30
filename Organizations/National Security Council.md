@@ -5,8 +5,8 @@ category: "US Government"
 document_count: 23
 first_seen: "2021-05-12"
 last_seen: "2024-02-08"
-tags: ["organization", "us-government", "map/va-elections", "oig/key-lessons"]
-oig_reports: ["[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
+tags: ["organization", "us-government", "map/va-elections", "oig/dashboard-1809", "oig/dashboard-1812", "oig/dashboard-1903", "oig/dashboard-1906", "oig/key-lessons"]
+oig_reports: ["[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Sep 2018]]", "[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Dec 2018]]", "[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Mar 2019]]", "[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2019]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[VA Elections]]"]
 ---
@@ -104,4 +104,8 @@ mind_maps: ["[[VA Elections]]"]
 
 ## OIG reports
 
+- 1 Oct 2018 · [[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Sep 2018|🔍 USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Sep 2018]] — Investigations dashboard (Iraq–Syria)
+- 1 Jan 2019 · [[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Dec 2018|🔍 USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Dec 2018]] — Investigations dashboard (Iraq–Syria)
+- 31 Mar 2019 · [[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Mar 2019|🔍 USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Mar 2019]] — Investigations dashboard (Iraq–Syria)
+- 30 Jun 2019 · [[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2019|🔍 USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2019]] — Investigations dashboard (Iraq–Syria)
 - 3 Nov 2026 · [[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards|🔍 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]] — Evaluation

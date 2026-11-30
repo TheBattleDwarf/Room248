@@ -5,8 +5,8 @@ category: "USAID unit"
 document_count: 1
 first_seen: "2022-05-11"
 last_seen: "2022-05-11"
-tags: ["organization", "usaid-unit", "oig/third-party-monitoring"]
-oig_reports: ["[[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]]"]
+tags: ["organization", "usaid-unit", "oig/ukraine-budget-support", "oig/third-party-monitoring"]
+oig_reports: ["[[9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund]]", "[[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]]"]
 compiled: "2026-11-27"
 ---
 
@@ -45,4 +45,5 @@ compiled: "2026-11-27"
 
 ## OIG reports
 
+- 3 Mar 2026 · [[9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund|🔍 9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund]] — Audit (performance)
 - 29 Oct 2026 · [[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future|🔍 E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]] — Information brief (lessons learned)

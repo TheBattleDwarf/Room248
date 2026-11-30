@@ -13,8 +13,9 @@ documents: []
 mind_maps: ["[[ERIC]]"]
 reports: []
 universities: []
-tags: ["us-state", "us-state/south"]
+tags: ["us-state", "us-state/south", "oig/doj-souktel-settlement"]
 generated_by: "add_states"
+oig_reports: ["[[DOJ Press Release - Former Souktel CEO Settles False Claims Act Case, Sep 2022]]"]
 compiled: "2026-11-28"
 ---
 
@@ -39,3 +40,7 @@ Each entry shows the number of matches and the first matching passage. Matches i
 
 - [[ERIC|⚪ ERIC]] — 5 matches
     - *…RIC in November 2022 - 📝 Current ERIC member states include Alabama, Alaska, Arizona, Colorado, Connecticut, Delaware, Florida, Georgia, Illinois, Iowa, Kentucky, Louisiana, Maryland, Michigan, Minnesota, Missouri, Nevada, New…*
+
+## OIG reports
+
+- 1 Sep 2022 · [[DOJ Press Release - Former Souktel CEO Settles False Claims Act Case, Sep 2022|🔍 DOJ Press Release - Former Souktel CEO Settles False Claims Act Case, Sep 2022]] — DOJ press release (civil settlement)

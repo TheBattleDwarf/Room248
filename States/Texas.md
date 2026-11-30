@@ -13,8 +13,9 @@ documents: ["[[GDI Presentation by Daniel Rogers to USAID]]", "[[Democratic Open
 mind_maps: ["[[Appen Company HQ NSW AU]]", "[[ERIC]]", "[[GA VOTE FRAUD Update]]", "[[Solar Winds]]"]
 reports: ["[[SILVER LAKE Outline (Solar Winds Map Export)]]"]
 universities: ["[[Baylor University]]", "[[University of Texas]]"]
-tags: ["us-state", "us-state/south"]
+tags: ["us-state", "us-state/south", "oig/doj-ms13-arrest"]
 generated_by: "add_states"
+oig_reports: ["[[DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023]]"]
 compiled: "2026-11-28"
 ---
 
@@ -60,3 +61,7 @@ Each entry shows the number of matches and the first matching passage. Matches i
 
 - Dec 2020 · [[SILVER LAKE Outline (Solar Winds Map Export)|📑 SILVER LAKE Outline (Solar Winds Map Export)]] — 1 match
     - *…ation, Washington and Lee University \PRIOR EXPERIENCE\ HGGC, Palo Alto, CA — Page 33 — Bain & Company, Dallas, TX and Sydney, Australia Lincoln International, Chicago, IL \https://www.thomabravo.com/team/hudson-smith\ Hol…*
+
+## OIG reports
+
+- 15 Nov 2023 · [[DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023|🔍 DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023]] — DOJ press release (arrest)

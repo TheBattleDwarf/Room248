@@ -5,8 +5,8 @@ category: "USAID unit"
 document_count: 7
 first_seen: "2021-07-08"
 last_seen: "2022-08-07"
-tags: ["organization", "usaid-unit", "oig/severance"]
-oig_reports: ["[[1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff]]"]
+tags: ["organization", "usaid-unit", "oig/philippines-assets", "oig/severance"]
+oig_reports: ["[[5-000-26-001-P - Philippines Asset Disposition for Terminated Awards]]", "[[1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff]]"]
 compiled: "2026-11-27"
 ---
 
@@ -73,4 +73,5 @@ compiled: "2026-11-27"
 
 ## OIG reports
 
+- 9 Mar 2026 · [[5-000-26-001-P - Philippines Asset Disposition for Terminated Awards|🔍 5-000-26-001-P - Philippines Asset Disposition for Terminated Awards]] — Audit (performance)
 - 22 Sep 2026 · [[1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff|🔍 1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff]] — Management advisory

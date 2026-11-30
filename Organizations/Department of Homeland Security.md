@@ -5,8 +5,8 @@ category: "US Government"
 document_count: 2
 first_seen: "2022-10-07"
 last_seen: "2022-12-07"
-tags: ["organization", "us-government", "map/va-elections", "oig/oes-q2-2026"]
-oig_reports: ["[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]]"]
+tags: ["organization", "us-government", "map/va-elections", "oig/doj-ms13-arrest", "oig/oes-q2-2026"]
+oig_reports: ["[[DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[VA Elections]]"]
 ---
@@ -71,4 +71,5 @@ mind_maps: ["[[VA Elections]]"]
 
 ## OIG reports
 
+- 15 Nov 2023 · [[DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023|🔍 DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023]] — DOJ press release (arrest)
 - Jan–Mar 2026 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]] — Lead Inspector General quarterly report to Congress
