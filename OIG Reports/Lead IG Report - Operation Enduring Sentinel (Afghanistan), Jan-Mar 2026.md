@@ -14,7 +14,7 @@ topics: []
 media: ["[[U.S. Agency for Global Media]]"]
 people_named: ["Platte B. Moring III", "Arne B. Baker", "Van Nguyen", "Dennis Coyle"]
 related_oig_reports: ["[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]]"]
-source_file: "OIG Reports/Lead_IG_OES_Q2_Final_Report.pdf"
+source_file: "_Sources/OIG Reports/Lead_IG_OES_Q2_Final_Report.pdf"
 pages: 26
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/oes-q2-2026"]
@@ -32,7 +32,7 @@ compiled: "2026-11-29"
 | Report number | Lead IG quarterly report (OES), Jan–Mar 2026 |
 | To | U.S. Congress |
 | From | Lead IG agencies: DoW OIG (Platte B. Moring III), State OIG (Arne B. Baker) and USAID OIG (Van Nguyen, Acting Deputy Inspector General Performing the Duties of the Inspector General) |
-| Original file | [[OIG Reports/Lead_IG_OES_Q2_Final_Report.pdf\|Lead_IG_OES_Q2_Final_Report.pdf]] |
+| Original file | [[_Sources/OIG Reports/Lead_IG_OES_Q2_Final_Report.pdf\|Lead_IG_OES_Q2_Final_Report.pdf]] |
 | Pages | 26 |
 | Tag | `#oig/oes-q2-2026` |
 
@@ -66,7 +66,7 @@ Each linked note is tagged `#oig/oes-q2-2026` and lists this report in its OIG r
 - Artificial Intelligence (terrorist groups' use of AI for propaganda)
 
 ## Original document
-![[OIG Reports/Lead_IG_OES_Q2_Final_Report.pdf#height=700]]
+![[_Sources/OIG Reports/Lead_IG_OES_Q2_Final_Report.pdf#height=700]]
 
 ## Extracted text
 

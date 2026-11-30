@@ -51,7 +51,7 @@ compiled: "2026-11-27"
 - `_Sources/Scripts/add_reports.py` builds all of this and is safe to re-run. Regenerating the vault overwrites the report ties on entity notes, Home and this README; run the script again afterwards (`python -I _Sources/Scripts/add_reports.py .` from the vault folder), then restore the Reports sections of Home and README.
 
 ## OIG reports group
-- `OIG Reports/` holds 47 files from or about the USAID Office of Inspector General (40 PDFs and 7 saved web pages), added on 29–30 Nov 2026, and 46 🔍 notes (lime, `#84cc16`). They are not part of the USAID release:
+- `_Sources/OIG Reports/` holds 47 files from or about the USAID Office of Inspector General (40 PDFs and 7 saved web pages), added on 29–30 Nov 2026. `OIG Reports/` holds their 46 🔍 notes (lime, `#84cc16`). The documents are not part of the USAID release:
     - 18 audits, evaluations, management advisories, information briefs and memos from 2026, addressed to the official performing the duties of Administrator
     - 6 quarterly reports to Congress from the Lead IG agencies (DoW, State and USAID OIGs): Operation Enduring Sentinel (Afghanistan), Operation Inherent Resolve (Iraq and Syria) and Operation Atlantic Resolve (Ukraine), each for Jan–Mar and Apr–Jun 2026
     - 4 fraud alerts and referral memos from 2023. The Ukraine conflict-of-interest alert and its Ukrainian translation share one note.

@@ -15,8 +15,8 @@ topics: []
 media: []
 people_named: []
 related_oig_reports: ["[[9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund]]"]
-source_file: "OIG Reports/Fraud Alert Ukraine Dec 2023.pdf"
-companion_files: ["OIG Reports/Fraud Alert Ukraine Conflict of Interest Dec 2023 (Ukrainian).pdf"]
+source_file: "_Sources/OIG Reports/Fraud Alert Ukraine Dec 2023.pdf"
+companion_files: ["_Sources/OIG Reports/Fraud Alert Ukraine Conflict of Interest Dec 2023 (Ukrainian).pdf"]
 pages: 2
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/alert-ukraine-coi"]
@@ -35,8 +35,8 @@ compiled: "2026-11-29"
 | To | USAID grantees and contractors in Ukraine |
 | From | USAID OIG Office of Investigations |
 | Date note | The alert is dated 'December 2023'. The `date` property is the PDF's creation date. |
-| Original file | [[OIG Reports/Fraud Alert Ukraine Dec 2023.pdf\|Fraud Alert Ukraine Dec 2023.pdf]] |
-| Ukrainian translation | [[OIG Reports/Fraud Alert Ukraine Conflict of Interest Dec 2023 (Ukrainian).pdf\|Fraud Alert Ukraine Conflict of Interest Dec 2023 (Ukrainian).pdf]] |
+| Original file | [[_Sources/OIG Reports/Fraud Alert Ukraine Dec 2023.pdf\|Fraud Alert Ukraine Dec 2023.pdf]] |
+| Ukrainian translation | [[_Sources/OIG Reports/Fraud Alert Ukraine Conflict of Interest Dec 2023 (Ukrainian).pdf\|Fraud Alert Ukraine Conflict of Interest Dec 2023 (Ukrainian).pdf]] |
 | Pages | 2 |
 | Tag | `#oig/alert-ukraine-coi` |
 
@@ -54,11 +54,11 @@ Each linked note is tagged `#oig/alert-ukraine-coi` and lists this report in its
 **Related OIG reports:** [[9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund|🔍 9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund]]  
 
 ## Original document
-![[OIG Reports/Fraud Alert Ukraine Dec 2023.pdf#height=700]]
+![[_Sources/OIG Reports/Fraud Alert Ukraine Dec 2023.pdf#height=700]]
 
 **Ukrainian translation**
 
-![[OIG Reports/Fraud Alert Ukraine Conflict of Interest Dec 2023 (Ukrainian).pdf#height=700]]
+![[_Sources/OIG Reports/Fraud Alert Ukraine Conflict of Interest Dec 2023 (Ukrainian).pdf#height=700]]
 
 ## Extracted text
 

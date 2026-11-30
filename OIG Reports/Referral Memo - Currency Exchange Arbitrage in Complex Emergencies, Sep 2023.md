@@ -14,7 +14,7 @@ topics: []
 media: []
 people_named: ["Sarah Charles"]
 related_oig_reports: ["[[Fraud Awareness - Diversion of Gaza Aid to Hamas and Other Terrorist Groups, Nov 2023]]"]
-source_file: "OIG Reports/Situation Alert - Currency Exchange Transactions.pdf"
+source_file: "_Sources/OIG Reports/Situation Alert - Currency Exchange Transactions.pdf"
 pages: 4
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/alert-currency-arbitrage"]
@@ -32,7 +32,7 @@ compiled: "2026-11-29"
 | Report number | Referral memorandum, 27 Sep 2023 |
 | To | Sarah Charles, Assistant to the Administrator, USAID Bureau for Humanitarian Assistance |
 | From | USAID OIG (sender's name redacted) |
-| Original file | [[OIG Reports/Situation Alert - Currency Exchange Transactions.pdf\|Situation Alert - Currency Exchange Transactions.pdf]] |
+| Original file | [[_Sources/OIG Reports/Situation Alert - Currency Exchange Transactions.pdf\|Situation Alert - Currency Exchange Transactions.pdf]] |
 | Pages | 4 |
 | Tag | `#oig/alert-currency-arbitrage` |
 
@@ -69,7 +69,7 @@ Each linked note is tagged `#oig/alert-currency-arbitrage` and lists this report
 - Foundation for Defense of Democracies (cited research; no vault note)
 
 ## Original document
-![[OIG Reports/Situation Alert - Currency Exchange Transactions.pdf#height=700]]
+![[_Sources/OIG Reports/Situation Alert - Currency Exchange Transactions.pdf#height=700]]
 
 ## Extracted text
 

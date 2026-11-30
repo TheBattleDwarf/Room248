@@ -13,7 +13,7 @@ topics: []
 media: []
 people_named: []
 related_oig_reports: ["[[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]]"]
-source_file: "OIG Reports/8-000-26-002-A.pdf"
+source_file: "_Sources/OIG Reports/8-000-26-002-A.pdf"
 pages: 4
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/nfa-questioned-costs"]
@@ -30,7 +30,7 @@ compiled: "2026-11-29"
 | Report type | Information brief |
 | Report number | 8-000-26-002-A |
 | From | USAID OIG |
-| Original file | [[OIG Reports/8-000-26-002-A.pdf\|8-000-26-002-A.pdf]] |
+| Original file | [[_Sources/OIG Reports/8-000-26-002-A.pdf\|8-000-26-002-A.pdf]] |
 | Pages | 4 |
 | Tag | `#oig/nfa-questioned-costs` |
 
@@ -67,7 +67,7 @@ Each linked note is tagged `#oig/nfa-questioned-costs` and lists this report in 
 - Egypt, West Bank and Gaza, South Sudan (no vault notes)
 
 ## Original document
-![[OIG Reports/8-000-26-002-A.pdf#height=700]]
+![[_Sources/OIG Reports/8-000-26-002-A.pdf#height=700]]
 
 ## Extracted text
 

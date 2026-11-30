@@ -14,7 +14,7 @@ topics: ["[[Cybersecurity]]"]
 media: []
 people_named: ["Eric Ueland", "Gabriele Tonsil"]
 related_oig_reports: ["[[A-000-27-001-M - FISMA Evaluation of USAID Information Security, FY 2026]]"]
-source_file: "OIG Reports/A-000-26-004-M_0.pdf"
+source_file: "_Sources/OIG Reports/A-000-26-004-M_0.pdf"
 pages: 16
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/fisma-2025"]
@@ -32,7 +32,7 @@ compiled: "2026-11-29"
 | Report number | A-000-26-004-M |
 | To | Eric Ueland, Performing the Duties of Administrator and Chief Operating Officer |
 | From | Gabriele Tonsil, Acting Assistant Inspector General for Audits, Inspections, and Evaluations |
-| Original file | [[OIG Reports/A-000-26-004-M_0.pdf\|A-000-26-004-M_0.pdf]] |
+| Original file | [[_Sources/OIG Reports/A-000-26-004-M_0.pdf\|A-000-26-004-M_0.pdf]] |
 | Pages | 16 |
 | Tag | `#oig/fisma-2025` |
 
@@ -64,7 +64,7 @@ Each linked note is tagged `#oig/fisma-2025` and lists this report in its OIG re
 **Related OIG reports:** [[A-000-27-001-M - FISMA Evaluation of USAID Information Security, FY 2026|🔍 A-000-27-001-M - FISMA Evaluation of USAID Information Security, FY 2026]]  
 
 ## Original document
-![[OIG Reports/A-000-26-004-M_0.pdf#height=700]]
+![[_Sources/OIG Reports/A-000-26-004-M_0.pdf#height=700]]
 
 ## Extracted text
 

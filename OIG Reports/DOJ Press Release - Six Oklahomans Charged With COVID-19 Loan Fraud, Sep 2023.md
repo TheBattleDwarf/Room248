@@ -14,7 +14,7 @@ topics: []
 media: []
 people_named: ["Marquita Deshawn Shaw", "Amie Street", "Corey Donta Shaw", "Eric Dewayne Shaw", "Marqus Dejuan Shaw", "Shatara Marie Brevelle", "Robert J. Troester", "Steve Hanson"]
 related_oig_reports: ["[[DOJ Press Release - Maryland Sisters Charged With COVID-19 Loan Fraud, Sep 2023]]"]
-source_file: "OIG Reports/Western District of Oklahoma _ Six Oklahomans Charged with Cares Act Fraud _ United States Department of Justice.mhtml"
+source_file: "_Sources/OIG Reports/Western District of Oklahoma _ Six Oklahomans Charged with Cares Act Fraud _ United States Department of Justice.mhtml"
 source_url: "https://www.justice.gov/usao-wdok/pr/six-oklahomans-charged-cares-act-fraud"
 text_extraction: "Saved web page (MHTML), article text"
 tags: ["oig-reports", "oig/doj-oklahoma-ppp"]
@@ -31,7 +31,7 @@ compiled: "2026-11-29"
 | Report type | DOJ press release (indictment) |
 | Report number | USAO-WDOK press release, 1 Sep 2023 |
 | From | Robert J. Troester, U.S. Attorney, Western District of Oklahoma |
-| Original file | [[OIG Reports/Western District of Oklahoma _ Six Oklahomans Charged with Cares Act Fraud _ United States Department of Justice.mhtml\|Western District of Oklahoma _ Six Oklahomans Charged with Cares Act Fraud _ United States Department of Justice.mhtml]] |
+| Original file | [[_Sources/OIG Reports/Western District of Oklahoma _ Six Oklahomans Charged with Cares Act Fraud _ United States Department of Justice.mhtml\|Western District of Oklahoma _ Six Oklahomans Charged with Cares Act Fraud _ United States Department of Justice.mhtml]] |
 | Source page | https://www.justice.gov/usao-wdok/pr/six-oklahomans-charged-cares-act-fraud |
 | Tag | `#oig/doj-oklahoma-ppp` |
 

@@ -13,7 +13,7 @@ topics: []
 media: []
 people_named: []
 related_oig_reports: ["[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]", "[[E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State]]"]
-source_file: "OIG Reports/E-000-27-001-M.pdf"
+source_file: "_Sources/OIG Reports/E-000-27-001-M.pdf"
 pages: 4
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/third-party-monitoring"]
@@ -30,7 +30,7 @@ compiled: "2026-11-29"
 | Report type | Information brief (lessons learned) |
 | Report number | E-000-27-001-M |
 | From | USAID OIG |
-| Original file | [[OIG Reports/E-000-27-001-M.pdf\|E-000-27-001-M.pdf]] |
+| Original file | [[_Sources/OIG Reports/E-000-27-001-M.pdf\|E-000-27-001-M.pdf]] |
 | Pages | 4 |
 | Tag | `#oig/third-party-monitoring` |
 
@@ -61,7 +61,7 @@ Each linked note is tagged `#oig/third-party-monitoring` and lists this report i
 - Iran (the supplier in the Iraq sanctions case)
 
 ## Original document
-![[OIG Reports/E-000-27-001-M.pdf#height=700]]
+![[_Sources/OIG Reports/E-000-27-001-M.pdf#height=700]]
 
 ## Extracted text
 

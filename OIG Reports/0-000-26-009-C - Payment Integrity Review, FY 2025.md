@@ -14,7 +14,7 @@ topics: []
 media: []
 people_named: ["Eric Ueland", "Gabriele Tonsil"]
 related_oig_reports: ["[[0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements]]"]
-source_file: "OIG Reports/USAID FY25 PIIA Memo - 7-29-2026_0.pdf"
+source_file: "_Sources/OIG Reports/USAID FY25 PIIA Memo - 7-29-2026_0.pdf"
 pages: 1
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/piia-2025"]
@@ -32,7 +32,7 @@ compiled: "2026-11-29"
 | Report number | 0-000-26-009-C |
 | To | Eric Ueland, Performing the Duties of Administrator and Chief Operating Officer |
 | From | Gabriele Tonsil, Acting Assistant Inspector General for Audits, Inspections, and Evaluations |
-| Original file | [[OIG Reports/USAID FY25 PIIA Memo - 7-29-2026_0.pdf\|USAID FY25 PIIA Memo - 7-29-2026_0.pdf]] |
+| Original file | [[_Sources/OIG Reports/USAID FY25 PIIA Memo - 7-29-2026_0.pdf\|USAID FY25 PIIA Memo - 7-29-2026_0.pdf]] |
 | Pages | 1 |
 | Tag | `#oig/piia-2025` |
 
@@ -51,7 +51,7 @@ Each linked note is tagged `#oig/piia-2025` and lists this report in its OIG rep
 **Related OIG reports:** [[0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements|🔍 0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements]]  
 
 ## Original document
-![[OIG Reports/USAID FY25 PIIA Memo - 7-29-2026_0.pdf#height=700]]
+![[_Sources/OIG Reports/USAID FY25 PIIA Memo - 7-29-2026_0.pdf#height=700]]
 
 ## Extracted text
 

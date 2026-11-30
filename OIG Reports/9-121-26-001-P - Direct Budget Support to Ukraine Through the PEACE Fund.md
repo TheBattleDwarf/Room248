@@ -15,7 +15,7 @@ media: []
 financial_institutions: ["[[World Bank]]"]
 people_named: ["Eric Ueland", "Gabriele Tonsil"]
 related_oig_reports: ["[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
-source_file: "OIG Reports/Audit of Direct Budget Support to Ukraine (9-121-26-001-P)_0.pdf"
+source_file: "_Sources/OIG Reports/Audit of Direct Budget Support to Ukraine (9-121-26-001-P)_0.pdf"
 pages: 25
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/ukraine-budget-support"]
@@ -33,7 +33,7 @@ compiled: "2026-11-29"
 | Report number | 9-121-26-001-P |
 | To | Eric Ueland, Performing the Duties of Administrator and Chief Operating Officer |
 | From | Gabriele Tonsil, Acting Assistant Inspector General for Audits, Inspections, and Evaluations |
-| Original file | [[OIG Reports/Audit of Direct Budget Support to Ukraine (9-121-26-001-P)_0.pdf\|Audit of Direct Budget Support to Ukraine (9-121-26-001-P)_0.pdf]] |
+| Original file | [[_Sources/OIG Reports/Audit of Direct Budget Support to Ukraine (9-121-26-001-P)_0.pdf\|Audit of Direct Budget Support to Ukraine (9-121-26-001-P)_0.pdf]] |
 | Pages | 25 |
 | Tag | `#oig/ukraine-budget-support` |
 
@@ -71,7 +71,7 @@ Each linked note is tagged `#oig/ukraine-budget-support` and lists this report i
 - Ukraine's Ministry of Finance and Ministry of Social Policy (no vault notes)
 
 ## Original document
-![[OIG Reports/Audit of Direct Budget Support to Ukraine (9-121-26-001-P)_0.pdf#height=700]]
+![[_Sources/OIG Reports/Audit of Direct Budget Support to Ukraine (9-121-26-001-P)_0.pdf#height=700]]
 
 ## Extracted text
 

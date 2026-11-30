@@ -14,7 +14,7 @@ topics: []
 media: []
 people_named: []
 related_oig_reports: ["[[Investigative Summary 17-0186 - Falsified Records and Conflicts of Interest at a USAID Implementer in Africa]]"]
-source_file: "OIG Reports/Investigative Summary 22-0646_0.pdf"
+source_file: "_Sources/OIG Reports/Investigative Summary 22-0646_0.pdf"
 pages: 1
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/inv-22-0646"]
@@ -32,7 +32,7 @@ compiled: "2026-11-29"
 | Report number | Investigative summary 22-0646 |
 | From | USAID OIG Office of Investigations |
 | Date note | The document is undated. The `date` property is the PDF's creation date. |
-| Original file | [[OIG Reports/Investigative Summary 22-0646_0.pdf\|Investigative Summary 22-0646_0.pdf]] |
+| Original file | [[_Sources/OIG Reports/Investigative Summary 22-0646_0.pdf\|Investigative Summary 22-0646_0.pdf]] |
 | Pages | 1 |
 | Tag | `#oig/inv-22-0646` |
 
@@ -49,7 +49,7 @@ Each linked note is tagged `#oig/inv-22-0646` and lists this report in its OIG r
 - Millennium Challenge Corporation (no vault note)
 
 ## Original document
-![[OIG Reports/Investigative Summary 22-0646_0.pdf#height=700]]
+![[_Sources/OIG Reports/Investigative Summary 22-0646_0.pdf#height=700]]
 
 ## Extracted text
 

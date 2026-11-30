@@ -14,7 +14,7 @@ topics: []
 media: []
 people_named: ["Elmer Canales-Rivera", "Merrick B. Garland", "Breon Peace", "Christopher A. Wray", "Alejandro N. Mayorkas", "John J. Durham", "Borromeo Enrique Henriquez"]
 related_oig_reports: []
-source_file: "OIG Reports/Canales-Rivera MS-13 Arrest Press Release.pdf"
+source_file: "_Sources/OIG Reports/Canales-Rivera MS-13 Arrest Press Release.pdf"
 pages: 5
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/doj-ms13-arrest"]
@@ -31,7 +31,7 @@ compiled: "2026-11-29"
 | Report type | DOJ press release (arrest) |
 | Report number | USAO-EDNY press release, 15 Nov 2023 |
 | From | Breon Peace, U.S. Attorney, Eastern District of New York |
-| Original file | [[OIG Reports/Canales-Rivera MS-13 Arrest Press Release.pdf\|Canales-Rivera MS-13 Arrest Press Release.pdf]] |
+| Original file | [[_Sources/OIG Reports/Canales-Rivera MS-13 Arrest Press Release.pdf\|Canales-Rivera MS-13 Arrest Press Release.pdf]] |
 | Pages | 5 |
 | Tag | `#oig/doj-ms13-arrest` |
 
@@ -60,7 +60,7 @@ Each linked note is tagged `#oig/doj-ms13-arrest` and lists this report in its O
 - Migration & Human Smuggling (MS-13's alleged human smuggling; not tied)
 
 ## Original document
-![[OIG Reports/Canales-Rivera MS-13 Arrest Press Release.pdf#height=700]]
+![[_Sources/OIG Reports/Canales-Rivera MS-13 Arrest Press Release.pdf#height=700]]
 
 ## Extracted text
 

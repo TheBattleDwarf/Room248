@@ -14,7 +14,7 @@ media: []
 social_media: ["[[Facebook]]"]
 people_named: []
 related_oig_reports: ["[[A-000-26-004-M - FISMA Evaluation of USAID Information Security, FY 2025]]"]
-source_file: "OIG Reports/Findings of Improper Use of Nonofficial Electronic Messaging by the USAID Mission to Liberia _ Office of Inspector General.mhtml"
+source_file: "_Sources/OIG Reports/Findings of Improper Use of Nonofficial Electronic Messaging by the USAID Mission to Liberia _ Office of Inspector General.mhtml"
 source_url: "https://oig.usaid.gov/node/6509"
 text_extraction: "Saved web page (MHTML), article text"
 tags: ["oig-reports", "oig/inv-liberia-email"]
@@ -31,7 +31,7 @@ compiled: "2026-11-29"
 | Report type | Investigative summary |
 | Report number | Investigative summary (oig.usaid.gov/node/6509) |
 | From | USAID OIG Office of Investigations |
-| Original file | [[OIG Reports/Findings of Improper Use of Nonofficial Electronic Messaging by the USAID Mission to Liberia _ Office of Inspector General.mhtml\|Findings of Improper Use of Nonofficial Electronic Messaging by the USAID Mission to Liberia _ Office of Inspector General.mhtml]] |
+| Original file | [[_Sources/OIG Reports/Findings of Improper Use of Nonofficial Electronic Messaging by the USAID Mission to Liberia _ Office of Inspector General.mhtml\|Findings of Improper Use of Nonofficial Electronic Messaging by the USAID Mission to Liberia _ Office of Inspector General.mhtml]] |
 | Source page | https://oig.usaid.gov/node/6509 |
 | Tag | `#oig/inv-liberia-email` |
 

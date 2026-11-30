@@ -13,7 +13,7 @@ topics: []
 media: []
 people_named: ["Jonathan Schofield", "David M. Satterfield", "Brett McGurk"]
 related_oig_reports: ["[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Dec 2018]]", "[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2019]]"]
-source_file: "OIG Reports/oir-dashboard-Mar-2019.pdf"
+source_file: "_Sources/OIG Reports/oir-dashboard-Mar-2019.pdf"
 pages: 13
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/dashboard-1903"]
@@ -30,7 +30,7 @@ compiled: "2026-11-29"
 | Report type | Investigations dashboard (Iraq–Syria) |
 | Report number | Investigations dashboard, Jan 2015-Mar 2019 |
 | From | USAID OIG Office of Investigations |
-| Original file | [[OIG Reports/oir-dashboard-Mar-2019.pdf\|oir-dashboard-Mar-2019.pdf]] |
+| Original file | [[_Sources/OIG Reports/oir-dashboard-Mar-2019.pdf\|oir-dashboard-Mar-2019.pdf]] |
 | Pages | 13 |
 | Tag | `#oig/dashboard-1903` |
 
@@ -73,7 +73,7 @@ Each linked note is tagged `#oig/dashboard-1903` and lists this report in its OI
 - World Bank (working-group attendee; not tied)
 
 ## Original document
-![[OIG Reports/oir-dashboard-Mar-2019.pdf#height=700]]
+![[_Sources/OIG Reports/oir-dashboard-Mar-2019.pdf#height=700]]
 
 ## Extracted text
 

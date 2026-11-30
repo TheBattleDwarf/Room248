@@ -13,7 +13,7 @@ topics: []
 media: []
 people_named: []
 related_oig_reports: ["[[Investigative Summary - Sexual Exploitation and Abuse by a USAID Grantee Employee in Southern Africa, Feb 2024]]"]
-source_file: "OIG Reports/INVESTIGATIVE SUMMARY_ Findings of Sexual Misconduct by a USAID Personal Services Contractor _ Office of Inspector General.mhtml"
+source_file: "_Sources/OIG Reports/INVESTIGATIVE SUMMARY_ Findings of Sexual Misconduct by a USAID Personal Services Contractor _ Office of Inspector General.mhtml"
 source_url: "https://oig.usaid.gov/node/8028"
 text_extraction: "Saved web page (MHTML), article text"
 tags: ["oig-reports", "oig/inv-psc-misconduct"]
@@ -31,7 +31,7 @@ compiled: "2026-11-29"
 | Report number | Investigative summary (oig.usaid.gov/node/8028) |
 | From | USAID OIG Office of Investigations |
 | Date note | The page gives no date. |
-| Original file | [[OIG Reports/INVESTIGATIVE SUMMARY_ Findings of Sexual Misconduct by a USAID Personal Services Contractor _ Office of Inspector General.mhtml\|INVESTIGATIVE SUMMARY_ Findings of Sexual Misconduct by a USAID Personal Services Contractor _ Office of Inspector General.mhtml]] |
+| Original file | [[_Sources/OIG Reports/INVESTIGATIVE SUMMARY_ Findings of Sexual Misconduct by a USAID Personal Services Contractor _ Office of Inspector General.mhtml\|INVESTIGATIVE SUMMARY_ Findings of Sexual Misconduct by a USAID Personal Services Contractor _ Office of Inspector General.mhtml]] |
 | Source page | https://oig.usaid.gov/node/8028 |
 | Tag | `#oig/inv-psc-misconduct` |
 

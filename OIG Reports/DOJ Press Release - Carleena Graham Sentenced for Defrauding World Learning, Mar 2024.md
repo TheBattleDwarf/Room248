@@ -14,7 +14,7 @@ topics: []
 media: []
 people_named: ["Carleena Graham", "Geoffrey W. Crawford", "Nikolas P. Kerest", "Jason Donnelly", "Chris Hileman", "Gregory Waples"]
 related_oig_reports: ["[[DOJ Press Release - Carleena Graham Pleads Guilty to Defrauding World Learning, Jun 2023]]"]
-source_file: "OIG Reports/District of Vermont _ Carleena Graham Sentenced For Defrauding Federal Program Funding Recipient _ United States Department of Justice.mhtml"
+source_file: "_Sources/OIG Reports/District of Vermont _ Carleena Graham Sentenced For Defrauding Federal Program Funding Recipient _ United States Department of Justice.mhtml"
 source_url: "https://www.justice.gov/usao-vt/pr/carleena-graham-sentenced-defrauding-federal-program-funding-recipient"
 text_extraction: "Saved web page (MHTML), article text"
 tags: ["oig-reports", "oig/doj-graham-sentence"]
@@ -31,7 +31,7 @@ compiled: "2026-11-29"
 | Report type | DOJ press release (sentencing) |
 | Report number | USAO-VT press release, 8 Mar 2024 |
 | From | Nikolas P. Kerest, U.S. Attorney, District of Vermont |
-| Original file | [[OIG Reports/District of Vermont _ Carleena Graham Sentenced For Defrauding Federal Program Funding Recipient _ United States Department of Justice.mhtml\|District of Vermont _ Carleena Graham Sentenced For Defrauding Federal Program Funding Recipient _ United States Department of Justice.mhtml]] |
+| Original file | [[_Sources/OIG Reports/District of Vermont _ Carleena Graham Sentenced For Defrauding Federal Program Funding Recipient _ United States Department of Justice.mhtml\|District of Vermont _ Carleena Graham Sentenced For Defrauding Federal Program Funding Recipient _ United States Department of Justice.mhtml]] |
 | Source page | https://www.justice.gov/usao-vt/pr/carleena-graham-sentenced-defrauding-federal-program-funding-recipient |
 | Tag | `#oig/doj-graham-sentence` |
 

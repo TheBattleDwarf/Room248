@@ -16,7 +16,7 @@ media: []
 social_media: ["[[WhatsApp]]"]
 people_named: []
 related_oig_reports: []
-source_file: "OIG Reports/Fraud Alert - Business Email Compromise Scheme.pdf"
+source_file: "_Sources/OIG Reports/Fraud Alert - Business Email Compromise Scheme.pdf"
 pages: 1
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/alert-bec"]
@@ -35,7 +35,7 @@ compiled: "2026-11-29"
 | To | USAID offices, awardees and beneficiaries |
 | From | USAID OIG Office of Investigations |
 | Date note | The alert is dated 'Sept 2023' without a day; the PDF file itself was created on 27 Feb 2023. |
-| Original file | [[OIG Reports/Fraud Alert - Business Email Compromise Scheme.pdf\|Fraud Alert - Business Email Compromise Scheme.pdf]] |
+| Original file | [[_Sources/OIG Reports/Fraud Alert - Business Email Compromise Scheme.pdf\|Fraud Alert - Business Email Compromise Scheme.pdf]] |
 | Pages | 1 |
 | Tag | `#oig/alert-bec` |
 
@@ -59,7 +59,7 @@ Each linked note is tagged `#oig/alert-bec` and lists this report in its OIG rep
 - Gmail, SAM.gov (named in the examples)
 
 ## Original document
-![[OIG Reports/Fraud Alert - Business Email Compromise Scheme.pdf#height=700]]
+![[_Sources/OIG Reports/Fraud Alert - Business Email Compromise Scheme.pdf#height=700]]
 
 ## Extracted text
 

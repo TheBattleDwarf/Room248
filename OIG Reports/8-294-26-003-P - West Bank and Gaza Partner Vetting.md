@@ -14,7 +14,7 @@ topics: []
 media: []
 people_named: ["Eric Ueland", "Gabriele Tonsil"]
 related_oig_reports: ["[[9-000-26-002-P - West Bank and Gaza Cash Assistance and Fraud Risk]]"]
-source_file: "OIG Reports/Final Audit Report - West Bank and Gaza Partner Vetting Audit (8-294-26-003-P)_0.pdf"
+source_file: "_Sources/OIG Reports/Final Audit Report - West Bank and Gaza Partner Vetting Audit (8-294-26-003-P)_0.pdf"
 pages: 19
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/wbg-vetting"]
@@ -32,7 +32,7 @@ compiled: "2026-11-29"
 | Report number | 8-294-26-003-P |
 | To | Eric Ueland, Performing the Duties of Administrator and Chief Operating Officer |
 | From | Gabriele Tonsil, Acting Assistant Inspector General for Audits, Inspections, and Evaluations |
-| Original file | [[OIG Reports/Final Audit Report - West Bank and Gaza Partner Vetting Audit (8-294-26-003-P)_0.pdf\|Final Audit Report - West Bank and Gaza Partner Vetting Audit (8-294-26-003-P)_0.pdf]] |
+| Original file | [[_Sources/OIG Reports/Final Audit Report - West Bank and Gaza Partner Vetting Audit (8-294-26-003-P)_0.pdf\|Final Audit Report - West Bank and Gaza Partner Vetting Audit (8-294-26-003-P)_0.pdf]] |
 | Pages | 19 |
 | Tag | `#oig/wbg-vetting` |
 
@@ -67,7 +67,7 @@ Each linked note is tagged `#oig/wbg-vetting` and lists this report in its OIG r
 - Jordan, Virginia (incidental)
 
 ## Original document
-![[OIG Reports/Final Audit Report - West Bank and Gaza Partner Vetting Audit (8-294-26-003-P)_0.pdf#height=700]]
+![[_Sources/OIG Reports/Final Audit Report - West Bank and Gaza Partner Vetting Audit (8-294-26-003-P)_0.pdf#height=700]]
 
 ## Extracted text
 

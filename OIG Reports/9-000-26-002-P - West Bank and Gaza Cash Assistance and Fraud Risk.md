@@ -14,7 +14,7 @@ topics: []
 media: []
 people_named: ["Eric Ueland", "Gabriele Tonsil"]
 related_oig_reports: ["[[8-294-26-003-P - West Bank and Gaza Partner Vetting]]"]
-source_file: "OIG Reports/Audit of USAID Cash Assistance to West Bank Gaza  (9-000-26-002-P).pdf"
+source_file: "_Sources/OIG Reports/Audit of USAID Cash Assistance to West Bank Gaza  (9-000-26-002-P).pdf"
 pages: 18
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/wbg-cash"]
@@ -32,7 +32,7 @@ compiled: "2026-11-29"
 | Report number | 9-000-26-002-P |
 | To | Eric Ueland, Performing the Duties of Administrator and Chief Operating Officer |
 | From | Gabriele Tonsil, Acting Assistant Inspector General for Audits, Inspections, and Evaluations |
-| Original file | [[OIG Reports/Audit of USAID Cash Assistance to West Bank Gaza  (9-000-26-002-P).pdf\|Audit of USAID Cash Assistance to West Bank Gaza  (9-000-26-002-P).pdf]] |
+| Original file | [[_Sources/OIG Reports/Audit of USAID Cash Assistance to West Bank Gaza  (9-000-26-002-P).pdf\|Audit of USAID Cash Assistance to West Bank Gaza  (9-000-26-002-P).pdf]] |
 | Pages | 18 |
 | Tag | `#oig/wbg-cash` |
 
@@ -65,7 +65,7 @@ Each linked note is tagged `#oig/wbg-cash` and lists this report in its OIG repo
 - PayPal (named only as an example of a payment method)
 
 ## Original document
-![[OIG Reports/Audit of USAID Cash Assistance to West Bank Gaza  (9-000-26-002-P).pdf#height=700]]
+![[_Sources/OIG Reports/Audit of USAID Cash Assistance to West Bank Gaza  (9-000-26-002-P).pdf#height=700]]
 
 ## Extracted text
 

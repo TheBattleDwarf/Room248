@@ -14,7 +14,7 @@ topics: []
 media: []
 people_named: ["Eric Ueland", "Gabriele Tonsil"]
 related_oig_reports: ["[[1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff]]", "[[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]]"]
-source_file: "OIG Reports/Final Evaluation Report - Sudan USAID Did Not Continuously Monitor Humanitarian Assistance or Share Unresolved Fraud and Other Allegations and Key Documents with the Department of State -.pdf"
+source_file: "_Sources/OIG Reports/Final Evaluation Report - Sudan USAID Did Not Continuously Monitor Humanitarian Assistance or Share Unresolved Fraud and Other Allegations and Key Documents with the Department of State -.pdf"
 pages: 19
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/sudan"]
@@ -32,7 +32,7 @@ compiled: "2026-11-29"
 | Report number | E-650-26-001-M |
 | To | Eric Ueland, Performing the Duties of Administrator and Chief Operating Officer |
 | From | Gabriele Tonsil, Acting Assistant Inspector General for Audits, Inspections, and Evaluations |
-| Original file | [[OIG Reports/Final Evaluation Report - Sudan USAID Did Not Continuously Monitor Humanitarian Assistance or Share Unresolved Fraud and Other Allegations and Key Documents with the Department of State -.pdf\|Final Evaluation Report - Sudan USAID Did Not Continuously Monitor Humanitarian Assistance or Share Unresolved Fraud and Other Allegations and Key Documents with the Department of State -.pdf]] |
+| Original file | [[_Sources/OIG Reports/Final Evaluation Report - Sudan USAID Did Not Continuously Monitor Humanitarian Assistance or Share Unresolved Fraud and Other Allegations and Key Documents with the Department of State -.pdf\|Final Evaluation Report - Sudan USAID Did Not Continuously Monitor Humanitarian Assistance or Share Unresolved Fraud and Other Allegations and Key Documents with the Department of State -.pdf]] |
 | Pages | 19 |
 | Tag | `#oig/sudan` |
 
@@ -71,7 +71,7 @@ Each linked note is tagged `#oig/sudan` and lists this report in its OIG reports
 - World Food Programme, UN agencies (no vault notes)
 
 ## Original document
-![[OIG Reports/Final Evaluation Report - Sudan USAID Did Not Continuously Monitor Humanitarian Assistance or Share Unresolved Fraud and Other Allegations and Key Documents with the Department of State -.pdf#height=700]]
+![[_Sources/OIG Reports/Final Evaluation Report - Sudan USAID Did Not Continuously Monitor Humanitarian Assistance or Share Unresolved Fraud and Other Allegations and Key Documents with the Department of State -.pdf#height=700]]
 
 ## Extracted text
 

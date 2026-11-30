@@ -13,7 +13,7 @@ topics: []
 media: []
 people_named: ["David M. Satterfield", "Brett McGurk"]
 related_oig_reports: ["[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2018]]", "[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Dec 2018]]"]
-source_file: "OIG Reports/oir_dashboard_Sept_2018.pdf"
+source_file: "_Sources/OIG Reports/oir_dashboard_Sept_2018.pdf"
 pages: 11
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/dashboard-1809"]
@@ -30,7 +30,7 @@ compiled: "2026-11-29"
 | Report type | Investigations dashboard (Iraq–Syria) |
 | Report number | Investigations dashboard, Jan 2015-Sep 2018 |
 | From | USAID OIG Office of Investigations |
-| Original file | [[OIG Reports/oir_dashboard_Sept_2018.pdf\|oir_dashboard_Sept_2018.pdf]] |
+| Original file | [[_Sources/OIG Reports/oir_dashboard_Sept_2018.pdf\|oir_dashboard_Sept_2018.pdf]] |
 | Pages | 11 |
 | Tag | `#oig/dashboard-1809` |
 
@@ -74,7 +74,7 @@ Each linked note is tagged `#oig/dashboard-1809` and lists this report in its OI
 - Salboud Company, Yara Pharmacy, AlHmouz Pharmacy, Al Muzn for Medical Consumables (debarred companies; no vault notes)
 
 ## Original document
-![[OIG Reports/oir_dashboard_Sept_2018.pdf#height=700]]
+![[_Sources/OIG Reports/oir_dashboard_Sept_2018.pdf#height=700]]
 
 ## Extracted text
 

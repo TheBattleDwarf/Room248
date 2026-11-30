@@ -15,7 +15,7 @@ media: []
 financial_institutions: ["[[World Bank]]"]
 people_named: ["Platte B. Moring III", "Arne B. Baker", "Van Nguyen", "Volodymyr Zelenskyy"]
 related_oig_reports: ["[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]", "[[9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund]]", "[[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]]"]
-source_file: "OIG Reports/Special_IG_OAR_Q2_Final_Report.pdf"
+source_file: "_Sources/OIG Reports/Special_IG_OAR_Q2_Final_Report.pdf"
 pages: 78
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/oar-q2-2026"]
@@ -33,7 +33,7 @@ compiled: "2026-11-29"
 | Report number | Special IG quarterly report (OAR), Jan–Mar 2026 |
 | To | U.S. Congress |
 | From | Special IG for OAR and partner OIGs: DoW OIG (Platte B. Moring III), State OIG (Arne B. Baker) and USAID OIG (Van Nguyen, Acting Deputy Inspector General Performing the Duties of the Inspector General) |
-| Original file | [[OIG Reports/Special_IG_OAR_Q2_Final_Report.pdf\|Special_IG_OAR_Q2_Final_Report.pdf]] |
+| Original file | [[_Sources/OIG Reports/Special_IG_OAR_Q2_Final_Report.pdf\|Special_IG_OAR_Q2_Final_Report.pdf]] |
 | Pages | 78 |
 | Tag | `#oig/oar-q2-2026` |
 
@@ -68,7 +68,7 @@ Each linked note is tagged `#oig/oar-q2-2026` and lists this report in its OIG r
 - Media outlets cited in endnotes (Reuters, Associated Press, Politico and others)
 
 ## Original document
-![[OIG Reports/Special_IG_OAR_Q2_Final_Report.pdf#height=700]]
+![[_Sources/OIG Reports/Special_IG_OAR_Q2_Final_Report.pdf#height=700]]
 
 ## Extracted text
 

@@ -14,7 +14,7 @@ topics: []
 media: []
 people_named: ["Bill Woolf", "Gabriele Tonsil"]
 related_oig_reports: ["[[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]]", "[[1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff]]"]
-source_file: "OIG Reports/9-000-27-001-M_0.pdf"
+source_file: "_Sources/OIG Reports/9-000-27-001-M_0.pdf"
 pages: 23
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/key-lessons"]
@@ -32,7 +32,7 @@ compiled: "2026-11-29"
 | Report number | 9-000-27-001-M |
 | To | Bill Woolf, Performing the Duties of Administrator |
 | From | Gabriele Tonsil, Acting Assistant Inspector General for Audits, Inspections, and Evaluations |
-| Original file | [[OIG Reports/9-000-27-001-M_0.pdf\|9-000-27-001-M_0.pdf]] |
+| Original file | [[_Sources/OIG Reports/9-000-27-001-M_0.pdf\|9-000-27-001-M_0.pdf]] |
 | Pages | 23 |
 | Tag | `#oig/key-lessons` |
 
@@ -71,7 +71,7 @@ Each linked note is tagged `#oig/key-lessons` and lists this report in its OIG r
 - Independent Media (only as a program-area line in Appendix A)
 
 ## Original document
-![[OIG Reports/9-000-27-001-M_0.pdf#height=700]]
+![[_Sources/OIG Reports/9-000-27-001-M_0.pdf#height=700]]
 
 ## Extracted text
 

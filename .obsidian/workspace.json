@@ -6,7 +6,7 @@
       {
         "id": "6e393acc3dd2bd5e",
         "type": "tabs",
-        "dimension": 31.921241050119328,
+        "dimension": 30.250596658711217,
         "children": [
           {
             "id": "5007d65fa169da28",
@@ -41,7 +41,7 @@
       {
         "id": "fb97af92882336fc",
         "type": "tabs",
-        "dimension": 68.07875894988067,
+        "dimension": 69.74940334128878,
         "children": [
           {
             "id": "500ae056c9b87d10",
@@ -111,8 +111,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -221,8 +220,19 @@
       "bases:Create new base": false
     }
   },
-  "active": "8abb93e42a0d6a40",
+  "active": "1e962e0424c37f29",
   "lastOpenFiles": [
+    "_Sources/Scripts/sed1aii6K",
+    "_Sources/Scripts/sedknxCIq",
+    "_Sources/OIG Reports/Western District of Oklahoma _ Six Oklahomans Charged with Cares Act Fraud _ United States Department of Justice.mhtml",
+    "_Sources/OIG Reports/USAID Southern Africa Asset Disposition Audit Final Report No. 4-674-26-001-P.pdf",
+    "_Sources/OIG Reports/USAID OIG Management Advisory - USAID's Interest Payments to Vendors in Calendar Year 2025 (1U100226)_0.pdf",
+    "_Sources/OIG Reports/Special_IG_OAR_Q2_Final_Report.pdf",
+    "_Sources/OIG Reports/USAID FY25 PIIA Memo - 7-29-2026_0.pdf",
+    "_Sources/OIG Reports/USAID FY24 Travel Card Audit Report.pdf",
+    "_Sources/OIG Reports/Situational Alert - Diversion and Material Support_0.pdf",
+    "_Sources/OIG Reports/INVESTIGATIVE SUMMARY_ Findings of Sexual Misconduct by a USAID Personal Services Contractor _ Office of Inspector General.mhtml",
+    "_Sources/OIG Reports/Situation Alert - Currency Exchange Transactions.pdf",
     "OIG Reports/Investigative Summary - Sexual Misconduct by a USAID Personal Services Contractor.md",
     "OIG Reports/5-000-26-002-P - Thailand Asset Disposition for Terminated Awards.md",
     "OIG Reports/5-000-26-001-P - Philippines Asset Disposition for Terminated Awards.md",
@@ -248,17 +258,6 @@
     "OIG Reports/USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Mar 2019.md",
     "OIG Reports/USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Dec 2018.md",
     "OIG Reports/USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Sep 2018.md",
-    "OIG Reports/USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2018.md",
-    "_Sources/Scripts/sedbwxDYy",
-    "OIG Reports/oir_dashboard_Dec_2018.pdf",
-    "OIG Reports/oir_dashboard_Dec_2018.pdf.crdownload",
-    "OIG Reports/oir-dashboard-Mar-2019.pdf",
-    "OIG Reports/oir-dashboard-Mar-2019.pdf.crdownload",
-    "OIG Reports/oir-dashboard-June-2019.pdf",
-    "OIG Reports/oir-dashboard-June-2019.pdf.crdownload",
-    "OIG Reports/Department of Justice USAO-SDFL Press Release.pdf",
-    "OIG Reports/Department of Justice USAO-SDFL Press Release.pdf.crdownload",
-    "OIG Reports/DOJ Press Release Project Concern International_0.pdf",
     "Untitled 1.canvas",
     "Untitled.canvas"
   ]

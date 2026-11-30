@@ -15,7 +15,7 @@ topics: []
 media: []
 people_named: []
 related_oig_reports: ["[[8-294-26-003-P - West Bank and Gaza Partner Vetting]]", "[[9-000-26-002-P - West Bank and Gaza Cash Assistance and Fraud Risk]]", "[[Referral Memo - Currency Exchange Arbitrage in Complex Emergencies, Sep 2023]]"]
-source_file: "OIG Reports/Situational Alert - Diversion and Material Support_0.pdf"
+source_file: "_Sources/OIG Reports/Situational Alert - Diversion and Material Support_0.pdf"
 pages: 2
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/alert-gaza-diversion"]
@@ -34,7 +34,7 @@ compiled: "2026-11-29"
 | To | UN agencies, NGOs and contractors working in Gaza and the West Bank |
 | From | USAID OIG Office of Investigations |
 | Date note | The alert is dated 'November 2023' without a day. |
-| Original file | [[OIG Reports/Situational Alert - Diversion and Material Support_0.pdf\|Situational Alert - Diversion and Material Support_0.pdf]] |
+| Original file | [[_Sources/OIG Reports/Situational Alert - Diversion and Material Support_0.pdf\|Situational Alert - Diversion and Material Support_0.pdf]] |
 | Pages | 2 |
 | Tag | `#oig/alert-gaza-diversion` |
 
@@ -56,7 +56,7 @@ Each linked note is tagged `#oig/alert-gaza-diversion` and lists this report in 
 - Norwegian People's Aid, American University of Beirut (no vault notes)
 
 ## Original document
-![[OIG Reports/Situational Alert - Diversion and Material Support_0.pdf#height=700]]
+![[_Sources/OIG Reports/Situational Alert - Diversion and Material Support_0.pdf#height=700]]
 
 ## Extracted text
 

@@ -14,7 +14,7 @@ topics: ["[[Cybersecurity]]"]
 media: []
 people_named: ["Bill Woolf", "Gabriele Tonsil"]
 related_oig_reports: ["[[A-000-26-004-M - FISMA Evaluation of USAID Information Security, FY 2025]]", "[[0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements]]"]
-source_file: "OIG Reports/A-000-27-001-M.pdf"
+source_file: "_Sources/OIG Reports/A-000-27-001-M.pdf"
 pages: 14
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/fisma-2026"]
@@ -32,7 +32,7 @@ compiled: "2026-11-29"
 | Report number | A-000-27-001-M |
 | To | Bill Woolf, Performing the Duties of Administrator |
 | From | Gabriele Tonsil, Acting Assistant Inspector General for Audits, Inspections, and Evaluations |
-| Original file | [[OIG Reports/A-000-27-001-M.pdf\|A-000-27-001-M.pdf]] |
+| Original file | [[_Sources/OIG Reports/A-000-27-001-M.pdf\|A-000-27-001-M.pdf]] |
 | Pages | 14 |
 | Tag | `#oig/fisma-2026` |
 
@@ -58,7 +58,7 @@ Each linked note is tagged `#oig/fisma-2026` and lists this report in its OIG re
 **Related OIG reports:** [[A-000-26-004-M - FISMA Evaluation of USAID Information Security, FY 2025|🔍 A-000-26-004-M - FISMA Evaluation of USAID Information Security, FY 2025]], [[0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements|🔍 0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements]]  
 
 ## Original document
-![[OIG Reports/A-000-27-001-M.pdf#height=700]]
+![[_Sources/OIG Reports/A-000-27-001-M.pdf#height=700]]
 
 ## Extracted text
 

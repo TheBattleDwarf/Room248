@@ -14,7 +14,7 @@ topics: []
 media: []
 people_named: ["Matthew M. Graves", "Mark Day", "Darrell Valdez"]
 related_oig_reports: ["[[DOJ Press Release - Former Souktel CEO Settles False Claims Act Case, Sep 2022]]"]
-source_file: "OIG Reports/DOJ Press Release Project Concern International_0.pdf"
+source_file: "_Sources/OIG Reports/DOJ Press Release Project Concern International_0.pdf"
 pages: 2
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/doj-pci-settlement"]
@@ -31,7 +31,7 @@ compiled: "2026-11-29"
 | Report type | DOJ press release (civil settlement) |
 | Report number | USAO-DC press release 22-61 |
 | From | Matthew M. Graves, U.S. Attorney for the District of Columbia |
-| Original file | [[OIG Reports/DOJ Press Release Project Concern International_0.pdf\|DOJ Press Release Project Concern International_0.pdf]] |
+| Original file | [[_Sources/OIG Reports/DOJ Press Release Project Concern International_0.pdf\|DOJ Press Release Project Concern International_0.pdf]] |
 | Pages | 2 |
 | Tag | `#oig/doj-pci-settlement` |
 
@@ -55,7 +55,7 @@ Each linked note is tagged `#oig/doj-pci-settlement` and lists this report in it
 - Project Concern International (no vault note)
 
 ## Original document
-![[OIG Reports/DOJ Press Release Project Concern International_0.pdf#height=700]]
+![[_Sources/OIG Reports/DOJ Press Release Project Concern International_0.pdf#height=700]]
 
 ## Extracted text
 

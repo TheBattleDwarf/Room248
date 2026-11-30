@@ -14,7 +14,7 @@ topics: []
 media: []
 people_named: ["Jacob Korenblum", "Matthew M. Graves", "Vanessa Freeman", "John C. Truong"]
 related_oig_reports: ["[[DOJ Press Release - Project Concern International Settles False Claims Act Case, Mar 2022]]"]
-source_file: "OIG Reports/DOJ Press Release Souktel False Claims Act 9-1-22_0.pdf"
+source_file: "_Sources/OIG Reports/DOJ Press Release Souktel False Claims Act 9-1-22_0.pdf"
 pages: 2
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/doj-souktel-settlement"]
@@ -31,7 +31,7 @@ compiled: "2026-11-29"
 | Report type | DOJ press release (civil settlement) |
 | Report number | USAO-DC press release 22-271 |
 | From | Matthew M. Graves, U.S. Attorney for the District of Columbia |
-| Original file | [[OIG Reports/DOJ Press Release Souktel False Claims Act 9-1-22_0.pdf\|DOJ Press Release Souktel False Claims Act 9-1-22_0.pdf]] |
+| Original file | [[_Sources/OIG Reports/DOJ Press Release Souktel False Claims Act 9-1-22_0.pdf\|DOJ Press Release Souktel False Claims Act 9-1-22_0.pdf]] |
 | Pages | 2 |
 | Tag | `#oig/doj-souktel-settlement` |
 
@@ -55,7 +55,7 @@ Each linked note is tagged `#oig/doj-souktel-settlement` and lists this report i
 - Canada, West Bank (Souktel offices; no vault notes)
 
 ## Original document
-![[OIG Reports/DOJ Press Release Souktel False Claims Act 9-1-22_0.pdf#height=700]]
+![[_Sources/OIG Reports/DOJ Press Release Souktel False Claims Act 9-1-22_0.pdf#height=700]]
 
 ## Extracted text
 

@@ -14,7 +14,7 @@ topics: []
 media: []
 people_named: ["Platte B. Moring III", "Arne B. Baker", "Van Nguyen", "Pete Hegseth"]
 related_oig_reports: ["[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]]", "[[1-000-26-002-A - Interest Payments to Vendors in 2025]]"]
-source_file: "OIG Reports/Lead_IG_OIR_Q3_Final_Report_0.pdf"
+source_file: "_Sources/OIG Reports/Lead_IG_OIR_Q3_Final_Report_0.pdf"
 pages: 32
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/oir-q3-2026"]
@@ -32,7 +32,7 @@ compiled: "2026-11-29"
 | Report number | Lead IG quarterly report (OIR), Apr–Jun 2026 |
 | To | U.S. Congress |
 | From | Lead IG agencies: DoW OIG (Platte B. Moring III), State OIG (Arne B. Baker) and USAID OIG (Van Nguyen, Acting Deputy Inspector General Performing the Duties of the Inspector General) |
-| Original file | [[OIG Reports/Lead_IG_OIR_Q3_Final_Report_0.pdf\|Lead_IG_OIR_Q3_Final_Report_0.pdf]] |
+| Original file | [[_Sources/OIG Reports/Lead_IG_OIR_Q3_Final_Report_0.pdf\|Lead_IG_OIR_Q3_Final_Report_0.pdf]] |
 | Pages | 32 |
 | Tag | `#oig/oir-q3-2026` |
 
@@ -62,7 +62,7 @@ Each linked note is tagged `#oig/oir-q3-2026` and lists this report in its OIG r
 - Syria (no vault note)
 
 ## Original document
-![[OIG Reports/Lead_IG_OIR_Q3_Final_Report_0.pdf#height=700]]
+![[_Sources/OIG Reports/Lead_IG_OIR_Q3_Final_Report_0.pdf#height=700]]
 
 ## Extracted text
 

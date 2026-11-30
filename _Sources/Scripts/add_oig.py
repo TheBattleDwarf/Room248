@@ -1,6 +1,6 @@
-"""Add the USAID OIG reports in OIG Reports/ to the vault.
+"""Add the USAID OIG reports in _Sources/OIG Reports/ to the vault.
 
-Creates one 🔍 note per PDF or saved web page (.mhtml) in OIG Reports/, then
+Creates one 🔍 note in OIG Reports/ per PDF or saved web page (.mhtml), then
 ties each report to existing vault notes (oig_reports property, #oig/<slug>
 tag, "OIG reports" section).
 Also updates Home, README, the type-colors CSS snippet and the graph color
@@ -15,7 +15,9 @@ Usage: python -I add_oig.py <vault folder>
 import json, os, re, subprocess, sys
 
 VAULT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(__file__), "..", ".."))
-ODIR = os.path.join(VAULT, "OIG Reports")
+ODIR = os.path.join(VAULT, "OIG Reports")              # notes
+SDIR = os.path.join(VAULT, "_Sources", "OIG Reports")  # PDFs and saved web pages
+SREL = "_Sources/OIG Reports/"
 COMPILED = "2026-11-29"
 COLOR = "#84cc16"
 EMOJI = {"People": "🔴", "Organizations": "🔵", "Countries": "🟢", "Topics": "🟣", "Media": "📰", "OIG Reports": "🔍",
@@ -944,7 +946,7 @@ def mhtml_text(path):
 
 
 def source_text(name):
-    path = os.path.join(ODIR, name)
+    path = os.path.join(SDIR, name)
     return mhtml_text(path) if name.lower().endswith(".mhtml") else pdftext(path)
 
 
@@ -993,8 +995,8 @@ def write_notes():
         fm.update({prop: [f"[[{x}]]" for x in r[key]] for _, key, prop in TIE_KEYS if r[key] or key in ("orgs", "countries", "topics", "media")})
         fm.update({
             "people_named": r["people_named"], "related_oig_reports": [f"[[{R[x]['title']}]]" for x in r["related"]],
-            "source_file": "OIG Reports/" + r["pdf"], "source_url": r.get("url"),
-            "companion_files": ["OIG Reports/" + f for f, _ in r["extra"]] or None,
+            "source_file": SREL + r["pdf"], "source_url": r.get("url"),
+            "companion_files": [SREL + f for f, _ in r["extra"]] or None,
             "pages": None if web else len(r["pages_text"]) + sum(len(x[2]) for x in r["extra_text"]),
             "text_extraction": "Saved web page (MHTML), article text" if web else "PDF text layer (pdftotext)",
             "tags": ["oig-reports", f"oig/{r['slug']}"], "compiled": COMPILED,
@@ -1008,9 +1010,9 @@ def write_notes():
         out.append(f"| From | {esc(r['frm'])} |")
         if r.get("date_note"):
             out.append(f"| Date note | {esc(r['date_note'])} |")
-        out.append(f"| Original file | [[OIG Reports/{r['pdf']}\\|{r['pdf']}]] |")
+        out.append(f"| Original file | [[{SREL}{r['pdf']}\\|{r['pdf']}]] |")
         for f, label, _ in r["extra_text"]:
-            out.append(f"| {label} | [[OIG Reports/{f}\\|{f}]] |")
+            out.append(f"| {label} | [[{SREL}{f}\\|{f}]] |")
         if r.get("url"):
             out.append(f"| Source page | {r['url']} |")
         if not web:
@@ -1033,9 +1035,9 @@ def write_notes():
             out += ["", "## Original document", "A saved web page (MHTML). Obsidian can't display it; open the file in a browser"
                     + (f", or see the source page: {r['url']}" if r.get("url") else "") + ".", "", "## Extracted text", "", clean_text(r["pages_text"][0]), ""]
         else:
-            out += ["", "## Original document", f"![[OIG Reports/{r['pdf']}#height=700]]"]
+            out += ["", "## Original document", f"![[{SREL}{r['pdf']}#height=700]]"]
             for f, label, _ in r["extra_text"]:
-                out += ["", f"**{label}**", "", f"![[OIG Reports/{f}#height=700]]"]
+                out += ["", f"**{label}**", "", f"![[{SREL}{f}#height=700]]"]
             out += ["", "## Extracted text", ""]
             for i, pg in enumerate(r["pages_text"], 1):
                 out += [f"**— Page {i} —**", "", clean_text(pg), ""]
@@ -1096,7 +1098,7 @@ def n_files():
 
 def home_section():
     lines = ["## OIG reports",
-             f"{len(R)} documents from or about the USAID Office of Inspector General ({n_files()} files) in `OIG Reports/`, added 29–30 Nov 2026. "
+             f"{len(R)} documents from or about the USAID Office of Inspector General ({n_files()} files in `_Sources/OIG Reports/`), added 29–30 Nov 2026. "
              "Most are from 2026 and cover USAID after its functions moved to the State Department on 1 Jul 2025: audits, evaluations, advisories and six quarterly Lead IG and Special IG reports to Congress. "
              "The rest are earlier investigative material from 2018–2024: Iraq–Syria investigations dashboards, fraud alerts, investigative summaries and Justice Department press releases on cases OIG worked. "
              "Each has a 🔍 note with a summary, ties to vault notes, the original document and its full text. Tied notes carry an `#oig/...` tag.", ""]
@@ -1115,7 +1117,7 @@ def readme_section(tied):
     web = sum(R[k]["pdf"].lower().endswith(".mhtml") for k in R)
     first4 = sum(list(cnt.values())[:3])
     return f"""## OIG reports group
-- `OIG Reports/` holds {n_files()} files from or about the USAID Office of Inspector General ({n_files() - web} PDFs and {web} saved web pages), added on 29–30 Nov 2026, and {len(R)} 🔍 notes (lime, `{COLOR}`). They are not part of the USAID release:
+- `_Sources/OIG Reports/` holds {n_files()} files from or about the USAID Office of Inspector General ({n_files() - web} PDFs and {web} saved web pages), added on 29–30 Nov 2026. `OIG Reports/` holds their {len(R)} 🔍 notes (lime, `{COLOR}`). The documents are not part of the USAID release:
     - {first4} audits, evaluations, management advisories, information briefs and memos from 2026, addressed to the official performing the duties of Administrator
     - 6 quarterly reports to Congress from the Lead IG agencies (DoW, State and USAID OIGs): Operation Enduring Sentinel (Afghanistan), Operation Inherent Resolve (Iraq and Syria) and Operation Atlantic Resolve (Ukraine), each for Jan–Mar and Apr–Jun 2026
     - {cnt["Fraud alerts and referrals (2023)"]} fraud alerts and referral memos from 2023. The Ukraine conflict-of-interest alert and its Ukrainian translation share one note.

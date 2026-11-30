@@ -14,7 +14,7 @@ topics: []
 media: []
 people_named: ["Yoelvis Denis Hernandez", "Luis Urra Montero", "Juan Antonio Gonzalez", "George L. Piro", "Thomas J. Ullom", "Marcia G. Cooke"]
 related_oig_reports: []
-source_file: "OIG Reports/Department of Justice USAO-SDFL Press Release.pdf"
+source_file: "_Sources/OIG Reports/Department of Justice USAO-SDFL Press Release.pdf"
 pages: 2
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/doj-ventilator-theft"]
@@ -31,7 +31,7 @@ compiled: "2026-11-29"
 | Report type | DOJ press release (sentencing) |
 | Report number | USAO-SDFL press release, 4 Feb 2022 |
 | From | Juan Antonio Gonzalez, U.S. Attorney, Southern District of Florida |
-| Original file | [[OIG Reports/Department of Justice USAO-SDFL Press Release.pdf\|Department of Justice USAO-SDFL Press Release.pdf]] |
+| Original file | [[_Sources/OIG Reports/Department of Justice USAO-SDFL Press Release.pdf\|Department of Justice USAO-SDFL Press Release.pdf]] |
 | Pages | 2 |
 | Tag | `#oig/doj-ventilator-theft` |
 
@@ -55,7 +55,7 @@ Each linked note is tagged `#oig/doj-ventilator-theft` and lists this report in 
 - FBI and local Florida police departments (no vault notes)
 
 ## Original document
-![[OIG Reports/Department of Justice USAO-SDFL Press Release.pdf#height=700]]
+![[_Sources/OIG Reports/Department of Justice USAO-SDFL Press Release.pdf#height=700]]
 
 ## Extracted text
 

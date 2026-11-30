@@ -14,7 +14,7 @@ topics: []
 media: []
 people_named: []
 related_oig_reports: ["[[Investigative Summary 22-0646 - MCC Senior Executive Failed to Report Robbery and Extortion]]"]
-source_file: "OIG Reports/Investigative Summary 17-0186_0.pdf"
+source_file: "_Sources/OIG Reports/Investigative Summary 17-0186_0.pdf"
 pages: 1
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/inv-17-0186"]
@@ -32,7 +32,7 @@ compiled: "2026-11-29"
 | Report number | Investigative summary 17-0186 |
 | From | USAID OIG Office of Investigations |
 | Date note | The document is undated. The `date` property is the PDF's creation date. |
-| Original file | [[OIG Reports/Investigative Summary 17-0186_0.pdf\|Investigative Summary 17-0186_0.pdf]] |
+| Original file | [[_Sources/OIG Reports/Investigative Summary 17-0186_0.pdf\|Investigative Summary 17-0186_0.pdf]] |
 | Pages | 1 |
 | Tag | `#oig/inv-17-0186` |
 
@@ -46,7 +46,7 @@ Each linked note is tagged `#oig/inv-17-0186` and lists this report in its OIG r
 **Related OIG reports:** [[Investigative Summary 22-0646 - MCC Senior Executive Failed to Report Robbery and Extortion|🔍 Investigative Summary 22-0646 - MCC Senior Executive Failed to Report Robbery and Extortion]]  
 
 ## Original document
-![[OIG Reports/Investigative Summary 17-0186_0.pdf#height=700]]
+![[_Sources/OIG Reports/Investigative Summary 17-0186_0.pdf#height=700]]
 
 ## Extracted text
 

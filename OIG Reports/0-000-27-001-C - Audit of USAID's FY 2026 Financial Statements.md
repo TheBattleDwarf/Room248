@@ -14,7 +14,7 @@ topics: []
 media: []
 people_named: ["Bill Woolf", "Khadija Walker"]
 related_oig_reports: ["[[0-000-26-009-C - Payment Integrity Review, FY 2025]]"]
-source_file: "OIG Reports/0-000-27-001-C.pdf"
+source_file: "_Sources/OIG Reports/0-000-27-001-C.pdf"
 pages: 76
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/fs-2026"]
@@ -32,7 +32,7 @@ compiled: "2026-11-29"
 | Report number | 0-000-27-001-C |
 | To | Bill Woolf, Performing the Duties of Administrator |
 | From | Khadija Walker, Deputy Assistant Inspector General for Audits, Inspections, and Evaluations |
-| Original file | [[OIG Reports/0-000-27-001-C.pdf\|0-000-27-001-C.pdf]] |
+| Original file | [[_Sources/OIG Reports/0-000-27-001-C.pdf\|0-000-27-001-C.pdf]] |
 | Pages | 76 |
 | Tag | `#oig/fs-2026` |
 
@@ -62,7 +62,7 @@ Each linked note is tagged `#oig/fs-2026` and lists this report in its OIG repor
 - Williams, Adley & Company-DC LLP (audit firm; no vault note)
 
 ## Original document
-![[OIG Reports/0-000-27-001-C.pdf#height=700]]
+![[_Sources/OIG Reports/0-000-27-001-C.pdf#height=700]]
 
 ## Extracted text
 

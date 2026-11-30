@@ -14,7 +14,7 @@ topics: []
 media: ["[[U.S. Agency for Global Media]]"]
 people_named: ["Platte B. Moring III", "Arne B. Baker", "Van Nguyen", "Paul Overby"]
 related_oig_reports: ["[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]]"]
-source_file: "OIG Reports/Lead_IG_OES_Q3_Final_Report_0.pdf"
+source_file: "_Sources/OIG Reports/Lead_IG_OES_Q3_Final_Report_0.pdf"
 pages: 26
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/oes-q3-2026"]
@@ -32,7 +32,7 @@ compiled: "2026-11-29"
 | Report number | Lead IG quarterly report (OES), Apr–Jun 2026 |
 | To | U.S. Congress |
 | From | Lead IG agencies: DoW OIG (Platte B. Moring III), State OIG (Arne B. Baker) and USAID OIG (Van Nguyen, Acting Deputy Inspector General Performing the Duties of the Inspector General) |
-| Original file | [[OIG Reports/Lead_IG_OES_Q3_Final_Report_0.pdf\|Lead_IG_OES_Q3_Final_Report_0.pdf]] |
+| Original file | [[_Sources/OIG Reports/Lead_IG_OES_Q3_Final_Report_0.pdf\|Lead_IG_OES_Q3_Final_Report_0.pdf]] |
 | Pages | 26 |
 | Tag | `#oig/oes-q3-2026` |
 
@@ -64,7 +64,7 @@ Each linked note is tagged `#oig/oes-q3-2026` and lists this report in its OIG r
 - Mis/Dis/Malinformation (USAGM's Afghan service countering disinformation)
 
 ## Original document
-![[OIG Reports/Lead_IG_OES_Q3_Final_Report_0.pdf#height=700]]
+![[_Sources/OIG Reports/Lead_IG_OES_Q3_Final_Report_0.pdf#height=700]]
 
 ## Extracted text
 

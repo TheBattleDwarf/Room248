@@ -14,7 +14,7 @@ topics: []
 media: []
 people_named: ["Carleena Graham", "Geoffrey W. Crawford", "Eric del Valle", "Chris Hileman", "Gregory Waples"]
 related_oig_reports: ["[[DOJ Press Release - Carleena Graham Sentenced for Defrauding World Learning, Mar 2024]]"]
-source_file: "OIG Reports/District of Vermont _ Carleena Graham Pleads Guilty to Defrauding Federal Program Funding Recipient _ United States Department of Justice.mhtml"
+source_file: "_Sources/OIG Reports/District of Vermont _ Carleena Graham Pleads Guilty to Defrauding Federal Program Funding Recipient _ United States Department of Justice.mhtml"
 source_url: "https://www.justice.gov/usao-vt/pr/carleena-graham-pleads-guilty-defrauding-federal-program-funding-recipient"
 text_extraction: "Saved web page (MHTML), article text"
 tags: ["oig-reports", "oig/doj-graham-plea"]
@@ -31,7 +31,7 @@ compiled: "2026-11-29"
 | Report type | DOJ press release (guilty plea) |
 | Report number | USAO-VT press release, 23 Jun 2023 |
 | From | U.S. Attorney's Office, District of Vermont |
-| Original file | [[OIG Reports/District of Vermont _ Carleena Graham Pleads Guilty to Defrauding Federal Program Funding Recipient _ United States Department of Justice.mhtml\|District of Vermont _ Carleena Graham Pleads Guilty to Defrauding Federal Program Funding Recipient _ United States Department of Justice.mhtml]] |
+| Original file | [[_Sources/OIG Reports/District of Vermont _ Carleena Graham Pleads Guilty to Defrauding Federal Program Funding Recipient _ United States Department of Justice.mhtml\|District of Vermont _ Carleena Graham Pleads Guilty to Defrauding Federal Program Funding Recipient _ United States Department of Justice.mhtml]] |
 | Source page | https://www.justice.gov/usao-vt/pr/carleena-graham-pleads-guilty-defrauding-federal-program-funding-recipient |
 | Tag | `#oig/doj-graham-plea` |
 

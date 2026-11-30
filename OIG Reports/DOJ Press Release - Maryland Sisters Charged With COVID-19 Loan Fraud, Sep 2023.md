@@ -14,7 +14,7 @@ topics: []
 media: []
 people_named: ["Dinara Sosa", "Elza Lipartiya", "Erek L. Barron", "Joe Aiosa", "Andrew McKay", "Kareem A. Carter"]
 related_oig_reports: ["[[DOJ Press Release - Six Oklahomans Charged With COVID-19 Loan Fraud, Sep 2023]]"]
-source_file: "OIG Reports/District of Maryland _ Sisters Facing Federal Charges For Fraudulently Obtaining Covid-19 Cares Act Paycheck Protection Program And Economic Injury Disaster Loans _ United States Department of Justice.mhtml"
+source_file: "_Sources/OIG Reports/District of Maryland _ Sisters Facing Federal Charges For Fraudulently Obtaining Covid-19 Cares Act Paycheck Protection Program And Economic Injury Disaster Loans _ United States Department of Justice.mhtml"
 source_url: "https://www.justice.gov/usao-md/pr/sisters-facing-federal-charges-fraudulently-obtaining-covid-19-cares-act-paycheck"
 text_extraction: "Saved web page (MHTML), article text"
 tags: ["oig-reports", "oig/doj-maryland-ppp"]
@@ -31,7 +31,7 @@ compiled: "2026-11-29"
 | Report type | DOJ press release (indictment) |
 | Report number | USAO-MD press release, 22 Sep 2023 |
 | From | Erek L. Barron, U.S. Attorney, District of Maryland |
-| Original file | [[OIG Reports/District of Maryland _ Sisters Facing Federal Charges For Fraudulently Obtaining Covid-19 Cares Act Paycheck Protection Program And Economic Injury Disaster Loans _ United States Department of Justice.mhtml\|District of Maryland _ Sisters Facing Federal Charges For Fraudulently Obtaining Covid-19 Cares Act Paycheck Protection Program And Economic Injury Disaster Loans _ United States Department of Justice.mhtml]] |
+| Original file | [[_Sources/OIG Reports/District of Maryland _ Sisters Facing Federal Charges For Fraudulently Obtaining Covid-19 Cares Act Paycheck Protection Program And Economic Injury Disaster Loans _ United States Department of Justice.mhtml\|District of Maryland _ Sisters Facing Federal Charges For Fraudulently Obtaining Covid-19 Cares Act Paycheck Protection Program And Economic Injury Disaster Loans _ United States Department of Justice.mhtml]] |
 | Source page | https://www.justice.gov/usao-md/pr/sisters-facing-federal-charges-fraudulently-obtaining-covid-19-cares-act-paycheck |
 | Tag | `#oig/doj-maryland-ppp` |
 

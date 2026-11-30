@@ -14,7 +14,7 @@ topics: []
 media: []
 people_named: ["Eric Ueland", "Gabriele Tonsil"]
 related_oig_reports: ["[[E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
-source_file: "OIG Reports/1-000-26-004-A.pdf"
+source_file: "_Sources/OIG Reports/1-000-26-004-A.pdf"
 pages: 3
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/severance"]
@@ -32,7 +32,7 @@ compiled: "2026-11-29"
 | Report number | 1-000-26-004-A |
 | To | Eric Ueland, Performing the Duties of Administrator and Chief Operating Officer |
 | From | Gabriele Tonsil, Acting Assistant Inspector General for Audits, Inspections, and Evaluations |
-| Original file | [[OIG Reports/1-000-26-004-A.pdf\|1-000-26-004-A.pdf]] |
+| Original file | [[_Sources/OIG Reports/1-000-26-004-A.pdf\|1-000-26-004-A.pdf]] |
 | Pages | 3 |
 | Tag | `#oig/severance` |
 
@@ -66,7 +66,7 @@ Each linked note is tagged `#oig/severance` and lists this report in its OIG rep
 - Mozambique (no vault note)
 
 ## Original document
-![[OIG Reports/1-000-26-004-A.pdf#height=700]]
+![[_Sources/OIG Reports/1-000-26-004-A.pdf#height=700]]
 
 ## Extracted text
 

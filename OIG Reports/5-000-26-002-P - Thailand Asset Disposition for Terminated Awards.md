@@ -14,7 +14,7 @@ topics: []
 media: []
 people_named: ["Eric Ueland", "Gabriele Tonsil"]
 related_oig_reports: ["[[5-000-26-001-P - Philippines Asset Disposition for Terminated Awards]]", "[[4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards]]"]
-source_file: "OIG Reports/5-000-26-002-P_1.pdf"
+source_file: "_Sources/OIG Reports/5-000-26-002-P_1.pdf"
 pages: 15
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/thailand-assets"]
@@ -32,7 +32,7 @@ compiled: "2026-11-29"
 | Report number | 5-000-26-002-P |
 | To | Eric Ueland, Performing the Duties of Administrator and Chief Operating Officer |
 | From | Gabriele Tonsil, Acting Assistant Inspector General for Audits, Inspections, and Evaluations |
-| Original file | [[OIG Reports/5-000-26-002-P_1.pdf\|5-000-26-002-P_1.pdf]] |
+| Original file | [[_Sources/OIG Reports/5-000-26-002-P_1.pdf\|5-000-26-002-P_1.pdf]] |
 | Pages | 15 |
 | Tag | `#oig/thailand-assets` |
 
@@ -67,7 +67,7 @@ Each linked note is tagged `#oig/thailand-assets` and lists this report in its O
 - Egypt, El Salvador, Haiti, Pakistan, Southern Africa, Ukraine, Philippines (missions covered by the other audits in the series)
 
 ## Original document
-![[OIG Reports/5-000-26-002-P_1.pdf#height=700]]
+![[_Sources/OIG Reports/5-000-26-002-P_1.pdf#height=700]]
 
 ## Extracted text
 
