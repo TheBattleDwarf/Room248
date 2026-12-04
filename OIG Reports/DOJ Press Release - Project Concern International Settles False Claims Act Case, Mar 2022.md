@@ -19,6 +19,7 @@ pages: 2
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/doj-pci-settlement"]
 line_items: ["[[Line Item - Project Concern International False Claims Act settlement (USD 537,500) - United States]]"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-29"
 ---
 
@@ -54,6 +55,11 @@ Each linked note is tagged `#oig/doj-pci-settlement` and lists this report in it
 
 ## Passing mentions (not tagged)
 - Project Concern International (no vault note)
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (15)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

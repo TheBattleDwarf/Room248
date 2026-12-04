@@ -12,6 +12,7 @@ source_file: "re-meta-report-copy-post-elections-2022-c30328e48592.pdf"
 pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[Mongolia]]"]
 compiled: "2026-11-27"
 social_media: ["[[Facebook]]"]
 ---
@@ -36,6 +37,11 @@ social_media: ["[[Facebook]]"]
 
 ## Countries
 [[Philippines|🟢 Philippines]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Mongolia|🟢 Mongolia]] (1)
 
 ## Topics
 [[Election Integrity|🟣 Election Integrity]], [[Inauthentic Behavior|🟣 Inauthentic Behavior]], [[Platform Engagement|🟣 Platform Engagement]]

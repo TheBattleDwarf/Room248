@@ -12,6 +12,7 @@ source_file: "meta-northern-triangle-28-8cfe8a4c1c69.pdf"
 pages: 4
 text_extraction: "PDF text layer"
 tags: ["document", "briefer"]
+countries_mentioned: ["[[Brazil]]", "[[Costa Rica]]", "[[Dominican Republic]]", "[[Ecuador]]", "[[Mexico]]", "[[Nicaragua]]"]
 compiled: "2026-11-27"
 states: ["[[Washington, D.C.]]"]
 media: ["[[International Fact-Checking Network]]"]
@@ -38,6 +39,11 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[WhatsApp]]", "[[Meta Third-Pa
 
 ## Countries
 [[El Salvador|🟢 El Salvador]], [[Guatemala|🟢 Guatemala]], [[Honduras|🟢 Honduras]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Brazil|🟢 Brazil]] (2), [[Costa Rica|🟢 Costa Rica]] (4), [[Dominican Republic|🟢 Dominican Republic]] (1), [[Ecuador|🟢 Ecuador]] (1), [[Mexico|🟢 Mexico]] (3), [[Nicaragua|🟢 Nicaragua]] (3)
 
 ## Topics
 [[Platform Engagement|🟣 Platform Engagement]], [[Migration & Human Smuggling|🟣 Migration & Human Smuggling]], [[Content Moderation|🟣 Content Moderation]]

@@ -5,7 +5,7 @@ title: "Line Item - Questioned costs by region and country (USD 26.1 million) - 
 amount: "$26.1 million (South and Central Asia); Pakistan $14,817,898; Egypt $13,156,227; Afghanistan $11,205,816; Kenya $3,882,875; West Bank and Gaza $1,666,093; Haiti $938,521"
 status: "Questioned"
 kind: "Table of figures"
-where: ["[[Pakistan]]", "Egypt", "[[Afghanistan]]", "[[Kenya]]", "West Bank and Gaza", "[[Haiti]]"]
+where: ["[[Pakistan]]", "[[Egypt]]", "[[Afghanistan]]", "[[Kenya]]", "[[West Bank and Gaza]]", "[[Haiti]]"]
 period: "Oct 2023 – Mar 2026"
 sources: ["[[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]]", "[[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]]"]
 source_count: 2
@@ -22,7 +22,7 @@ compiled: "2026-12-04"
 | Amount | \$26.1 million (South and Central Asia); Pakistan \$14,817,898; Egypt \$13,156,227; Afghanistan \$11,205,816; Kenya \$3,882,875; West Bank and Gaza \$1,666,093; Haiti \$938,521 |
 | Status | Questioned |
 | Kind | Table of figures |
-| Where | [[Pakistan\|🟢 Pakistan]], Egypt, [[Afghanistan\|🟢 Afghanistan]], [[Kenya\|🟢 Kenya]], West Bank and Gaza, [[Haiti\|🟢 Haiti]] |
+| Where | [[Pakistan\|🟢 Pakistan]], [[Egypt\|🟢 Egypt]], [[Afghanistan\|🟢 Afghanistan]], [[Kenya\|🟢 Kenya]], [[West Bank and Gaza\|🟢 West Bank and Gaza]], [[Haiti\|🟢 Haiti]] |
 | When | Oct 2023 – Mar 2026 |
 | Mentioned in | 2 notes |
 

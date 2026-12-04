@@ -5,7 +5,7 @@ title: "Line Item - West Bank and Gaza humanitarian awards (USD 650 million) - W
 amount: "$650 million (18 awards); $477,828,953 (4 sampled awards)"
 status: "Active awards (Jan 2023 – Oct 2024)"
 kind: "Oversight finding"
-where: ["West Bank and Gaza"]
+where: ["[[West Bank and Gaza]]"]
 period: "Jan 2023 – Oct 2024"
 sources: ["[[8-294-26-003-P - West Bank and Gaza Partner Vetting]]"]
 source_count: 1
@@ -22,7 +22,7 @@ compiled: "2026-12-04"
 | Amount | \$650 million (18 awards); \$477,828,953 (4 sampled awards) |
 | Status | Active awards (Jan 2023 – Oct 2024) |
 | Kind | Oversight finding |
-| Where | West Bank and Gaza |
+| Where | [[West Bank and Gaza\|🟢 West Bank and Gaza]] |
 | When | Jan 2023 – Oct 2024 |
 | Mentioned in | 1 note |
 

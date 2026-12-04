@@ -20,6 +20,7 @@ pages: 25
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/ukraine-budget-support"]
 line_items: ["[[Line Item - Direct budget support to Ukraine and the PEACE fund (about USD 30.7 billion) - Ukraine]]", "[[Line Item - Other World Bank channels for Ukraine (USD 2.7 billion) - Ukraine]]", "[[Line Item - Treasury loan to Ukraine and the Financial Intermediary Fund (USD 20 billion loan) - Ukraine]]", "[[Line Item - Duplicate IDP payments in Ukraine (USD 164 each) - Ukraine]]", "[[Line Item - KPMG audit of Ukraine budget support (USD 5 million) - Ukraine]]", "[[Line Item - PEACE fund contributions released before the gap analysis (USD 2.5 billion) - Ukraine]]", "[[Line Item - PEACE fund payments to internally displaced persons (about USD 2.9 billion) - Ukraine]]", "[[Line Item - Savings from revoking IDP status for people abroad (approximately USD 6 million a month) - Ukraine]]", "[[Line Item - World Bank administration fees for Ukraine budget support (USD 5 million) - Ukraine]]"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-29"
 ---
 
@@ -70,6 +71,11 @@ Each linked note is tagged `#oig/ukraine-budget-support` and lists this report i
 ## Passing mentions (not tagged)
 - Deloitte, KPMG (oversight contractors; no vault notes)
 - Ukraine's Ministry of Finance and Ministry of Social Policy (no vault notes)
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (33)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

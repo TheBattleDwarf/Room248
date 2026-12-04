@@ -12,6 +12,7 @@ source_file: "re-email-addresses-f4bc54565bcd.pdf"
 pages: 3
 text_extraction: "PDF text layer + OCR (1 page)"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[Denmark]]"]
 compiled: "2026-11-27"
 universities: ["[[Ateneo de Manila University]]"]
 social_media: ["[[Facebook]]"]
@@ -37,6 +38,11 @@ social_media: ["[[Facebook]]"]
 
 ## Countries
 [[Philippines|🟢 Philippines]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Denmark|🟢 Denmark]] (1)
 
 ## Topics
 [[Election Integrity|🟣 Election Integrity]], [[Platform Engagement|🟣 Platform Engagement]], [[Independent Media|🟣 Independent Media]]

@@ -19,6 +19,7 @@ pages: 4
 text_extraction: "PDF text layer; page 3 (email screenshot) transcribed by hand"
 tags: ["reports", "reports/cec-report"]
 line_items: ["[[Line Item - Potash prices (USD 500 - ton) - Global]]"]
+countries_mentioned: ["[[Russia]]"]
 compiled: "2026-11-28"
 states: ["[[New York]]"]
 media: ["[[En-Volve]]", "[[The New American]]"]
@@ -88,6 +89,11 @@ Each linked note is tagged `#reports/cec-report` and lists this report in its Re
 
 ## Financial institutions
 [[China Merchants Bank|🏦 China Merchants Bank]], [[Silver Lake|🏦 Silver Lake]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Russia|🟢 Russia]] (2)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

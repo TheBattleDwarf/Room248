@@ -14,6 +14,7 @@ pages: 4
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread", "batch-2"]
 batch: 2
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 ---
@@ -37,6 +38,11 @@ states: ["[[Washington, D.C.]]"]
 
 ## Organizations
 [[USAID DDI-DRG|🔵 USAID DDI/DRG]], [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]], [[USAID Executive Secretariat|🔵 USAID Executive Secretariat]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (2)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]]

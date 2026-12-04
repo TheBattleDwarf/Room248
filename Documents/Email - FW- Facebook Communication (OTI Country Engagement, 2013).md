@@ -12,6 +12,7 @@ source_file: "re-fw-facebook-communication-2dcc8b5e96ba.pdf"
 pages: 2
 text_extraction: "PDF text layer + OCR (1 page)"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[Colombia]]", "[[Syria]]", "[[United States]]"]
 compiled: "2026-11-27"
 states: ["[[Washington, D.C.]]"]
 social_media: ["[[Facebook]]"]
@@ -37,6 +38,11 @@ social_media: ["[[Facebook]]"]
 
 ## Countries
 [[Honduras|🟢 Honduras]], [[Sri Lanka|🟢 Sri Lanka]], [[Kenya|🟢 Kenya]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Colombia|🟢 Colombia]] (1), [[Syria|🟢 Syria]] (1), [[United States|🟢 United States]] (1)
 
 ## Topics
 [[Content Moderation|🟣 Content Moderation]], [[Hate Speech & Harmful Speech|🟣 Hate Speech & Harmful Speech]], [[Platform Engagement|🟣 Platform Engagement]]

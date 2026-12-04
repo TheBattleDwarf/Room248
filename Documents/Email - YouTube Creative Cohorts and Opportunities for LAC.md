@@ -12,6 +12,7 @@ source_file: "re-you-tube-creative-cohorts-and-opportunities-for-lac-1ec4533c54f
 pages: 4
 text_extraction: "PDF text layer + OCR (1 page)"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[Honduras]]", "[[United States]]"]
 compiled: "2026-11-27"
 social_media: ["[[YouTube]]", "[[YouTube Creator Cohorts]]"]
 ---
@@ -36,6 +37,11 @@ social_media: ["[[YouTube]]", "[[YouTube Creator Cohorts]]"]
 
 ## Countries
 [[Ecuador|🟢 Ecuador]], [[Brazil|🟢 Brazil]], [[Thailand|🟢 Thailand]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Honduras|🟢 Honduras]] (1), [[United States|🟢 United States]] (1)
 
 ## Topics
 [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]], [[Democratic Openings & Bright Spots|🟣 Democratic Openings & Bright Spots]], [[Platform Engagement|🟣 Platform Engagement]]

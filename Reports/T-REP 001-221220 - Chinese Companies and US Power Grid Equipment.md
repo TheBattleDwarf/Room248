@@ -18,6 +18,7 @@ source_file: "Reports/001-221220 - T-REP - CHICOM COMPANIES MONOPOLY OVER US POW
 pages: 1
 text_extraction: "PDF text layer"
 tags: ["reports", "reports/power-grid"]
+countries_mentioned: ["[[Taiwan]]"]
 compiled: "2026-11-28"
 ---
 
@@ -55,6 +56,11 @@ Each linked note is tagged `#reports/power-grid` and lists this report in its Re
 
 ## Passing mentions (not tagged)
 - Taiwan (no vault note)
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Taiwan|🟢 Taiwan]] (3)
 
 ## Original document
 ![[Reports/001-221220 - T-REP - CHICOM COMPANIES MONOPOLY OVER US POWER GRID EQUIPMENT.pdf#height=700]]

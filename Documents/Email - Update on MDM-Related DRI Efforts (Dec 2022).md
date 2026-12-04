@@ -12,6 +12,7 @@ source_file: "update-on-mdm-related-dri-efforts-31ce1bd86da1.pdf"
 pages: 8
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[El Salvador]]", "[[India]]", "[[Iraq]]", "[[Kenya]]", "[[Moldova]]", "[[Serbia]]", "[[United States]]"]
 compiled: "2026-11-27"
 states: ["[[Washington, D.C.]]"]
 ---
@@ -36,6 +37,11 @@ states: ["[[Washington, D.C.]]"]
 
 ## Countries
 [[Bangladesh|🟢 Bangladesh]], [[Pakistan|🟢 Pakistan]], [[Afghanistan|🟢 Afghanistan]], [[Libya|🟢 Libya]], [[Philippines|🟢 Philippines]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[El Salvador|🟢 El Salvador]] (2), [[India|🟢 India]] (2), [[Iraq|🟢 Iraq]] (2), [[Kenya|🟢 Kenya]] (2), [[Moldova|🟢 Moldova]] (2), [[Serbia|🟢 Serbia]] (2), [[United States|🟢 United States]] (1)
 
 ## Topics
 [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[Research & Monitoring|🟣 Research & Monitoring]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]]

@@ -13,6 +13,7 @@ pages: 25
 text_extraction: "PDF text layer"
 tags: ["document", "talking-points"]
 line_items: ["[[Line Item - EU strategic communications budget (approximately USD 30 million) - European Union]]"]
+countries_mentioned: ["[[Bulgaria]]", "[[Burkina Faso]]", "[[Central African Republic]]", "[[Colombia]]", "[[France]]", "[[Georgia]]", "[[Indonesia]]", "[[Iran]]", "[[Israel]]", "[[Kenya]]", "[[Kyrgyzstan]]", "[[Libya]]", "[[Moldova]]", "[[Nigeria]]", "[[Papua New Guinea]]", "[[Peru]]", "[[Poland]]", "[[Solomon Islands]]", "[[Sudan]]", "[[Turkey]]", "[[Ukraine]]", "[[United States]]", "[[Uzbekistan]]", "[[Vanuatu]]", "[[Venezuela]]", "[[Yemen]]", "[[Zambia]]", "[[Zimbabwe]]"]
 compiled: "2026-11-27"
 universities: ["[[National Defense University]]"]
 media: ["[[ABC News]]", "[[ABNA News]]", "[[Afghan Voice Agency]]", "[[Afrique Média]]", "[[China Daily]]", "[[CNN]]", "[[Global Times]]", "[[Islamic Republic News Agency]]", "[[Middle East Monitor]]", "[[Press TV]]", "[[RT]]", "[[Sputnik]]", "[[TASS]]", "[[The New York Times]]", "[[The Wall Street Journal]]", "[[The Washington Post]]", "[[VoxCheck]]", "[[Yemen Press]]"]
@@ -39,6 +40,11 @@ social_media: ["[[Facebook]]", "[[Telegram]]", "[[TikTok]]", "[[Twitter]]", "[[V
 
 ## Countries
 [[China|🟢 China]], [[Russia|🟢 Russia]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Bulgaria|🟢 Bulgaria]] (1), [[Burkina Faso|🟢 Burkina Faso]] (6), [[Central African Republic|🟢 Central African Republic]] (5), [[Colombia|🟢 Colombia]] (2), [[France|🟢 France]] (1), [[Georgia|🟢 Georgia]] (6), [[Indonesia|🟢 Indonesia]] (1), [[Iran|🟢 Iran]] (2), [[Israel|🟢 Israel]] (1), [[Kenya|🟢 Kenya]] (1), [[Kyrgyzstan|🟢 Kyrgyzstan]] (4), [[Libya|🟢 Libya]] (1), [[Moldova|🟢 Moldova]] (1), [[Nigeria|🟢 Nigeria]] (4), [[Papua New Guinea|🟢 Papua New Guinea]] (1), [[Peru|🟢 Peru]] (1), [[Poland|🟢 Poland]] (1), [[Solomon Islands|🟢 Solomon Islands]] (7), [[Sudan|🟢 Sudan]] (3), [[Turkey|🟢 Turkey]] (1), [[Ukraine|🟢 Ukraine]] (4), [[United States|🟢 United States]] (33), [[Uzbekistan|🟢 Uzbekistan]] (1), [[Vanuatu|🟢 Vanuatu]] (1), [[Venezuela|🟢 Venezuela]] (10), [[Yemen|🟢 Yemen]] (9), [[Zambia|🟢 Zambia]] (1), [[Zimbabwe|🟢 Zimbabwe]] (17)
 
 ## Topics
 [[Foreign Malign Influence|🟣 Foreign Malign Influence]], [[Staff & Partner Security|🟣 Staff & Partner Security]], [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Artificial Intelligence|🟣 Artificial Intelligence]]

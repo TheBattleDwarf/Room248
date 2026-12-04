@@ -19,6 +19,7 @@ pages: 2
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/doj-ventilator-theft"]
 line_items: ["[[Line Item - Stolen USAID ventilators bound for El Salvador (approximately USD 3 million) - El Salvador and United States]]"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-29"
 ---
 
@@ -54,6 +55,11 @@ Each linked note is tagged `#oig/doj-ventilator-theft` and lists this report in 
 
 ## Passing mentions (not tagged)
 - FBI and local Florida police departments (no vault notes)
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (10)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

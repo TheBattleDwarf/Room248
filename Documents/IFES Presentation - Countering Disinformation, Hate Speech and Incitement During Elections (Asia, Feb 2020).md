@@ -12,6 +12,7 @@ source_file: "final-version-usaid-asia-25-feb-2020-ba1c7d1c9141.pdf"
 pages: 38
 text_extraction: "PDF text layer + OCR (8 pages)"
 tags: ["document", "presentation"]
+countries_mentioned: ["[[Fiji]]", "[[Sri Lanka]]"]
 compiled: "2026-11-27"
 states: ["[[Washington, D.C.]]"]
 media: ["[[MAFINDO]]", "[[The Atlantic]]"]
@@ -35,6 +36,11 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[Twitter]]", "[[WhatsApp]]", "
 
 ## Countries
 [[India|🟢 India]], [[Indonesia|🟢 Indonesia]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Fiji|🟢 Fiji]] (1), [[Sri Lanka|🟢 Sri Lanka]] (1)
 
 ## Topics
 [[Election Integrity|🟣 Election Integrity]], [[Hate Speech & Harmful Speech|🟣 Hate Speech & Harmful Speech]], [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]]

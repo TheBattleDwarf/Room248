@@ -19,6 +19,7 @@ source_url: "https://www.justice.gov/usao-vt/pr/carleena-graham-sentenced-defrau
 text_extraction: "Saved web page (MHTML), article text"
 tags: ["oig-reports", "oig/doj-graham-sentence"]
 line_items: ["[[Line Item - Carleena Graham fraud against World Learning (about USD 425,000) - United States]]"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-29"
 ---
 
@@ -54,6 +55,11 @@ Each linked note is tagged `#oig/doj-graham-sentence` and lists this report in i
 
 ## Passing mentions (not tagged)
 - World Learning (no vault note)
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (14)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

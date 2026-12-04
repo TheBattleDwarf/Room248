@@ -3,6 +3,9 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Latin America & Caribbean"
 document_count: 2
+subject_count: 2
+mention_count: 17
+mentioned_in: ["[[Meta Northern Triangle Deep Dive Follow-Up]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[Email - Re- Summit of Americas (Meta Meeting Request)]]", "[[Email - Great Talking to You (GDI and USAID, July 2022)]]", "[[Email - Re- ACTION- Strategic Comms for Bright Spots (Zambia, Nov 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Talking Points - Vera Zakem for MDM Webinar (Mar 2023)]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[Info Memo Draft - Digital Democracy Update (Jun 2023)]]", "[[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]]", "[[Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023)]]", "[[NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)]]", "[[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]]", "[[Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024)]]", "[[Briefer - DAA Guilarte Meeting with Meta (Central America)]]", "[[Email - Re- TPP Response (No Further Meta Engagement, May 2024)]]", "[[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]]"]
 tags: ["country", "latin-america-caribbean"]
 line_items: ["[[Line Item - CREDIBLE – Voces de la Juventud (USD 5M) - Guatemala, Peru and Dominican Republic]]", "[[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions]]"]
 compiled: "2026-11-27"
@@ -10,11 +13,58 @@ compiled: "2026-11-27"
 
 # 🟢 Dominican Republic
 
-> Latin America & Caribbean. Named in 2 documents.
+> Latin America & Caribbean. Subject of 2 notes; mentioned in 17 others.
 
-## Documents
+## Subject of
+Notes that are about Dominican Republic: tagged with it when they were compiled, or named in the title.
+
+**Documents (2)**
+
 - 2023 · [[Talking Points - Vera Zakem for Administrator's Mission Director Meeting (Digital Democracy, 2023)|🟠 Talking Points - Vera Zakem for Administrator's Mission Director Meeting (Digital Democracy, 2023)]] — *Talking points*
 - 9 Apr 2024 · [[Readout - DAA Guilarte Meeting with Meta (Apr 2024)|🟠 Readout - DAA Guilarte Meeting with Meta (Apr 2024)]] — *Meeting notes*
+
+## Mentioned in
+Notes that name Dominican Republic in their text but are not about it. Each quotes the first mention.
+
+**Documents (16)**
+
+- 2021 · [[Meta Northern Triangle Deep Dive Follow-Up|🟠 Meta Northern Triangle Deep Dive Follow-Up]] — *Briefer* · 1 mention
+    - …of a network that originated primarily in Mexico and targeted audiences in Honduras, Ecuador, El Salvador, the **Dominican Republic** and Mexico. We found this activity as a result of reviewing public reporting about some of this activity. More…
+- May 2021 · [[Disinformation Activity Data Sheet (Agency Inventory)|🟠 Disinformation Activity Data Sheet (Agency Inventory)]] — *Spreadsheet* · 2 mentions
+    - …Evaluations (Internal or External) Promoting Security and Freedom of Expression for the Media (PROSAFE) Program **Dominican Republic**, Ecuador, Mexico, Paraguay, and Peru. Will incorporate El Salvador, Guatemala, Honduras, Eastern and Southern…
+- 7 Jun 2022 · [[Email - Re- Summit of Americas (Meta Meeting Request)|🟠 Email - Re: Summit of Americas (Meta Meeting Request)]] — *Email thread* · 1 mention
+    - …entrepreneurs and small business owners in El Salvador, Guatemala, and Honduras, as well as another 100,000 in Costa Rica, **Dominican Republic**, and Panama, by July 2025. The training includes digital skills for micro and small businesses to connect with…
+- 14 Jul 2022 · [[Email - Great Talking to You (GDI and USAID, July 2022)|🟠 Email - Great Talking to You (GDI and USAID, July 2022)]] — *Email thread* · 1 mention
+    - …one-pager on whether/how we might collaborate to help them. Looking forward to talking again! Zambia Malawi Tanzania **Dominican Republic** Ecuador Honduras Nepal Maldives Moldova Armenia -Johnny Walsh Deputy Assistant Administrator for Democracy, Human…
+- 16 Nov 2022 · [[Email - Re- ACTION- Strategic Comms for Bright Spots (Zambia, Nov 2022)|🟠 Email - Re: ACTION: Strategic Comms for Bright Spots (Zambia, Nov 2022)]] — *Email thread* · 1 mention
+    - …least Edelman and Brunswick Group For reference, here are the 10 Bright Spot Countries (for now!): Armenia, the **Dominican Republic**, Ecuador, Honduras, Malawi, Maldives, Moldova, Nepal, Tanzania, and Zambia -Laura Palmer Pavlović Deputy Director…
+- 10 Jan 2023 · [[Democratic Openings FY23 Country List (SEGA Work Order 3)|🟠 Democratic Openings FY23 Country List (SEGA Work Order 3)]] — *Report* · 7 mentions
+    - …SCORES Somewhat Likely Brazil 0.148 0.512 0.275 Colombia 0.140 0.471 0.256 Armenia 0.124 0.556 0.262 Malaysia **Dominican Republic** Unlikely The Gambia Mexico Thailand Montenegro Zambia Bolivia Maldives Sri Lanka Ecuador 0.227 0.102 0.152 0.159…
+- 27 Mar 2023 · [[Talking Points - Vera Zakem for MDM Webinar (Mar 2023)|🟠 Talking Points - Vera Zakem for MDM Webinar (Mar 2023)]] — *Talking points* · 1 mention
+    - …Zambia, and are now expanding to a number of countries globally (Gambia, North Macedonia, Indonesia, Colombia, **Dominican Republic**, Kenya, and the Association of Southeast Asian Nations (ASEAN) ). **— Page 3 —** ○ Address the physical and reputational…
+- 8 Jun 2023 · [[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)|🟠 Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]] — *Memo* · 1 mention
+    - …for ADD, DRG will provide \$12 million in field allowances for Regional Development Mission for Asia, Colombia, **Dominican Republic**, Kenya, North Macedonia, Serbia, Gambia, and Zambia. POTENTIAL AREAS OF FRONT OFFICE ENGAGEMENT ● In December…
+- 8 Jun 2023 · [[Info Memo Draft - Digital Democracy Update (Jun 2023)|🟠 Info Memo Draft - Digital Democracy Update (Jun 2023)]] — *Memo* · 1 mention
+    - …for ADD, DRG will provide \$12 million in field allowances for Regional Development Mission for Asia, Colombia, **Dominican Republic**, Kenya, North Macedonia, Serbia, Gambia, and Zambia. POTENTIAL AREAS OF FRONT OFFICE ENGAGEMENT ● In December…
+- 9 Jun 2023 · [[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)|🟠 Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]] — *Briefer* · 2 mentions
+    - …providing FY 2022 funding to nine Missions (Kenya, the Gambia, Zambia, North Macedonia, Serbia, Indonesia, RDMA, **Dominican Republic**, and Colombia) this year for Advancing Digital Democracy. ○ We are just launching the design process of the Pro-Info…
+- 16 Jun 2023 · [[Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023)|🟠 Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023)]] — *Briefer* · 1 mention
+    - …for ADD, DRG will provide \$12 million in field allowances for Regional Development Mission for Asia, Colombia, **Dominican Republic**, Kenya, North Macedonia, Serbia, Gambia, and Zambia. POTENTIAL AREAS OF FRONT OFFICE ENGAGEMENT ● In December…
+- 7 Jul 2023 · [[NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)|🟠 NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)]] — *Report* · 2 mentions
+    - …Activity Media Sector Development Activity Cote d'Ivoire, Mali, Rwanda Breakthrough ACTION Ecuador Guatemala, Peru, **Dominican Republic** Venezuela Combatting Disinformation and Developing Digital Citizenship (Ecuador Verifica) CREDIBLE VOICES de la…
+- 14 Aug 2023 · [[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)|🟠 NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]] — *Report* · 1 mention
+    - …Fundamedios - Milstone 5 report FAA No. 7205… h) Resumen proyecto Ecuador Verifica USAID 12) Guatemala, Peru, and **Dominican Republic** CREDIBLE VOICES de la Juventud a) Workplan Year 1 b) Monitoring, Evaluation, and Learning Plan c) Annex 1 - Monitoring…
+- 19 Mar 2024 · [[Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024)|🟠 Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024)]] — *Briefer* · 1 mention
+    - …democracydelivers@usaid.gov on materials related to Democracy Delivers (formerly “Bright Spot”) countries: Armenia, **Dominican Republic**, Ecuador, Malawi, Maldives, Moldova, Nepal, Tanzania, and Zambia. Global Relationship Managers: Seek clearance…
+- 9 Apr 2024 · [[Briefer - DAA Guilarte Meeting with Meta (Central America)|🟠 Briefer - DAA Guilarte Meeting with Meta (Central America)]] — *Briefer* · 1 mention
+    - …work on elections in the region. ● We are monitoring the upcoming elections in the region closely, including the **Dominican Republic** general elections on May 19th; Mexico’s elections on June 2nd, and Venezuela’ elections on July 28th. ○ ASK: With…
+- 3 May 2024 · [[Email - Re- TPP Response (No Further Meta Engagement, May 2024)|🟠 Email - Re: TPP Response (No Further Meta Engagement, May 2024)]] — *Email thread* · 1 mention
+    - …continuously working on improving and adding new organizations. Best, Sandy Argentina Brazil Chile Colombia Costa Rica **Dominican Republic** Guatemala Haiti Jamaica Honduras **— Page 3 —** Mexico Nicaragua Paraguay Peru Venezuela -Democracy, Human Rights…
+
+**OIG reports (1)**
+
+- 17 Sep 2026 · [[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards|🔍 8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]] — *Information brief* · 2 mentions
+    - …assistance to nine audit institutions through GAO's Center for Audit Excellence. It ended the awards for Armenia, the **Dominican Republic**, El Salvador, Georgia, Nepal, the Philippines and Zimbabwe after the January 2025 foreign-assistance pause. \#\#…
 
 ## Organizations
 - [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (1)

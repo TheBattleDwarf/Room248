@@ -15,6 +15,7 @@ text_extraction: "PDF text layer"
 tags: ["document", "briefer", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global]]"]
+countries_mentioned: ["[[Armenia]]", "[[Brazil]]", "[[Dominican Republic]]", "[[Ecuador]]", "[[Ethiopia]]", "[[Georgia]]", "[[Indonesia]]", "[[Malawi]]", "[[Maldives]]", "[[Moldova]]", "[[Nepal]]", "[[Tanzania]]", "[[Ukraine]]", "[[United States]]", "[[Zambia]]"]
 compiled: "2026-12-03"
 social_media: ["[[Advancing Media Literacy for New Digital Arrivals]]", "[[Meta University Challenge (Saring Daring)]]", "[[Social Media Use Index]]"]
 ---
@@ -41,6 +42,11 @@ social_media: ["[[Advancing Media Literacy for New Digital Arrivals]]", "[[Meta 
 
 ## Countries
 [[South Korea|🟢 South Korea]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Armenia|🟢 Armenia]] (1), [[Brazil|🟢 Brazil]] (1), [[Dominican Republic|🟢 Dominican Republic]] (1), [[Ecuador|🟢 Ecuador]] (1), [[Ethiopia|🟢 Ethiopia]] (1), [[Georgia|🟢 Georgia]] (2), [[Indonesia|🟢 Indonesia]] (2), [[Malawi|🟢 Malawi]] (1), [[Maldives|🟢 Maldives]] (1), [[Moldova|🟢 Moldova]] (1), [[Nepal|🟢 Nepal]] (2), [[Tanzania|🟢 Tanzania]] (1), [[Ukraine|🟢 Ukraine]] (1), [[United States|🟢 United States]] (4), [[Zambia|🟢 Zambia]] (1)
 
 ## Topics
 [[Summit for Democracy|🟣 Summit for Democracy]], [[Election Integrity|🟣 Election Integrity]], [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]]

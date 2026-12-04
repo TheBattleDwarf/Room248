@@ -14,6 +14,7 @@ pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread", "batch-2"]
 batch: 2
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-12-03"
 social_media: ["[[Facebook]]", "[[Twitter]]", "[[WhatsApp]]", "[[Social Media Use Index]]"]
 ---
@@ -40,6 +41,11 @@ social_media: ["[[Facebook]]", "[[Twitter]]", "[[WhatsApp]]", "[[Social Media Us
 
 ## Countries
 [[Kenya|🟢 Kenya]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (1)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]], [[Advertising & Demonetization|🟣 Advertising & Demonetization]]

@@ -14,6 +14,7 @@ pages: 7
 text_extraction: "PDF text layer"
 tags: ["document", "presentation", "batch-2"]
 batch: 2
+countries_mentioned: ["[[China]]", "[[Russia]]"]
 compiled: "2026-12-03"
 social_media: ["[[Social Media Use Index]]"]
 ---
@@ -34,6 +35,11 @@ social_media: ["[[Social Media Use Index]]"]
 
 ## Organizations
 [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]], [[USAID Bureau for Legislative and Public Affairs|🔵 USAID Bureau for Legislative and Public Affairs]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[China|🟢 China]] (1), [[Russia|🟢 Russia]] (1)
 
 ## Topics
 [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[Research & Monitoring|🟣 Research & Monitoring]]

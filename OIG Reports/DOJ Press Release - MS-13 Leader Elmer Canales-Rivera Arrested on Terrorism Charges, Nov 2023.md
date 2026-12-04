@@ -19,6 +19,7 @@ pages: 5
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/doj-ms13-arrest"]
 line_items: ["[[Line Item - Reward for MS-13 fugitives (USD 20,000) - United States and El Salvador]]"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-29"
 ---
 
@@ -59,6 +60,11 @@ Each linked note is tagged `#oig/doj-ms13-arrest` and lists this report in its O
 - FBI, Treasury OFAC, DEA, ATF, U.S. Marshals (no vault notes)
 - U.S. Attorney's Offices in other states (members of Joint Task Force Vulcan)
 - Migration & Human Smuggling (MS-13's alleged human smuggling; not tied)
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (32)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

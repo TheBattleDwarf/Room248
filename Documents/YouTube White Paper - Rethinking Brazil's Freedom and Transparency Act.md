@@ -12,6 +12,7 @@ source_file: "brazil-fta-youtube-white-paper-485524789f38.pdf"
 pages: 18
 text_extraction: "PDF text layer"
 tags: ["document", "report"]
+countries_mentioned: ["[[Germany]]"]
 compiled: "2026-11-27"
 universities: ["[[Massachusetts Institute of Technology]]"]
 social_media: ["[[YouTube]]", "[[YouTube Partner Program]]", "[[Social Media Use Index]]"]
@@ -34,6 +35,11 @@ social_media: ["[[YouTube]]", "[[YouTube Partner Program]]", "[[Social Media Use
 
 ## Countries
 [[Brazil|🟢 Brazil]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Germany|🟢 Germany]] (1)
 
 ## Topics
 [[Content Moderation|🟣 Content Moderation]], [[Platform Regulation|🟣 Platform Regulation]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]]

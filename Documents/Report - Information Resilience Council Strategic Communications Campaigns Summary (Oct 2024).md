@@ -15,6 +15,7 @@ text_extraction: "PDF text layer"
 tags: ["document", "report", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - IRC strategic communications campaigns, front-office total (USD 299,000) - Kenya, Serbia, Nepal and Solomon Islands]]", "[[Line Item - Kenya ad pilot, digital ad buys (USD 20,000) - Kenya]]", "[[Line Item - Kenya ad pilot, first week of Facebook ads (USD 2,000) - Kenya]]", "[[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya]]", "[[Line Item - Nepal strategic communications campaign (USD 207,638) - Nepal]]", "[[Line Item - Serbia -Connected- campaign (USD 80,000) - Serbia]]", "[[Line Item - Solomon Islands strategic communications campaign (USD 83,000) - Solomon Islands]]", "[[Line Item - USAID-Kenya FY 2025 ad campaign allocation (USD 60,000) - Kenya]]", "[[Line Item - USAID-Nepal boosted Facebook posts (USD 3,725) - Nepal]]"]
+countries_mentioned: ["[[China]]", "[[Georgia]]", "[[Mali]]", "[[Moldova]]", "[[Papua New Guinea]]", "[[Russia]]", "[[Sudan]]", "[[Ukraine]]", "[[United States]]", "[[Vanuatu]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 social_media: ["[[Facebook]]", "[[Instagram]]", "[[YouTube]]", "[[Social Media Use Index]]"]
@@ -39,6 +40,11 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[YouTube]]", "[[Social Media U
 
 ## Countries
 [[Kenya|🟢 Kenya]], [[Nepal|🟢 Nepal]], [[Serbia|🟢 Serbia]], [[Solomon Islands|🟢 Solomon Islands]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[China|🟢 China]] (2), [[Georgia|🟢 Georgia]] (1), [[Mali|🟢 Mali]] (1), [[Moldova|🟢 Moldova]] (1), [[Papua New Guinea|🟢 Papua New Guinea]] (1), [[Russia|🟢 Russia]] (1), [[Sudan|🟢 Sudan]] (1), [[Ukraine|🟢 Ukraine]] (1), [[United States|🟢 United States]] (13), [[Vanuatu|🟢 Vanuatu]] (1)
 
 ## Topics
 [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]], [[Advertising & Demonetization|🟣 Advertising & Demonetization]], [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]]

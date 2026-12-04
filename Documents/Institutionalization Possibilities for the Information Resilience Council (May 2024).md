@@ -14,6 +14,7 @@ pages: 3
 text_extraction: "PDF text layer"
 tags: ["document", "policy-draft", "batch-2"]
 batch: 2
+countries_mentioned: ["[[China]]"]
 compiled: "2026-12-03"
 ---
 
@@ -33,6 +34,11 @@ compiled: "2026-12-03"
 
 ## Organizations
 [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]], [[USAID Bureau for Policy, Planning and Learning|🔵 USAID Bureau for Policy, Planning and Learning]], [[USAID Office of Security|🔵 USAID Office of Security]], [[USAID Bureau for Legislative and Public Affairs|🔵 USAID Bureau for Legislative and Public Affairs]], [[USAID DRG Bureau|🔵 USAID DRG Bureau]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[China|🟢 China]] (1)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]]

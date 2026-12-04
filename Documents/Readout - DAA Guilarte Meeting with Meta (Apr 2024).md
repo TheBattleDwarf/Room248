@@ -12,6 +12,7 @@ source_file: "readout-daa-guilarte-meeting-with-meta-da6c8b92c660.pdf"
 pages: 3
 text_extraction: "PDF text layer"
 tags: ["document", "meeting-notes"]
+countries_mentioned: ["[[Colombia]]", "[[Nicaragua]]"]
 compiled: "2026-11-27"
 financial_institutions: ["[[Mastercard]]"]
 social_media: ["[[Meta Trusted Partner Program]]"]
@@ -37,6 +38,11 @@ social_media: ["[[Meta Trusted Partner Program]]"]
 
 ## Countries
 [[Mexico|🟢 Mexico]], [[Honduras|🟢 Honduras]], [[El Salvador|🟢 El Salvador]], [[Guatemala|🟢 Guatemala]], [[Panama|🟢 Panama]], [[Dominican Republic|🟢 Dominican Republic]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Colombia|🟢 Colombia]] (3), [[Nicaragua|🟢 Nicaragua]] (4)
 
 ## Topics
 [[Platform Engagement|🟣 Platform Engagement]], [[Election Integrity|🟣 Election Integrity]], [[Media & Digital Literacy|🟣 Media & Digital Literacy]], [[Migration & Human Smuggling|🟣 Migration & Human Smuggling]]

@@ -12,6 +12,7 @@ source_file: "notes-from-youtube-call-on-violence-and-atrocity-prevention-april-
 pages: 8
 text_extraction: "PDF text layer + OCR (3 pages)"
 tags: ["document", "meeting-notes"]
+countries_mentioned: ["[[Brazil]]", "[[Singapore]]", "[[Thailand]]", "[[Ukraine]]"]
 compiled: "2026-11-27"
 social_media: ["[[YouTube]]", "[[YouTube Partner Program]]", "[[YouTube Trusted Flagger Program]]"]
 ---
@@ -36,6 +37,11 @@ social_media: ["[[YouTube]]", "[[YouTube Partner Program]]", "[[YouTube Trusted 
 
 ## Countries
 [[Burma|🟢 Burma]], [[Bangladesh|🟢 Bangladesh]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Brazil|🟢 Brazil]] (1), [[Singapore|🟢 Singapore]] (1), [[Thailand|🟢 Thailand]] (1), [[Ukraine|🟢 Ukraine]] (1)
 
 ## Topics
 [[Atrocity Prevention|🟣 Atrocity Prevention]], [[Content Moderation|🟣 Content Moderation]], [[Platform Engagement|🟣 Platform Engagement]], [[Interagency Coordination|🟣 Interagency Coordination]]

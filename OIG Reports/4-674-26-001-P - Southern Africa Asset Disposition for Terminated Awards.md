@@ -19,6 +19,7 @@ pages: 25
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/southern-africa-assets"]
 line_items: ["[[Line Item - USAID Southern Africa award portfolio (about USD 2.9 billion) - Southern Africa]]", "[[Line Item - Southern Africa asset examples (vehicles and a mobile clinic) (about USD 175,000) - Southern Africa]]", "[[Line Item - USAID award terminations, 2025 (over USD 76.5 billion of USD 159 billion) - Global]]", "[[Line Item - USAID Southern Africa terminated-award assets (USD 28.7 million) - Southern Africa]]", "[[Line Item - Southern Africa high-value asset tables (appendices) (614 assets, purchase prices USD 10,000–USD 198,394) - Southern Africa]]", "[[Line Item - Asset disposition thresholds (USD 500) - Global]]"]
+countries_mentioned: ["[[Egypt]]", "[[El Salvador]]", "[[Haiti]]", "[[Pakistan]]", "[[Philippines]]", "[[South Africa]]", "[[Thailand]]", "[[Ukraine]]", "[[United States]]"]
 compiled: "2026-11-29"
 ---
 
@@ -65,6 +66,11 @@ Each linked note is tagged `#oig/southern-africa-assets` and lists this report i
 
 ## Passing mentions (not tagged)
 - South Africa and the other Southern Africa countries (no vault notes)
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Egypt|🟢 Egypt]] (1), [[El Salvador|🟢 El Salvador]] (1), [[Haiti|🟢 Haiti]] (1), [[Pakistan|🟢 Pakistan]] (1), [[Philippines|🟢 Philippines]] (1), [[South Africa|🟢 South Africa]] (13), [[Thailand|🟢 Thailand]] (1), [[Ukraine|🟢 Ukraine]] (1), [[United States|🟢 United States]] (19)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

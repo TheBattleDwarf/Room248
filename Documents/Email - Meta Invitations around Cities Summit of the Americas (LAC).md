@@ -12,6 +12,7 @@ source_file: "re-follow-up-on-usaid-lac-planning-around-rightscon-7b9a58517239.p
 pages: 8
 text_extraction: "PDF text layer + OCR (4 pages)"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[Costa Rica]]", "[[Guatemala]]", "[[Mexico]]"]
 compiled: "2026-11-27"
 ---
 
@@ -35,6 +36,11 @@ compiled: "2026-11-27"
 
 ## Countries
 [[United States|🟢 United States]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Costa Rica|🟢 Costa Rica]] (2), [[Guatemala|🟢 Guatemala]] (1), [[Mexico|🟢 Mexico]] (1)
 
 ## Topics
 [[Platform Engagement|🟣 Platform Engagement]]

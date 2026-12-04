@@ -5,7 +5,7 @@ title: "Line Item - U.S. humanitarian aid announced for Gaza and the West Bank (
 amount: "$100 million"
 status: "Announced (18 Oct 2023)"
 kind: "U.S. government appropriation"
-where: ["West Bank and Gaza"]
+where: ["[[West Bank and Gaza]]"]
 period: "18 Oct 2023"
 sources: ["[[Fraud Awareness - Diversion of Gaza Aid to Hamas and Other Terrorist Groups, Nov 2023]]"]
 source_count: 1
@@ -22,7 +22,7 @@ compiled: "2026-12-04"
 | Amount | \$100 million |
 | Status | Announced (18 Oct 2023) |
 | Kind | U.S. government appropriation |
-| Where | West Bank and Gaza |
+| Where | [[West Bank and Gaza\|🟢 West Bank and Gaza]] |
 | When | 18 Oct 2023 |
 | Mentioned in | 1 note |
 

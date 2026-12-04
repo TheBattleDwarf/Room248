@@ -14,6 +14,7 @@ pages: 8
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread", "batch-2"]
 batch: 2
+countries_mentioned: ["[[Chad]]", "[[Georgia]]", "[[North Macedonia]]", "[[United States]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 social_media: ["[[Facebook]]", "[[Georgia Information Integrity Project]]"]
@@ -38,6 +39,11 @@ social_media: ["[[Facebook]]", "[[Georgia Information Integrity Project]]"]
 
 ## Organizations
 [[NORC at the University of Chicago|🔵 NORC at the University of Chicago]], [[USAID DRG Bureau|🔵 USAID DRG Bureau]], [[USAID Europe & Eurasia Bureau|🔵 USAID Europe & Eurasia Bureau]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Chad|🟢 Chad]] (1), [[Georgia|🟢 Georgia]] (1), [[North Macedonia|🟢 North Macedonia]] (1), [[United States|🟢 United States]] (2)
 
 ## Topics
 [[Research & Monitoring|🟣 Research & Monitoring]], [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]]

@@ -12,6 +12,7 @@ source_file: "re-usaid-presentation-april-tech-breakfast-93e918551dfa.pdf"
 pages: 2
 text_extraction: "OCR"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 social_media: ["[[Twitter]]"]
 ---
@@ -36,6 +37,11 @@ social_media: ["[[Twitter]]"]
 
 ## Countries
 [[Colombia|🟢 Colombia]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (1)
 
 ## Topics
 [[Platform Engagement|🟣 Platform Engagement]], [[Internet Freedom|🟣 Internet Freedom]]

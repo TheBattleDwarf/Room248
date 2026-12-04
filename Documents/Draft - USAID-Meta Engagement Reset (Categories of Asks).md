@@ -12,6 +12,7 @@ source_file: "usaid-meta-engagement-1721f9590765.pdf"
 pages: 15
 text_extraction: "PDF text layer"
 tags: ["document", "policy-draft"]
+countries_mentioned: ["[[Belarus]]", "[[Benin]]", "[[Burkina Faso]]", "[[Costa Rica]]", "[[Côte d'Ivoire]]", "[[El Salvador]]", "[[Ghana]]", "[[Guinea]]", "[[Haiti]]", "[[Honduras]]", "[[Jamaica]]", "[[Libya]]", "[[Mexico]]", "[[Moldova]]", "[[Mozambique]]", "[[Nicaragua]]", "[[Papua New Guinea]]", "[[Peru]]", "[[Slovakia]]", "[[Togo]]"]
 compiled: "2026-11-27"
 media: ["[[BBC]]", "[[International Fact-Checking Network]]"]
 financial_institutions: ["[[Development Bank of Latin America (CAF)]]", "[[Inter-American Development Bank]]"]
@@ -35,6 +36,11 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[WhatsApp]]", "[[El Kul]]", "[
 
 ## Countries
 [[Guatemala|🟢 Guatemala]], [[Jordan|🟢 Jordan]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Belarus|🟢 Belarus]] (2), [[Benin|🟢 Benin]] (1), [[Burkina Faso|🟢 Burkina Faso]] (1), [[Costa Rica|🟢 Costa Rica]] (1), [[Côte d'Ivoire|🟢 Côte d'Ivoire]] (1), [[El Salvador|🟢 El Salvador]] (1), [[Ghana|🟢 Ghana]] (1), [[Guinea|🟢 Guinea]] (1), [[Haiti|🟢 Haiti]] (2), [[Honduras|🟢 Honduras]] (1), [[Jamaica|🟢 Jamaica]] (1), [[Libya|🟢 Libya]] (5), [[Mexico|🟢 Mexico]] (1), [[Moldova|🟢 Moldova]] (1), [[Mozambique|🟢 Mozambique]] (1), [[Nicaragua|🟢 Nicaragua]] (1), [[Papua New Guinea|🟢 Papua New Guinea]] (1), [[Peru|🟢 Peru]] (3), [[Slovakia|🟢 Slovakia]] (6), [[Togo|🟢 Togo]] (1)
 
 ## Topics
 [[Platform Engagement|🟣 Platform Engagement]], [[Gendered Disinformation|🟣 Gendered Disinformation]], [[Migration & Human Smuggling|🟣 Migration & Human Smuggling]], [[Media & Digital Literacy|🟣 Media & Digital Literacy]], [[Staff & Partner Security|🟣 Staff & Partner Security]]

@@ -14,6 +14,7 @@ pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread", "batch-2"]
 batch: 2
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 social_media: ["[[Signal]]"]
@@ -41,6 +42,11 @@ social_media: ["[[Signal]]"]
 
 ## Countries
 [[Belarus|🟢 Belarus]], [[Russia|🟢 Russia]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (1)
 
 ## Topics
 [[Research & Monitoring|🟣 Research & Monitoring]], [[Independent Media|🟣 Independent Media]], [[Foreign Malign Influence|🟣 Foreign Malign Influence]]

@@ -12,6 +12,7 @@ source_file: "re-usaid-and-whatsapp-e2ae851c17ec.pdf"
 pages: 2
 text_extraction: "OCR"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 social_media: ["[[Facebook]]", "[[WhatsApp]]"]
 ---
@@ -33,6 +34,11 @@ social_media: ["[[Facebook]]", "[[WhatsApp]]"]
 
 ## Organizations
 [[WhatsApp|📱 WhatsApp]], [[Facebook|📱 Facebook]], [[CDC|🔵 CDC]], [[USAID Office of the Chief Information Officer|🔵 USAID Office of the Chief Information Officer]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (2)
 
 ## Topics
 [[Platform Engagement|🟣 Platform Engagement]], [[COVID-19 Information|🟣 COVID-19 Information]]

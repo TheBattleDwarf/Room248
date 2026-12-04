@@ -12,6 +12,7 @@ source_file: "signed-by-usaid-usaid-tip-mou-final-df857f2ed447.pdf"
 pages: 5
 text_extraction: "PDF text layer"
 tags: ["document", "agreement"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 universities: ["[[Telkom University]]"]
 states: ["[[Massachusetts]]", "[[Washington, D.C.]]"]
@@ -34,6 +35,11 @@ states: ["[[Massachusetts]]", "[[Washington, D.C.]]"]
 
 ## Countries
 [[Philippines|🟢 Philippines]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (5)
 
 ## Topics
 [[Digital Democracy|🟣 Digital Democracy]]

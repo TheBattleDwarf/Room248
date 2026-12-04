@@ -10,6 +10,7 @@ nodes_with_notes: 219
 tied_notes: ["[[Election Integrity]]", "[[Facebook]]", "[[Mark Zuckerberg]]", "[[Google]]", "[[National Science Foundation]]", "[[IBM]]", "[[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]]", "[[NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)]]"]
 tags: ["map", "map/eric"]
 line_items: ["[[Line Item - Chan Zuckerberg Initiative funding to CEIR (more than USD 70 million) - United States]]", "[[Line Item - ERIC membership fees and budget (USD 25,000) - United States]]"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 universities: ["[[Barnard College]]", "[[California State University, Fresno]]", "[[Massachusetts Institute of Technology]]", "[[New York University]]", "[[Princeton University]]", "[[Rutgers University]]", "[[University of California, Berkeley]]"]
 states: ["[[Alabama]]", "[[Alaska]]", "[[Arizona]]", "[[California]]", "[[Colorado]]", "[[Connecticut]]", "[[Delaware]]", "[[Florida]]", "[[Georgia (U.S. state)]]", "[[Illinois]]", "[[Iowa]]", "[[Kentucky]]", "[[Louisiana]]", "[[Maine]]", "[[Maryland]]", "[[Massachusetts]]", "[[Michigan]]", "[[Minnesota]]", "[[Missouri]]", "[[Nevada]]", "[[New Jersey]]", "[[New Mexico]]", "[[Ohio]]", "[[Oregon]]", "[[Pennsylvania]]", "[[Rhode Island]]", "[[South Carolina]]", "[[Texas]]", "[[Utah]]", "[[Vermont]]", "[[Virginia]]", "[[Washington (state)]]", "[[Washington, D.C.]]", "[[West Virginia]]", "[[Wisconsin]]"]
@@ -68,6 +69,11 @@ These names appear only in incidental text, such as a biography or a list, so th
 
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[LinkedIn|📱 LinkedIn]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (3)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

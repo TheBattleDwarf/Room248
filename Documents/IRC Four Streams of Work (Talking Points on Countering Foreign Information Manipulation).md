@@ -14,6 +14,7 @@ pages: 4
 text_extraction: "PDF text layer"
 tags: ["document", "talking-points", "batch-2"]
 batch: 2
+countries_mentioned: ["[[Indonesia]]", "[[Yemen]]"]
 compiled: "2026-12-03"
 social_media: ["[[Meta University Challenge (Saring Daring)]]"]
 ---
@@ -37,6 +38,11 @@ social_media: ["[[Meta University Challenge (Saring Daring)]]"]
 
 ## Countries
 [[Philippines|🟢 Philippines]], [[China|🟢 China]], [[Lebanon|🟢 Lebanon]], [[Libya|🟢 Libya]], [[Kenya|🟢 Kenya]], [[Russia|🟢 Russia]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Indonesia|🟢 Indonesia]] (3), [[Yemen|🟢 Yemen]] (2)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Foreign Malign Influence|🟣 Foreign Malign Influence]], [[Fact-Checking|🟣 Fact-Checking]], [[Media & Digital Literacy|🟣 Media & Digital Literacy]], [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]]

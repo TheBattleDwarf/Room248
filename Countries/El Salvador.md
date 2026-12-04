@@ -3,6 +3,9 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Latin America & Caribbean"
 document_count: 21
+subject_count: 23
+mention_count: 28
+mentioned_in: ["[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]]", "[[Email - Re- Summit of Americas (Meta Meeting Request)]]", "[[Session Design - Democracy and Anticorruption- Backsliding and Opportunities (MD Conference)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Email - Update on MDM-Related DRI Efforts (Dec 2022)]]", "[[Draft - USAID-Meta Engagement Reset (Categories of Asks)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Email - Sub-IPC on Tech, Atrocity Prevention and Key Events (Full Thread)]]", "[[Email - Sub-IPC on Tech, Atrocity Prevention and Key Events (Clearances)]]", "[[Memo - Information Resilience Mission Findings Read-Out (Backup Draft, May 2023)]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)]]", "[[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]]", "[[Talking Points - Agency Information Integrity and Resilience OKRs Session (Sep 2023)]]", "[[Draft Outline - Information Integrity and Resilience Technical Update (Disinformation Primer Update, 2024)]]", "[[5-000-26-001-P - Philippines Asset Disposition for Terminated Awards]]", "[[5-000-26-002-P - Thailand Asset Disposition for Terminated Awards]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]]", "[[4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards]]", "[[1-000-26-002-A - Interest Payments to Vendors in 2025]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026]]", "[[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]]", "[[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]]", "[[1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
 tags: ["country", "latin-america-caribbean", "oig/doj-ventilator-theft", "oig/doj-ms13-arrest"]
 oig_reports: ["[[DOJ Press Release - Miami Men Sentenced for Stealing USAID Ventilators Bound for El Salvador, Feb 2022]]", "[[DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023]]"]
 line_items: ["[[Line Item - Private-sector commitments for Central America (USD 1 billion) - Central America]]", "[[Line Item - Northern Triangle assistance, FY 2013–2018 (about USD 2.4 billion) - Northern Triangle]]", "[[Line Item - Reward for MS-13 fugitives (USD 20,000) - United States and El Salvador]]", "[[Line Item - Stolen USAID ventilators bound for El Salvador (approximately USD 3 million) - El Salvador and United States]]"]
@@ -11,9 +14,13 @@ compiled: "2026-11-27"
 
 # 🟢 El Salvador
 
-> Latin America & Caribbean. Named in 21 documents.
+> Latin America & Caribbean. Subject of 23 notes; mentioned in 28 others.
 
-## Documents
+## Subject of
+Notes that are about El Salvador: tagged with it when they were compiled, or named in the title.
+
+**Documents (21)**
+
 - 2021 · [[Consolidated Q&A - Confirmation Hot Topics (DRG Input)|🟠 Consolidated Q&A - Confirmation Hot Topics (DRG Input)]] — *Talking points*
 - 2021 · [[Meta Northern Triangle Deep Dive Follow-Up|🟠 Meta Northern Triangle Deep Dive Follow-Up]] — *Briefer*
 - 20 Mar 2021 · [[Email - Question Regarding Facebook Groups that Target Migrants|🟠 Email - Question Regarding Facebook Groups that Target Migrants]] — *Email thread*
@@ -35,6 +42,76 @@ compiled: "2026-11-27"
 - 9 Apr 2024 · [[Briefer - DAA Guilarte Meeting with Meta (Central America)|🟠 Briefer - DAA Guilarte Meeting with Meta (Central America)]] — *Briefer*
 - 9 Apr 2024 · [[Readout - DAA Guilarte Meeting with Meta (Apr 2024)|🟠 Readout - DAA Guilarte Meeting with Meta (Apr 2024)]] — *Meeting notes*
 - 8 May 2024 · [[Draft Tip Sheet - How Social and Behavior Change Approaches Support Information Integrity and Resilience (May 2024)|🟠 Draft Tip Sheet - How Social and Behavior Change Approaches Support Information Integrity and Resilience (May 2024)]] — *Policy draft*
+
+**OIG reports (2)**
+
+- 4 Feb 2022 · [[DOJ Press Release - Miami Men Sentenced for Stealing USAID Ventilators Bound for El Salvador, Feb 2022|🔍 DOJ Press Release - Miami Men Sentenced for Stealing USAID Ventilators Bound for El Salvador, Feb 2022]] — *DOJ press release (sentencing)*
+- 15 Nov 2023 · [[DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023|🔍 DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023]] — *DOJ press release (arrest)*
+
+## Mentioned in
+Notes that name El Salvador in their text but are not about it. Each quotes the first mention.
+
+**Documents (16)**
+
+- May 2021 · [[Disinformation Activity Data Sheet (Agency Inventory)|🟠 Disinformation Activity Data Sheet (Agency Inventory)]] — *Spreadsheet* · 3 mentions
+    - …Disinformation Activity Data Sheet Award Number: Activity Name: OU of issue Country of Activity: LAC Dates of Activity: **El Salvador** and Peru Funding Amount: Fiscal Year / Funding Type AOR / Contacts: Implementing Partner(s) / POC: The Metropolitan…
+- 1 Mar 2022 · [[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)|🟠 Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]] — *Briefer* · 1 mention
+    - …authoritarian leaders are adopting tactics from one another. Better understanding the disinformation tactics used in **El Salvador** or Nicaragua may enable us to predict, detect, and counter these approaches in other countries in Central or South…
+- 7 Jun 2022 · [[Email - Re- Summit of Americas (Meta Meeting Request)|🟠 Email - Re: Summit of Americas (Meta Meeting Request)]] — *Email thread* · 1 mention
+    - …and establishing an initial 3-year commitment to train 250,000 youth, entrepreneurs and small business owners in **El Salvador**, Guatemala, and Honduras, as well as another 100,000 in Costa Rica, Dominican Republic, and Panama, by July 2025.…
+- 25 Oct 2022 · [[Session Design - Democracy and Anticorruption- Backsliding and Opportunities (MD Conference)|🟠 Session Design - Democracy and Anticorruption: Backsliding and Opportunities (MD Conference)]] — *Briefer* · 1 mention
+    - …Laura Pavlovic, Deputy Director/DRG Center/DDI Ryan Washburn, Mission Director Chris Cushing, Mission Director, **El Salvador** Questions to ask group: 1. What diplomatic efforts or strategies have you used to address democratic backsliding…
+- Dec 2022 · [[Authoritarianism Reading List (Dec 2022)|🟠 Authoritarianism Reading List (Dec 2022)]] — *Reading list* · 2 mentions
+    - …democratic economic liberal model. ● Melendez-Sanchez, Manuel. “Latin America Erupts: Millennial Authoritarianism in **El Salvador**.” Journal of Democracy 32, no. 3 (July 2021): 19-32. 67 **— Page 68 —** Argues that Nayib Bukele managed to rise…
+- 12 Dec 2022 · [[Email - Update on MDM-Related DRI Efforts (Dec 2022)|🟠 Email - Update on MDM-Related DRI Efforts (Dec 2022)]] — *Email thread* · 2 mentions
+    - …**— Page 6 —** Middle East Mission Pakistan Google Vault - Update on MDM related DRI efforts Interview Complete: **El Salvador**- Still needs notes and write-up India- I don't have access; unsure Iraq- Still needs notes and write-ups (Kris…
+- 2023 · [[Draft - USAID-Meta Engagement Reset (Categories of Asks)|🟠 Draft - USAID-Meta Engagement Reset (Categories of Asks)]] — *Policy draft* · 1 mention
+    - …information on such activity to EMBs and Michael McNulty (mmcnulty@usaid.gov) **— Page 6 —** DRAFT PREDECISIONAL LAC-CAM **El Salvador** Guatemala other key election stakeholders? ● How does one report suspected disinfo or otherwise flag content that…
+- 10 Jan 2023 · [[Democratic Openings FY23 Country List (SEGA Work Order 3)|🟠 Democratic Openings FY23 Country List (SEGA Work Order 3)]] — *Report* · 8 mentions
+    - …OPENING IN 2022 – 2023 V-DEM LIBERAL DEMOCRACY SCORE IN 2021 (“v2x_libdem”) COMBINED SCORES Extremely Unlikely **El Salvador** 0.276 0.215 0.244 Tanzania 0.185 0.314 0.241 Togo 0.231 0.196 0.213 Nigeria 0.159 0.340 0.233 Benin 0.273 0.280…
+- 27 Jan 2023 · [[Email - Sub-IPC on Tech, Atrocity Prevention and Key Events (Full Thread)|🟠 Email - Sub-IPC on Tech, Atrocity Prevention and Key Events (Full Thread)]] — *Email thread* · 27 mentions
+    - …order) are: 1. Burma 2. Bangladesh 3. Pakistan 4. Zimbabwe 5. Democratic Republic of Congo 6. Ethiopia 7. Mali 8. **El Salvador** Thanks all for your support, and hopefully for your understanding with the unreasonable deadline, Garth Garth…
+- 2 Feb 2023 · [[Email - Sub-IPC on Tech, Atrocity Prevention and Key Events (Clearances)|🟠 Email - Sub-IPC on Tech, Atrocity Prevention and Key Events (Clearances)]] — *Email thread* · 3 mentions
+    - …test case/proof of concept while watching the other four for possible engangement. Other countries are Zimbabwe, **El Salvador**, and the Democratic Republic of Congo. 1. If missions agree, I think we should advocate for an Asia country to…
+- May 2023 · [[Memo - Information Resilience Mission Findings Read-Out (Backup Draft, May 2023)|🟠 Memo - Information Resilience Mission Findings Read-Out (Backup Draft, May 2023)]] — *Report* · 1 mention
+    - …territory or attacks on cultural identity feed into disinformation narratives in a number of places including in **El Salvador**, all former Soviet republics and Central and Eastern Europe. Some interviewees shared the role that nationalism…
+- 8 Jun 2023 · [[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)|🟠 Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]] — *Memo* · 3 mentions
+    - …Indonesia Uganda Macedonia Kazakhstan Moldova Philippines Serbia Tajikistan Ukraine Uzbekistan MENA Iraq Libya LAC **El Salvador** Peru **— Page 11 · OCR —** Mission Consultations Core Questions: Mission Experience Programs Communications Operational…
+- 7 Jul 2023 · [[NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)|🟠 NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)]] — *Report* · 1 mention
+    - …Asia EE LAC FY2022 Q3 f. CSM STAND FY2022 Q4 Asia EE LAC Annual Report g. CSM STAND Asia-EE-LAC FY2023 Q1 h. CEA **El Salvador** CSM-STAND Learning Agenda Development Feb 2023 i. CSM STAND Africa-MENA FY2022 Q1 j. CSM STAND Africa-MENA FY2022…
+- 14 Aug 2023 · [[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)|🟠 NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]] — *Report* · 1 mention
+    - …Asia EE LAC FY2022 Q3 f) CSM STAND FY2022 Q4 Asia EE LAC Annual Report g) CSM STAND Asia-EE-LAC FY2023 Q1 h) CEA **El Salvador** CSM-STAND Learning Agenda Development Feb 2023 i) CSM STAND Africa-MENA FY2022 Q1 j) CSM STAND Africa-MENA FY2022…
+- 28 Sep 2023 · [[Talking Points - Agency Information Integrity and Resilience OKRs Session (Sep 2023)|🟠 Talking Points - Agency Information Integrity and Resilience OKRs Session (Sep 2023)]] — *Talking points* · 1 mention
+    - …to build the structures that can help ensure the security of all USAID missions, programs, and partners. ■ In **El Salvador**, I heard from the mission about how information manipulation has led to a lack of trust in USAID’s work and threats…
+- 2024 · [[Draft Outline - Information Integrity and Resilience Technical Update (Disinformation Primer Update, 2024)|🟠 Draft Outline - Information Integrity and Resilience Technical Update (Disinformation Primer Update, 2024)]] — *Policy draft* · 1 mention
+    - …Sahel 12/11/23 8:00 am 12/12/23 8:00 am 12/13/23 9:00 am 12/13/23 4:00 pm West Africa Ukraine Zimbabwe Nicaragua/**El Salvador** 12/13/23 8:00 pm 12/18/23 8:00 pm 12/21/23 9:00 am (TBC) Philippines Indonesia Moldova Attendees Ainura Zhamiyeva…
+
+**OIG reports (12)**
+
+- 9 Mar 2026 · [[5-000-26-001-P - Philippines Asset Disposition for Terminated Awards|🔍 5-000-26-001-P - Philippines Asset Disposition for Terminated Awards]] — *Audit (performance)* · 1 mention
+    - …portfolio of 33 programmatic awards worth about \$600 1 The other seven audits cover USAID missions for Egypt, **El Salvador**, Haiti, Pakistan, Southern Africa, and Ukraine, and the Regional Development Mission for Asia located in Thailand.…
+- 11 Mar 2026 · [[5-000-26-002-P - Thailand Asset Disposition for Terminated Awards|🔍 5-000-26-002-P - Thailand Asset Disposition for Terminated Awards]] — *Audit (performance)* · 1 mention
+    - …A provides more detail on our scope and methodology. 1 The other seven audits cover USAID missions for Egypt, **El Salvador**, Haiti, Pakistan, Southern Africa, Ukraine, and the Philippines. 2 USAID/RDMA was a regional mission with awards…
+- 31 Mar 2026 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …United States. State OIG and USAID OIG investigators worked on cases related to OES/OFS from Washington, D.C., **El Salvador**, Germany, Israel, South Africa, and Thailand. During this reporting period, investigative branches of the Lead…
+- 31 Mar 2026 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …the United States. State OIG and USAID OIG investigators worked on cases related to OIR from Washington, D.C., **El Salvador**, Germany, Israel, South Africa, and Thailand. During this quarter, investigative branches of the Lead IG agencies…
+- 22 Apr 2026 · [[4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards|🔍 4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards]] — *Audit (performance)* · 1 mention
+    - …Actions of the Republic of South Africa, February 7, 2025. 2 The other seven audits cover USAID missions for Egypt, **El Salvador**, Haiti, Pakistan, the Philippines, Ukraine and the Regional Development Mission for Asia located in Thailand.…
+- 5 May 2026 · [[1-000-26-002-A - Interest Payments to Vendors in 2025|🔍 1-000-26-002-A - Interest Payments to Vendors in 2025]] — *Management advisory* · 1 mention
+    - …these smaller historical fluctuations as part of this advisory. USAID Office of Inspector General San Salvador, **El Salvador** oig.usaid.gov **— Page 2 —** pay interest penalties to vendors when payments are late.3 Under the PPA, interest…
+- 30 Jun 2026 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …United States. State OIG and USAID OIG investigators worked on cases related to OES/OFS from Washington, D.C., **El Salvador**, Germany, Israel, South Africa, and Thailand. Regarding OES/OFS during this reporting period, investigative branches…
+- 30 Jun 2026 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …the United States. State OIG and USAID OIG investigators worked on cases related to OIR from Washington, D.C., **El Salvador**, Germany, Israel, South Africa, and Thailand. During this quarter, investigative branches of the Lead IG agencies…
+- 24 Aug 2026 · [[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs|🔍 8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]] — *Information brief* · 1 mention
+    - …headquarters in Washington, DC, and regional offices in Pretoria, South Africa; Bangkok, Thailand; and San Salvador, **El Salvador**. Pursuant to Pub. L. No. 117-263 § 5274, USAID OIG provides nongovernmental organizations and businesses specifically…
+- 17 Sep 2026 · [[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards|🔍 8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]] — *Information brief* · 3 mentions
+    - …institutions through GAO's Center for Audit Excellence. It ended the awards for Armenia, the Dominican Republic, **El Salvador**, Georgia, Nepal, the Philippines and Zimbabwe after the January 2025 foreign-assistance pause. \#\# Considerations…
+- 22 Sep 2026 · [[1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff|🔍 1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff]] — *Management advisory* · 1 mention
+    - …Employment Terminations of Locally Employed Staff, January 7, 2026. USAID Office of Inspector General San Salvador, **El Salvador** http://oig.usaid.gov/ **— Page 2 —** State’s Bureau of the Comptroller and Global Financial Services administered…
+- 3 Nov 2026 · [[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards|🔍 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]] — *Evaluation* · 1 mention
+    - …commodities would expire before they could be used. In addition, our series of audits of USAID’s asset disposition in **El Salvador**, Southern Africa, and Thailand identified challenges related to limited knowledgeable staff, incomplete asset…
 
 ## Organizations
 - [[USAID LAC Bureau|🔵 USAID LAC Bureau]] (10)
@@ -78,11 +155,6 @@ compiled: "2026-11-27"
 
 ## Social media
 - **Programs, accounts and influencers here:** [[Boost Your Cause|📱 Boost Your Cause]]
-
-## OIG reports
-
-- 4 Feb 2022 · [[DOJ Press Release - Miami Men Sentenced for Stealing USAID Ventilators Bound for El Salvador, Feb 2022|🔍 DOJ Press Release - Miami Men Sentenced for Stealing USAID Ventilators Bound for El Salvador, Feb 2022]] — DOJ press release (sentencing)
-- 15 Nov 2023 · [[DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023|🔍 DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023]] — DOJ press release (arrest)
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

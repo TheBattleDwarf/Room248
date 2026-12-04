@@ -19,6 +19,7 @@ pages: 23
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/key-lessons"]
 line_items: ["[[Line Item - Development Finance Corporation budget (USD 205 billion) - Global]]", "[[Line Item - DRC Ebola response funding (USD 13 million) - Democratic Republic of the Congo]]", "[[Line Item - Active former USAID awards by sector (USD 23.5 billion health) - Global]]", "[[Line Item - Ethiopia humanitarian assistance without a monitoring plan (USD 1.5 billion) - Ethiopia]]", "[[Line Item - Excess supply inventory (USD 4.6 million) - Global]]", "[[Line Item - Family planning commodities stored in Belgium (USD 9.7 million) - Belgium]]", "[[Line Item - Late-payment interest paid to vendors, 2025 (more than USD 8.9 million) - Global]]", "[[Line Item - USAID award portfolio status after the 2025 terminations (USD 116.1 billion) - Global]]", "[[Line Item - Active former USAID awards by country (table) (USD 785,779,425) - Multiple countries]]"]
+countries_mentioned: ["[[Afghanistan]]", "[[Bangladesh]]", "[[Belgium]]", "[[Burma]]", "[[Chad]]", "[[Democratic Republic of the Congo]]", "[[Egypt]]", "[[El Salvador]]", "[[Iraq]]", "[[Jordan]]", "[[Kenya]]", "[[Liberia]]", "[[Malawi]]", "[[Mozambique]]", "[[Nigeria]]", "[[Syria]]", "[[Tanzania]]", "[[Thailand]]", "[[United States]]", "[[West Bank and Gaza]]", "[[Yemen]]"]
 compiled: "2026-11-29"
 ---
 
@@ -70,6 +71,11 @@ Each linked note is tagged `#oig/key-lessons` and lists this report in its OIG r
 ## Passing mentions (not tagged)
 - West Bank and Gaza, Democratic Republic of the Congo, Egypt (no vault notes)
 - Independent Media (only as a program-area line in Appendix A)
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Afghanistan|🟢 Afghanistan]] (3), [[Bangladesh|🟢 Bangladesh]] (1), [[Belgium|🟢 Belgium]] (3), [[Burma|🟢 Burma]] (1), [[Chad|🟢 Chad]] (3), [[Democratic Republic of the Congo|🟢 Democratic Republic of the Congo]] (3), [[Egypt|🟢 Egypt]] (3), [[El Salvador|🟢 El Salvador]] (1), [[Iraq|🟢 Iraq]] (6), [[Jordan|🟢 Jordan]] (3), [[Kenya|🟢 Kenya]] (3), [[Liberia|🟢 Liberia]] (1), [[Malawi|🟢 Malawi]] (1), [[Mozambique|🟢 Mozambique]] (1), [[Nigeria|🟢 Nigeria]] (1), [[Syria|🟢 Syria]] (3), [[Tanzania|🟢 Tanzania]] (1), [[Thailand|🟢 Thailand]] (1), [[United States|🟢 United States]] (34), [[West Bank and Gaza|🟢 West Bank and Gaza]] (2), [[Yemen|🟢 Yemen]] (4)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

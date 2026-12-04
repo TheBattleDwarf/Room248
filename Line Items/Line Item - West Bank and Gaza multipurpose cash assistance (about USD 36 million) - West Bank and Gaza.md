@@ -5,7 +5,7 @@ title: "Line Item - West Bank and Gaza multipurpose cash assistance (about USD 3
 amount: "about $36 million ($35,995,614); $29,995,614 obligated; $5,131,460 spent"
 status: "Awarded FY 2024 (83% obligated, 14% spent by 30 Sep 2024)"
 kind: "Oversight finding"
-where: ["West Bank and Gaza"]
+where: ["[[West Bank and Gaza]]"]
 period: "FY 2024"
 sources: ["[[9-000-26-002-P - West Bank and Gaza Cash Assistance and Fraud Risk]]"]
 source_count: 1
@@ -22,7 +22,7 @@ compiled: "2026-12-04"
 | Amount | about \$36 million (\$35,995,614); \$29,995,614 obligated; \$5,131,460 spent |
 | Status | Awarded FY 2024 (83% obligated, 14% spent by 30 Sep 2024) |
 | Kind | Oversight finding |
-| Where | West Bank and Gaza |
+| Where | [[West Bank and Gaza\|🟢 West Bank and Gaza]] |
 | When | FY 2024 |
 | Mentioned in | 1 note |
 

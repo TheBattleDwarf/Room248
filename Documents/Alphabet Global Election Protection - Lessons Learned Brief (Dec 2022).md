@@ -12,6 +12,7 @@ source_file: "12072022-alphabet-global-election-protection-efforts-and-lessons-l
 pages: 5
 text_extraction: "PDF text layer"
 tags: ["document", "meeting-notes"]
+countries_mentioned: ["[[Argentina]]", "[[Brazil]]", "[[China]]", "[[India]]", "[[Nigeria]]", "[[Poland]]", "[[Russia]]", "[[Ukraine]]"]
 compiled: "2026-11-27"
 media: ["[[Associated Press]]", "[[Axios]]"]
 social_media: ["[[Twitter]]", "[[YouTube]]", "[[Dragonbridge]]", "[[Internet Research Agency]]", "[[Social Media Use Index]]"]
@@ -37,6 +38,11 @@ social_media: ["[[Twitter]]", "[[YouTube]]", "[[Dragonbridge]]", "[[Internet Res
 
 ## Countries
 [[United States|🟢 United States]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Argentina|🟢 Argentina]] (1), [[Brazil|🟢 Brazil]] (2), [[China|🟢 China]] (4), [[India|🟢 India]] (1), [[Nigeria|🟢 Nigeria]] (1), [[Poland|🟢 Poland]] (1), [[Russia|🟢 Russia]] (2), [[Ukraine|🟢 Ukraine]] (1)
 
 ## Topics
 [[Election Integrity|🟣 Election Integrity]], [[Platform Engagement|🟣 Platform Engagement]], [[Interagency Coordination|🟣 Interagency Coordination]], [[Foreign Malign Influence|🟣 Foreign Malign Influence]]

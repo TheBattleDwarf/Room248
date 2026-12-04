@@ -5,7 +5,7 @@ title: "Line Item - Montenegro Belt and Road highway (USD 1 billion) - Montenegr
 amount: "$1 billion"
 status: "Reported cost"
 kind: "Context figure"
-where: ["Montenegro"]
+where: ["[[Montenegro]]"]
 topics: ["[[Democratic Backsliding & Authoritarianism]]"]
 sources: ["[[Authoritarianism Reading List (Dec 2022)]]"]
 source_count: 1
@@ -22,7 +22,7 @@ compiled: "2026-12-04"
 | Amount | \$1 billion |
 | Status | Reported cost |
 | Kind | Context figure |
-| Where | Montenegro |
+| Where | [[Montenegro\|🟢 Montenegro]] |
 | Topics | [[Democratic Backsliding & Authoritarianism\|🟣 Democratic Backsliding & Authoritarianism]] |
 | Mentioned in | 1 note |
 

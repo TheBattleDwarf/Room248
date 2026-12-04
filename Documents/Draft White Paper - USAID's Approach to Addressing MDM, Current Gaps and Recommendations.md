@@ -14,6 +14,7 @@ pages: 6
 text_extraction: "PDF text layer"
 tags: ["document", "policy-draft", "batch-2"]
 batch: 2
+countries_mentioned: ["[[Armenia]]", "[[Bolivia]]", "[[Burma]]", "[[Cambodia]]", "[[China]]", "[[Ethiopia]]", "[[Georgia]]", "[[Honduras]]", "[[Indonesia]]", "[[Iraq]]", "[[Kenya]]", "[[Kyrgyzstan]]", "[[Moldova]]", "[[Peru]]", "[[Philippines]]", "[[Ukraine]]", "[[United States]]", "[[Zambia]]"]
 compiled: "2026-12-03"
 universities: ["[[University of Notre Dame]]"]
 social_media: ["[[Facebook]]", "[[Instagram]]", "[[Twitter]]", "[[Georgia Information Integrity Project]]"]
@@ -38,6 +39,11 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[Twitter]]", "[[Georgia Inform
 
 ## Countries
 [[Russia|🟢 Russia]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Armenia|🟢 Armenia]] (1), [[Bolivia|🟢 Bolivia]] (1), [[Burma|🟢 Burma]] (1), [[Cambodia|🟢 Cambodia]] (2), [[China|🟢 China]] (1), [[Ethiopia|🟢 Ethiopia]] (2), [[Georgia|🟢 Georgia]] (5), [[Honduras|🟢 Honduras]] (1), [[Indonesia|🟢 Indonesia]] (5), [[Iraq|🟢 Iraq]] (1), [[Kenya|🟢 Kenya]] (1), [[Kyrgyzstan|🟢 Kyrgyzstan]] (1), [[Moldova|🟢 Moldova]] (2), [[Peru|🟢 Peru]] (1), [[Philippines|🟢 Philippines]] (2), [[Ukraine|🟢 Ukraine]] (1), [[United States|🟢 United States]] (6), [[Zambia|🟢 Zambia]] (1)
 
 ## Topics
 [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[Foreign Malign Influence|🟣 Foreign Malign Influence]], [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]]

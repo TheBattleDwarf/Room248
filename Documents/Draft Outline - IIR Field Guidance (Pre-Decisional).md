@@ -14,6 +14,7 @@ pages: 4
 text_extraction: "PDF text layer"
 tags: ["document", "policy-draft", "batch-2"]
 batch: 2
+countries_mentioned: ["[[China]]", "[[Guatemala]]", "[[Indonesia]]", "[[Kenya]]", "[[Moldova]]", "[[Philippines]]"]
 compiled: "2026-12-03"
 social_media: ["[[YouTube]]", "[[Meta University Challenge (Saring Daring)]]"]
 ---
@@ -34,6 +35,11 @@ social_media: ["[[YouTube]]", "[[Meta University Challenge (Saring Daring)]]"]
 
 ## Organizations
 [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]], [[USAID Office of the General Counsel|🔵 USAID Office of the General Counsel]], [[Office of the Director of National Intelligence|🔵 Office of the Director of National Intelligence]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[China|🟢 China]] (1), [[Guatemala|🟢 Guatemala]] (1), [[Indonesia|🟢 Indonesia]] (2), [[Kenya|🟢 Kenya]] (3), [[Moldova|🟢 Moldova]] (1), [[Philippines|🟢 Philippines]] (1)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]], [[Platform Engagement|🟣 Platform Engagement]], [[Foreign Malign Influence|🟣 Foreign Malign Influence]]

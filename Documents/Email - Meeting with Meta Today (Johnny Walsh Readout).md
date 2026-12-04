@@ -12,6 +12,7 @@ source_file: "re-meeting-with-meta-today-78eba864de45.pdf"
 pages: 2
 text_extraction: "PDF text layer + OCR (1 page)"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 states: ["[[Washington, D.C.]]"]
 social_media: ["[[Facebook]]"]
@@ -34,6 +35,11 @@ social_media: ["[[Facebook]]"]
 
 ## Organizations
 [[Meta|🔵 Meta]], [[USAID DDI-DRG|🔵 USAID DDI/DRG]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (2)
 
 ## Topics
 [[Platform Engagement|🟣 Platform Engagement]], [[Democratic Backsliding & Authoritarianism|🟣 Democratic Backsliding & Authoritarianism]]

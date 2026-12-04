@@ -12,6 +12,7 @@ source_file: "2b-final-briefer-information-resilience-council-agency-kick-off-me
 pages: 33
 text_extraction: "PDF text layer + OCR (17 pages)"
 tags: ["document", "briefer"]
+countries_mentioned: ["[[Albania]]", "[[Armenia]]", "[[Azerbaijan]]", "[[Bangladesh]]", "[[Belarus]]", "[[Bosnia and Herzegovina]]", "[[Brazil]]", "[[Burma]]", "[[Cambodia]]", "[[Djibouti]]", "[[Ecuador]]", "[[Egypt]]", "[[Ethiopia]]", "[[Georgia]]", "[[Indonesia]]", "[[Iran]]", "[[Kenya]]", "[[Kosovo]]", "[[Kyrgyzstan]]", "[[Liberia]]", "[[Libya]]", "[[Madagascar]]", "[[Moldova]]", "[[Nepal]]", "[[Nicaragua]]", "[[North Macedonia]]", "[[Peru]]", "[[Serbia]]", "[[Timor-Leste]]", "[[Ukraine]]", "[[United States]]", "[[West Bank and Gaza]]", "[[Zimbabwe]]"]
 compiled: "2026-11-27"
 states: ["[[Washington, D.C.]]"]
 social_media: ["[[Social Media Use Index]]"]
@@ -37,6 +38,11 @@ social_media: ["[[Social Media Use Index]]"]
 
 ## Countries
 [[China|🟢 China]], [[Russia|🟢 Russia]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Albania|🟢 Albania]] (1), [[Armenia|🟢 Armenia]] (2), [[Azerbaijan|🟢 Azerbaijan]] (1), [[Bangladesh|🟢 Bangladesh]] (1), [[Belarus|🟢 Belarus]] (5), [[Bosnia and Herzegovina|🟢 Bosnia and Herzegovina]] (2), [[Brazil|🟢 Brazil]] (6), [[Burma|🟢 Burma]] (2), [[Cambodia|🟢 Cambodia]] (1), [[Djibouti|🟢 Djibouti]] (1), [[Ecuador|🟢 Ecuador]] (1), [[Egypt|🟢 Egypt]] (1), [[Ethiopia|🟢 Ethiopia]] (1), [[Georgia|🟢 Georgia]] (5), [[Indonesia|🟢 Indonesia]] (2), [[Iran|🟢 Iran]] (1), [[Kenya|🟢 Kenya]] (2), [[Kosovo|🟢 Kosovo]] (2), [[Kyrgyzstan|🟢 Kyrgyzstan]] (1), [[Liberia|🟢 Liberia]] (1), [[Libya|🟢 Libya]] (3), [[Madagascar|🟢 Madagascar]] (1), [[Moldova|🟢 Moldova]] (8), [[Nepal|🟢 Nepal]] (3), [[Nicaragua|🟢 Nicaragua]] (1), [[North Macedonia|🟢 North Macedonia]] (1), [[Peru|🟢 Peru]] (1), [[Serbia|🟢 Serbia]] (2), [[Timor-Leste|🟢 Timor-Leste]] (1), [[Ukraine|🟢 Ukraine]] (5), [[United States|🟢 United States]] (6), [[West Bank and Gaza|🟢 West Bank and Gaza]] (2), [[Zimbabwe|🟢 Zimbabwe]] (4)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]]

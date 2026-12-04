@@ -14,6 +14,7 @@ pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "meeting-notes", "batch-2"]
 batch: 2
+countries_mentioned: ["[[Mali]]"]
 compiled: "2026-12-03"
 ---
 
@@ -39,6 +40,11 @@ compiled: "2026-12-03"
 
 ## Countries
 [[Moldova|🟢 Moldova]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Mali|🟢 Mali]] (1)
 
 ## Topics
 [[Platform Engagement|🟣 Platform Engagement]], [[Interagency Coordination|🟣 Interagency Coordination]], [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]]

@@ -3,6 +3,9 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Sub-Saharan Africa"
 document_count: 43
+subject_count: 46
+mention_count: 38
+mentioned_in: ["[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[Draft White Paper - USAID's Approach to Addressing MDM, Current Gaps and Recommendations]]", "[[Harmful Speech Monitoring and Tracking Methodology (GIF Pilot)]]", "[[GDI Presentation by Daniel Rogers to USAID]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]]", "[[Email - Out Brief and Next Steps from Our Meeting with YouTube (July 2022)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[Email - Re- Delighted to Meet You and Information Resilience Council (RFS, Sep 2022)]]", "[[Presentation - IR Council Programming Working Group Goal Brainstorm (Oct 2022-Jan 2023)]]", "[[Response to Administrator's Questions on Disinformation IM (Nov 2022)]]", "[[Email - A-AID Feedback on MDM Response to Feb Disinfo IM]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Presentation - IR Council Briefing, Communications Working Group Preliminary Requests (Dec 2022)]]", "[[Email - Update on MDM-Related DRI Efforts (Dec 2022)]]", "[[Spreadsheet - IRC Work Plan (2023)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Presentation - Digital Democracy and MDM Winter 2023 Portfolio Review (Jan 2023)]]", "[[Email - Fwd- Information Resilience Pilot (DA Coleman, Feb 2023)]]", "[[Notes - IRC Technical Working Group Meeting (Hill Briefings, Mar 2023)]]", "[[Talking Points - Vera Zakem for MDM Webinar (Mar 2023)]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[Info Memo Draft - Digital Democracy Update (Jun 2023)]]", "[[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]]", "[[Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023)]]", "[[BCL - Vera Zakem Meeting with GEC Special Envoy Jamie Rubin (Sep 2023)]]", "[[Talking Points - Agency Information Integrity and Resilience OKRs Session (Sep 2023)]]", "[[Talking Points - Vera Zakem at the Policy Advisory Council on IIR Position Paper]]", "[[IIR Primer Section - Gender Equity and Inclusion (Gendered Disinformation)]]", "[[Draft Outline - IIR Field Guidance (Pre-Decisional)]]", "[[Action Memo - Agency Guidance on Information Integrity and Resilience (Approved, Apr 2024)]]", "[[Briefer - Administrator Power Remarks at IRC Senior-Level Meeting (Final, Jul 2024)]]", "[[Briefer - Administrator Power at IRC Senior-Level Meeting and IIR Guidance Launch (Jul 2024)]]", "[[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]]", "[[E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
 tags: ["country", "sub-saharan-africa", "oig/inv-22-0646", "oig/nfa-questioned-costs", "oig/nfa-g2g"]
 oig_reports: ["[[Investigative Summary 22-0646 - MCC Senior Executive Failed to Report Robbery and Extortion]]", "[[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]]", "[[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]]"]
 line_items: ["[[Line Item - Kenya medical supply chain program (USD 549 million) - Kenya]]", "[[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions]]", "[[Line Item - IRC strategic communications campaigns, front-office total (USD 299,000) - Kenya, Serbia, Nepal and Solomon Islands]]", "[[Line Item - Kenya ad pilot, digital ad buys (USD 20,000) - Kenya]]", "[[Line Item - Kenya ad pilot, first week of Facebook ads (USD 2,000) - Kenya]]", "[[Line Item - Kenya ad pilot, research and social listening (USD 30,000) - Kenya]]", "[[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya]]", "[[Line Item - Kenyan Prosperity campaign ad buys (USD 5,000) - Kenya]]", "[[Line Item - USAID-Kenya FY 2025 ad campaign allocation (USD 60,000) - Kenya]]", "[[Line Item - Kenya supply chain program audit findings (USD 7.5 million audited) - Kenya]]", "[[Line Item - EU vs USAID communications budget comparison (EUR 2.5 million) - Nigeria and Kenya]]", "[[Line Item - Kenya ad pilot cost metrics by platform (USD 4,990) - Kenya]]", "[[Line Item - Questioned costs by region and country (USD 26.1 million) - Multiple countries]]"]
@@ -11,9 +14,13 @@ compiled: "2026-11-27"
 
 # 🟢 Kenya
 
-> Sub-Saharan Africa. Named in 43 documents.
+> Sub-Saharan Africa. Subject of 46 notes; mentioned in 38 others.
 
-## Documents
+## Subject of
+Notes that are about Kenya: tagged with it when they were compiled, or named in the title.
+
+**Documents (43)**
+
 - 2 May 2013 · [[Email - FW- Facebook Communication (OTI Country Engagement, 2013)|🟠 Email - FW: Facebook Communication (OTI Country Engagement, 2013)]] — *Email thread*
 - 13 Jun 2013 · [[Email - Contact Info (OTI and Facebook, 2013)|🟠 Email - Contact Info (OTI and Facebook, 2013)]] — *Email thread*
 - 10 Aug 2022 · [[Email - Re- Process Requests, IM on Food Security Pilot and AM on Info Resilience Council (Aug 2022)|🟠 Email - Re: Process Requests, IM on Food Security Pilot and AM on Info Resilience Council (Aug 2022)]] — *Email thread*
@@ -56,7 +63,98 @@ compiled: "2026-11-27"
 - 30 Oct 2024 · [[Response to Deputy Administrator's Questions on Strategic Communications Campaign Outcomes (Oct 2024)|🟠 Response to Deputy Administrator's Questions on Strategic Communications Campaign Outcomes (Oct 2024)]] — *Memo*
 - 15 Nov 2024 · [[Email - IIR Campaign Report (Final IRC Comms Campaign Report, Nov 2024)|🟠 Email - IIR Campaign Report (Final IRC Comms Campaign Report, Nov 2024)]] — *Email thread*
 - 3 Jan 2025 · [[Email - IRC Strategic Communications Report to CPS (Vera Zakem's Departure, Jan 2025)|🟠 Email - IRC Strategic Communications Report to CPS (Vera Zakem's Departure, Jan 2025)]] — *Email thread*
-- Undated · [[Fact Sheet - Friend or Foe- Algorithms' Impact on Media and HRDs (Kenya)|🟠 Fact Sheet - Friend or Foe? Algorithms' Impact on Media and HRDs (Kenya)]] — *Fact sheet*
+- [[Fact Sheet - Friend or Foe- Algorithms' Impact on Media and HRDs (Kenya)|🟠 Fact Sheet - Friend or Foe? Algorithms' Impact on Media and HRDs (Kenya)]] — *Fact sheet*
+
+**OIG reports (3)**
+
+- 18 Jul 2023 · [[Investigative Summary 22-0646 - MCC Senior Executive Failed to Report Robbery and Extortion|🔍 Investigative Summary 22-0646 - MCC Senior Executive Failed to Report Robbery and Extortion]] — *Investigative summary*
+- 24 Aug 2026 · [[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs|🔍 8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]] — *Information brief*
+- 17 Sep 2026 · [[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards|🔍 8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]] — *Information brief*
+
+## Mentioned in
+Notes that name Kenya in their text but are not about it. Each quotes the first mention.
+
+**Documents (35)**
+
+- Feb 2021 · [[USAID Disinformation Primer (Feb 2021, Public)|🟠 USAID Disinformation Primer (Feb 2021, Public)]] — *Report* · 2 mentions
+    - …users were a country, its population would rank fourth in the world.36 ● More than 70 percent of internet users in **Kenya**, South Africa, Bulgaria, Chile, Greece, and Argentina get their news from social media.37 The pervasiveness of…
+- 22 Oct 2021 · [[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)|🟠 IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]] — *Report* · 3 mentions
+    - …good reason – that their respective countries are prepared to successfully counter them.13 Recent elections in **Kenya** and the Democratic Republic of the Congo, for instance, have seen electronic results seemingly disappear into…
+- 2022 · [[Draft White Paper - USAID's Approach to Addressing MDM, Current Gaps and Recommendations|🟠 Draft White Paper - USAID's Approach to Addressing MDM, Current Gaps and Recommendations]] — *Policy draft* · 1 mention
+    - …experimental data-driven programming on the issue of disinformation. Pilot activities have been conducted in Indonesia, **Kenya** and Moldova. ● USAID Mechanisms. ○ Illuminating New Solutions and Programmatic Innovations for Resilient Spaces…
+- 2022 · [[Harmful Speech Monitoring and Tracking Methodology (GIF Pilot)|🟠 Harmful Speech Monitoring and Tracking Methodology (GIF Pilot)]] — *Report* · 1 mention
+    - …monitored the prevalence of hate speech against minorities based on caste, religion, and gender on Facebook. In **Kenya**, the Umati [33] project set out to monitor online content and record incidents of hate and dangerous speech after…
+- 5 Jan 2022 · [[GDI Presentation by Daniel Rogers to USAID|🟠 GDI Presentation by Daniel Rogers to USAID]] — *Presentation* · 1 mention
+    - …Germany Estonia Georgia Latvia Argentina USA India Mexico Malaysia Nigeria Australia Brazil Canada Italy Spain **Kenya** GOI Languages English French German Spanish Portuguese Italian Japanese* Korean* Vietnamese* *To be released in…
+- 22 Feb 2022 · [[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)|🟠 Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]] — *Memo* · 2 mentions
+    - …users were a country, its population would rank fourth in the world.36 – More than 70 percent of internet users in **Kenya**, South Africa, Bulgaria, Chile, Greece, and Argentina get their news from social media.37 The pervasiveness of…
+- 1 Mar 2022 · [[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)|🟠 Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]] — *Briefer* · 2 mentions
+    - …praises government officials and the Nigerian military, while suppressing or drowning out government critics. ○ In **Kenya**, we’ve observed a growing disinformation industry - intended to blunt the backlash from the Pandora Papers. 5/28…
+- 12 Jul 2022 · [[Email - Out Brief and Next Steps from Our Meeting with YouTube (July 2022)|🟠 Email - Out Brief and Next Steps from Our Meeting with YouTube (July 2022)]] — *Email thread* · 1 mention
+    - …travels. I think Eastern Europe, Indonesia, and some in LAC (is Brazil) could be interesting from DRG angle, plus **Kenya** and India, where SP is heading in not too distant future. Also, I’m happy to loop LPA for coms engagement with…
+- Aug 2022 · [[Briefer - Information Resilience Council Agency Kick-Off|🟠 Briefer - Information Resilience Council Agency Kick-Off]] — *Briefer* · 2 mentions
+    - …populations as a way to address disinformation. ● I’m particularly excited about our upcoming pilot project with USAID/**Kenya**, where the mission will design an ad buy campaign to communicate what USAID is doing on food security and push…
+- 28 Sep 2022 · [[Email - Re- Delighted to Meet You and Information Resilience Council (RFS, Sep 2022)|🟠 Email - Re: Delighted to Meet You and Information Resilience Council (RFS, Sep 2022)]] — *Email thread* · 1 mention
+    - …pilots for DA Coleman addressing food security and disinformation in Africa (we are currently doing a pilot in **Kenya**). Separately, we are standing up an Information Resilience Council to address dis / mis / malinformation agency…
+- 26 Oct 2022 · [[Presentation - IR Council Programming Working Group Goal Brainstorm (Oct 2022-Jan 2023)|🟠 Presentation - IR Council Programming Working Group Goal Brainstorm (Oct 2022-Jan 2023)]] — *Presentation* · 1 mention
+    - …Guidance notes on what’s working/ not working • Research on what works/ doesn’t work – Moldova, Indonesia and **Kenya** – AIM – pilot programs – all generated reports on lessons learned – what could have been done better – starting…
+- 7 Nov 2022 · [[Response to Administrator's Questions on Disinformation IM (Nov 2022)|🟠 Response to Administrator's Questions on Disinformation IM (Nov 2022)]] — *Memo* · 2 mentions
+    - …senior leadership group the week after Thanksgiving. In addition, we are piloting an innovative ad buy campaign in **Kenya** and East Africa to better tell USAID’s story on food security as a way to address disinformation. The ads are…
+- 9 Nov 2022 · [[Email - A-AID Feedback on MDM Response to Feb Disinfo IM|🟠 Email - A-AID Feedback on MDM Response to Feb Disinfo IM]] — *Email thread* · 3 mentions
+    - …definitely do more/better I'm sure. 2. Related to \#1, her comment on \#2 implies she thinks the example of the pilot in **Kenya** is our only effort in positive messaging through social media. While I'm not sure we have always paid for advertising…
+- Dec 2022 · [[Authoritarianism Reading List (Dec 2022)|🟠 Authoritarianism Reading List (Dec 2022)]] — *Reading list* · 2 mentions
+    - …President Daniel Twining. ● New York Times, Researchers say a coordinated misinformation campaign on Twitter backed **Kenya**’s president. 2021 Researchers found that in response to the Pandora Papers documenting how Kenya’s president,…
+- 2 Dec 2022 · [[Presentation - IR Council Briefing, Communications Working Group Preliminary Requests (Dec 2022)|🟠 Presentation - IR Council Briefing, Communications Working Group Preliminary Requests (Dec 2022)]] — *Presentation* · 5 mentions
+    - …understand and support it.” — Former Secretary of State Hillary Clinton [Addressing USAID] 11 **— Page 12 —** **Kenya** Food Security Digital Ad Pilot 12 **— Page 13 —** Kenya Food Security Digital Ad Pilot Goal: Raise awareness of…
+- 12 Dec 2022 · [[Email - Update on MDM-Related DRI Efforts (Dec 2022)|🟠 Email - Update on MDM-Related DRI Efforts (Dec 2022)]] — *Email thread* · 2 mentions
+    - …write-up India- I don't have access; unsure Iraq- Still needs notes and write-ups (Kris was doing this I believe) **Kenya**- Needs write-up Moldova- I don't have access; unsure Serbia- I don't have access; unsure On Mon, Dec 12, 2022…
+- 2023 · [[Spreadsheet - IRC Work Plan (2023)|🟠 Spreadsheet - IRC Work Plan (2023)]] — *Spreadsheet* · 1 mention
+    - …discuss technologies to track and address MDM Draft MDM reporting/response workflow with Comms equities represented **Kenya** pilot debrief with AA Asia Bureau Attend propoganda and disinformation training at State Department to Prepare…
+- 10 Jan 2023 · [[Democratic Openings FY23 Country List (SEGA Work Order 3)|🟠 Democratic Openings FY23 Country List (SEGA Work Order 3)]] — *Report* · 2 mentions
+    - …authoritarian regimes can be traced back to the decolonialization and independence movements in Africa, for example in **Kenya**, Uganda, and Nigeria, although they resulted in short-lived democracies. Initially many thought that the Cuban…
+- 20 Jan 2023 · [[Presentation - Digital Democracy and MDM Winter 2023 Portfolio Review (Jan 2023)|🟠 Presentation - Digital Democracy and MDM Winter 2023 Portfolio Review (Jan 2023)]] — *Presentation* · 1 mention
+    - …information resilience and integrity: – Communications – External Engagement – Operational Risks – Programs • Launched **Kenya** strategic messaging pilot on strategic communications with LPA • Engaged with tech and other private sector companies…
+- 23 Feb 2023 · [[Email - Fwd- Information Resilience Pilot (DA Coleman, Feb 2023)|🟠 Email - Fwd: Information Resilience Pilot (DA Coleman, Feb 2023)]] — *Email thread* · 1 mention
+    - …more clarity on what we're trying to do, and being thoughtful on how we message it, with lessons learned from the **Kenya** pilot. Could we aim for a proposal on this by the week of March 13 - with overview of objectives, line of sight…
+- 6 Mar 2023 · [[Notes - IRC Technical Working Group Meeting (Hill Briefings, Mar 2023)|🟠 Notes - IRC Technical Working Group Meeting (Hill Briefings, Mar 2023)]] — *Meeting notes* · 1 mention
+    - …Working with Vera about which teams have potential to take on \$200k to run similar campaigns to what was done in **Kenya**; working closely with Vera on that. **— Page 2 —** MK: What does the process look like? MT: Vera sent email to…
+- 27 Mar 2023 · [[Talking Points - Vera Zakem for MDM Webinar (Mar 2023)|🟠 Talking Points - Vera Zakem for MDM Webinar (Mar 2023)]] — *Talking points* · 3 mentions
+    - …expanding to a number of countries globally (Gambia, North Macedonia, Indonesia, Colombia, Dominican Republic, **Kenya**, and the Association of Southeast Asian Nations (ASEAN) ). **— Page 3 —** ○ Address the physical and reputational…
+- 8 Jun 2023 · [[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)|🟠 Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]] — *Memo* · 4 mentions
+    - …approaches to prevent, mitigate, and respond to TFGBV. The Transform team has selected Georgia, Guatemala, and **Kenya** as the three initial countries in which to pilot activities. Information Resilience Council Since the IRC’s launch…
+- 8 Jun 2023 · [[Info Memo Draft - Digital Democracy Update (Jun 2023)|🟠 Info Memo Draft - Digital Democracy Update (Jun 2023)]] — *Memo* · 3 mentions
+    - …approaches to prevent, mitigate, and respond to TFGBV. The Transform team has selected Georgia, Guatemala, and **Kenya** as the three initial countries in which to pilot activities. Information Resilience Council Since the IRC’s launch…
+- 9 Jun 2023 · [[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)|🟠 Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]] — *Briefer* · 5 mentions
+    - …resources will be coming to their Missions for these issues. ○ DRG will be providing FY 2022 funding to nine Missions (**Kenya**, the Gambia, Zambia, North Macedonia, Serbia, Indonesia, RDMA, Dominican Republic, and Colombia) this year for…
+- 16 Jun 2023 · [[Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023)|🟠 Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023)]] — *Briefer* · 3 mentions
+    - …approaches to prevent, mitigate, and respond to TFGBV. The Transform team has selected Georgia, Guatemala, and **Kenya** as the three initial countries in which to pilot activities. Information Resilience Council Since the IRC’s launch…
+- 13 Sep 2023 · [[BCL - Vera Zakem Meeting with GEC Special Envoy Jamie Rubin (Sep 2023)|🟠 BCL - Vera Zakem Meeting with GEC Special Envoy Jamie Rubin (Sep 2023)]] — *Briefer* · 3 mentions
+    - …correcting misinformation about USAID’s work. We recently conducted an ad buy campaign on our efforts to help **Kenya** with food security. One week’s worth of ads on Facebook reached over 773 percent more users than the USAID Mission…
+- 28 Sep 2023 · [[Talking Points - Agency Information Integrity and Resilience OKRs Session (Sep 2023)|🟠 Talking Points - Agency Information Integrity and Resilience OKRs Session (Sep 2023)]] — *Talking points* · 2 mentions
+    - …correcting misinformation about USAID’s work. ■ We recently conducted an ad buy campaign on our efforts to help **Kenya** with food security. One week’s worth of ads on Facebook reached over **— Page 6 —** 773% more users than the USAID…
+- Nov 2023 · [[Talking Points - Vera Zakem at the Policy Advisory Council on IIR Position Paper|🟠 Talking Points - Vera Zakem at the Policy Advisory Council on IIR Position Paper]] — *Talking points* · 3 mentions
+    - …Solomon Islands, Nepal, and Serbia that will address specific needs. We had amazing success in our short campaign in **Kenya** on food security where one week worth of ads on Facebook reached 773% more people in Kenya than the previous fiscal…
+- 2024 · [[IIR Primer Section - Gender Equity and Inclusion (Gendered Disinformation)|🟠 IIR Primer Section - Gender Equity and Inclusion (Gendered Disinformation)]] — *Policy draft* · 1 mention
+    - …issue, including male-led civic technology organizations. The program is being piloted in three countries in 2024 — **Kenya**, Georgia, and Guatemala — as we strive to help strengthen democracy by creating a world in which women, in all…
+- Feb 2024 · [[Draft Outline - IIR Field Guidance (Pre-Decisional)|🟠 Draft Outline - IIR Field Guidance (Pre-Decisional)]] — *Policy draft* · 3 mentions
+    - …Communicating clearly and proactively, so the communities we serve understand the impact of our work. 1. Example: In **Kenya**, we responded to Kremlin information manipulation by highlighting the impact of our foreign assistance on crop…
+- 10 Apr 2024 · [[Action Memo - Agency Guidance on Information Integrity and Resilience (Approved, Apr 2024)|🟠 Action Memo - Agency Guidance on Information Integrity and Resilience (Approved, Apr 2024)]] — *Memo* · 1 mention
+    - …direct company engagement. ○ For example, in the summer of 2022, USAID conducted a Facebook ad buy campaign in **Kenya** to raise awareness of the Agency’s food security efforts as a way to counter information manipulation on the source…
+- 23 Jul 2024 · [[Briefer - Administrator Power Remarks at IRC Senior-Level Meeting (Final, Jul 2024)|🟠 Briefer - Administrator Power Remarks at IRC Senior-Level Meeting (Final, Jul 2024)]] — *Briefer* · 4 mentions
+    - …Campaigns As part of the broader communications strategy, LPA and DRG have worked with four USAID Missions (USAID/**Kenya** and East Africa, USAID/Serbia, USAID/Nepal, and USAID/Papua New Guinea, Solomon Islands, and Vanuatu) to launch…
+- 23 Jul 2024 · [[Briefer - Administrator Power at IRC Senior-Level Meeting and IIR Guidance Launch (Jul 2024)|🟠 Briefer - Administrator Power at IRC Senior-Level Meeting and IIR Guidance Launch (Jul 2024)]] — *Briefer* · 5 mentions
+    - …grateful for the work this Council does. ○ From carrying out successful strategic communications campaigns in **Kenya** and Serbia — and with ongoing campaigns in Nepal and the Solomon Islands — to elevating USAID’s leadership on…
+- 22 Nov 2024 · [[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID|🟠 FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]] — *Talking points* · 1 mention
+    - …have imposed in response to Russia’s horrific aggression against Ukraine.” → Content examples: Russian Embassy in **Kenya** on Twitter; Sputnik Turkiye (SBU) The response: Please see here. As a result, Vera and LPA launched a proactive…
+
+**OIG reports (3)**
+
+- 31 Mar 2026 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]] — *Lead Inspector General quarterly report to Congress* · 2 mentions
+    - …Contractors supporting CJTF-OIR suffered six casualties in drone and missile attacks on U.S. bases. One contractor from **Kenya** was killed and two required higher-level medical care and were evacuated to their home countries.185 Media reporting…
+- 1 Jun 2026 · [[E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State|🔍 E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State]] — *Evaluation* · 1 mention
+    - …environment in Sudan in 2023, USAID activated a regionally based Disaster Assistance Response Team (DART) in Nairobi, **Kenya**, and a DC-based Response Management Team (RMT) from its Bureau for Humanitarian Assistance (BHA). These teams…
+- 3 Nov 2026 · [[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards|🔍 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]] — *Evaluation* · 3 mentions
+    - …own supply chain and sustainability goals. In addition, our investigation related to global health programs in **Kenya** and concerns about host government capacity identified significant vulnerabilities including diversion, corrupt…
 
 ## Organizations
 - [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]] (37)
@@ -97,12 +195,6 @@ compiled: "2026-11-27"
 - [[Interagency Coordination|🟣 Interagency Coordination]] (5)
 - [[Platform Engagement|🟣 Platform Engagement]] (4)
 - [[Research & Monitoring|🟣 Research & Monitoring]] (4)
-
-## OIG reports
-
-- Jul 2023, file date · [[Investigative Summary 22-0646 - MCC Senior Executive Failed to Report Robbery and Extortion|🔍 Investigative Summary 22-0646 - MCC Senior Executive Failed to Report Robbery and Extortion]] — Investigative summary
-- 24 Aug 2026 · [[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs|🔍 8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]] — Information brief
-- 17 Sep 2026 · [[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards|🔍 8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]] — Information brief
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

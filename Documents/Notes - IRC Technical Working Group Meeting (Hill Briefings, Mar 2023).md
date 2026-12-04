@@ -15,6 +15,7 @@ text_extraction: "PDF text layer"
 tags: ["document", "meeting-notes", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - Teams able to run Kenya-style campaigns (USD 200k) - Global]]"]
+countries_mentioned: ["[[Germany]]", "[[Kenya]]", "[[Mali]]", "[[Philippines]]", "[[Syria]]", "[[United States]]"]
 compiled: "2026-12-03"
 ---
 
@@ -40,6 +41,11 @@ compiled: "2026-12-03"
 
 ## Countries
 [[Democratic Republic of the Congo|🟢 Democratic Republic of the Congo]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Germany|🟢 Germany]] (1), [[Kenya|🟢 Kenya]] (1), [[Mali|🟢 Mali]] (1), [[Philippines|🟢 Philippines]] (1), [[Syria|🟢 Syria]] (1), [[United States|🟢 United States]] (1)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Cybersecurity|🟣 Cybersecurity]], [[Interagency Coordination|🟣 Interagency Coordination]], [[Summit for Democracy|🟣 Summit for Democracy]]

@@ -12,6 +12,7 @@ source_file: "version-for-ifes-elections-and-cybersecurity-paper-oct-2021-w-usai
 pages: 56
 text_extraction: "PDF text layer"
 tags: ["document", "report", "map/dominion-software-systems", "map/ga-vote-fraud", "map/solarwinds"]
+countries_mentioned: ["[[Azerbaijan]]", "[[Belarus]]", "[[Brazil]]", "[[Bulgaria]]", "[[Cambodia]]", "[[China]]", "[[Democratic Republic of the Congo]]", "[[Estonia]]", "[[Finland]]", "[[Georgia]]", "[[Germany]]", "[[Ghana]]", "[[Hungary]]", "[[India]]", "[[Iran]]", "[[Iraq]]", "[[Ireland]]", "[[Kenya]]", "[[Kosovo]]", "[[Kyrgyzstan]]", "[[Mexico]]", "[[Moldova]]", "[[Netherlands]]", "[[Nigeria]]", "[[North Korea]]", "[[North Macedonia]]", "[[Pakistan]]", "[[Philippines]]", "[[Poland]]", "[[Russia]]", "[[Sweden]]", "[[Switzerland]]", "[[Turkey]]", "[[Ukraine]]", "[[United States]]", "[[Zimbabwe]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[Dominion Software Systems 7]]", "[[GA VOTE FRAUD Update]]", "[[Solar Winds]]"]
 universities: ["[[Fordham University]]", "[[Harvard University]]", "[[Massachusetts Institute of Technology]]", "[[New York University]]"]
@@ -37,6 +38,11 @@ social_media: ["[[Facebook]]", "[[Twitter]]", "[[Social Media Use Index]]"]
 
 ## Organizations
 [[IFES|🔵 IFES]], [[USAID DDI-DRG|🔵 USAID DDI/DRG]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Azerbaijan|🟢 Azerbaijan]] (1), [[Belarus|🟢 Belarus]] (1), [[Brazil|🟢 Brazil]] (3), [[Bulgaria|🟢 Bulgaria]] (1), [[Cambodia|🟢 Cambodia]] (1), [[China|🟢 China]] (1), [[Democratic Republic of the Congo|🟢 Democratic Republic of the Congo]] (2), [[Estonia|🟢 Estonia]] (5), [[Finland|🟢 Finland]] (3), [[Georgia|🟢 Georgia]] (3), [[Germany|🟢 Germany]] (1), [[Ghana|🟢 Ghana]] (1), [[Hungary|🟢 Hungary]] (1), [[India|🟢 India]] (8), [[Iran|🟢 Iran]] (1), [[Iraq|🟢 Iraq]] (3), [[Ireland|🟢 Ireland]] (1), [[Kenya|🟢 Kenya]] (3), [[Kosovo|🟢 Kosovo]] (1), [[Kyrgyzstan|🟢 Kyrgyzstan]] (2), [[Mexico|🟢 Mexico]] (1), [[Moldova|🟢 Moldova]] (1), [[Netherlands|🟢 Netherlands]] (5), [[Nigeria|🟢 Nigeria]] (1), [[North Korea|🟢 North Korea]] (1), [[North Macedonia|🟢 North Macedonia]] (1), [[Pakistan|🟢 Pakistan]] (2), [[Philippines|🟢 Philippines]] (3), [[Poland|🟢 Poland]] (1), [[Russia|🟢 Russia]] (5), [[Sweden|🟢 Sweden]] (1), [[Switzerland|🟢 Switzerland]] (1), [[Turkey|🟢 Turkey]] (1), [[Ukraine|🟢 Ukraine]] (3), [[United States|🟢 United States]] (39), [[Zimbabwe|🟢 Zimbabwe]] (1)
 
 ## Topics
 [[Election Integrity|🟣 Election Integrity]], [[Cybersecurity|🟣 Cybersecurity]]

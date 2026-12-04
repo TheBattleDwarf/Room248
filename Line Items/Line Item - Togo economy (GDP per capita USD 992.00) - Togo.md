@@ -5,7 +5,7 @@ title: "Line Item - Togo economy (GDP per capita USD 992.00) - Togo"
 amount: "GDP per capita US$992.00 (2021); about US$20 million a month (inflation measures)"
 status: "Reported"
 kind: "Context figure"
-where: ["Togo"]
+where: ["[[Togo]]"]
 topics: ["[[Democratic Openings & Bright Spots]]"]
 sources: ["[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]"]
 source_count: 1
@@ -22,7 +22,7 @@ compiled: "2026-12-04"
 | Amount | GDP per capita US\$992.00 (2021); about US\$20 million a month (inflation measures) |
 | Status | Reported |
 | Kind | Context figure |
-| Where | Togo |
+| Where | [[Togo\|🟢 Togo]] |
 | Topics | [[Democratic Openings & Bright Spots\|🟣 Democratic Openings & Bright Spots]] |
 | Mentioned in | 1 note |
 

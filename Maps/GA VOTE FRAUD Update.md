@@ -10,6 +10,7 @@ nodes_with_notes: 79
 tied_notes: ["[[Election Integrity]]", "[[Facebook]]", "[[Google]]", "[[Amazon]]", "[[Philippines]]", "[[Georgia]]", "[[Germany]]", "[[China]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]]", "[[NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)]]"]
 tags: ["map", "map/ga-vote-fraud"]
 line_items: ["[[Line Item - Appen acquisition of Leapforce (U.S. USD 80M) - Australia]]", "[[Line Item - Staple Street Capital transfer to UBS Securities (USD 400 million) - Multiple countries]]"]
+countries_mentioned: ["[[Australia]]", "[[Barbados]]", "[[Canada]]", "[[France]]", "[[Greece]]", "[[Guyana]]", "[[Italy]]", "[[Jamaica]]", "[[Japan]]", "[[New Zealand]]", "[[Russia]]", "[[Singapore]]", "[[Switzerland]]", "[[Turkey]]", "[[United Kingdom]]", "[[United States]]"]
 compiled: "2026-11-27"
 universities: ["[[Columbia University]]", "[[Graduate Institute Geneva]]", "[[Harvard University]]", "[[Johannes Gutenberg University Mainz]]", "[[London School of Economics]]", "[[Macquarie University]]", "[[National University of Singapore]]", "[[New College of Florida]]", "[[Princeton University]]", "[[Tsinghua University]]", "[[United Nations University]]", "[[University College London]]", "[[University of Basel]]", "[[University of California, Berkeley]]", "[[University of Cambridge]]", "[[University of Chicago]]", "[[University of Cologne]]", "[[University of Konstanz]]", "[[University of Leeds]]", "[[University of Manchester]]", "[[University of New South Wales]]", "[[University of Siegen]]", "[[University of Sydney]]", "[[University of Wisconsin]]", "[[University of Zurich]]"]
 states: ["[[California]]", "[[Colorado]]", "[[Connecticut]]", "[[Georgia (U.S. state)]]", "[[Massachusetts]]", "[[Michigan]]", "[[New York]]", "[[Texas]]", "[[Washington (state)]]", "[[Washington, D.C.]]"]
@@ -78,6 +79,11 @@ These names appear only in incidental text, such as a biography or a list, so th
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[LinkedIn|📱 LinkedIn]], [[Twitter|📱 Twitter]]
 **Programs, accounts and uses:** [[BlueSky_Report|📱 BlueSky_Report]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Australia|🟢 Australia]] (6), [[Barbados|🟢 Barbados]] (1), [[Canada|🟢 Canada]] (14), [[France|🟢 France]] (1), [[Greece|🟢 Greece]] (1), [[Guyana|🟢 Guyana]] (1), [[Italy|🟢 Italy]] (2), [[Jamaica|🟢 Jamaica]] (1), [[Japan|🟢 Japan]] (2), [[New Zealand|🟢 New Zealand]] (1), [[Russia|🟢 Russia]] (1), [[Singapore|🟢 Singapore]] (4), [[Switzerland|🟢 Switzerland]] (2), [[Turkey|🟢 Turkey]] (1), [[United Kingdom|🟢 United Kingdom]] (8), [[United States|🟢 United States]] (7)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

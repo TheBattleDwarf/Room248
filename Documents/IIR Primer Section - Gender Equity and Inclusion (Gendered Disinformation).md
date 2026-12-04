@@ -15,6 +15,7 @@ text_extraction: "PDF text layer"
 tags: ["document", "policy-draft", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - Transform Digital Spaces (TFGBV) (USD 6 million) - Global]]", "[[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global]]"]
+countries_mentioned: ["[[Georgia]]", "[[Guatemala]]", "[[Kenya]]", "[[Kosovo]]", "[[United States]]"]
 compiled: "2026-12-03"
 social_media: ["[[Social Media Use Index]]"]
 ---
@@ -35,6 +36,11 @@ social_media: ["[[Social Media Use Index]]"]
 
 ## Organizations
 [[IFES|🔵 IFES]], [[NDI|🔵 NDI]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Georgia|🟢 Georgia]] (1), [[Guatemala|🟢 Guatemala]] (1), [[Kenya|🟢 Kenya]] (1), [[Kosovo|🟢 Kosovo]] (7), [[United States|🟢 United States]] (1)
 
 ## Topics
 [[Gendered Disinformation|🟣 Gendered Disinformation]], [[Disinformation Primer|🟣 Disinformation Primer]], [[Artificial Intelligence|🟣 Artificial Intelligence]], [[Human Rights Defenders & Civic Space|🟣 Human Rights Defenders & Civic Space]]

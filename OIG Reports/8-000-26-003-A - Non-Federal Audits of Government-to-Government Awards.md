@@ -18,6 +18,7 @@ pages: 4
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/nfa-g2g"]
 line_items: ["[[Line Item - Government-to-government award audits (USD 182,738,364 audited) - Global]]", "[[Line Item - Non-Federal audit program results (USD 2,921,366,511 audited) - Global]]", "[[Line Item - Zambia G2G audits (BDO Lusaka) (over USD 4 million audited) - Zambia]]", "[[Line Item - Questioned costs by region and country (USD 26.1 million) - Multiple countries]]"]
+countries_mentioned: ["[[Armenia]]", "[[Dominican Republic]]", "[[El Salvador]]", "[[Georgia]]", "[[Nepal]]", "[[Peru]]", "[[Philippines]]", "[[South Africa]]", "[[Thailand]]", "[[United States]]", "[[Zimbabwe]]"]
 compiled: "2026-11-29"
 ---
 
@@ -62,6 +63,11 @@ Each linked note is tagged `#oig/nfa-g2g` and lists this report in its OIG repor
 - Peru, Armenia, Zimbabwe (no vault notes)
 - Dominican Republic, El Salvador, Georgia, Nepal, Philippines (audit-institution assistance that was terminated)
 - Kenya (OIG situation alert on a G2G award, 28 Apr 2026)
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Armenia|🟢 Armenia]] (2), [[Dominican Republic|🟢 Dominican Republic]] (2), [[El Salvador|🟢 El Salvador]] (3), [[Georgia|🟢 Georgia]] (2), [[Nepal|🟢 Nepal]] (2), [[Peru|🟢 Peru]] (2), [[Philippines|🟢 Philippines]] (2), [[South Africa|🟢 South Africa]] (1), [[Thailand|🟢 Thailand]] (1), [[United States|🟢 United States]] (12), [[Zimbabwe|🟢 Zimbabwe]] (2)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

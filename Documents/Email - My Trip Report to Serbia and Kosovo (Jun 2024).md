@@ -14,6 +14,7 @@ pages: 1
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread", "batch-2"]
 batch: 2
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-12-03"
 ---
 
@@ -39,6 +40,11 @@ compiled: "2026-12-03"
 
 ## Countries
 [[Serbia|🟢 Serbia]], [[Kosovo|🟢 Kosovo]], [[China|🟢 China]], [[Russia|🟢 Russia]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (1)
 
 ## Topics
 [[Foreign Malign Influence|🟣 Foreign Malign Influence]], [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]], [[Independent Media|🟣 Independent Media]], [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]]

@@ -12,6 +12,7 @@ source_file: "re-panel-discussion-ceca787f97b8.pdf"
 pages: 4
 text_extraction: "PDF text layer + OCR (2 pages)"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[Singapore]]"]
 compiled: "2026-11-27"
 states: ["[[Washington, D.C.]]"]
 social_media: ["[[Facebook]]"]
@@ -37,6 +38,11 @@ social_media: ["[[Facebook]]"]
 
 ## Countries
 [[Philippines|🟢 Philippines]], [[Indonesia|🟢 Indonesia]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Singapore|🟢 Singapore]] (2)
 
 ## Topics
 [[Platform Engagement|🟣 Platform Engagement]], [[Disinformation Primer|🟣 Disinformation Primer]]

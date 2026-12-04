@@ -15,6 +15,7 @@ text_extraction: "PDF text layer"
 tags: ["document", "report", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - USAID investment in Serbia since 2001 (USD 935 million) - Serbia]]", "[[Line Item - USAID support to Kosovo over 25 years (more than USD 1 billion) - Kosovo]]", "[[Line Item - USAID-Kosovo annual budget (approximately USD 30 million) - Kosovo]]", "[[Line Item - Serbia -Connected- campaign (USD 80,000) - Serbia]]"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-12-03"
 media: ["[[International Press Institute]]", "[[RT]]"]
 social_media: ["[[Facebook]]", "[[Instagram]]", "[[Telegram]]", "[[Social Media Use Index]]"]
@@ -42,6 +43,11 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[Telegram]]", "[[Social Media 
 
 ## Countries
 [[Serbia|🟢 Serbia]], [[Kosovo|🟢 Kosovo]], [[Russia|🟢 Russia]], [[China|🟢 China]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (4)
 
 ## Topics
 [[Foreign Malign Influence|🟣 Foreign Malign Influence]], [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]], [[Artificial Intelligence|🟣 Artificial Intelligence]], [[Democratic Openings & Bright Spots|🟣 Democratic Openings & Bright Spots]], [[Independent Media|🟣 Independent Media]]

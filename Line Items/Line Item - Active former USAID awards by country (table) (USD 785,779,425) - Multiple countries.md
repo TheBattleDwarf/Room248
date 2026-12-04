@@ -5,7 +5,7 @@ title: "Line Item - Active former USAID awards by country (table) (USD 785,779,4
 amount: "$785,779,425 (largest country) down to $0"
 status: "Active (obligated)"
 kind: "Table of figures"
-where: ["[[Ukraine]]", "[[Ethiopia]]", "West Bank and Gaza", "[[Sudan]]", "[[Democratic Republic of the Congo]]"]
+where: ["[[Ukraine]]", "[[Ethiopia]]", "[[West Bank and Gaza]]", "[[Sudan]]", "[[Democratic Republic of the Congo]]"]
 period: "As of May 2026"
 sources: ["[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
 source_count: 1
@@ -22,7 +22,7 @@ compiled: "2026-12-04"
 | Amount | \$785,779,425 (largest country) down to \$0 |
 | Status | Active (obligated) |
 | Kind | Table of figures |
-| Where | [[Ukraine\|🟢 Ukraine]], [[Ethiopia\|🟢 Ethiopia]], West Bank and Gaza, [[Sudan\|🟢 Sudan]], [[Democratic Republic of the Congo\|🟢 Democratic Republic of the Congo]] |
+| Where | [[Ukraine\|🟢 Ukraine]], [[Ethiopia\|🟢 Ethiopia]], [[West Bank and Gaza\|🟢 West Bank and Gaza]], [[Sudan\|🟢 Sudan]], [[Democratic Republic of the Congo\|🟢 Democratic Republic of the Congo]] |
 | When | As of May 2026 |
 | Mentioned in | 1 note |
 

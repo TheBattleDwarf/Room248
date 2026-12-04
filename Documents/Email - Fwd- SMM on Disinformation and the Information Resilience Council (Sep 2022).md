@@ -14,6 +14,7 @@ pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread", "batch-2"]
 batch: 2
+countries_mentioned: ["[[Niger]]", "[[United States]]"]
 compiled: "2026-12-03"
 ---
 
@@ -36,6 +37,11 @@ compiled: "2026-12-03"
 
 ## Organizations
 [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]], [[USAID DDI-DRG|🔵 USAID DDI/DRG]], [[USAID Office of the Administrator|🔵 USAID Office of the Administrator]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Niger|🟢 Niger]] (1), [[United States|🟢 United States]] (2)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]]

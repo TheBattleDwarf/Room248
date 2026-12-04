@@ -14,6 +14,7 @@ pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread", "batch-2"]
 batch: 2
+countries_mentioned: ["[[Armenia]]", "[[United States]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 media: ["[[U.S. Agency for Global Media]]"]
@@ -41,6 +42,11 @@ media: ["[[U.S. Agency for Global Media]]"]
 
 ## Countries
 [[Moldova|🟢 Moldova]], [[Georgia|🟢 Georgia]], [[Ukraine|🟢 Ukraine]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Armenia|🟢 Armenia]] (2), [[United States|🟢 United States]] (2)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]]

@@ -14,6 +14,7 @@ pages: 5
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread", "batch-2"]
 batch: 2
+countries_mentioned: ["[[Armenia]]", "[[Dominican Republic]]", "[[Ecuador]]", "[[Honduras]]", "[[Malawi]]", "[[Maldives]]", "[[Moldova]]", "[[Nepal]]", "[[Tanzania]]", "[[United States]]"]
 compiled: "2026-12-03"
 ---
 
@@ -39,6 +40,11 @@ compiled: "2026-12-03"
 
 ## Countries
 [[Zambia|🟢 Zambia]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Armenia|🟢 Armenia]] (3), [[Dominican Republic|🟢 Dominican Republic]] (1), [[Ecuador|🟢 Ecuador]] (2), [[Honduras|🟢 Honduras]] (1), [[Malawi|🟢 Malawi]] (2), [[Maldives|🟢 Maldives]] (1), [[Moldova|🟢 Moldova]] (4), [[Nepal|🟢 Nepal]] (2), [[Tanzania|🟢 Tanzania]] (1), [[United States|🟢 United States]] (1)
 
 ## Topics
 [[Democratic Openings & Bright Spots|🟣 Democratic Openings & Bright Spots]], [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]], [[Independent Media|🟣 Independent Media]]

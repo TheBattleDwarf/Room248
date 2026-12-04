@@ -12,6 +12,7 @@ source_file: "re-great-talking-to-you-gdi-0b47157bcc73.pdf"
 pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[Armenia]]", "[[Dominican Republic]]", "[[Ecuador]]", "[[Honduras]]", "[[Malawi]]", "[[Maldives]]", "[[Moldova]]", "[[Nepal]]", "[[Tanzania]]", "[[United States]]", "[[Zambia]]"]
 compiled: "2026-11-27"
 media: ["[[PBS]]", "[[The New York Times]]", "[[Time]]"]
 social_media: ["[[YouTube]]"]
@@ -34,6 +35,11 @@ social_media: ["[[YouTube]]"]
 
 ## Organizations
 [[Global Disinformation Index|🔵 Global Disinformation Index]], [[USAID DDI-DRG|🔵 USAID DDI/DRG]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Armenia|🟢 Armenia]] (1), [[Dominican Republic|🟢 Dominican Republic]] (1), [[Ecuador|🟢 Ecuador]] (1), [[Honduras|🟢 Honduras]] (1), [[Malawi|🟢 Malawi]] (1), [[Maldives|🟢 Maldives]] (1), [[Moldova|🟢 Moldova]] (1), [[Nepal|🟢 Nepal]] (1), [[Tanzania|🟢 Tanzania]] (1), [[United States|🟢 United States]] (1), [[Zambia|🟢 Zambia]] (1)
 
 ## Topics
 [[Advertising & Demonetization|🟣 Advertising & Demonetization]], [[Democratic Openings & Bright Spots|🟣 Democratic Openings & Bright Spots]], [[Research & Monitoring|🟣 Research & Monitoring]]

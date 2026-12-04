@@ -14,6 +14,7 @@ pages: 7
 text_extraction: "PDF text layer"
 tags: ["document", "briefer", "batch-2"]
 batch: 2
+countries_mentioned: ["[[Kenya]]", "[[Nepal]]", "[[Papua New Guinea]]", "[[Serbia]]", "[[Solomon Islands]]", "[[Vanuatu]]"]
 compiled: "2026-12-03"
 states: ["[[Louisiana]]", "[[Missouri]]", "[[Washington, D.C.]]"]
 media: ["[[Reuters]]"]
@@ -42,6 +43,11 @@ social_media: ["[[Facebook]]", "[[Social Media Use Index]]"]
 
 ## Countries
 [[United States|🟢 United States]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Kenya|🟢 Kenya]] (4), [[Nepal|🟢 Nepal]] (7), [[Papua New Guinea|🟢 Papua New Guinea]] (2), [[Serbia|🟢 Serbia]] (4), [[Solomon Islands|🟢 Solomon Islands]] (5), [[Vanuatu|🟢 Vanuatu]] (2)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]], [[Foreign Malign Influence|🟣 Foreign Malign Influence]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]]

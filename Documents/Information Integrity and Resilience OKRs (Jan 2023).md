@@ -13,6 +13,7 @@ pages: 18
 text_extraction: "PDF text layer"
 tags: ["document", "presentation"]
 line_items: ["[[Line Item - IIR OKR- communications training OE (additional USD 1.5M of OE) - Global]]", "[[Line Item - IIR OKR- crisis communications funding mechanism (USD 20 Million ceiling) - Global]]", "[[Line Item - IIR OKR- resourcing request of $2 million over two years (USD 2 Million) - Global]]"]
+countries_mentioned: ["[[Ethiopia]]", "[[France]]", "[[Germany]]", "[[Moldova]]", "[[Nepal]]", "[[Serbia]]", "[[Solomon Islands]]", "[[United Kingdom]]", "[[Uzbekistan]]"]
 compiled: "2026-11-27"
 states: ["[[Washington, D.C.]]"]
 ---
@@ -31,6 +32,11 @@ states: ["[[Washington, D.C.]]"]
 
 ## Organizations
 [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]], [[National Security Council|🔵 National Security Council]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Ethiopia|🟢 Ethiopia]] (1), [[France|🟢 France]] (1), [[Germany|🟢 Germany]] (1), [[Moldova|🟢 Moldova]] (1), [[Nepal|🟢 Nepal]] (1), [[Serbia|🟢 Serbia]] (1), [[Solomon Islands|🟢 Solomon Islands]] (1), [[United Kingdom|🟢 United Kingdom]] (1), [[Uzbekistan|🟢 Uzbekistan]] (1)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]], [[Platform Engagement|🟣 Platform Engagement]]

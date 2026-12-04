@@ -12,6 +12,7 @@ source_file: "soc-ii-r-ipc-usaid-response-22july2022-d51af1c54073.pdf"
 pages: 5
 text_extraction: "PDF text layer"
 tags: ["document", "memo"]
+countries_mentioned: ["[[Ethiopia]]", "[[United States]]"]
 compiled: "2026-11-27"
 ---
 
@@ -32,6 +33,11 @@ compiled: "2026-11-27"
 
 ## Organizations
 [[National Security Council|🔵 National Security Council]], [[NATO|🔵 NATO]], [[USAID DDI-DRG|🔵 USAID DDI/DRG]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Ethiopia|🟢 Ethiopia]] (1), [[United States|🟢 United States]] (4)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Interagency Coordination|🟣 Interagency Coordination]], [[Foreign Malign Influence|🟣 Foreign Malign Influence]]

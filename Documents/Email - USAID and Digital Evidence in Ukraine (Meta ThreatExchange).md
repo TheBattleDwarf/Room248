@@ -12,6 +12,7 @@ source_file: "re-usaid-and-digital-evidence-in-ukraine-2f6fe82f4b83.pdf"
 pages: 4
 text_extraction: "OCR"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 universities: ["[[University of California, Berkeley]]"]
 states: ["[[Washington, D.C.]]"]
@@ -38,6 +39,11 @@ social_media: ["[[Twitter]]", "[[Meta ThreatExchange]]"]
 
 ## Countries
 [[Ukraine|🟢 Ukraine]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (1)
 
 ## Topics
 [[Atrocity Prevention|🟣 Atrocity Prevention]], [[Platform Engagement|🟣 Platform Engagement]]

@@ -15,6 +15,7 @@ text_extraction: "PDF text layer"
 tags: ["document", "talking-points", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - USAID seed capital for the International Fund for Public Interest Media (IFPIM) (USD 20 million) - Global]]", "[[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global]]", "[[Line Item - IFPIM grants pool (USD 50 million) - Global]]"]
+countries_mentioned: ["[[China]]", "[[Colombia]]", "[[Dominican Republic]]", "[[Gambia]]", "[[Indonesia]]", "[[Kenya]]", "[[North Macedonia]]", "[[Serbia]]", "[[United States]]", "[[Zambia]]"]
 compiled: "2026-12-03"
 social_media: ["[[Facebook]]", "[[Instagram]]", "[[YouTube]]", "[[Social Media Use Index]]"]
 ---
@@ -38,6 +39,11 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[YouTube]]", "[[Social Media U
 
 ## Organizations
 [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]], [[USAID OTI|🔵 USAID OTI]], [[European Union|🔵 European Union]], [[OECD|🔵 OECD]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[China|🟢 China]] (1), [[Colombia|🟢 Colombia]] (1), [[Dominican Republic|🟢 Dominican Republic]] (1), [[Gambia|🟢 Gambia]] (1), [[Indonesia|🟢 Indonesia]] (2), [[Kenya|🟢 Kenya]] (3), [[North Macedonia|🟢 North Macedonia]] (1), [[Serbia|🟢 Serbia]] (1), [[United States|🟢 United States]] (1), [[Zambia|🟢 Zambia]] (1)
 
 ## Topics
 [[Foreign Malign Influence|🟣 Foreign Malign Influence]], [[Democratic Backsliding & Authoritarianism|🟣 Democratic Backsliding & Authoritarianism]], [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]]

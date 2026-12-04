@@ -13,6 +13,7 @@ pages: 11
 text_extraction: "PDF text layer"
 tags: ["document", "briefer"]
 line_items: ["[[Line Item - The Media Activity in Belarus (TMA) (USD 14,996,730) - Belarus]]"]
+countries_mentioned: ["[[Algeria]]", "[[Burma]]", "[[Democratic Republic of the Congo]]", "[[Egypt]]", "[[France]]", "[[Iraq]]", "[[Jordan]]", "[[Philippines]]", "[[Poland]]", "[[Serbia]]", "[[Syria]]", "[[United States]]"]
 compiled: "2026-11-27"
 universities: ["[[Belarusian State University]]"]
 states: ["[[Washington, D.C.]]"]
@@ -41,6 +42,11 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[Twitter]]", "[[YouTube]]", "[
 
 ## Countries
 [[Belarus|🟢 Belarus]], [[Lithuania|🟢 Lithuania]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Algeria|🟢 Algeria]] (1), [[Burma|🟢 Burma]] (3), [[Democratic Republic of the Congo|🟢 Democratic Republic of the Congo]] (1), [[Egypt|🟢 Egypt]] (1), [[France|🟢 France]] (1), [[Iraq|🟢 Iraq]] (1), [[Jordan|🟢 Jordan]] (1), [[Philippines|🟢 Philippines]] (2), [[Poland|🟢 Poland]] (1), [[Serbia|🟢 Serbia]] (1), [[Syria|🟢 Syria]] (1), [[United States|🟢 United States]] (3)
 
 ## Topics
 [[Independent Media|🟣 Independent Media]], [[Platform Engagement|🟣 Platform Engagement]], [[Tech Sanctions & Access|🟣 Tech Sanctions & Access]]

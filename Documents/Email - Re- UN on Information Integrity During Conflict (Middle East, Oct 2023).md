@@ -14,6 +14,7 @@ pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread", "batch-2"]
 batch: 2
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 media: ["[[Reuters]]"]
@@ -42,6 +43,11 @@ social_media: ["[[Twitter]]"]
 
 ## Countries
 [[Israel|🟢 Israel]], [[Russia|🟢 Russia]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (2)
 
 ## Topics
 [[Foreign Malign Influence|🟣 Foreign Malign Influence]], [[Election Integrity|🟣 Election Integrity]], [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]]

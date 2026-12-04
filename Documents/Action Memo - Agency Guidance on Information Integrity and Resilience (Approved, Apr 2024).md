@@ -15,6 +15,7 @@ text_extraction: "PDF text layer"
 tags: ["document", "memo", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - Google investment in Moldova cybersecurity and digital literacy (USD 1 million) - Moldova]]"]
+countries_mentioned: ["[[Indonesia]]", "[[Kenya]]", "[[Moldova]]", "[[South Korea]]", "[[United States]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 media: ["[[Reporters Without Borders]]"]
@@ -43,6 +44,11 @@ social_media: ["[[Facebook]]", "[[Georgia Information Integrity Project]]", "[[M
 
 ## Countries
 [[Georgia|🟢 Georgia]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Indonesia|🟢 Indonesia]] (1), [[Kenya|🟢 Kenya]] (1), [[Moldova|🟢 Moldova]] (2), [[South Korea|🟢 South Korea]] (1), [[United States|🟢 United States]] (18)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]], [[Platform Engagement|🟣 Platform Engagement]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]]

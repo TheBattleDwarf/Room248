@@ -19,6 +19,7 @@ pages: 19
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/wbg-vetting"]
 line_items: ["[[Line Item - West Bank and Gaza humanitarian awards (USD 650 million) - West Bank and Gaza]]", "[[Line Item - Partner vetting exemption thresholds (USD 1,000) - West Bank and Gaza]]"]
+countries_mentioned: ["[[Afghanistan]]", "[[Germany]]", "[[Iraq]]", "[[Israel]]", "[[Jordan]]", "[[Lebanon]]", "[[Pakistan]]", "[[Syria]]", "[[United States]]", "[[Yemen]]"]
 compiled: "2026-11-29"
 ---
 
@@ -66,6 +67,11 @@ Each linked note is tagged `#oig/wbg-vetting` and lists this report in its OIG r
 - Israel, West Bank and Gaza (no vault notes)
 - UNRWA, World Food Programme, FBI Terrorist Screening Center (no vault notes)
 - Jordan, Virginia (incidental)
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Afghanistan|🟢 Afghanistan]] (1), [[Germany|🟢 Germany]] (1), [[Iraq|🟢 Iraq]] (1), [[Israel|🟢 Israel]] (9), [[Jordan|🟢 Jordan]] (2), [[Lebanon|🟢 Lebanon]] (1), [[Pakistan|🟢 Pakistan]] (1), [[Syria|🟢 Syria]] (1), [[United States|🟢 United States]] (43), [[Yemen|🟢 Yemen]] (1)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

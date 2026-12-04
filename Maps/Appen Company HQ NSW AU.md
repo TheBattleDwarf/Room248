@@ -10,6 +10,7 @@ nodes_with_notes: 24
 tied_notes: ["[[Google]]"]
 tags: ["map", "map/appen"]
 line_items: ["[[Line Item - Appen acquisition of Leapforce (U.S. USD 80M) - Australia]]"]
+countries_mentioned: ["[[Australia]]", "[[Canada]]", "[[China]]", "[[New Zealand]]", "[[Russia]]", "[[United Kingdom]]", "[[United States]]"]
 compiled: "2026-11-27"
 universities: ["[[Columbia University]]", "[[London School of Economics]]", "[[Macquarie University]]", "[[University of Cambridge]]", "[[University of New South Wales]]", "[[University of Sydney]]"]
 states: ["[[California]]", "[[Connecticut]]", "[[Michigan]]", "[[Texas]]", "[[Washington (state)]]"]
@@ -57,6 +58,11 @@ These names appear only in incidental text, such as a biography or a list, so th
 
 ## Financial institutions
 [[Australian Reinsurance Pool Corporation|🏦 Australian Reinsurance Pool Corporation]], [[Australian Securities Exchange|🏦 Australian Securities Exchange]], [[Nasdaq|🏦 Nasdaq]], [[TPG|🏦 TPG]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Australia|🟢 Australia]] (6), [[Canada|🟢 Canada]] (1), [[China|🟢 China]] (1), [[New Zealand|🟢 New Zealand]] (1), [[Russia|🟢 Russia]] (1), [[United Kingdom|🟢 United Kingdom]] (2), [[United States|🟢 United States]] (3)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

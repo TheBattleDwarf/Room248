@@ -12,6 +12,7 @@ source_file: "draft-agenda-and-potential-talking-points-for-me-1zytoq9itpfliytxl
 pages: 6
 text_extraction: "PDF text layer"
 tags: ["document", "talking-points"]
+countries_mentioned: ["[[China]]", "[[United States]]"]
 compiled: "2026-11-27"
 ---
 
@@ -32,6 +33,11 @@ compiled: "2026-11-27"
 
 ## Countries
 [[Burma|🟢 Burma]], [[Bangladesh|🟢 Bangladesh]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[China|🟢 China]] (3), [[United States|🟢 United States]] (5)
 
 ## Topics
 [[Atrocity Prevention|🟣 Atrocity Prevention]], [[Content Moderation|🟣 Content Moderation]], [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]], [[Platform Engagement|🟣 Platform Engagement]]

@@ -18,6 +18,7 @@ source_file: "_Sources/OIG Reports/Findings of Improper Use of Nonofficial Elect
 source_url: "https://oig.usaid.gov/node/6509"
 text_extraction: "Saved web page (MHTML), article text"
 tags: ["oig-reports", "oig/inv-liberia-email"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-29"
 ---
 
@@ -47,6 +48,11 @@ Each linked note is tagged `#oig/inv-liberia-email` and lists this report in its
 - Liberia (no vault note)
 - Yahoo, Gmail (examples of nonofficial accounts)
 - USAID Chief Information Security Officer (not tied)
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (1)
 
 ## Original document
 A saved web page (MHTML). Obsidian can't display it; open the file in a browser, or see the source page: https://oig.usaid.gov/node/6509.

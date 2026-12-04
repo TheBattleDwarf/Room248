@@ -15,6 +15,7 @@ text_extraction: "PDF text layer"
 tags: ["document", "briefer", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - Sahel counter-disinformation learning funding (USD 5-10 million) - Sahel]]"]
+countries_mentioned: ["[[Georgia]]"]
 compiled: "2026-12-03"
 social_media: ["[[Georgia Information Integrity Project]]"]
 ---
@@ -38,6 +39,11 @@ social_media: ["[[Georgia Information Integrity Project]]"]
 
 ## Countries
 [[United States|🟢 United States]], [[Australia|🟢 Australia]], [[India|🟢 India]], [[Japan|🟢 Japan]], [[Mali|🟢 Mali]], [[Russia|🟢 Russia]], [[China|🟢 China]], [[Iran|🟢 Iran]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Georgia|🟢 Georgia]] (4)
 
 ## Topics
 [[Foreign Malign Influence|🟣 Foreign Malign Influence]], [[Interagency Coordination|🟣 Interagency Coordination]], [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]]

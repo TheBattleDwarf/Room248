@@ -15,6 +15,7 @@ text_extraction: "PDF text layer + OCR (1 page)"
 tags: ["document", "presentation", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - Sahel Regional Office information integrity programming (USD 15M + USD 6.6 LW over 5 years) - Sahel]]", "[[Line Item - USAID-Mali two-year information activity (USD 4.5M) - Mali]]"]
+countries_mentioned: ["[[Kazakhstan]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 social_media: ["[[CrowdTangle]]"]
@@ -39,6 +40,11 @@ social_media: ["[[CrowdTangle]]"]
 
 ## Countries
 [[Mali|🟢 Mali]], [[Burkina Faso|🟢 Burkina Faso]], [[Niger|🟢 Niger]], [[Senegal|🟢 Senegal]], [[Côte d'Ivoire|🟢 Côte d'Ivoire]], [[Russia|🟢 Russia]], [[France|🟢 France]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Kazakhstan|🟢 Kazakhstan]] (1)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Foreign Malign Influence|🟣 Foreign Malign Influence]], [[Staff & Partner Security|🟣 Staff & Partner Security]], [[Platform Engagement|🟣 Platform Engagement]], [[Health Information|🟣 Health Information]]

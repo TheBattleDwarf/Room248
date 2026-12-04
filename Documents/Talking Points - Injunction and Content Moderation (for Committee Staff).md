@@ -12,6 +12,7 @@ source_file: "injunction-and-content-moderation-talking-points-for-the-committee
 pages: 19
 text_extraction: "PDF text layer + OCR (7 pages)"
 tags: ["document", "talking-points"]
+countries_mentioned: ["[[Jordan]]", "[[Mexico]]", "[[Moldova]]"]
 compiled: "2026-11-27"
 states: ["[[Louisiana]]", "[[Missouri]]"]
 media: ["[[The Washington Post]]"]
@@ -35,6 +36,11 @@ social_media: ["[[YouTube]]", "[[Meta University Challenge (Saring Daring)]]", "
 
 ## Countries
 [[United States|🟢 United States]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Jordan|🟢 Jordan]] (1), [[Mexico|🟢 Mexico]] (1), [[Moldova|🟢 Moldova]] (1)
 
 ## Topics
 [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]], [[Content Moderation|🟣 Content Moderation]], [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]]

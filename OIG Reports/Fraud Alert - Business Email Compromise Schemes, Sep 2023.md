@@ -20,6 +20,7 @@ source_file: "_Sources/OIG Reports/Fraud Alert - Business Email Compromise Schem
 pages: 1
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/alert-bec"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-29"
 ---
 
@@ -57,6 +58,11 @@ Each linked note is tagged `#oig/alert-bec` and lists this report in its OIG rep
 
 ## Passing mentions (not tagged)
 - Gmail, SAM.gov (named in the examples)
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (5)
 
 ## Original document
 ![[_Sources/OIG Reports/Fraud Alert - Business Email Compromise Scheme.pdf#height=700]]

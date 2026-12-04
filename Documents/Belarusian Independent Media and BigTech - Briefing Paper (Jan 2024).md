@@ -12,6 +12,7 @@ source_file: "belarusian-independent-media-and-bigtech-briefing-paper-january-20
 pages: 8
 text_extraction: "PDF text layer"
 tags: ["document", "report"]
+countries_mentioned: ["[[Estonia]]", "[[Georgia]]", "[[Germany]]", "[[Italy]]", "[[Latvia]]", "[[Portugal]]", "[[Russia]]", "[[Slovenia]]", "[[Spain]]", "[[Ukraine]]", "[[United Kingdom]]", "[[United States]]"]
 compiled: "2026-11-27"
 media: ["[[BBC]]", "[[Belsat]]", "[[Euroradio]]", "[[Nasha Niva]]", "[[Radio Free Europe-Radio Liberty]]", "[[Sputnik]]", "[[Zerkalo]]"]
 social_media: ["[[Facebook]]", "[[Instagram]]", "[[Telegram]]", "[[TikTok]]", "[[YouTube]]", "[[Social Media Use Index]]"]
@@ -34,6 +35,11 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[Telegram]]", "[[TikTok]]", "[
 
 ## Countries
 [[Belarus|🟢 Belarus]], [[Lithuania|🟢 Lithuania]], [[Poland|🟢 Poland]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Estonia|🟢 Estonia]] (1), [[Georgia|🟢 Georgia]] (2), [[Germany|🟢 Germany]] (1), [[Italy|🟢 Italy]] (1), [[Latvia|🟢 Latvia]] (2), [[Portugal|🟢 Portugal]] (1), [[Russia|🟢 Russia]] (6), [[Slovenia|🟢 Slovenia]] (1), [[Spain|🟢 Spain]] (1), [[Ukraine|🟢 Ukraine]] (7), [[United Kingdom|🟢 United Kingdom]] (1), [[United States|🟢 United States]] (1)
 
 ## Topics
 [[Independent Media|🟣 Independent Media]], [[Platform Engagement|🟣 Platform Engagement]], [[Tech Sanctions & Access|🟣 Tech Sanctions & Access]]

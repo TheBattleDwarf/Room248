@@ -19,6 +19,7 @@ pages: 4
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/alert-currency-arbitrage"]
 line_items: ["[[Line Item - Currency exchange arbitrage gains (USD 461,340) - Yemen and Lebanon]]"]
+countries_mentioned: ["[[Afghanistan]]", "[[Central African Republic]]", "[[Chad]]", "[[Democratic Republic of the Congo]]", "[[Ethiopia]]", "[[Iraq]]", "[[Lebanon]]", "[[Mali]]", "[[Pakistan]]", "[[Philippines]]", "[[South Sudan]]", "[[Sudan]]", "[[Syria]]", "[[Ukraine]]", "[[United States]]", "[[Yemen]]"]
 compiled: "2026-11-29"
 ---
 
@@ -68,6 +69,11 @@ Each linked note is tagged `#oig/alert-currency-arbitrage` and lists this report
 - Syria, Yemen, Lebanon (no vault notes)
 - Afghanistan, Ethiopia, Iraq, Pakistan, Philippines, Sudan, Ukraine and others (only in USAID's list of designated complex emergencies)
 - Foundation for Defense of Democracies (cited research; no vault note)
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Afghanistan|🟢 Afghanistan]] (1), [[Central African Republic|🟢 Central African Republic]] (1), [[Chad|🟢 Chad]] (1), [[Democratic Republic of the Congo|🟢 Democratic Republic of the Congo]] (1), [[Ethiopia|🟢 Ethiopia]] (1), [[Iraq|🟢 Iraq]] (1), [[Lebanon|🟢 Lebanon]] (6), [[Mali|🟢 Mali]] (1), [[Pakistan|🟢 Pakistan]] (1), [[Philippines|🟢 Philippines]] (1), [[South Sudan|🟢 South Sudan]] (1), [[Sudan|🟢 Sudan]] (1), [[Syria|🟢 Syria]] (7), [[Ukraine|🟢 Ukraine]] (1), [[United States|🟢 United States]] (15), [[Yemen|🟢 Yemen]] (11)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

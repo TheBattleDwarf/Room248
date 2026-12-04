@@ -18,6 +18,7 @@ pages: 13
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/dashboard-1906"]
 line_items: ["[[Line Item - USAID humanitarian response in Iraq, FY 2017 (more than USD 361 million) - Iraq]]", "[[Line Item - Iraq–Syria investigations- costs avoided (USD 180,211,689) - Iraq and Syria]]", "[[Line Item - Iraq–Syria award reductions and cancellations after OIG findings (USD 13.5 million) - Iraq and Syria]]", "[[Line Item - Iraq–Syria investigations- savings and recoveries (USD 20,185,161) - Iraq and Syria]]", "[[Line Item - Northwest Syria programs suspended and resumed (USD 87.9 million) - Syria]]", "[[Line Item - Program funds suspended among NGOs under investigation (USD 239 million) - Iraq and Syria]]", "[[Line Item - Syria food kit program suspended over diversion to HTS (USD 44.6 million) - Syria]]", "[[Line Item - Turkish vendor fraud ring- bill of collection (USD 610,782) - Turkey and Syria]]", "[[Line Item - UNDP Iraq stabilization pledge put on hold (USD 150 million) - Iraq]]"]
+countries_mentioned: ["[[Belgium]]", "[[Egypt]]", "[[Germany]]", "[[Italy]]", "[[Lebanon]]", "[[Norway]]", "[[United Kingdom]]", "[[United States]]"]
 compiled: "2026-11-29"
 ---
 
@@ -72,6 +73,11 @@ Each linked note is tagged `#oig/dashboard-1906` and lists this report in its OI
 - Germany, Egypt (OIG offices in Frankfurt and Cairo)
 - Jordan Health Aid Society, International Medical Corps (no vault notes)
 - World Bank (working-group attendee; not tied)
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Belgium|🟢 Belgium]] (1), [[Egypt|🟢 Egypt]] (1), [[Germany|🟢 Germany]] (1), [[Italy|🟢 Italy]] (1), [[Lebanon|🟢 Lebanon]] (1), [[Norway|🟢 Norway]] (4), [[United Kingdom|🟢 United Kingdom]] (1), [[United States|🟢 United States]] (7)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

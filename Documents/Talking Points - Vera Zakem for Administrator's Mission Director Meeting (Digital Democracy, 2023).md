@@ -15,6 +15,7 @@ text_extraction: "PDF text layer"
 tags: ["document", "talking-points", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions]]", "[[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global]]"]
+countries_mentioned: ["[[China]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 ---
@@ -41,6 +42,11 @@ states: ["[[Washington, D.C.]]"]
 
 ## Countries
 [[Zambia|🟢 Zambia]], [[Serbia|🟢 Serbia]], [[Gambia|🟢 Gambia]], [[North Macedonia|🟢 North Macedonia]], [[Indonesia|🟢 Indonesia]], [[Colombia|🟢 Colombia]], [[Dominican Republic|🟢 Dominican Republic]], [[Kenya|🟢 Kenya]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[China|🟢 China]] (1)
 
 ## Topics
 [[Digital Democracy|🟣 Digital Democracy]], [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Summit for Democracy|🟣 Summit for Democracy]]

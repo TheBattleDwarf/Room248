@@ -3,6 +3,9 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Europe & Eurasia"
 document_count: 20
+subject_count: 24
+mention_count: 47
+mentioned_in: ["[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[Draft Outline - Disinformation Primer ('Disinformation for Dummies')]]", "[[Presentation - Digital Threats to Civic Space]]", "[[Consolidated Q&A - Confirmation Hot Topics (DRG Input)]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Notes - DRG Briefing for Ambassador Power before Confirmation (Feb 2021)]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[Draft White Paper - USAID's Approach to Addressing MDM, Current Gaps and Recommendations]]", "[[GDI Presentation by Daniel Rogers to USAID]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]]", "[[Responding to Social Media Targeting - Systematic Harmful Content (LAC, Mar 2022)]]", "[[Info Memo - USAID Initial Response to Disinformation and Related Issues (July 2022)]]", "[[Info Memo - USAID Initial Response to Disinformation (DDI-DRG, July 2022, scanned copy)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[Session Design - Democracy and Anticorruption- Backsliding and Opportunities (MD Conference)]]", "[[Presentation - IR Council Programming Working Group Goal Brainstorm (Oct 2022-Jan 2023)]]", "[[Response to Administrator's Questions on Disinformation IM (Nov 2022)]]", "[[Email - A-AID Feedback on MDM Response to Feb Disinfo IM]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Presentation - IR Council Briefing (SBU, Dec 2022)]]", "[[Presentation - IR Council Briefing to DA Coleman (Dec 2022, Copy)]]", "[[GDI Call for Country Partners - Media Market Risk Assessments]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Concept Note - Disinformation Pilot Campaigns (Mar 2023)]]", "[[Memo - Information Resilience Mission Findings Read-Out (Backup Draft, May 2023)]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[Info Memo Draft - Digital Democracy Update (Jun 2023)]]", "[[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]]", "[[Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023)]]", "[[NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)]]", "[[Talking Points - NORC Program Review Findings for Vera Zakem at OGP Conference (Sep 2023)]]", "[[Talking Points - Agency Information Integrity and Resilience OKRs Session (Sep 2023)]]", "[[Email - Comments Requested, DRG LER II IIR Program Review Final Draft (NORC, Oct 2023)]]", "[[IIR Primer Draft - Information Integrity and Resilience in Electoral Processes]]", "[[IIR Primer Section - Gender Equity and Inclusion (Gendered Disinformation)]]", "[[Primer - AI, Information Integrity, and Threats to Global Development]]", "[[Belarusian Independent Media and BigTech - Briefing Paper (Jan 2024)]]", "[[Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024)]]", "[[Read-Ahead - U.S. Government Approach to Countering Foreign Information Manipulation (Quad Working Group, May 2024)]]", "[[Info Memo - Strategic Communications Campaign Outcomes in Kenya, Nepal, Serbia and Solomon Islands (DAPP Queries, Oct 2024)]]", "[[Report - IRC Strategic Communications Campaigns Summary Report (Oct 2024, Final Layout)]]", "[[Report - Information Resilience Council Strategic Communications Campaigns Summary (Oct 2024)]]", "[[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]", "[[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]]"]
 tags: ["country", "europe-eurasia", "map/dominion-software-systems", "map/ga-vote-fraud", "reports/botnets", "oig/nfa-questioned-costs"]
 reports: ["[[Cyber Espionage Through Botnets (Security Journal)]]"]
 oig_reports: ["[[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]]"]
@@ -13,10 +16,14 @@ mind_maps: ["[[Dominion Software Systems 7]]", "[[GA VOTE FRAUD Update]]"]
 
 # 🟢 Georgia
 
-> Europe & Eurasia. Named in 20 documents.
+> Europe & Eurasia. Subject of 24 notes; mentioned in 47 others.
 > For the U.S. state, see [[Georgia (U.S. state)|🗽 Georgia (U.S. state)]].
 
-## Documents
+## Subject of
+Notes that are about Georgia: tagged with it when they were compiled, or named in the title.
+
+**Documents (20)**
+
 - May 2021 · [[Disinformation Activity Data Sheet (Agency Inventory)|🟠 Disinformation Activity Data Sheet (Agency Inventory)]] — *Spreadsheet*
 - 19 Sep 2022 · [[Email - Fwd- TDY to E&E Region for Senior Advisor Vera Zakem (Sep 2022)|🟠 Email - Fwd: TDY to E&E Region for Senior Advisor Vera Zakem (Sep 2022)]] — *Email thread*
 - 22 Sep 2022 · [[Email - Meeting with a Meta Representative (Georgia)|🟠 Email - Meeting with a Meta Representative (Georgia)]] — *Email thread*
@@ -37,6 +44,122 @@ mind_maps: ["[[Dominion Software Systems 7]]", "[[GA VOTE FRAUD Update]]"]
 - 12 Jan 2024 · [[Readout - Briefing for House Judiciary Staff on Information Resilience (Jan 2024)|🟠 Readout - Briefing for House Judiciary Staff on Information Resilience (Jan 2024)]] — *Meeting notes*
 - 10 Apr 2024 · [[Action Memo - Agency Guidance on Information Integrity and Resilience (Approved, Apr 2024)|🟠 Action Memo - Agency Guidance on Information Integrity and Resilience (Approved, Apr 2024)]] — *Memo*
 - 16 Aug 2024 · [[Email - Meta Contacts (USAID Georgia, Aug 2024)|🟠 Email - Meta Contacts (USAID Georgia, Aug 2024)]] — *Email thread*
+
+**OIG reports (1)**
+
+- 24 Aug 2026 · [[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs|🔍 8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]] — *Information brief*
+
+**Reports (1)**
+
+- 24 Sep 2019 · [[Cyber Espionage Through Botnets (Security Journal)|📑 Cyber Espionage Through Botnets (Security Journal)]] — *Academic article (peer-reviewed, open access)*
+
+**Mind maps (2)**
+
+- [[Dominion Software Systems 7|⚪ Dominion Software Systems 7]] — *Mind map*
+- [[GA VOTE FRAUD Update|⚪ GA VOTE FRAUD Update]] — *Mind map*
+
+## Mentioned in
+Notes that name Georgia in their text but are not about it. Each quotes the first mention.
+
+**Documents (44)**
+
+- Aug 2019 · [[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)|🟠 IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]] — *Report* · 1 mention
+    - …methodology, social media monitoring has become a crucial element of this strategy. A number of countries, including **Georgia**, Nigeria, and Ukraine, have been pioneering new methodologies in this space and while still a work in progress,…
+- 2020 · [[Draft Outline - Disinformation Primer ('Disinformation for Dummies')|🟠 Draft Outline - Disinformation Primer ('Disinformation for Dummies')]] — *Policy draft* · 1 mention
+    - …Citizen election monitoring that focuses on assessing and exposing disinformation during election campaigns — See **Georgia** example here: https://gndem.org/stories/isfed-monitors-social-media- around-2018-presidential-election/ (2) incorporating…
+- 2020 · [[Presentation - Digital Threats to Civic Space|🟠 Presentation - Digital Threats to Civic Space]] — *Presentation* · 1 mention
+    - …Australia Azerbaijan Bahrain Bangladesh Belarus Brazil Cambodia China Colombia Cuba Ecuador Egypt Ethiopia France **Georgia** Germany Hungary India Indonesia Iran 2 6 7 7 4 4 2 6 2 9 1 6 5 6 40 64 77 39 29 44 35 64 43 10 67 22 61 26 28…
+- 2021 · [[Consolidated Q&A - Confirmation Hot Topics (DRG Input)|🟠 Consolidated Q&A - Confirmation Hot Topics (DRG Input)]] — *Talking points* · 1 mention
+    - …empowering citizens and strengthening extemal accountability mechanisms. In countries such as Kosovo, Nigeria, **Georgia** and Paraguay we are leveraging technology, access to information laws, and open data processes to strengthen the…
+- Feb 2021 · [[USAID Disinformation Primer (Feb 2021, Public)|🟠 USAID Disinformation Primer (Feb 2021, Public)]] — *Report* · 5 mentions
+    - …donor governments.”73 Notably, the challenge of countering Kremlin influence is also felt in Ukraine, Moldova, and **Georgia** (and other postSoviet states)—countries that are looking to orient their cultures, politics, and economies away…
+- 2 Feb 2021 · [[Notes - DRG Briefing for Ambassador Power before Confirmation (Feb 2021)|🟠 Notes - DRG Briefing for Ambassador Power before Confirmation (Feb 2021)]] — *Meeting notes* · 2 mentions
+    - …experimenting a lot with different approaches. We are working with journalists and civil society on the front lines. **Georgia** - doing a lot of media programming, doing a standalone disinfo program that tries to work and engage with gov…
+- 22 Oct 2021 · [[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)|🟠 IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]] — *Report* · 3 mentions
+    - …Distributed Denial of Service (DDoS) that was attributed to the Russian Federation.26 Similar attacks followed in **Georgia** and Kyrgyzstan and, later, in Bulgaria.27 In 2014, electoral technology was spotlighted in the cybersecurity debate…
+- 2022 · [[Draft White Paper - USAID's Approach to Addressing MDM, Current Gaps and Recommendations|🟠 Draft White Paper - USAID's Approach to Addressing MDM, Current Gaps and Recommendations]] — *Policy draft* · 5 mentions
+    - …illustrative and is NOT an exhaustive compilation of all of USAID programmatic activities in this work stream) ○ USAID/**Georgia**. USAID/Georgia launched the Agency's first stand-alone, long-term countering disinformation program, the Georgia…
+- 5 Jan 2022 · [[GDI Presentation by Daniel Rogers to USAID|🟠 GDI Presentation by Daniel Rogers to USAID]] — *Presentation* · 1 mention
+    - …Development Office **— Page 13 · OCR —** 13 GDI's Global Coverage Markets I-JK South Africa France Germany Estonia **Georgia** Latvia Argentina USA India Mexico Malaysia Nigeria Australia Brazil Canada Italy Spain Kenya GOI Languages English…
+- 22 Feb 2022 · [[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)|🟠 Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]] — *Memo* · 10 mentions
+    - …“Putin’s Playbook: Strongmen around the world are using Russian tactics to quell dissent” reached 250,000 people from **Georgia**, Moldova, and Nicaragua. USAID’s support also improves the skills of civil-society actors to understand, track,…
+- 1 Mar 2022 · [[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)|🟠 Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]] — *Briefer* · 8 mentions
+    - …legislation in other countries that makes these approaches look like international standards. ○ In the Republic of **Georgia**, for example, USAID implementing partners continue to populate a live map of the network of disinformation actors…
+- 30 Mar 2022 · [[Responding to Social Media Targeting - Systematic Harmful Content (LAC, Mar 2022)|🟠 Responding to Social Media Targeting - Systematic Harmful Content (LAC, Mar 2022)]] — *Briefer* · 1 mention
+    - …public figures receive more leniency to remain online in spite of violations of terms of service. For example, AID/**Georgia**’s Information Integrity Program described the following actions to limit harmful content: 1. Analyze online narratives…
+- 11 Jul 2022 · [[Info Memo - USAID Initial Response to Disinformation and Related Issues (July 2022)|🟠 Info Memo - USAID Initial Response to Disinformation and Related Issues (July 2022)]] — *Memo* · 1 mention
+    - …strengthening a society’s resilience to disinformation before any specific campaign takes root. For example in **Georgia**, USAID 2 **— Page 3 —** is implementing a one of a kind “whole-of-society” program to address disinformation and…
+- 12 Jul 2022 · [[Info Memo - USAID Initial Response to Disinformation (DDI-DRG, July 2022, scanned copy)|🟠 Info Memo - USAID Initial Response to Disinformation (DDI-DRG, July 2022, scanned copy)]] — *Memo* · 1 mention
+    - …strengthening a society's resilience to disinformation before any specific campaign takes root. For example in **Georgia**, USAID 2 **— Page 3 · OCR —** is implementing a one of a kind "whole-of-society" program to address disinformation…
+- Aug 2022 · [[Briefer - Information Resilience Council Agency Kick-Off|🟠 Briefer - Information Resilience Council Agency Kick-Off]] — *Briefer* · 5 mentions
+    - …strengthening a society’s resilience to disinformation before any specific campaign takes root. For example in **Georgia**, USAID 2 **— Page 13 —** is implementing a one of a kind “whole-of-society” program to address disinformation…
+- 25 Oct 2022 · [[Session Design - Democracy and Anticorruption- Backsliding and Opportunities (MD Conference)|🟠 Session Design - Democracy and Anticorruption: Backsliding and Opportunities (MD Conference)]] — *Briefer* · 2 mentions
+    - …USAID/Zambia. Before his appointment to Zambia, Mr. Wiebler served as Mission Director for USAID/Caucasus in Tbilisi, **Georgia** from 2018-2022. A career Senior Foreign Service Officer, Mr. Wiebler has extensive senior U.S. Government and…
+- 26 Oct 2022 · [[Presentation - IR Council Programming Working Group Goal Brainstorm (Oct 2022-Jan 2023)|🟠 Presentation - IR Council Programming Working Group Goal Brainstorm (Oct 2022-Jan 2023)]] — *Presentation* · 1 mention
+    - …geographies or conditions where things are going well – we can demonstrate some sort of outcome going forward – Serbia, **Georgia**, Indonesia – all could speak to demonstration of effect, but not claims of success 8 **— Page 9 —** Brainstorm…
+- 7 Nov 2022 · [[Response to Administrator's Questions on Disinformation IM (Nov 2022)|🟠 Response to Administrator's Questions on Disinformation IM (Nov 2022)]] — *Memo* · 1 mention
+    - …programming efforts and Mission needs. Of note, USAID has a standalone “whole-of-society” disinformation program in **Georgia**, which Vera will be visiting between November 8-10th. We hope to elevate this issue through the Summit for Democracy,…
+- 9 Nov 2022 · [[Email - A-AID Feedback on MDM Response to Feb Disinfo IM|🟠 Email - A-AID Feedback on MDM Response to Feb Disinfo IM]] — *Email thread* · 2 mentions
+    - …Feb Disint) 1M Wednesday, November 9, 2022 at 10:19:01 AM Eastem Standard Time I really shodd brief her on this **Georgia** program. How dowe respond? Can re request a briefing? We need to do the full programming analysis of finds. How…
+- Dec 2022 · [[Authoritarianism Reading List (Dec 2022)|🟠 Authoritarianism Reading List (Dec 2022)]] — *Reading list* · 2 mentions
+    - …this paper. It examines four countries in Southeastern, Central, and Eastern Europe—Greece, Hungary, Romania, and **Georgia**—who, despite their diversity, share certain common 41 **— Page 42 —** characteristics that affect their relations…
+- 6 Dec 2022 · [[Presentation - IR Council Briefing (SBU, Dec 2022)|🟠 Presentation - IR Council Briefing (SBU, Dec 2022)]] — *Presentation* · 2 mentions
+    - …DDI/DRG • Programming varies: Robust (E&E) vs. Nascent (i.e. Peru, Uganda) • Noteworthy programming: Ukraine, Mali, **Georgia**, Philippines, Moldova and Indonesia • Systemic vs. Issue-Specific approaches (such as elections, Covid) SENSITIVE…
+- 6 Dec 2022 · [[Presentation - IR Council Briefing to DA Coleman (Dec 2022, Copy)|🟠 Presentation - IR Council Briefing to DA Coleman (Dec 2022, Copy)]] — *Presentation* · 2 mentions
+    - …DDI/DRG • Programming varies: Robust (E&E) vs. Nascent (i.e. Peru, Uganda) • Noteworthy programming: Ukraine, Mali, **Georgia**, Philippines, Moldova and Indonesia • Systemic vs. Issue-Specific approaches (such as elections, Covid) **— Page…
+- 2023 · [[GDI Call for Country Partners - Media Market Risk Assessments|🟠 GDI Call for Country Partners - Media Market Risk Assessments]] — *Concept note* · 1 mention
+    - …Malawi, Western Sahara, Sierra Leone or South Sudan ○ Europe, preferably The United Kingdom, Poland, Hungary, **Georgia**, Serbia or Moldova ○ Middle East and Eurasia, preferably Armenia ○ Asia and Oceania, preferably, Vietnam, Cambodia,…
+- 10 Jan 2023 · [[Democratic Openings FY23 Country List (SEGA Work Order 3)|🟠 Democratic Openings FY23 Country List (SEGA Work Order 3)]] — *Report* · 1 mention
+    - …Mauritius 0.103 0.464 Guatemala 0.146 0.324 Ecuador 0.098 0.466 Togo 0.231 0.196 CAR 0.279 0.161 Indonesia 0.105 0.428 **Georgia** 0.090 0.493 Haiti 0.208 0.210 Guyana 0.119 0.367 Malawi 0.080 0.533 Fiji 0.155 0.269 Ethiopia 0.262 0.151 Guinea-Bissau…
+- Mar 2023 · [[Concept Note - Disinformation Pilot Campaigns (Mar 2023)|🟠 Concept Note - Disinformation Pilot Campaigns (Mar 2023)]] — *Concept note* · 6 mentions
+    - …COUNTRY SELECTION Below is a list of 17 countries/regions for your consideration: Armenia, Bosnia and Herzegovina, **Georgia**, Guatemala, Honduras, Iraq, Kazakhstan, Kyrgyz Republic, Malawi, Moldova, Peru, Serbia, Solomon Islands, South…
+- May 2023 · [[Memo - Information Resilience Mission Findings Read-Out (Backup Draft, May 2023)|🟠 Memo - Information Resilience Mission Findings Read-Out (Backup Draft, May 2023)]] — *Report* · 6 mentions
+    - …resilience are media programs or election integrity programs. There is really only one true MDM program and that’s **Georgia**. There are a few other programs that some described as being ultimately about information resilience, but they…
+- 8 Jun 2023 · [[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)|🟠 Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]] — *Memo* · 3 mentions
+    - …practical, on-the-ground approaches to prevent, mitigate, and respond to TFGBV. The Transform team has selected **Georgia**, Guatemala, and Kenya as the three initial countries in which to pilot activities. Information Resilience Council…
+- 8 Jun 2023 · [[Info Memo Draft - Digital Democracy Update (Jun 2023)|🟠 Info Memo Draft - Digital Democracy Update (Jun 2023)]] — *Memo* · 1 mention
+    - …practical, on-the-ground approaches to prevent, mitigate, and respond to TFGBV. The Transform team has selected **Georgia**, Guatemala, and Kenya as the three initial countries in which to pilot activities. Information Resilience Council…
+- 9 Jun 2023 · [[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)|🟠 Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]] — *Briefer* · 3 mentions
+    - …environment, context **— Page 9 —** Who did we talk with? E&E ASIA AFR Armenia Bangladesh Kenya Azerbaijan India Mali **Georgia** Indonesia Uganda Macedonia Kazakhstan Moldova Philippines Serbia Tajikistan Ukraine Uzbekistan MENA Iraq Libya…
+- 16 Jun 2023 · [[Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023)|🟠 Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023)]] — *Briefer* · 1 mention
+    - …practical, on-the-ground approaches to prevent, mitigate, and respond to TFGBV. The Transform team has selected **Georgia**, Guatemala, and Kenya as the three initial countries in which to pilot activities. Information Resilience Council…
+- 7 Jul 2023 · [[NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)|🟠 NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)]] — *Report* · 23 mentions
+    - …IRI MDM MERL M&E OTI RCT TOC USAID Democracy, Human Rights, and Governance Evidence in Governance and Politics **Georgia** Information Integrity Project Implementing Partner Information Resilience and Integrity Mis-, dis-, and mal-information…
+- 6 Sep 2023 · [[Talking Points - NORC Program Review Findings for Vera Zakem at OGP Conference (Sep 2023)|🟠 Talking Points - NORC Program Review Findings for Vera Zakem at OGP Conference (Sep 2023)]] — *Talking points* · 2 mentions
+    - …to understanding, exposing, and responding to various types of disinformation. Some notable examples include: ○ **Georgia** Information Integrity Project: Used audience research and focus groups to inform and design collaborative communications…
+- 28 Sep 2023 · [[Talking Points - Agency Information Integrity and Resilience OKRs Session (Sep 2023)|🟠 Talking Points - Agency Information Integrity and Resilience OKRs Session (Sep 2023)]] — *Talking points* · 1 mention
+    - …communications campaigns align with our development goals – which these OKRs will help us do. ■ Call on Brittany. **Georgia** example - Euro integration campaign.. Offline and online. Online - over 1.2M people reached, 7 million impressions…
+- 6 Oct 2023 · [[Email - Comments Requested, DRG LER II IIR Program Review Final Draft (NORC, Oct 2023)|🟠 Email - Comments Requested, DRG LER II IIR Program Review Final Draft (NORC, Oct 2023)]] — *Email thread* · 1 mention
+    - …was more about the need to take a whole-of-society approach to addressing IIR issues, like what GIIP is doing in **Georgia**, but I don't think it was meant to suggest that IIR activities shouldn't address group-specific harms experienced…
+- 2024 · [[IIR Primer Draft - Information Integrity and Resilience in Electoral Processes|🟠 IIR Primer Draft - Information Integrity and Resilience in Electoral Processes]] — *Policy draft* · 1 mention
+    - …actors. ● Example: USAID has supported citizen election observation groups in several countries, including Nepal, **Georgia**, and Ukraine, to develop innovative methods and tools for monitoring information manipulation in elections. ●…
+- 2024 · [[IIR Primer Section - Gender Equity and Inclusion (Gendered Disinformation)|🟠 IIR Primer Section - Gender Equity and Inclusion (Gendered Disinformation)]] — *Policy draft* · 1 mention
+    - …including male-led civic technology organizations. The program is being piloted in three countries in 2024 — Kenya, **Georgia**, and Guatemala — as we strive to help strengthen democracy by creating a world in which women, in all their diversity,…
+- 2024 · [[Primer - AI, Information Integrity, and Threats to Global Development|🟠 Primer - AI, Information Integrity, and Threats to Global Development]] — *Report* · 1 mention
+    - …struggle to understand nuanced meanings and local references. Fact-checking organizations like MythDetector in **Georgia** have begun experimenting with generative AI to detect and counter harmful information on digital platforms. Still,…
+- Jan 2024 · [[Belarusian Independent Media and BigTech - Briefing Paper (Jan 2024)|🟠 Belarusian Independent Media and BigTech - Briefing Paper (Jan 2024)]] — *Report* · 2 mentions
+    - …content producers on social media. These entities operate from various locations, including Poland, Lithuania, **Georgia**, Ukraine, Germany, UK, Italy, Slovenia, Spain, Portugal, Latvia, and the U.S., with Poland and Lithuania being…
+- 19 Mar 2024 · [[Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024)|🟠 Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024)]] — *Briefer* · 2 mentions
+    - …information manipulation monitoring efforts by citizen election observer groups in several countries, including Nepal, **Georgia**, and Ukraine. ○ Third, we are supporting independent media and civil society to increase the supply of accurate…
+- May 2024 · [[Read-Ahead - U.S. Government Approach to Countering Foreign Information Manipulation (Quad Working Group, May 2024)|🟠 Read-Ahead - U.S. Government Approach to Countering Foreign Information Manipulation (Quad Working Group, May 2024)]] — *Briefer* · 4 mentions
+    - …Mechanism and the U.S-E.U. Trade ad Technology Council. SENSITIVE BUT UINCLASSIIFIED **— Page 3 —** Through its **Georgia** Information Integrity Program, USAID is partnering with local stakeholders to develop a comprehensive “whole-of-society”…
+- 1 Oct 2024 · [[Info Memo - Strategic Communications Campaign Outcomes in Kenya, Nepal, Serbia and Solomon Islands (DAPP Queries, Oct 2024)|🟠 Info Memo - Strategic Communications Campaign Outcomes in Kenya, Nepal, Serbia and Solomon Islands (DAPP Queries, Oct 2024)]] — *Memo* · 1 mention
+    - …But Unclassified (SBU) address information manipulation as part of their existing programs. Programs in Ukraine, **Georgia**, Sudan, Mali, and other countries also demonstrate the positive impact that targeted communications campaigns…
+- 1 Oct 2024 · [[Report - IRC Strategic Communications Campaigns Summary Report (Oct 2024, Final Layout)|🟠 Report - IRC Strategic Communications Campaigns Summary Report (Oct 2024, Final Layout)]] — *Report* · 1 mention
+    - …messaging, including value-based narratives on democracy to address information manipulation work. Programs in Ukraine, **Georgia**, Sudan, Mali, and other countries also demonstrate the positive impact that targeted communications campaigns…
+- 1 Oct 2024 · [[Report - Information Resilience Council Strategic Communications Campaigns Summary (Oct 2024)|🟠 Report - Information Resilience Council Strategic Communications Campaigns Summary (Oct 2024)]] — *Report* · 1 mention
+    - …But Unclassified (SBU) address information manipulation as part of their existing programs. Programs in Ukraine, **Georgia**, Sudan, Mali, and other countries also demonstrate the positive impact that targeted communications campaigns…
+- 22 Nov 2024 · [[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID|🟠 FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]] — *Talking points* · 6 mentions
+    - …alleviate pain and boost the combat morale of Ukrainians.” → Content example: Russian Embassy in Bulgaria on Telegram “**Georgia** demands US explain funding potential revolution in country,” TASS Russian News Agency (October 2, 2023). The story:…
+
+**OIG reports (3)**
+
+- 31 Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — *Special Inspector General quarterly report to Congress* · 1 mention
+    - …appropriations. Europe is defined to include countries to the west of the Urals and north of the Caucasus including **Georgia** but not Armenia, Azerbaijan or Kazakhstan. Sources: See endnote on page 74. The Federal agencies allocated a majority…
+- 30 Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — *Special Inspector General quarterly report to Congress* · 5 mentions
+    - …appropriations. Europe is defined to include countries to the west of the Ural Mountains and north of the Caucasus including **Georgia** but not Armenia, Azerbaijan, or Kazakhstan. Sources: See endnote on page 59. I I 12 LEAD IG REPORT TO THE U.S.…
+- 17 Sep 2026 · [[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards|🔍 8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]] — *Information brief* · 2 mentions
+    - …through GAO's Center for Audit Excellence. It ended the awards for Armenia, the Dominican Republic, El Salvador, **Georgia**, Nepal, the Philippines and Zimbabwe after the January 2025 foreign-assistance pause. \#\# Considerations for the…
 
 ## Organizations
 - [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]] (10)
@@ -78,23 +201,11 @@ mind_maps: ["[[Dominion Software Systems 7]]", "[[GA VOTE FRAUD Update]]"]
 - [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (3)
 - [[Election Integrity|🟣 Election Integrity]] (2)
 
-## Mind maps
-- [[Dominion Software Systems 7|⚪ Dominion Software Systems 7]]
-- [[GA VOTE FRAUD Update|⚪ GA VOTE FRAUD Update]]
-
-## Reports
-
-- 24 Sep 2019 · [[Cyber Espionage Through Botnets (Security Journal)|📑 Cyber Espionage Through Botnets (Security Journal)]] — Academic article (peer-reviewed, open access)
-
 ## Media based here
 [[FactCheck.ge|📰 FactCheck.ge]], [[JAMnews|📰 JAMnews]]
 
 ## Social media
 - **Programs, accounts and influencers here:** [[Fruits of Heroism|📱 Fruits of Heroism]], [[Georgia Information Integrity Project|📱 Georgia Information Integrity Project]]
-
-## OIG reports
-
-- 24 Aug 2026 · [[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs|🔍 8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]] — Information brief
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

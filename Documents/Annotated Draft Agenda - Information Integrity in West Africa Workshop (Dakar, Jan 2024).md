@@ -14,6 +14,7 @@ pages: 6
 text_extraction: "PDF text layer + OCR (1 page)"
 tags: ["document", "briefer", "batch-2"]
 batch: 2
+countries_mentioned: ["[[Côte d'Ivoire]]", "[[United States]]"]
 compiled: "2026-12-03"
 universities: ["[[University of Chicago]]"]
 ---
@@ -40,6 +41,11 @@ universities: ["[[University of Chicago]]"]
 
 ## Countries
 [[Senegal|🟢 Senegal]], [[Ghana|🟢 Ghana]], [[Mali|🟢 Mali]], [[Niger|🟢 Niger]], [[Burkina Faso|🟢 Burkina Faso]], [[Germany|🟢 Germany]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Côte d'Ivoire|🟢 Côte d'Ivoire]] (2), [[United States|🟢 United States]] (2)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Foreign Malign Influence|🟣 Foreign Malign Influence]], [[Interagency Coordination|🟣 Interagency Coordination]]

@@ -15,6 +15,7 @@ text_extraction: "PDF text layer"
 tags: ["document", "fact-sheet", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global]]"]
+countries_mentioned: ["[[Uganda]]"]
 compiled: "2026-12-03"
 universities: ["[[University of Chicago]]"]
 ---
@@ -41,6 +42,11 @@ universities: ["[[University of Chicago]]"]
 
 ## Countries
 [[Costa Rica|🟢 Costa Rica]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Uganda|🟢 Uganda]] (1)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Media & Digital Literacy|🟣 Media & Digital Literacy]], [[Independent Media|🟣 Independent Media]]

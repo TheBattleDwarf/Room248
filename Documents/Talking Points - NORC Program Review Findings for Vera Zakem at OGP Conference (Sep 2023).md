@@ -14,6 +14,7 @@ pages: 4
 text_extraction: "PDF text layer"
 tags: ["document", "talking-points", "batch-2"]
 batch: 2
+countries_mentioned: ["[[Georgia]]", "[[Indonesia]]", "[[Libya]]", "[[Serbia]]", "[[Ukraine]]"]
 compiled: "2026-12-03"
 media: ["[[Suspilne (UA-PBC)]]"]
 social_media: ["[[Facebook]]", "[[Georgia Information Integrity Project]]", "[[Media Initiatives and Partnerships Support (MIPS)]]", "[[Media Program in Ukraine (MPU)]]", "[[Social Media Use Index]]"]
@@ -38,6 +39,11 @@ social_media: ["[[Facebook]]", "[[Georgia Information Integrity Project]]", "[[M
 
 ## Organizations
 [[NORC at the University of Chicago|🔵 NORC at the University of Chicago]], [[USAID DRG Bureau|🔵 USAID DRG Bureau]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Georgia|🟢 Georgia]] (2), [[Indonesia|🟢 Indonesia]] (4), [[Libya|🟢 Libya]] (2), [[Serbia|🟢 Serbia]] (3), [[Ukraine|🟢 Ukraine]] (10)
 
 ## Topics
 [[Research & Monitoring|🟣 Research & Monitoring]], [[Independent Media|🟣 Independent Media]], [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]]

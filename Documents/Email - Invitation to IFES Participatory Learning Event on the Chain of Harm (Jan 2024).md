@@ -14,6 +14,7 @@ pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread", "batch-2"]
 batch: 2
+countries_mentioned: ["[[Guyana]]", "[[Iraq]]", "[[United States]]"]
 compiled: "2026-12-03"
 states: ["[[Virginia]]", "[[Washington, D.C.]]"]
 ---
@@ -37,6 +38,11 @@ states: ["[[Virginia]]", "[[Washington, D.C.]]"]
 
 ## Organizations
 [[IFES|🔵 IFES]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Guyana|🟢 Guyana]] (1), [[Iraq|🟢 Iraq]] (1), [[United States|🟢 United States]] (2)
 
 ## Topics
 [[Election Integrity|🟣 Election Integrity]], [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]]

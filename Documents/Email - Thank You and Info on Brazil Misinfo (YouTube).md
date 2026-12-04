@@ -12,6 +12,7 @@ source_file: "fwd-thank-you-and-info-on-brazil-misinfo-d1239adc435d.pdf"
 pages: 1
 text_extraction: "OCR"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 social_media: ["[[Twitter]]", "[[YouTube]]"]
 ---
@@ -36,6 +37,11 @@ social_media: ["[[Twitter]]", "[[YouTube]]"]
 
 ## Countries
 [[Brazil|🟢 Brazil]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (1)
 
 ## Topics
 [[Platform Regulation|🟣 Platform Regulation]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[Platform Engagement|🟣 Platform Engagement]]

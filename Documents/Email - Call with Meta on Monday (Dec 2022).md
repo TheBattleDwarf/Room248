@@ -12,6 +12,7 @@ source_file: "call-with-meta-on-monday-6cb211da9fe2.pdf"
 pages: 3
 text_extraction: "PDF text layer + OCR (2 pages)"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[Armenia]]"]
 compiled: "2026-11-27"
 states: ["[[Washington, D.C.]]"]
 ---
@@ -36,6 +37,11 @@ states: ["[[Washington, D.C.]]"]
 
 ## Countries
 [[Moldova|🟢 Moldova]], [[Bulgaria|🟢 Bulgaria]], [[Slovakia|🟢 Slovakia]], [[Malawi|🟢 Malawi]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Armenia|🟢 Armenia]] (1)
 
 ## Topics
 [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]], [[Election Integrity|🟣 Election Integrity]], [[Platform Engagement|🟣 Platform Engagement]], [[Content Moderation|🟣 Content Moderation]]

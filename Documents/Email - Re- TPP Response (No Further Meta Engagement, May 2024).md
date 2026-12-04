@@ -12,6 +12,7 @@ source_file: "re-tpp-response-92b4caab5539.pdf"
 pages: 3
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[Argentina]]", "[[Brazil]]", "[[Chile]]", "[[Colombia]]", "[[Costa Rica]]", "[[Dominican Republic]]", "[[Guatemala]]", "[[Haiti]]", "[[Honduras]]", "[[Jamaica]]", "[[Mexico]]", "[[Nicaragua]]", "[[Paraguay]]", "[[Peru]]", "[[Venezuela]]"]
 compiled: "2026-11-27"
 social_media: ["[[Meta Trusted Partner Program]]"]
 ---
@@ -33,6 +34,11 @@ social_media: ["[[Meta Trusted Partner Program]]"]
 
 ## Organizations
 [[Meta|🔵 Meta]], [[Internews|🔵 Internews]], [[USAID Office of the General Counsel|🔵 USAID Office of the General Counsel]], [[USAID LAC Bureau|🔵 USAID LAC Bureau]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Argentina|🟢 Argentina]] (1), [[Brazil|🟢 Brazil]] (1), [[Chile|🟢 Chile]] (1), [[Colombia|🟢 Colombia]] (1), [[Costa Rica|🟢 Costa Rica]] (1), [[Dominican Republic|🟢 Dominican Republic]] (1), [[Guatemala|🟢 Guatemala]] (1), [[Haiti|🟢 Haiti]] (1), [[Honduras|🟢 Honduras]] (1), [[Jamaica|🟢 Jamaica]] (1), [[Mexico|🟢 Mexico]] (1), [[Nicaragua|🟢 Nicaragua]] (1), [[Paraguay|🟢 Paraguay]] (1), [[Peru|🟢 Peru]] (1), [[Venezuela|🟢 Venezuela]] (1)
 
 ## Topics
 [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]], [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]], [[Platform Engagement|🟣 Platform Engagement]]

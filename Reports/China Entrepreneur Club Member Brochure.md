@@ -17,6 +17,7 @@ pages: 53
 text_extraction: "PDF text layer"
 tags: ["reports", "reports/cec-brochure"]
 line_items: ["[[Line Item - China Entrepreneur Club brochure fund figures (USD 4.2 billion) - China]]"]
+countries_mentioned: ["[[Belgium]]", "[[Finland]]", "[[France]]", "[[Germany]]", "[[Greece]]", "[[Japan]]", "[[Netherlands]]", "[[Peru]]", "[[Romania]]", "[[Singapore]]", "[[South Africa]]", "[[South Korea]]", "[[Switzerland]]", "[[United Kingdom]]", "[[United States]]", "[[Zimbabwe]]"]
 compiled: "2026-11-28"
 states: ["[[California]]", "[[Massachusetts]]", "[[New York]]", "[[Washington, D.C.]]"]
 media: ["[[Ai Feng]]", "[[China Entrepreneur Magazine]]", "[[CNN]]", "[[Forbes]]", "[[Fortune]]", "[[Green Companies]]", "[[Huayi Brothers Media]]", "[[Liu Donghua]]", "[[Maggie Cheng]]", "[[News Corporation]]", "[[SINA]]"]
@@ -138,6 +139,11 @@ Each linked note is tagged `#reports/cec-brochure` and lists this report in its 
 
 ## Social media
 **Platforms:** [[Weibo|📱 Weibo]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Belgium|🟢 Belgium]] (2), [[Finland|🟢 Finland]] (1), [[France|🟢 France]] (5), [[Germany|🟢 Germany]] (1), [[Greece|🟢 Greece]] (1), [[Japan|🟢 Japan]] (2), [[Netherlands|🟢 Netherlands]] (1), [[Peru|🟢 Peru]] (1), [[Romania|🟢 Romania]] (1), [[Singapore|🟢 Singapore]] (4), [[South Africa|🟢 South Africa]] (4), [[South Korea|🟢 South Korea]] (1), [[Switzerland|🟢 Switzerland]] (2), [[United Kingdom|🟢 United Kingdom]] (2), [[United States|🟢 United States]] (13), [[Zimbabwe|🟢 Zimbabwe]] (1)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

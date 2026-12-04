@@ -19,6 +19,7 @@ pages: 2
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/doj-souktel-settlement"]
 line_items: ["[[Line Item - Souktel CEO False Claims Act settlement (USD 100,000) - United States]]"]
+countries_mentioned: ["[[Canada]]", "[[United States]]", "[[West Bank and Gaza]]"]
 compiled: "2026-11-29"
 ---
 
@@ -54,6 +55,11 @@ Each linked note is tagged `#oig/doj-souktel-settlement` and lists this report i
 ## Passing mentions (not tagged)
 - Souktel (no vault note)
 - Canada, West Bank (Souktel offices; no vault notes)
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Canada|🟢 Canada]] (1), [[United States|🟢 United States]] (12), [[West Bank and Gaza|🟢 West Bank and Gaza]] (1)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

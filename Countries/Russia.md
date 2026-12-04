@@ -3,6 +3,9 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Europe & Eurasia"
 document_count: 44
+subject_count: 48
+mention_count: 36
+mentioned_in: ["[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[Report 291220 - China Entrepreneur Club]]", "[[Consolidated Q&A - Confirmation Hot Topics (DRG Input)]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Notes - DRG Briefing for Ambassador Power before Confirmation (Feb 2021)]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[AEO Presentation - How Information Disorder Destabilizes Democracy (Asia-Pacific)]]", "[[GDI Presentation by Daniel Rogers to USAID]]", "[[Chat - Vera Zakem and Johnny Walsh (June 2022)]]", "[[Info Memo - USAID Initial Response to Disinformation (DDI-DRG, July 2022, scanned copy)]]", "[[GDI Concept Note for USAID (Aug 2022)]]", "[[Email - Re- Information Resilience Council Questions and Comments (Asia Bureau, Sep 2022)]]", "[[Presentation - IR Council Communications Working Group Goal Brainstorm (Oct 2022)]]", "[[Alphabet Global Election Protection - Lessons Learned Brief (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Concept Note - Disinformation Pilot Campaigns (Mar 2023)]]", "[[Memo - Information Resilience Mission Consultations Read-Out (Final, 2023)]]", "[[Memo - Information Resilience Mission Findings Read-Out (Backup Draft, May 2023)]]", "[[Trip Report - Counselor White to Brussels and the Middle East (May 2023)]]", "[[Info Memo - Next Phase of Reputational Communications Campaigns (Nepal, Serbia, Solomon Islands, May 2023)]]", "[[Notes - IRC Senior Leadership Meeting (May 2023)]]", "[[NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)]]", "[[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]]", "[[BCL - Vera Zakem Meeting with GEC Special Envoy Jamie Rubin (Sep 2023)]]", "[[GC FAQ on Communications with Social Media Companies (Missouri v. Biden)]]", "[[Talking Points - Vera Zakem at the Policy Advisory Council on IIR Position Paper]]", "[[IRC Campaigns Report (Draft)]]", "[[Justification Language - OTI Information Integrity and Resilience Funding Request]]", "[[Belarusian Independent Media and BigTech - Briefing Paper (Jan 2024)]]", "[[YouTube Meeting Follow-Up - Belarusian Language Support]]", "[[Info Memo - Strategic Communications Campaign Outcomes in Kenya, Nepal, Serbia and Solomon Islands (DAPP Queries, Oct 2024)]]", "[[Report - IRC Strategic Communications Campaigns Summary Report (Oct 2024, Final Layout)]]", "[[Report - Information Resilience Council Strategic Communications Campaigns Summary (Oct 2024)]]", "[[Appen Company HQ NSW AU]]", "[[GA VOTE FRAUD Update]]"]
 tags: ["country", "europe-eurasia", "reports/botnets", "oig/ukraine-budget-support", "oig/oar-q2-2026", "oig/oar-q3-2026"]
 reports: ["[[Cyber Espionage Through Botnets (Security Journal)]]"]
 oig_reports: ["[[9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
@@ -12,9 +15,13 @@ compiled: "2026-11-27"
 
 # 🟢 Russia
 
-> Europe & Eurasia. Named in 44 documents.
+> Europe & Eurasia. Subject of 48 notes; mentioned in 36 others.
 
-## Documents
+## Subject of
+Notes that are about Russia: tagged with it when they were compiled, or named in the title.
+
+**Documents (44)**
+
 - 2020 · [[Draft Outline - Disinformation Primer ('Disinformation for Dummies')|🟠 Draft Outline - Disinformation Primer ('Disinformation for Dummies')]] — *Policy draft*
 - 2020 · [[Presentation - Digital Threats to Civic Space|🟠 Presentation - Digital Threats to Civic Space]] — *Presentation*
 - Apr 2021 · [[USAID DRG Strategic Priorities Paper (Chapeau for Amb. Power Meeting)|🟠 USAID DRG Strategic Priorities Paper (Chapeau for Amb. Power Meeting)]] — *Policy draft*
@@ -60,6 +67,100 @@ compiled: "2026-11-27"
 - 30 Sep 2024 · [[Email - Belarus Social Media Monitoring Disinformation Report (Jul-Aug 2024)|🟠 Email - Belarus Social Media Monitoring Disinformation Report (Jul-Aug 2024)]] — *Email thread*
 - 22 Nov 2024 · [[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID|🟠 FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]] — *Talking points*
 
+**OIG reports (3)**
+
+- 3 Mar 2026 · [[9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund|🔍 9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund]] — *Audit (performance)*
+- 31 Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — *Special Inspector General quarterly report to Congress*
+- 30 Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — *Special Inspector General quarterly report to Congress*
+
+**Reports (1)**
+
+- 24 Sep 2019 · [[Cyber Espionage Through Botnets (Security Journal)|📑 Cyber Espionage Through Botnets (Security Journal)]] — *Academic article (peer-reviewed, open access)*
+
+## Mentioned in
+Notes that name Russia in their text but are not about it. Each quotes the first mention.
+
+**Documents (33)**
+
+- Aug 2019 · [[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)|🟠 IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]] — *Report* · 6 mentions
+    - …overall online violence against in elections content around the general elections was posted by IP addresses in **Russia**. Ideological and cultural divisions are also commonly exploited, such as the IRA’s targeting of gun lobby supporters.29…
+- 2021 · [[Consolidated Q&A - Confirmation Hot Topics (DRG Input)|🟠 Consolidated Q&A - Confirmation Hot Topics (DRG Input)]] — *Talking points* · 4 mentions
+    - …and political lights and undermine democratic institutions. At the same time, malign actors, such as China and **Russia**, sow informational chaos, support digital authoritarianism, and contribute to debt dependency, while eroding liberal…
+- Feb 2021 · [[USAID Disinformation Primer (Feb 2021, Public)|🟠 USAID Disinformation Primer (Feb 2021, Public)]] — *Report* · 41 mentions
+    - …disinformation comes from governments and political actors that are working to gain influence. Both the Government of **Russia** and the People’s Republic of China have used disinformation tactics to misinform, change narratives, and accumulate…
+- 2 Feb 2021 · [[Notes - DRG Briefing for Ambassador Power before Confirmation (Feb 2021)|🟠 Notes - DRG Briefing for Ambassador Power before Confirmation (Feb 2021)]] — *Meeting notes* · 1 mention
+    - …longstanding. DRG for DRG's sake is huge for SFRC. But what are the trendlines? Going beyond DRG, countering China and **Russia** and great power competition resonates on the hill in a variety of sectors. Casey - where you see the squeeze with…
+- May 2021 · [[Disinformation Activity Data Sheet (Agency Inventory)|🟠 Disinformation Activity Data Sheet (Agency Inventory)]] — *Spreadsheet* · 6 mentions
+    - …constructive dialogue on issues relevant to Belarusian citizens, and promotes more balanced, alternative views to counter **Russia**’s malign influence. Assistance counters Russian narratives, which promote Soviet nostalgia, glorify the concept…
+- 22 Oct 2021 · [[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)|🟠 IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]] — *Report* · 5 mentions
+    - …major international cyber attack – a large-scale Distributed Denial of Service (DDoS) that was attributed to the **Russian Federation**.26 Similar attacks followed in Georgia and Kyrgyzstan and, later, in Bulgaria.27 In 2014, electoral technology…
+- 15 Nov 2021 · [[AEO Presentation - How Information Disorder Destabilizes Democracy (Asia-Pacific)|🟠 AEO Presentation - How Information Disorder Destabilizes Democracy (Asia-Pacific)]] — *Presentation* · 2 mentions
+    - …Republic's experience with information disorder cannot be separated from its: Weak state capacity Proximity to **Russia** Legacy of Soviet-style media Post-Soviet populist nationalism (with soft anti- Westernism) Source: (AP PhotoNladimir…
+- 5 Jan 2022 · [[GDI Presentation by Daniel Rogers to USAID|🟠 GDI Presentation by Daniel Rogers to USAID]] — *Presentation* · 1 mention
+    - …Vaccines NOVEMBER S, 2021 126 GOI PARLER TVEET **— Page 9 · OCR —** The Threat Actors are Varied. State actors, e.g. **Russia** Today and Sputnik, push government propaganda using TV, radio, and online mediums. Private influence operators,…
+- 20 Jun 2022 · [[Chat - Vera Zakem and Johnny Walsh (June 2022)|🟠 Chat - Vera Zakem and Johnny Walsh (June 2022)]] — *Chat log* · 1 mention
+    - …environment, so that we mitigate the most damaging effects of disinformation, mis, and malinformation from countries like **Russia**, the PRC, and internal domestic actors online and offline. We are committed to doing so through effective partnerships…
+- 12 Jul 2022 · [[Info Memo - USAID Initial Response to Disinformation (DDI-DRG, July 2022, scanned copy)|🟠 Info Memo - USAID Initial Response to Disinformation (DDI-DRG, July 2022, scanned copy)]] — *Memo* · 2 mentions
+    - …as well. By then, however, a partisan divide over the issue had already begun to take shape. Its roots began in **Russia**'s interference in the 2016 election of President Donald J. Trump, which he and his allies repeatedly denounced…
+- Aug 2022 · [[GDI Concept Note for USAID (Aug 2022)|🟠 GDI Concept Note for USAID (Aug 2022)]] — *Concept note* · 3 mentions
+    - …methodology for the Moldovan media market. Moldova is experiencing an ongoing information war1 in the wake of **Russia**’s invasion of Ukraine. Internet actors are turning the influx of Ukrainian refugees into a divisive issue in Moldovan…
+- 2 Sep 2022 · [[Email - Re- Information Resilience Council Questions and Comments (Asia Bureau, Sep 2022)|🟠 Email - Re: Information Resilience Council Questions and Comments (Asia Bureau, Sep 2022)]] — *Email thread* · 1 mention
+    - …group doing stuff. For example, USAID is up against non-state actors and propaganda machines like the PRC and **Russia**, so where does the establishment of this council lead to? 5. I'm a little concerned about how this council will…
+- 21 Oct 2022 · [[Presentation - IR Council Communications Working Group Goal Brainstorm (Oct 2022)|🟠 Presentation - IR Council Communications Working Group Goal Brainstorm (Oct 2022)]] — *Presentation* · 1 mention
+    - …influencers to communicate messages debunking MDM • Updates and info on MDM to share w DOCS – disinfo trops, PRC, **Russia** trends, etc. 4 **— Page 5 —** Brainstorm • Provide regular trainings to DOCS to equip them with knowledge and…
+- 7 Dec 2022 · [[Alphabet Global Election Protection - Lessons Learned Brief (Dec 2022)|🟠 Alphabet Global Election Protection - Lessons Learned Brief (Dec 2022)]] — *Meeting notes* · 2 mentions
+    - …with a post-election drive of forensic review occurring among many platforms. A narrower set of actors (such as **Russia**’s Internet Research Agency – IRA) were the focus. • (SBU) Alphabet emphasized they saw fewer threats (focusing…
+- 10 Jan 2023 · [[Democratic Openings FY23 Country List (SEGA Work Order 3)|🟠 Democratic Openings FY23 Country List (SEGA Work Order 3)]] — *Report* · 33 mentions
+    - …0.053 0.010 Germany 0.002 NA Cambodia 0.106 NA Kyrgyzstan 0.155 NA USA 0.016 NA Zimbabwe 0.150 NA Italy 0.005 NA **Russia** 0.107 NA Belarus 0.262 NA UK 0.008 NA COMBINED SCORES 0.030 0.029 0.029 0.028 0.024 0.024 0.023 NA NA NA NA NA…
+- Mar 2023 · [[Concept Note - Disinformation Pilot Campaigns (Mar 2023)|🟠 Concept Note - Disinformation Pilot Campaigns (Mar 2023)]] — *Concept note* · 11 mentions
+    - …reputation in rural Security areas traditionally ● Economic targeted by Dev’t disinformation ● Civil Society ● **Russia** and the ● Health Maybe - Media CAMP project ● CS issues highly politicized ● LGBTQ+ issues are highly sensitive…
+- May 2023 · [[Memo - Information Resilience Mission Consultations Read-Out (Final, 2023)|🟠 Memo - Information Resilience Mission Consultations Read-Out (Final, 2023)]] — *Report* · 8 mentions
+    - …influence has on Missions in the E&E region and in Central Asia. The post-Soviet empire has a shared border with **Russia** and common language, common carriage of Russian media, and a deep social and cultural history that underpins the…
+- May 2023 · [[Memo - Information Resilience Mission Findings Read-Out (Backup Draft, May 2023)|🟠 Memo - Information Resilience Mission Findings Read-Out (Backup Draft, May 2023)]] — *Report* · 8 mentions
+    - …Unclassified on Missions in the E&E region and in Central Asia. The post-Soviet empire has a shared border with **Russia** and common language, common carriage of Russian media, and a deep social and cultural history that underpins the…
+- May 2023 · [[Trip Report - Counselor White to Brussels and the Middle East (May 2023)|🟠 Trip Report - Counselor White to Brussels and the Middle East (May 2023)]] — *Report* · 1 mention
+    - …whole-of-government response, as part of the Global Fragility Act. We learned how a divided Libya has created the conditions for **Russia** not only to maintain its influence there, but also to effectively launch operations throughout Africa from its…
+- 8 May 2023 · [[Info Memo - Next Phase of Reputational Communications Campaigns (Nepal, Serbia, Solomon Islands, May 2023)|🟠 Info Memo - Next Phase of Reputational Communications Campaigns (Nepal, Serbia, Solomon Islands, May 2023)]] — *Memo* · 2 mentions
+    - …USAID-supported study by the Metropolitan Group found that while Serbs have cultural, economic, and political ties to **Russia**, and the country continues to rely heavily on Russia for oil and gas supplies, there is a pragmatic understanding…
+- 24 May 2023 · [[Notes - IRC Senior Leadership Meeting (May 2023)|🟠 Notes - IRC Senior Leadership Meeting (May 2023)]] — *Meeting notes* · 1 mention
+    - …Issues in Libya, maintain stability through a ten year strategy ■ Long issue (amplified by external actors like **Russia**) manipulation of attitudes on the media and social media space ● Exacerbating hate speech, sowing divisions especially…
+- 7 Jul 2023 · [[NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)|🟠 NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)]] — *Report* · 4 mentions
+    - …counterproductive to say explicitly that a program is responding to influence from specific countries, particularly the **Russian Federation** or People’s Republic of China—even if that is an implicit goal. Interviewees also worried that responding to foreign…
+- 14 Aug 2023 · [[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)|🟠 NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]] — *Report* · 13 mentions
+    - …front Kyrgyz Republic Cultivating Media Independence in the Ukraine conflict by drawing Georgia into war with **Russia**, countered by a campaign proclaiming “Russia Wants War, Not the West,” which resulted in several MPs from the…
+- 13 Sep 2023 · [[BCL - Vera Zakem Meeting with GEC Special Envoy Jamie Rubin (Sep 2023)|🟠 BCL - Vera Zakem Meeting with GEC Special Envoy Jamie Rubin (Sep 2023)]] — *Briefer* · 1 mention
+    - …many cases can’t presently be attributed to a strategic competitor like the People’s Republic of China [PRC] or **Russia** - triggering an FMI process. We are connected with the intelligence community, FMIC, and NSC to describe those…
+- Oct 2023 · [[GC FAQ on Communications with Social Media Companies (Missouri v. Biden)|🟠 GC FAQ on Communications with Social Media Companies (Missouri v. Biden)]] — *Legal guidance* · 1 mention
+    - …5. counter disinformation propagated by malign actors, including the People's Republic of China (PRC) and the **Russian Federation**.1 Q \#3: Is USAID prohibited from partnering with social media companies on activities that do not involve content…
+- Nov 2023 · [[Talking Points - Vera Zakem at the Policy Advisory Council on IIR Position Paper|🟠 Talking Points - Vera Zakem at the Policy Advisory Council on IIR Position Paper]] — *Talking points* · 1 mention
+    - …counter disinformation **— Page 3 —** propagated by malign actors, including the People’s Republic of China and the **Russian Federation**.” IIR Slide 4: How do we do this? What are our Principles and Approaches? So how do we actually do this? What…
+- 2024 · [[IRC Campaigns Report (Draft)|🟠 IRC Campaigns Report (Draft)]] — *Report* · 1 mention
+    - …among hundreds of other pieces of content is unlikely to markedly change one's opinion. ● Fewer people believed **Russia**’s war in Ukraine caused the food crisis after the campaign than before it. This could be a result of decreased…
+- 2024 · [[Justification Language - OTI Information Integrity and Resilience Funding Request|🟠 Justification Language - OTI Information Integrity and Resilience Funding Request]] — *Concept note* · 3 mentions
+    - …Network (IRN) for strategic communication and counter-disinformation efforts OTI piloted the IRN in 2022, following **Russia**’s full-scale invasion of Ukraine, to track possible coordination opportunities between existing civil society…
+- Jan 2024 · [[Belarusian Independent Media and BigTech - Briefing Paper (Jan 2024)|🟠 Belarusian Independent Media and BigTech - Briefing Paper (Jan 2024)]] — *Report* · 6 mentions
+    - …of the Belarusian authorities after August 2020 in Belarus and the full scale invasion of Ukraine unleashed by **Russia** have completely reshaped the Belarusian media market. The regime pursues unrelenting and systemic repressions…
+- Jan 2024 · [[YouTube Meeting Follow-Up - Belarusian Language Support|🟠 YouTube Meeting Follow-Up - Belarusian Language Support]] — *Talking points* · 13 mentions
+    - …free to upload content in Belarussian currently, and even get ad revenue for it, just not for views from inside **Russia**? It is for both. It is for content creators to be able to place ads, promote their content, receive revenue for…
+- 1 Oct 2024 · [[Info Memo - Strategic Communications Campaign Outcomes in Kenya, Nepal, Serbia and Solomon Islands (DAPP Queries, Oct 2024)|🟠 Info Memo - Strategic Communications Campaign Outcomes in Kenya, Nepal, Serbia and Solomon Islands (DAPP Queries, Oct 2024)]] — *Memo* · 1 mention
+    - …Africa was increasingly the target of information manipulation campaigns that pinpointed United States sanctions on **Russia** as the cause of the food insecurity crisis in the Horn of Africa. To address this situation, USAID/KEA launched…
+- 1 Oct 2024 · [[Report - IRC Strategic Communications Campaigns Summary Report (Oct 2024, Final Layout)|🟠 Report - IRC Strategic Communications Campaigns Summary Report (Oct 2024, Final Layout)]] — *Report* · 1 mention
+    - …Africa was increasingly the target of information manipulation campaigns that pinpointed United States sanctions on **Russia** as the cause of the food insecurity crisis in the Horn of Africa. To address this situation, USAID/KEA launched…
+- 1 Oct 2024 · [[Report - Information Resilience Council Strategic Communications Campaigns Summary (Oct 2024)|🟠 Report - Information Resilience Council Strategic Communications Campaigns Summary (Oct 2024)]] — *Report* · 1 mention
+    - …Africa was increasingly the target of information manipulation campaigns that pinpointed United States sanctions on **Russia** as the cause of the food insecurity crisis in the Horn of Africa. To address this situation, USAID/KEA launched…
+
+**Reports (1)**
+
+- 29 Dec 2020 · [[Report 291220 - China Entrepreneur Club|📑 Report 291220 - China Entrepreneur Club]] — *Threat report* · 2 mentions
+    - …public records. Not part of the original report.* - The US government attributed the SolarWinds Orion compromise to **Russia**. A joint FBI, CISA, ODNI and NSA statement on 5 Jan 2021 called it "likely Russian in origin", and on 15 Apr 2021…
+
+**Mind maps (2)**
+
+- [[Appen Company HQ NSW AU|⚪ Appen Company HQ NSW AU]] — *Mind map* · 1 mention
+    - …and technology practice. Before joining McKinsey, Steve worked in several financial roles in the United States, **Russia** and Australia. He started his career with PwC, where he qualified as a chartered accountant. Steve is a non-executive…
+- [[GA VOTE FRAUD Update|⚪ GA VOTE FRAUD Update]] — *Mind map* · 1 mention
+    - …and technology practice. Before joining McKinsey, Steve worked in several financial roles in the United States, **Russia** and Australia. He started his career with PwC, where he qualified as a chartered accountant. Steve is a non-executive…
+
 ## Organizations
 - [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]] (14)
 - [[Google|🔵 Google]] (10)
@@ -100,22 +201,12 @@ compiled: "2026-11-27"
 - [[Staff & Partner Security|🟣 Staff & Partner Security]] (6)
 - [[Tech Sanctions & Access|🟣 Tech Sanctions & Access]] (5)
 
-## Reports
-
-- 24 Sep 2019 · [[Cyber Espionage Through Botnets (Security Journal)|📑 Cyber Espionage Through Botnets (Security Journal)]] — Academic article (peer-reviewed, open access)
-
 ## Media based here
 [[Channel One Russia|📰 Channel One Russia]], [[Dmitry Muratov|📰 Dmitry Muratov]], [[Meduza|📰 Meduza]], [[Novaya Gazeta|📰 Novaya Gazeta]], [[RT|📰 RT]], [[Sputnik|📰 Sputnik]], [[TASS|📰 TASS]], [[The Moscow Times|📰 The Moscow Times]], [[TV Rain|📰 TV Rain]]
 
 ## Social media
 - **Platforms based here:** [[VKontakte|📱 VKontakte]]
 - **Programs, accounts and influencers here:** [[Internet Research Agency|📱 Internet Research Agency]]
-
-## OIG reports
-
-- 3 Mar 2026 · [[9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund|🔍 9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund]] — Audit (performance)
-- Jan–Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — Special Inspector General quarterly report to Congress
-- Apr–Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — Special Inspector General quarterly report to Congress
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

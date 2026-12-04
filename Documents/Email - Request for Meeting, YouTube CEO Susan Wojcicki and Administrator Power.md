@@ -12,6 +12,7 @@ source_file: "fwd-request-for-meeting-between-youtube-ceo-susan-wojcicki-and-adm
 pages: 3
 text_extraction: "OCR"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 states: ["[[Washington, D.C.]]"]
 social_media: ["[[Twitter]]", "[[YouTube]]"]
@@ -34,6 +35,11 @@ social_media: ["[[Twitter]]", "[[YouTube]]"]
 
 ## Organizations
 [[YouTube|📱 YouTube]], [[USAID DDI-DRG|🔵 USAID DDI/DRG]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (1)
 
 ## Topics
 [[Platform Engagement|🟣 Platform Engagement]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]]

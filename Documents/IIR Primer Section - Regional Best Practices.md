@@ -15,6 +15,7 @@ text_extraction: "PDF text layer"
 tags: ["document", "policy-draft", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - Initiative for Media Freedom (Philippines) (USD 7 million) - Philippines]]"]
+countries_mentioned: ["[[China]]", "[[Ecuador]]", "[[Indonesia]]", "[[Israel]]", "[[Kyrgyzstan]]", "[[Libya]]", "[[Mali]]", "[[Nepal]]", "[[Nicaragua]]", "[[Philippines]]", "[[Syria]]", "[[Tanzania]]", "[[Tunisia]]", "[[United States]]"]
 compiled: "2026-12-03"
 universities: ["[[University of Cambridge]]", "[[University of Notre Dame]]"]
 media: ["[[MAFINDO]]", "[[Suspilne (UA-PBC)]]"]
@@ -41,6 +42,11 @@ social_media: ["[[Facebook]]", "[[Snapchat]]", "[[TikTok]]", "[[Twitter]]", "[[W
 
 ## Countries
 [[Ukraine|🟢 Ukraine]], [[Moldova|🟢 Moldova]], [[Georgia|🟢 Georgia]], [[Russia|🟢 Russia]], [[Peru|🟢 Peru]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[China|🟢 China]] (7), [[Ecuador|🟢 Ecuador]] (1), [[Indonesia|🟢 Indonesia]] (6), [[Israel|🟢 Israel]] (3), [[Kyrgyzstan|🟢 Kyrgyzstan]] (3), [[Libya|🟢 Libya]] (6), [[Mali|🟢 Mali]] (2), [[Nepal|🟢 Nepal]] (3), [[Nicaragua|🟢 Nicaragua]] (3), [[Philippines|🟢 Philippines]] (4), [[Syria|🟢 Syria]] (1), [[Tanzania|🟢 Tanzania]] (3), [[Tunisia|🟢 Tunisia]] (2), [[United States|🟢 United States]] (4)
 
 ## Topics
 [[Disinformation Primer|🟣 Disinformation Primer]], [[Independent Media|🟣 Independent Media]], [[Foreign Malign Influence|🟣 Foreign Malign Influence]], [[Media & Digital Literacy|🟣 Media & Digital Literacy]], [[Gendered Disinformation|🟣 Gendered Disinformation]]

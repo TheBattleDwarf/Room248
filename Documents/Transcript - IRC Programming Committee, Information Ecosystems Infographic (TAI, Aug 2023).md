@@ -14,6 +14,7 @@ pages: 13
 text_extraction: "PDF text layer"
 tags: ["document", "meeting-notes", "batch-2"]
 batch: 2
+countries_mentioned: ["[[Ghana]]", "[[Indonesia]]", "[[Libya]]", "[[Mozambique]]", "[[United Kingdom]]", "[[United States]]"]
 compiled: "2026-12-03"
 universities: ["[[University of Maryland]]"]
 states: ["[[Washington, D.C.]]"]
@@ -39,6 +40,11 @@ social_media: ["[[Facebook]]"]
 
 ## Organizations
 [[Transparency and Accountability Initiative|🔵 Transparency and Accountability Initiative]], [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]], [[UK FCDO|🔵 UK FCDO]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Ghana|🟢 Ghana]] (2), [[Indonesia|🟢 Indonesia]] (1), [[Libya|🟢 Libya]] (1), [[Mozambique|🟢 Mozambique]] (1), [[United Kingdom|🟢 United Kingdom]] (1), [[United States|🟢 United States]] (1)
 
 ## Topics
 [[Research & Monitoring|🟣 Research & Monitoring]], [[Independent Media|🟣 Independent Media]], [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Fact-Checking|🟣 Fact-Checking]]

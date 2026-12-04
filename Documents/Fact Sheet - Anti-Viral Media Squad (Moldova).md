@@ -12,6 +12,7 @@ source_file: "anti-viral-media-squad-one-pager-3223fc01aabd.pdf"
 pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "fact-sheet"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 universities: ["[[Cardiff University]]"]
 states: ["[[Washington, D.C.]]"]
@@ -36,6 +37,11 @@ social_media: ["[[Anti-Viral Media Squad]]"]
 
 ## Countries
 [[Moldova|🟢 Moldova]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (1)
 
 ## Topics
 [[Independent Media|🟣 Independent Media]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[Election Integrity|🟣 Election Integrity]]

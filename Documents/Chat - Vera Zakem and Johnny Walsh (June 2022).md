@@ -12,6 +12,7 @@ source_file: "chatlog-vzakem-jowalsh-20220622-d769d2ffb403.pdf"
 pages: 5
 text_extraction: "PDF text layer"
 tags: ["document", "chat-log"]
+countries_mentioned: ["[[China]]", "[[Russia]]"]
 compiled: "2026-11-27"
 states: ["[[Washington, D.C.]]"]
 ---
@@ -33,6 +34,11 @@ states: ["[[Washington, D.C.]]"]
 
 ## Organizations
 [[USAID DDI-DRG|🔵 USAID DDI/DRG]], [[State Department|🔵 State Department]], [[National Security Council|🔵 National Security Council]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[China|🟢 China]] (1), [[Russia|🟢 Russia]] (1)
 
 ## Topics
 [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[Interagency Coordination|🟣 Interagency Coordination]]

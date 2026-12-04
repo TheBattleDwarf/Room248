@@ -12,6 +12,7 @@ source_file: "follow-up-on-central-america-c753ae62ec0d.pdf"
 pages: 1
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 social_media: ["[[Facebook]]"]
 ---
@@ -36,6 +37,11 @@ social_media: ["[[Facebook]]"]
 
 ## Countries
 [[Guatemala|🟢 Guatemala]], [[Honduras|🟢 Honduras]], [[El Salvador|🟢 El Salvador]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (1)
 
 ## Topics
 [[Platform Engagement|🟣 Platform Engagement]], [[Migration & Human Smuggling|🟣 Migration & Human Smuggling]]

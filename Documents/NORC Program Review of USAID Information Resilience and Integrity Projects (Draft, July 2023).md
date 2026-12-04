@@ -12,6 +12,7 @@ source_file: "sa-resilience-and-integrity-program-review-draft-report-07-july-20
 pages: 73
 text_extraction: "PDF text layer"
 tags: ["document", "report", "map/dominion-software-systems", "map/eric", "map/ga-vote-fraud"]
+countries_mentioned: ["[[Azerbaijan]]", "[[China]]", "[[Côte d'Ivoire]]", "[[Democratic Republic of the Congo]]", "[[Dominican Republic]]", "[[Ecuador]]", "[[El Salvador]]", "[[Georgia]]", "[[Guatemala]]", "[[Indonesia]]", "[[Kyrgyzstan]]", "[[Libya]]", "[[Mali]]", "[[Moldova]]", "[[Nicaragua]]", "[[North Macedonia]]", "[[Peru]]", "[[Philippines]]", "[[Russia]]", "[[Rwanda]]", "[[Serbia]]", "[[Tanzania]]", "[[United States]]", "[[Venezuela]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[Dominion Software Systems 7]]", "[[ERIC]]", "[[GA VOTE FRAUD Update]]"]
 universities: ["[[Harvard University]]", "[[University of Chicago]]", "[[University of Texas]]"]
@@ -40,6 +41,11 @@ social_media: ["[[Advancing Media Literacy for New Digital Arrivals]]", "[[Fruit
 
 ## Countries
 [[Ukraine|🟢 Ukraine]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Azerbaijan|🟢 Azerbaijan]] (5), [[China|🟢 China]] (1), [[Côte d'Ivoire|🟢 Côte d'Ivoire]] (1), [[Democratic Republic of the Congo|🟢 Democratic Republic of the Congo]] (6), [[Dominican Republic|🟢 Dominican Republic]] (2), [[Ecuador|🟢 Ecuador]] (11), [[El Salvador|🟢 El Salvador]] (1), [[Georgia|🟢 Georgia]] (23), [[Guatemala|🟢 Guatemala]] (2), [[Indonesia|🟢 Indonesia]] (18), [[Kyrgyzstan|🟢 Kyrgyzstan]] (2), [[Libya|🟢 Libya]] (11), [[Mali|🟢 Mali]] (3), [[Moldova|🟢 Moldova]] (4), [[Nicaragua|🟢 Nicaragua]] (7), [[North Macedonia|🟢 North Macedonia]] (7), [[Peru|🟢 Peru]] (2), [[Philippines|🟢 Philippines]] (3), [[Russia|🟢 Russia]] (4), [[Rwanda|🟢 Rwanda]] (1), [[Serbia|🟢 Serbia]] (21), [[Tanzania|🟢 Tanzania]] (15), [[United States|🟢 United States]] (5), [[Venezuela|🟢 Venezuela]] (6)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Research & Monitoring|🟣 Research & Monitoring]], [[Independent Media|🟣 Independent Media]]

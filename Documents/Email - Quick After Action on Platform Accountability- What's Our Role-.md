@@ -12,6 +12,7 @@ source_file: "fwd-quick-after-action-on-platform-accountability-what-s-our-role-
 pages: 8
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[Germany]]", "[[Malaysia]]", "[[Ukraine]]", "[[United States]]"]
 compiled: "2026-11-27"
 states: ["[[Washington, D.C.]]"]
 social_media: ["[[Facebook]]"]
@@ -37,6 +38,11 @@ social_media: ["[[Facebook]]"]
 
 ## Countries
 [[Burma|🟢 Burma]], [[Bosnia and Herzegovina|🟢 Bosnia and Herzegovina]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Germany|🟢 Germany]] (3), [[Malaysia|🟢 Malaysia]] (2), [[Ukraine|🟢 Ukraine]] (2), [[United States|🟢 United States]] (1)
 
 ## Topics
 [[Platform Accountability|🟣 Platform Accountability]], [[Content Moderation|🟣 Content Moderation]], [[Platform Engagement|🟣 Platform Engagement]]

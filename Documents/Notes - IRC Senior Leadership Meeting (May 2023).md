@@ -14,6 +14,7 @@ pages: 5
 text_extraction: "PDF text layer"
 tags: ["document", "meeting-notes", "batch-2"]
 batch: 2
+countries_mentioned: ["[[Libya]]", "[[Russia]]", "[[Solomon Islands]]", "[[Tunisia]]"]
 compiled: "2026-12-03"
 ---
 
@@ -39,6 +40,11 @@ compiled: "2026-12-03"
 
 ## Countries
 [[Belgium|🟢 Belgium]], [[Syria|🟢 Syria]], [[Jordan|🟢 Jordan]], [[Kenya|🟢 Kenya]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Libya|🟢 Libya]] (3), [[Russia|🟢 Russia]] (1), [[Solomon Islands|🟢 Solomon Islands]] (1), [[Tunisia|🟢 Tunisia]] (2)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Interagency Coordination|🟣 Interagency Coordination]], [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]], [[Summit for Democracy|🟣 Summit for Democracy]]

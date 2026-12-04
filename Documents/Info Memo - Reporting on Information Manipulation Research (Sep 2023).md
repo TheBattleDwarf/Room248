@@ -14,6 +14,7 @@ pages: 3
 text_extraction: "PDF text layer"
 tags: ["document", "memo", "batch-2"]
 batch: 2
+countries_mentioned: ["[[Belarus]]", "[[China]]", "[[United States]]"]
 compiled: "2026-12-03"
 ---
 
@@ -36,6 +37,11 @@ compiled: "2026-12-03"
 
 ## Organizations
 [[State Department Global Engagement Center|🔵 State Department Global Engagement Center]], [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]], [[USAID DRG Bureau|🔵 USAID DRG Bureau]], [[National Security Council|🔵 National Security Council]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Belarus|🟢 Belarus]] (1), [[China|🟢 China]] (4), [[United States|🟢 United States]] (1)
 
 ## Topics
 [[Research & Monitoring|🟣 Research & Monitoring]], [[Foreign Malign Influence|🟣 Foreign Malign Influence]], [[Interagency Coordination|🟣 Interagency Coordination]]

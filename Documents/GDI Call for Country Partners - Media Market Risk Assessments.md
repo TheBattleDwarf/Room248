@@ -13,6 +13,7 @@ pages: 4
 text_extraction: "PDF text layer"
 tags: ["document", "concept-note"]
 line_items: ["[[Line Item - GDI research honorarium for country partners (approximately USD20,000 per partner) - Global]]"]
+countries_mentioned: ["[[Algeria]]", "[[Armenia]]", "[[Cambodia]]", "[[Cuba]]", "[[Djibouti]]", "[[Georgia]]", "[[Ghana]]", "[[Hungary]]", "[[Malawi]]", "[[Moldova]]", "[[Morocco]]", "[[New Zealand]]", "[[Nicaragua]]", "[[Poland]]", "[[Senegal]]", "[[Serbia]]", "[[Sierra Leone]]", "[[South Africa]]", "[[South Sudan]]", "[[Tanzania]]", "[[Tunisia]]", "[[United Kingdom]]", "[[Venezuela]]", "[[Vietnam]]", "[[Zambia]]"]
 compiled: "2026-11-27"
 social_media: ["[[YouTube]]"]
 ---
@@ -31,6 +32,11 @@ social_media: ["[[YouTube]]"]
 
 ## Organizations
 [[Global Disinformation Index|🔵 Global Disinformation Index]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Algeria|🟢 Algeria]] (1), [[Armenia|🟢 Armenia]] (1), [[Cambodia|🟢 Cambodia]] (1), [[Cuba|🟢 Cuba]] (1), [[Djibouti|🟢 Djibouti]] (1), [[Georgia|🟢 Georgia]] (1), [[Ghana|🟢 Ghana]] (1), [[Hungary|🟢 Hungary]] (1), [[Malawi|🟢 Malawi]] (1), [[Moldova|🟢 Moldova]] (1), [[Morocco|🟢 Morocco]] (1), [[New Zealand|🟢 New Zealand]] (1), [[Nicaragua|🟢 Nicaragua]] (1), [[Poland|🟢 Poland]] (1), [[Senegal|🟢 Senegal]] (1), [[Serbia|🟢 Serbia]] (1), [[Sierra Leone|🟢 Sierra Leone]] (1), [[South Africa|🟢 South Africa]] (1), [[South Sudan|🟢 South Sudan]] (1), [[Tanzania|🟢 Tanzania]] (1), [[Tunisia|🟢 Tunisia]] (1), [[United Kingdom|🟢 United Kingdom]] (2), [[Venezuela|🟢 Venezuela]] (1), [[Vietnam|🟢 Vietnam]] (1), [[Zambia|🟢 Zambia]] (1)
 
 ## Topics
 [[Advertising & Demonetization|🟣 Advertising & Demonetization]], [[Research & Monitoring|🟣 Research & Monitoring]]

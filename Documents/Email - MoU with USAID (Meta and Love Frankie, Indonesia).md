@@ -12,6 +12,7 @@ source_file: "re-mou-with-usaid-fe7b3ff2faf2.pdf"
 pages: 5
 text_extraction: "PDF text layer + OCR (3 pages)"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[Thailand]]"]
 compiled: "2026-11-27"
 social_media: ["[[Meta University Challenge (Saring Daring)]]", "[[We Think Digital]]"]
 ---
@@ -36,6 +37,11 @@ social_media: ["[[Meta University Challenge (Saring Daring)]]", "[[We Think Digi
 
 ## Countries
 [[Indonesia|🟢 Indonesia]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Thailand|🟢 Thailand]] (2)
 
 ## Topics
 [[Media & Digital Literacy|🟣 Media & Digital Literacy]], [[Platform Engagement|🟣 Platform Engagement]]

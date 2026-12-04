@@ -14,6 +14,7 @@ pages: 15
 text_extraction: "PDF text layer"
 tags: ["document", "briefer", "batch-2"]
 batch: 2
+countries_mentioned: ["[[Kenya]]", "[[Nepal]]", "[[Papua New Guinea]]", "[[Serbia]]", "[[Solomon Islands]]", "[[Ukraine]]", "[[Vanuatu]]", "[[West Bank and Gaza]]"]
 compiled: "2026-12-03"
 states: ["[[Louisiana]]", "[[Missouri]]", "[[New York]]", "[[Washington, D.C.]]"]
 media: ["[[CBS News]]", "[[International Press Institute]]"]
@@ -42,6 +43,11 @@ social_media: ["[[Facebook]]", "[[YouTube]]", "[[Social Media Use Index]]"]
 
 ## Countries
 [[United States|🟢 United States]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Kenya|🟢 Kenya]] (5), [[Nepal|🟢 Nepal]] (8), [[Papua New Guinea|🟢 Papua New Guinea]] (2), [[Serbia|🟢 Serbia]] (5), [[Solomon Islands|🟢 Solomon Islands]] (6), [[Ukraine|🟢 Ukraine]] (1), [[Vanuatu|🟢 Vanuatu]] (2), [[West Bank and Gaza|🟢 West Bank and Gaza]] (1)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]], [[Artificial Intelligence|🟣 Artificial Intelligence]]

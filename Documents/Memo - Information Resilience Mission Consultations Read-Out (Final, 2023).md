@@ -15,6 +15,7 @@ text_extraction: "PDF text layer"
 tags: ["document", "report", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - Georgia Information Integrity Program (GIIP) (USD 7.5 million) - Georgia]]", "[[Line Item - Initiative for Media Freedom (Philippines) (USD 7 million) - Philippines]]", "[[Line Item - MENA Mission partnership funding gap (USD 500,000) - Middle East and North Africa]]", "[[Line Item - USAID-Moldova public affairs budget (USD 4 million) - Moldova]]", "[[Line Item - USAID-Serbia media monitoring budget (USD 6,000 per year) - Serbia]]"]
+countries_mentioned: ["[[China]]", "[[Hungary]]", "[[Russia]]", "[[United States]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 media: ["[[MAFINDO]]", "[[RT]]"]
@@ -43,6 +44,11 @@ social_media: ["[[Facebook]]", "[[Signal]]", "[[Telegram]]", "[[TikTok]]", "[[Tw
 
 ## Countries
 [[Afghanistan|🟢 Afghanistan]], [[Armenia|🟢 Armenia]], [[Azerbaijan|🟢 Azerbaijan]], [[Bangladesh|🟢 Bangladesh]], [[El Salvador|🟢 El Salvador]], [[Georgia|🟢 Georgia]], [[India|🟢 India]], [[Indonesia|🟢 Indonesia]], [[Iraq|🟢 Iraq]], [[Kenya|🟢 Kenya]], [[Libya|🟢 Libya]], [[Mali|🟢 Mali]], [[Moldova|🟢 Moldova]], [[Peru|🟢 Peru]], [[Philippines|🟢 Philippines]], [[Serbia|🟢 Serbia]], [[Uganda|🟢 Uganda]], [[Ukraine|🟢 Ukraine]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[China|🟢 China]] (4), [[Hungary|🟢 Hungary]] (2), [[Russia|🟢 Russia]] (8), [[United States|🟢 United States]] (1)
 
 ## Topics
 [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[Research & Monitoring|🟣 Research & Monitoring]], [[Staff & Partner Security|🟣 Staff & Partner Security]], [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]]

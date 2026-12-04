@@ -12,6 +12,7 @@ source_file: "vera-zakem-vzakem-usaid-gov-messaged-you-on-google-chat-while-you-
 pages: 4
 text_extraction: "PDF text layer"
 tags: ["document", "chat-log"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 universities: ["[[University of Chicago]]"]
 states: ["[[California]]"]
@@ -34,6 +35,11 @@ states: ["[[California]]"]
 
 ## Organizations
 [[USAID DDI-DRG|🔵 USAID DDI/DRG]], [[NORC at the University of Chicago|🔵 NORC at the University of Chicago]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (1)
 
 ## Topics
 [[Research & Monitoring|🟣 Research & Monitoring]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[Interagency Coordination|🟣 Interagency Coordination]]

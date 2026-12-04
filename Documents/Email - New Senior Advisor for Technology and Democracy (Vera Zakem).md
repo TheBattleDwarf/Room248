@@ -12,6 +12,7 @@ source_file: "fwd-new-senior-advisor-for-technology-and-democray-8baeed507f2f.pd
 pages: 13
 text_extraction: "PDF text layer + OCR (5 pages)"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 states: ["[[Washington, D.C.]]"]
 ---
@@ -33,6 +34,11 @@ states: ["[[Washington, D.C.]]"]
 
 ## Organizations
 [[USAID DDI-DRG|🔵 USAID DDI/DRG]], [[USAID OTI|🔵 USAID OTI]], [[USAID Bureau for Conflict Prevention and Stabilization|🔵 USAID Bureau for Conflict Prevention and Stabilization]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (4)
 
 ## Topics
 [[USAID Internal Strategy|🟣 USAID Internal Strategy]], [[Digital Democracy|🟣 Digital Democracy]]

@@ -14,6 +14,7 @@ pages: 5
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread", "batch-2"]
 batch: 2
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 social_media: ["[[Facebook]]", "[[Twitter]]"]
@@ -41,6 +42,11 @@ social_media: ["[[Facebook]]", "[[Twitter]]"]
 
 ## Countries
 [[Nepal|🟢 Nepal]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (7)
 
 ## Topics
 [[Staff & Partner Security|🟣 Staff & Partner Security]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[Content Moderation|🟣 Content Moderation]], [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]]

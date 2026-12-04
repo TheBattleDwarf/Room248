@@ -12,6 +12,7 @@ source_file: "so-template-democracy-ac-backsliding-and-opportunities-final-3bc51
 pages: 8
 text_extraction: "PDF text layer"
 tags: ["document", "briefer"]
+countries_mentioned: ["[[Afghanistan]]", "[[Azerbaijan]]", "[[Belarus]]", "[[Burundi]]", "[[El Salvador]]", "[[Georgia]]", "[[Moldova]]", "[[Nigeria]]", "[[Serbia]]", "[[Tajikistan]]", "[[Ukraine]]", "[[United States]]", "[[West Bank and Gaza]]"]
 compiled: "2026-11-27"
 universities: ["[[National Defense University]]"]
 states: ["[[New York]]", "[[Washington, D.C.]]"]
@@ -38,6 +39,11 @@ social_media: ["[[Twitter]]"]
 
 ## Countries
 [[Zambia|🟢 Zambia]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Afghanistan|🟢 Afghanistan]] (1), [[Azerbaijan|🟢 Azerbaijan]] (1), [[Belarus|🟢 Belarus]] (2), [[Burundi|🟢 Burundi]] (1), [[El Salvador|🟢 El Salvador]] (1), [[Georgia|🟢 Georgia]] (2), [[Moldova|🟢 Moldova]] (1), [[Nigeria|🟢 Nigeria]] (1), [[Serbia|🟢 Serbia]] (2), [[Tajikistan|🟢 Tajikistan]] (1), [[Ukraine|🟢 Ukraine]] (2), [[United States|🟢 United States]] (4), [[West Bank and Gaza|🟢 West Bank and Gaza]] (2)
 
 ## Topics
 [[Democratic Backsliding & Authoritarianism|🟣 Democratic Backsliding & Authoritarianism]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]]

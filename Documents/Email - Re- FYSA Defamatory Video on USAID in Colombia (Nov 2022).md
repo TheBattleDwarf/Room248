@@ -14,6 +14,7 @@ pages: 4
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread", "batch-2"]
 batch: 2
+countries_mentioned: ["[[Canada]]", "[[United States]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 social_media: ["[[Twitter]]", "[[YouTube]]", "[[Social Media Use Index]]"]
@@ -41,6 +42,11 @@ social_media: ["[[Twitter]]", "[[YouTube]]", "[[Social Media Use Index]]"]
 
 ## Countries
 [[Colombia|🟢 Colombia]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Canada|🟢 Canada]] (1), [[United States|🟢 United States]] (4)
 
 ## Topics
 [[Staff & Partner Security|🟣 Staff & Partner Security]], [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]]

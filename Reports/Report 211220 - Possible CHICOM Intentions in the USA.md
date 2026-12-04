@@ -18,6 +18,7 @@ source_file: "Reports/211220 - REDACTED - ANALYSIS OF POSSIBLE CHICOM INTENTIONS
 pages: 3
 text_extraction: "PDF text layer"
 tags: ["reports", "reports/chicom-intentions"]
+countries_mentioned: ["[[Australia]]", "[[United Kingdom]]"]
 compiled: "2026-11-28"
 states: ["[[Iowa]]", "[[Minnesota]]", "[[Nebraska]]", "[[North Carolina]]", "[[South Dakota]]", "[[Virginia]]"]
 media: ["[[Ad Age]]", "[[Hal Turner Radio Show]]"]
@@ -78,6 +79,11 @@ Each linked note is tagged `#reports/chicom-intentions` and lists this report in
 
 ## Media
 [[Ad Age|📰 Ad Age]], [[Hal Turner Radio Show|📰 Hal Turner Radio Show]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Australia|🟢 Australia]] (2), [[United Kingdom|🟢 United Kingdom]] (2)
 
 ## Original document
 ![[Reports/211220 - REDACTED - ANALYSIS OF POSSIBLE CHICOM INTENTIONS IN USA.pdf#height=700]]

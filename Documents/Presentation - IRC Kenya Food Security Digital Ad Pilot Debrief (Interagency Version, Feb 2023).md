@@ -15,6 +15,7 @@ text_extraction: "PDF text layer"
 tags: ["document", "presentation", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya]]", "[[Line Item - Kenya ad pilot cost metrics by platform (USD 4,990) - Kenya]]"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-12-03"
 social_media: ["[[Facebook]]", "[[Instagram]]", "[[YouTube]]", "[[Social Media Use Index]]"]
 ---
@@ -38,6 +39,11 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[YouTube]]", "[[Social Media U
 
 ## Countries
 [[Kenya|🟢 Kenya]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (5)
 
 ## Topics
 [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]], [[Advertising & Demonetization|🟣 Advertising & Demonetization]], [[Research & Monitoring|🟣 Research & Monitoring]]

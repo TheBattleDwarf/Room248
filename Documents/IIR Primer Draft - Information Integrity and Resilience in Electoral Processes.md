@@ -14,6 +14,7 @@ pages: 3
 text_extraction: "PDF text layer"
 tags: ["document", "policy-draft", "batch-2"]
 batch: 2
+countries_mentioned: ["[[Brazil]]", "[[Ethiopia]]", "[[Georgia]]", "[[Moldova]]", "[[Nepal]]", "[[Nigeria]]", "[[North Macedonia]]", "[[Ukraine]]"]
 compiled: "2026-12-03"
 social_media: ["[[Facebook]]", "[[Telegram]]", "[[Twitter]]", "[[Anti-Viral Media Squad]]", "[[Social Media Use Index]]"]
 ---
@@ -34,6 +35,11 @@ social_media: ["[[Facebook]]", "[[Telegram]]", "[[Twitter]]", "[[Anti-Viral Medi
 
 ## Organizations
 [[IFES|🔵 IFES]], [[NDI|🔵 NDI]], [[UNDP|🔵 UNDP]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Brazil|🟢 Brazil]] (2), [[Ethiopia|🟢 Ethiopia]] (1), [[Georgia|🟢 Georgia]] (1), [[Moldova|🟢 Moldova]] (1), [[Nepal|🟢 Nepal]] (1), [[Nigeria|🟢 Nigeria]] (1), [[North Macedonia|🟢 North Macedonia]] (2), [[Ukraine|🟢 Ukraine]] (1)
 
 ## Topics
 [[Election Integrity|🟣 Election Integrity]], [[Disinformation Primer|🟣 Disinformation Primer]], [[Artificial Intelligence|🟣 Artificial Intelligence]], [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]]

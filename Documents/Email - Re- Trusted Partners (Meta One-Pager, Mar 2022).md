@@ -12,6 +12,7 @@ source_file: "re-trusted-partners-2b36e5762003.pdf"
 pages: 7
 text_extraction: "PDF text layer + OCR (3 pages)"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 social_media: ["[[Facebook]]", "[[Instagram]]", "[[Meta Trusted Partner Program]]"]
 ---
@@ -36,6 +37,11 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[Meta Trusted Partner Program]
 
 ## Countries
 [[Ukraine|🟢 Ukraine]], [[Poland|🟢 Poland]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (1)
 
 ## Topics
 [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]], [[Platform Engagement|🟣 Platform Engagement]]

@@ -1,0 +1,52 @@
+---
+cssclasses: ["type-country"]
+type: "country"
+region: "Europe & Eurasia"
+document_count: 0
+subject_count: 0
+mention_count: 11
+mentioned_in: ["[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[GDI Presentation by Daniel Rogers to USAID]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[Info Memo Draft - Digital Democracy Update (Jun 2023)]]", "[[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]]", "[[Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023)]]", "[[Belarusian Independent Media and BigTech - Briefing Paper (Jan 2024)]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
+tags: ["country", "europe-eurasia"]
+added: "2026-12-04"
+compiled: "2026-12-04"
+---
+
+# 🟢 Estonia
+
+> Europe & Eurasia. Subject of 0 notes; mentioned in 11 others.
+
+## Subject of
+Notes that are about Estonia: tagged with it when they were compiled, or named in the title.
+
+None. No note in the collection is about Estonia; it is only mentioned.
+
+## Mentioned in
+Notes that name Estonia in their text but are not about it. Each quotes the first mention.
+
+**Documents (9)**
+
+- Aug 2019 · [[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)|🟠 IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]] — *Report* · 4 mentions
+    - …possibility open to him under Icelandic law to bring defamation proceedings against the sisters.” 47 See Delfi AS v. **Estonia**: https://hudoc.echr.coe.int/eng\#{%22itemid%22:[%22001-155105%22]} 48 See Pihl v. Sweden: https://hudoc.echr.coe.int/eng\#{%22itemid%22:…
+- 22 Oct 2021 · [[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)|🟠 IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]] — *Report* · 5 mentions
+    - …to acquire national security information or intellectual property have been documented since 2003.25 In 2007, **Estonia**’s government and banking sectors experienced their first major international cyber attack – a large-scale Distributed…
+- 5 Jan 2022 · [[GDI Presentation by Daniel Rogers to USAID|🟠 GDI Presentation by Daniel Rogers to USAID]] — *Presentation* · 1 mention
+    - …Commonwealth & Development Office **— Page 13 · OCR —** 13 GDI's Global Coverage Markets I-JK South Africa France Germany **Estonia** Georgia Latvia Argentina USA India Mexico Malaysia Nigeria Australia Brazil Canada Italy Spain Kenya GOI Languages…
+- 10 Jan 2023 · [[Democratic Openings FY23 Country List (SEGA Work Order 3)|🟠 Democratic Openings FY23 Country List (SEGA Work Order 3)]] — *Report* · 2 mentions
+    - …demonstrations. Those openings were followed by democratic openings in Bulgaria, Romania and the Baltic countries of **Estonia**, Latvia and Lithuania. For USAID purposes, however, a broader definition of democratic openings provides more…
+- 8 Jun 2023 · [[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)|🟠 Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]] — *Memo* · 1 mention
+    - …private-sector, foundation, and bilateral partners, including WhatsApp, Microsoft, Skoll Foundation, Denmark, Canada, **Estonia**, and the Netherlands. ● The IRC will “red team” a risk framework to see how we can apply it to select Missions…
+- 8 Jun 2023 · [[Info Memo Draft - Digital Democracy Update (Jun 2023)|🟠 Info Memo Draft - Digital Democracy Update (Jun 2023)]] — *Memo* · 1 mention
+    - …private-sector, foundation, and bilateral partners, including WhatsApp, Microsoft, Skoll Foundation, Denmark, Canada, **Estonia**, and the Netherlands. ● The IRC will “red team” a risk framework to see how we can apply it to select Missions…
+- 9 Jun 2023 · [[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)|🟠 Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]] — *Briefer* · 1 mention
+    - …foundation, and bilateral partners, including WhatsApp, Microsoft, Skoll and Luminate Foundations, Denmark, Canada, **Estonia**, and the Netherlands. ● The IRC will “red team” a risk framework to see how we can apply it to select Missions…
+- 16 Jun 2023 · [[Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023)|🟠 Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023)]] — *Briefer* · 1 mention
+    - …private-sector, foundation, and bilateral partners, including WhatsApp, Microsoft, Skoll Foundation, Denmark, Canada, **Estonia**, and the Netherlands. ● The IRC will “red team” a risk framework to see how we can apply it to select Missions…
+- Jan 2024 · [[Belarusian Independent Media and BigTech - Briefing Paper (Jan 2024)|🟠 Belarusian Independent Media and BigTech - Briefing Paper (Jan 2024)]] — *Report* · 1 mention
+    - …targeting content for Belarusian audiences; etc.) Having said that, we would like to refer to the case of Latvia, **Estonia** and Ukraine as inspiring case studies/show cases, where a search in Russian provides information from local Russian-language…
+
+**OIG reports (2)**
+
+- 31 Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — *Special Inspector General quarterly report to Congress* · 2 mentions
+    - …Portugal \$58,750,000.00 Slovenia 50,000,000.00 Luxembourg 31,298,949.63 Lithuania 30,765,337.00 Croatia 17,649,000.00 **Estonia** 11,640,000.00 Latvia 8,374,900.00 Iceland 6,671,719.44 North Macedonia 1,000,000.00 Undisclosed 1,170,000.00 TOTAL…
+- 30 Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — *Special Inspector General quarterly report to Congress* · 8 mentions
+    - …ASSISTANCE NATO Forward Land Forces: These forces consist of nine multinational battlegroups based in Bulgaria, **Estonia**, Finland, Hungary, Latvia, Lithuania, Poland, Romania, and Slovakia. Each battlegroup is led by a NATO member…

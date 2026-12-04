@@ -3,6 +3,9 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Latin America & Caribbean"
 document_count: 18
+subject_count: 19
+mention_count: 13
+mentioned_in: ["[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[Draft White Paper - USAID's Approach to Addressing MDM, Current Gaps and Recommendations]]", "[[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]]", "[[Email - Re- Summit of Americas (Meta Meeting Request)]]", "[[Email - Great Talking to You (GDI and USAID, July 2022)]]", "[[Email - YouTube Creative Cohorts and Opportunities for LAC]]", "[[Email - Follow Up Qs (YouTube Creative Cohorts, Aug 2022)]]", "[[Email - Escobari-Meta Follow-Up (Guatemala Event and LAC POC List)]]", "[[Email - Re- ACTION- Strategic Comms for Bright Spots (Zambia, Nov 2022)]]", "[[Draft - USAID-Meta Engagement Reset (Categories of Asks)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Concept Note - Disinformation Pilot Campaigns (Mar 2023)]]", "[[Email - Re- TPP Response (No Further Meta Engagement, May 2024)]]"]
 tags: ["country", "latin-america-caribbean", "oig/nfa-g2g"]
 oig_reports: ["[[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]]"]
 line_items: ["[[Line Item - Private-sector commitments for Central America (USD 1 billion) - Central America]]", "[[Line Item - Northern Triangle assistance, FY 2013–2018 (about USD 2.4 billion) - Northern Triangle]]"]
@@ -11,9 +14,13 @@ compiled: "2026-11-27"
 
 # 🟢 Honduras
 
-> Latin America & Caribbean. Named in 18 documents.
+> Latin America & Caribbean. Subject of 19 notes; mentioned in 13 others.
 
-## Documents
+## Subject of
+Notes that are about Honduras: tagged with it when they were compiled, or named in the title.
+
+**Documents (18)**
+
 - 2 May 2013 · [[Email - FW- Facebook Communication (OTI Country Engagement, 2013)|🟠 Email - FW: Facebook Communication (OTI Country Engagement, 2013)]] — *Email thread*
 - 13 Jun 2013 · [[Email - Contact Info (OTI and Facebook, 2013)|🟠 Email - Contact Info (OTI and Facebook, 2013)]] — *Email thread*
 - 2021 · [[Consolidated Q&A - Confirmation Hot Topics (DRG Input)|🟠 Consolidated Q&A - Confirmation Hot Topics (DRG Input)]] — *Talking points*
@@ -32,6 +39,42 @@ compiled: "2026-11-27"
 - 19 Oct 2023 · [[Email - META Speech and Integrity Session (Honduras)|🟠 Email - META Speech and Integrity Session (Honduras)]] — *Email thread*
 - 9 Apr 2024 · [[Briefer - DAA Guilarte Meeting with Meta (Central America)|🟠 Briefer - DAA Guilarte Meeting with Meta (Central America)]] — *Briefer*
 - 9 Apr 2024 · [[Readout - DAA Guilarte Meeting with Meta (Apr 2024)|🟠 Readout - DAA Guilarte Meeting with Meta (Apr 2024)]] — *Meeting notes*
+
+**OIG reports (1)**
+
+- 17 Sep 2026 · [[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards|🔍 8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]] — *Information brief*
+
+## Mentioned in
+Notes that name Honduras in their text but are not about it. Each quotes the first mention.
+
+**Documents (13)**
+
+- May 2021 · [[Disinformation Activity Data Sheet (Agency Inventory)|🟠 Disinformation Activity Data Sheet (Agency Inventory)]] — *Spreadsheet* · 2 mentions
+    - …(PROSAFE) Program Dominican Republic, Ecuador, Mexico, Paraguay, and Peru. Will incorporate El Salvador, Guatemala, **Honduras**, Eastern and Southern Caribbean this fiscal year. Cara Thanassi International Committee for Journalists and CONECTAS…
+- 2022 · [[Draft White Paper - USAID's Approach to Addressing MDM, Current Gaps and Recommendations|🟠 Draft White Paper - USAID's Approach to Addressing MDM, Current Gaps and Recommendations]] — *Policy draft* · 1 mention
+    - …coming year, GEPT will support efforts to counter and mitigate disinformation for elections in Ethiopia, Zambia, **Honduras**, Peru, Iraq, Armenia, Georgia, Kyrgyzstan, Moldova, and Ukraine, among others. ● USAID Tools. USAID/DRG has developed…
+- 1 Mar 2022 · [[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)|🟠 Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]] — *Briefer* · 1 mention
+    - …coming year, GEPT will support efforts to counter and mitigate disinformation for elections in Ethiopia, Zambia, **Honduras**, Peru, Iraq, Armenia, Georgia, Kyrgyzstan, Moldova, and Ukraine, among others. USAID Tools and Resources: ● USAID’s…
+- 7 Jun 2022 · [[Email - Re- Summit of Americas (Meta Meeting Request)|🟠 Email - Re: Summit of Americas (Meta Meeting Request)]] — *Email thread* · 1 mention
+    - …3-year commitment to train 250,000 youth, entrepreneurs and small business owners in El Salvador, Guatemala, and **Honduras**, as well as another 100,000 in Costa Rica, Dominican Republic, and Panama, by July 2025. The training includes…
+- 14 Jul 2022 · [[Email - Great Talking to You (GDI and USAID, July 2022)|🟠 Email - Great Talking to You (GDI and USAID, July 2022)]] — *Email thread* · 1 mention
+    - …collaborate to help them. Looking forward to talking again! Zambia Malawi Tanzania Dominican Republic Ecuador **Honduras** Nepal Maldives Moldova Armenia -Johnny Walsh Deputy Assistant Administrator for Democracy, Human Rights, and Governance…
+- 19 Jul 2022 · [[Email - YouTube Creative Cohorts and Opportunities for LAC|🟠 Email - YouTube Creative Cohorts and Opportunities for LAC]] — *Email thread* · 1 mention
+    - …countries that you would be interested in exploring? I was thinking Brazil (given its importance), Ecuador and **Honduras** (bright spots) might be contenders. However, I am totally agnostic - so welcome your regional perspective. Please…
+- 1 Aug 2022 · [[Email - Follow Up Qs (YouTube Creative Cohorts, Aug 2022)|🟠 Email - Follow Up Qs (YouTube Creative Cohorts, Aug 2022)]] — *Email thread* · 1 mention
+    - …independent media outlet will have a net/ net better chance of success in a place like Indonesia than Guatemala or **Honduras**, for example. Brazil and Mexico are also bigger markets generally, too, if thinking about LAC. Not to say we can't…
+- 25 Oct 2022 · [[Email - Escobari-Meta Follow-Up (Guatemala Event and LAC POC List)|🟠 Email - Escobari-Meta Follow-Up (Guatemala Event and LAC POC List)]] — *Contact list* · 1 mention
+    - …stscott@usaid.gov jmarcus@usaid.gov kgratzon-erskine@usaid.gov ckiernan@usaid.gov **— Page 4 · OCR —** Nicaragua **Honduras** Thanks, Mickie Mitre Kovia Gratzon Erskine 5. Christopher Kiernan Amanda Fagerblom Milena Garcia Daniel Dedeyan…
+- 16 Nov 2022 · [[Email - Re- ACTION- Strategic Comms for Bright Spots (Zambia, Nov 2022)|🟠 Email - Re: ACTION: Strategic Comms for Bright Spots (Zambia, Nov 2022)]] — *Email thread* · 1 mention
+    - …Group For reference, here are the 10 Bright Spot Countries (for now!): Armenia, the Dominican Republic, Ecuador, **Honduras**, Malawi, Maldives, Moldova, Nepal, Tanzania, and Zambia -Laura Palmer Pavlović Deputy Director Center for Democracy,…
+- 2023 · [[Draft - USAID-Meta Engagement Reset (Categories of Asks)|🟠 Draft - USAID-Meta Engagement Reset (Categories of Asks)]] — *Policy draft* · 1 mention
+    - …young people, helping them build valuable skills for the future job market. **— Page 9 —** DRAFT PREDECISIONAL **Honduras** Nicaragua ● Networking and Collaboration: Meta can facilitate networking opportunities for GEDI by connecting…
+- 10 Jan 2023 · [[Democratic Openings FY23 Country List (SEGA Work Order 3)|🟠 Democratic Openings FY23 Country List (SEGA Work Order 3)]] — *Report* · 2 mentions
+    - …0.241 Sudan 0.370 0.082 Serbia 0.125 0.242 Myanmar 0.361 0.083 Bosnia-Herzegovina 0.083 0.353 Somalia 0.311 0.093 **Honduras** 0.119 0.239 Congo 0.260 0.109 Singapore 0.085 0.332 Angola 0.146 0.190 Paraguay 0.065 0.426 Nepal 0.060 0.464…
+- Mar 2023 · [[Concept Note - Disinformation Pilot Campaigns (Mar 2023)|🟠 Concept Note - Disinformation Pilot Campaigns (Mar 2023)]] — *Concept note* · 8 mentions
+    - …is a list of 17 countries/regions for your consideration: Armenia, Bosnia and Herzegovina, Georgia, Guatemala, **Honduras**, Iraq, Kazakhstan, Kyrgyz Republic, Malawi, Moldova, Peru, Serbia, Solomon Islands, South Africa, Syria, Tunisia,…
+- 3 May 2024 · [[Email - Re- TPP Response (No Further Meta Engagement, May 2024)|🟠 Email - Re: TPP Response (No Further Meta Engagement, May 2024)]] — *Email thread* · 1 mention
+    - …organizations. Best, Sandy Argentina Brazil Chile Colombia Costa Rica Dominican Republic Guatemala Haiti Jamaica **Honduras** **— Page 3 —** Mexico Nicaragua Paraguay Peru Venezuela -Democracy, Human Rights and Governance Specialist Bureau…
 
 ## Organizations
 - [[Meta|🔵 Meta]] (10)
@@ -72,10 +115,6 @@ compiled: "2026-11-27"
 - [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (2)
 - [[Staff & Partner Security|🟣 Staff & Partner Security]] (2)
 - [[Independent Media|🟣 Independent Media]] (2)
-
-## OIG reports
-
-- 17 Sep 2026 · [[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards|🔍 8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]] — Information brief
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

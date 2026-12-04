@@ -15,6 +15,7 @@ text_extraction: "PDF text layer"
 tags: ["document", "policy-draft", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - IIR monitoring capability costs (draft results framework) (USD 250k) - Global]]"]
+countries_mentioned: ["[[France]]", "[[Germany]]", "[[United Kingdom]]", "[[United States]]"]
 compiled: "2026-12-03"
 ---
 
@@ -37,6 +38,11 @@ compiled: "2026-12-03"
 
 ## Countries
 [[Solomon Islands|🟢 Solomon Islands]], [[Serbia|🟢 Serbia]], [[Nepal|🟢 Nepal]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[France|🟢 France]] (1), [[Germany|🟢 Germany]] (1), [[United Kingdom|🟢 United Kingdom]] (1), [[United States|🟢 United States]] (1)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]], [[Staff & Partner Security|🟣 Staff & Partner Security]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]]

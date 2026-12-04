@@ -13,6 +13,7 @@ pages: 11
 text_extraction: "PDF text layer"
 tags: ["document", "concept-note"]
 line_items: ["[[Line Item - Pro-Info estimated cost (OECD contribution line) (USD 32,000) - Global]]"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 ---
 
@@ -30,6 +31,11 @@ compiled: "2026-11-27"
 
 ## Organizations
 [[USAID DDI-DRG|🔵 USAID DDI/DRG]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (13)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Summit for Democracy|🟣 Summit for Democracy]], [[Gendered Disinformation|🟣 Gendered Disinformation]]

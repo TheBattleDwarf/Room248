@@ -15,6 +15,7 @@ text_extraction: "PDF text layer + OCR (5 pages)"
 tags: ["document", "presentation", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - Mission communications budget range (from a few USD 1,000 to several million dollars) - Global]]"]
+countries_mentioned: ["[[Afghanistan]]", "[[Brazil]]", "[[United States]]", "[[Zimbabwe]]"]
 compiled: "2026-12-03"
 universities: ["[[University of Maryland]]"]
 states: ["[[Washington, D.C.]]"]
@@ -44,6 +45,11 @@ social_media: ["[[Facebook]]", "[[El Kul]]", "[[Social Media Use Index]]"]
 
 ## Countries
 [[Armenia|🟢 Armenia]], [[Azerbaijan|🟢 Azerbaijan]], [[Georgia|🟢 Georgia]], [[North Macedonia|🟢 North Macedonia]], [[Moldova|🟢 Moldova]], [[Serbia|🟢 Serbia]], [[Ukraine|🟢 Ukraine]], [[Bangladesh|🟢 Bangladesh]], [[India|🟢 India]], [[Indonesia|🟢 Indonesia]], [[Kazakhstan|🟢 Kazakhstan]], [[Philippines|🟢 Philippines]], [[Tajikistan|🟢 Tajikistan]], [[Uzbekistan|🟢 Uzbekistan]], [[Kenya|🟢 Kenya]], [[Mali|🟢 Mali]], [[Uganda|🟢 Uganda]], [[Iraq|🟢 Iraq]], [[Libya|🟢 Libya]], [[El Salvador|🟢 El Salvador]], [[Peru|🟢 Peru]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Afghanistan|🟢 Afghanistan]] (1), [[Brazil|🟢 Brazil]] (1), [[United States|🟢 United States]] (1), [[Zimbabwe|🟢 Zimbabwe]] (1)
 
 ## Topics
 [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[Research & Monitoring|🟣 Research & Monitoring]], [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]]

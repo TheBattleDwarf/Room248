@@ -12,6 +12,7 @@ source_file: "final-info-and-slides-for-tomorrow-drg-actf-05842ff91eb1.pdf"
 pages: 12
 text_extraction: "OCR"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 states: ["[[Washington, D.C.]]"]
 ---
@@ -33,6 +34,11 @@ states: ["[[Washington, D.C.]]"]
 
 ## Organizations
 [[USAID DDI-DRG|🔵 USAID DDI/DRG]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (12)
 
 ## Topics
 [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[Democratic Backsliding & Authoritarianism|🟣 Democratic Backsliding & Authoritarianism]]

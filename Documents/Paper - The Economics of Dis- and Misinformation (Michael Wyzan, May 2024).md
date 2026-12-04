@@ -15,6 +15,7 @@ text_extraction: "PDF text layer"
 tags: ["document", "report", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - Cost of -fake news- (CHEQ - University of Baltimore, 2019) (USD 78 billion) - Global]]", "[[Line Item - Cost of vaccine-preventable disease in U.S. adults (USD 9 billion) - United States]]", "[[Line Item - Disinformation-driven market losses (examples) (USD 341 billion) - United States]]"]
+countries_mentioned: ["[[Argentina]]", "[[Brazil]]", "[[Paraguay]]", "[[United Kingdom]]", "[[United States]]", "[[Uruguay]]"]
 compiled: "2026-12-03"
 financial_institutions: ["[[Federal Reserve Bank of New York]]"]
 social_media: ["[[Social Media Use Index]]"]
@@ -39,6 +40,11 @@ social_media: ["[[Social Media Use Index]]"]
 
 ## Organizations
 [[USAID DRG Bureau|🔵 USAID DRG Bureau]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Argentina|🟢 Argentina]] (1), [[Brazil|🟢 Brazil]] (1), [[Paraguay|🟢 Paraguay]] (1), [[United Kingdom|🟢 United Kingdom]] (1), [[United States|🟢 United States]] (3), [[Uruguay|🟢 Uruguay]] (1)
 
 ## Topics
 [[Advertising & Demonetization|🟣 Advertising & Demonetization]], [[Research & Monitoring|🟣 Research & Monitoring]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]]

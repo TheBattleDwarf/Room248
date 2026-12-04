@@ -12,6 +12,7 @@ source_file: "5a-e-e-response-to-usaid-engagement-on-tech-sanctions-on-russia-ju
 pages: 5
 text_extraction: "PDF text layer"
 tags: ["document", "memo"]
+countries_mentioned: ["[[France]]", "[[Poland]]", "[[Spain]]", "[[United States]]"]
 compiled: "2026-11-27"
 social_media: ["[[Facebook]]", "[[Instagram]]", "[[YouTube]]"]
 ---
@@ -36,6 +37,11 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[YouTube]]"]
 
 ## Countries
 [[Russia|🟢 Russia]], [[Ukraine|🟢 Ukraine]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[France|🟢 France]] (1), [[Poland|🟢 Poland]] (1), [[Spain|🟢 Spain]] (1), [[United States|🟢 United States]] (3)
 
 ## Topics
 [[Tech Sanctions & Access|🟣 Tech Sanctions & Access]], [[Independent Media|🟣 Independent Media]], [[Platform Engagement|🟣 Platform Engagement]]

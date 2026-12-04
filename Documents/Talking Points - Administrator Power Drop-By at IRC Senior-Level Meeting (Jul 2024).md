@@ -14,6 +14,7 @@ pages: 4
 text_extraction: "PDF text layer"
 tags: ["document", "talking-points", "batch-2"]
 batch: 2
+countries_mentioned: ["[[China]]", "[[United States]]"]
 compiled: "2026-12-03"
 social_media: ["[[Social Media Use Index]]"]
 ---
@@ -40,6 +41,11 @@ social_media: ["[[Social Media Use Index]]"]
 
 ## Countries
 [[Kenya|🟢 Kenya]], [[Ukraine|🟢 Ukraine]], [[Moldova|🟢 Moldova]], [[Nepal|🟢 Nepal]], [[Indonesia|🟢 Indonesia]], [[Russia|🟢 Russia]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[China|🟢 China]] (2), [[United States|🟢 United States]] (2)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]], [[Foreign Malign Influence|🟣 Foreign Malign Influence]]

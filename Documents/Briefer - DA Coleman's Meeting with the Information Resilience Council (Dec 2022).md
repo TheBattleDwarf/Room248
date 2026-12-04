@@ -14,6 +14,7 @@ pages: 5
 text_extraction: "PDF text layer"
 tags: ["document", "briefer", "batch-2"]
 batch: 2
+countries_mentioned: ["[[China]]", "[[United States]]"]
 compiled: "2026-12-03"
 social_media: ["[[Social Media Use Index]]"]
 ---
@@ -40,6 +41,11 @@ social_media: ["[[Social Media Use Index]]"]
 
 ## Countries
 [[Moldova|🟢 Moldova]], [[Georgia|🟢 Georgia]], [[Kenya|🟢 Kenya]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[China|🟢 China]] (1), [[United States|🟢 United States]] (1)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]]

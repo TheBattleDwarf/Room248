@@ -14,6 +14,7 @@ pages: 1
 text_extraction: "PDF text layer"
 tags: ["document", "concept-note", "batch-2"]
 batch: 2
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-12-03"
 ---
 
@@ -39,6 +40,11 @@ compiled: "2026-12-03"
 
 ## Countries
 [[Kyrgyzstan|🟢 Kyrgyzstan]], [[Serbia|🟢 Serbia]], [[Solomon Islands|🟢 Solomon Islands]], [[Russia|🟢 Russia]], [[China|🟢 China]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (1)
 
 ## Topics
 [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]], [[Foreign Malign Influence|🟣 Foreign Malign Influence]]

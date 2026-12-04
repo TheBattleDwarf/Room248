@@ -15,6 +15,7 @@ text_extraction: "PDF text layer"
 tags: ["document", "presentation", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya]]", "[[Line Item - Serbia -Connected- campaign (USD 80,000) - Serbia]]"]
+countries_mentioned: ["[[Papua New Guinea]]", "[[United States]]", "[[Vanuatu]]"]
 compiled: "2026-12-03"
 social_media: ["[[Facebook]]", "[[Instagram]]", "[[YouTube]]"]
 ---
@@ -38,6 +39,11 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[YouTube]]"]
 
 ## Countries
 [[Serbia|🟢 Serbia]], [[Nepal|🟢 Nepal]], [[Solomon Islands|🟢 Solomon Islands]], [[Kenya|🟢 Kenya]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Papua New Guinea|🟢 Papua New Guinea]] (1), [[United States|🟢 United States]] (1), [[Vanuatu|🟢 Vanuatu]] (1)
 
 ## Topics
 [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]], [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]]

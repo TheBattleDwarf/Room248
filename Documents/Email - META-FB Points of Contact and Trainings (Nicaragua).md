@@ -12,6 +12,7 @@ source_file: "fwd-fysa-follow-up-meta-fb-points-of-contact-and-trainings-263d8d3
 pages: 4
 text_extraction: "PDF text layer + OCR (2 pages)"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[Costa Rica]]", "[[Cuba]]"]
 compiled: "2026-11-27"
 social_media: ["[[Facebook]]", "[[WhatsApp]]", "[[Meta Trusted Partner Program]]", "[[We Think Digital]]", "[[Social Media Use Index]]"]
 ---
@@ -36,6 +37,11 @@ social_media: ["[[Facebook]]", "[[WhatsApp]]", "[[Meta Trusted Partner Program]]
 
 ## Countries
 [[Nicaragua|🟢 Nicaragua]], [[Honduras|🟢 Honduras]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Costa Rica|🟢 Costa Rica]] (6), [[Cuba|🟢 Cuba]] (1)
 
 ## Topics
 [[Platform Engagement|🟣 Platform Engagement]], [[Independent Media|🟣 Independent Media]], [[Human Rights Defenders & Civic Space|🟣 Human Rights Defenders & Civic Space]], [[Staff & Partner Security|🟣 Staff & Partner Security]]

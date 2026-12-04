@@ -14,6 +14,7 @@ pages: 5
 text_extraction: "PDF text layer"
 tags: ["document", "talking-points", "batch-2"]
 batch: 2
+countries_mentioned: ["[[China]]", "[[Kenya]]", "[[Mali]]", "[[Nepal]]", "[[Russia]]", "[[Serbia]]", "[[Solomon Islands]]", "[[United States]]"]
 compiled: "2026-12-03"
 social_media: ["[[Facebook]]"]
 ---
@@ -37,6 +38,11 @@ social_media: ["[[Facebook]]"]
 
 ## Organizations
 [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]], [[State Department|🔵 State Department]], [[USAID Bureau for Policy, Planning and Learning|🔵 USAID Bureau for Policy, Planning and Learning]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[China|🟢 China]] (1), [[Kenya|🟢 Kenya]] (3), [[Mali|🟢 Mali]] (1), [[Nepal|🟢 Nepal]] (1), [[Russia|🟢 Russia]] (1), [[Serbia|🟢 Serbia]] (1), [[Solomon Islands|🟢 Solomon Islands]] (1), [[United States|🟢 United States]] (1)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]], [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]]

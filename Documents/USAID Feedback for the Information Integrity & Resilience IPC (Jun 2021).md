@@ -14,6 +14,7 @@ pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "briefer", "batch-2"]
 batch: 2
+countries_mentioned: ["[[Serbia]]", "[[United States]]"]
 compiled: "2026-12-03"
 ---
 
@@ -33,6 +34,11 @@ compiled: "2026-12-03"
 
 ## Organizations
 [[CDC|🔵 CDC]], [[State Department|🔵 State Department]], [[National Security Council|🔵 National Security Council]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Serbia|🟢 Serbia]] (1), [[United States|🟢 United States]] (1)
 
 ## Topics
 [[COVID-19 Information|🟣 COVID-19 Information]], [[Fact-Checking|🟣 Fact-Checking]], [[Interagency Coordination|🟣 Interagency Coordination]], [[Health Information|🟣 Health Information]]

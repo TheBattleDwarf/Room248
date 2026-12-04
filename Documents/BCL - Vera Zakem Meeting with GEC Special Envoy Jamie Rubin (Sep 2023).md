@@ -15,6 +15,7 @@ text_extraction: "PDF text layer"
 tags: ["document", "briefer", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global]]"]
+countries_mentioned: ["[[Canada]]", "[[China]]", "[[Côte d'Ivoire]]", "[[Kenya]]", "[[Kosovo]]", "[[Nepal]]", "[[Netherlands]]", "[[Russia]]", "[[Serbia]]", "[[Solomon Islands]]", "[[Ukraine]]", "[[United Kingdom]]", "[[United States]]"]
 compiled: "2026-12-03"
 universities: ["[[Columbia University]]", "[[London School of Economics]]"]
 states: ["[[New York]]", "[[Washington, D.C.]]"]
@@ -41,6 +42,11 @@ social_media: ["[[Facebook]]", "[[Social Media Use Index]]"]
 
 ## Organizations
 [[State Department Global Engagement Center|🔵 State Department Global Engagement Center]], [[USAID DRG Bureau|🔵 USAID DRG Bureau]], [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Canada|🟢 Canada]] (1), [[China|🟢 China]] (3), [[Côte d'Ivoire|🟢 Côte d'Ivoire]] (1), [[Kenya|🟢 Kenya]] (3), [[Kosovo|🟢 Kosovo]] (1), [[Nepal|🟢 Nepal]] (1), [[Netherlands|🟢 Netherlands]] (1), [[Russia|🟢 Russia]] (1), [[Serbia|🟢 Serbia]] (1), [[Solomon Islands|🟢 Solomon Islands]] (1), [[Ukraine|🟢 Ukraine]] (1), [[United Kingdom|🟢 United Kingdom]] (1), [[United States|🟢 United States]] (16)
 
 ## Topics
 [[Interagency Coordination|🟣 Interagency Coordination]], [[Foreign Malign Influence|🟣 Foreign Malign Influence]], [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]]

@@ -12,6 +12,7 @@ source_file: "re-ojo-any-asks-of-meta-facebook-mileydi-meets-w-meta-tomorrow-622
 pages: 2
 text_extraction: "OCR"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 social_media: ["[[Facebook]]"]
 ---
@@ -36,6 +37,11 @@ social_media: ["[[Facebook]]"]
 
 ## Countries
 [[Guatemala|🟢 Guatemala]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (2)
 
 ## Topics
 [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[Platform Engagement|🟣 Platform Engagement]], [[Election Integrity|🟣 Election Integrity]]

@@ -10,6 +10,7 @@ nodes_with_notes: 86
 tied_notes: ["[[Election Integrity]]", "[[Philippines]]", "[[Georgia]]", "[[China]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]]", "[[NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)]]"]
 tags: ["map", "map/dominion-software-systems"]
 line_items: ["[[Line Item - Staple Street Capital transfer to UBS Securities (USD 400 million) - Multiple countries]]"]
+countries_mentioned: ["[[Barbados]]", "[[Canada]]", "[[France]]", "[[Greece]]", "[[Guyana]]", "[[Iran]]", "[[Italy]]", "[[Jamaica]]", "[[Japan]]", "[[North Korea]]", "[[Singapore]]", "[[Switzerland]]", "[[Turkey]]", "[[United Kingdom]]", "[[United States]]"]
 compiled: "2026-11-27"
 universities: ["[[Cornell University]]", "[[Graduate Institute Geneva]]", "[[Harvard University]]", "[[Johannes Gutenberg University Mainz]]", "[[National University of Singapore]]", "[[New College of Florida]]", "[[Princeton University]]", "[[Tsinghua University]]", "[[Tufts University]]", "[[United Nations University]]", "[[University College London]]", "[[University of Alberta]]", "[[University of Basel]]", "[[University of California, Berkeley]]", "[[University of Chicago]]", "[[University of Cologne]]", "[[University of Konstanz]]", "[[University of Leeds]]", "[[University of Manchester]]", "[[University of Siegen]]", "[[University of Wisconsin]]", "[[University of Zurich]]"]
 states: ["[[California]]", "[[Colorado]]", "[[Massachusetts]]", "[[Nevada]]", "[[New Jersey]]", "[[New York]]", "[[Washington, D.C.]]"]
@@ -79,6 +80,11 @@ These names appear only in incidental text, such as a biography or a list, so th
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[LinkedIn|📱 LinkedIn]], [[Twitter|📱 Twitter]]
 **Programs, accounts and uses:** [[BlueSky_Report|📱 BlueSky_Report]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Barbados|🟢 Barbados]] (1), [[Canada|🟢 Canada]] (16), [[France|🟢 France]] (1), [[Greece|🟢 Greece]] (1), [[Guyana|🟢 Guyana]] (1), [[Iran|🟢 Iran]] (2), [[Italy|🟢 Italy]] (2), [[Jamaica|🟢 Jamaica]] (1), [[Japan|🟢 Japan]] (2), [[North Korea|🟢 North Korea]] (1), [[Singapore|🟢 Singapore]] (4), [[Switzerland|🟢 Switzerland]] (2), [[Turkey|🟢 Turkey]] (1), [[United Kingdom|🟢 United Kingdom]] (6), [[United States|🟢 United States]] (7)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

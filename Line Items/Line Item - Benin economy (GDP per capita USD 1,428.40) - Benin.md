@@ -5,7 +5,7 @@ title: "Line Item - Benin economy (GDP per capita USD 1,428.40) - Benin"
 amount: "GDP per capita US$1,428.40 (2021); poverty line US$1.90 per day"
 status: "Reported"
 kind: "Context figure"
-where: ["Benin"]
+where: ["[[Benin]]"]
 topics: ["[[Democratic Openings & Bright Spots]]"]
 sources: ["[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]"]
 source_count: 1
@@ -22,7 +22,7 @@ compiled: "2026-12-04"
 | Amount | GDP per capita US\$1,428.40 (2021); poverty line US\$1.90 per day |
 | Status | Reported |
 | Kind | Context figure |
-| Where | Benin |
+| Where | [[Benin\|🟢 Benin]] |
 | Topics | [[Democratic Openings & Bright Spots\|🟣 Democratic Openings & Bright Spots]] |
 | Mentioned in | 1 note |
 

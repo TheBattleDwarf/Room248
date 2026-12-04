@@ -14,6 +14,7 @@ pages: 5
 text_extraction: "PDF text layer"
 tags: ["document", "memo", "batch-2"]
 batch: 2
+countries_mentioned: ["[[China]]"]
 compiled: "2026-12-03"
 social_media: ["[[Facebook]]", "[[Instagram]]", "[[YouTube]]", "[[Social Media Use Index]]"]
 ---
@@ -40,6 +41,11 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[YouTube]]", "[[Social Media U
 
 ## Countries
 [[Kenya|🟢 Kenya]], [[Nepal|🟢 Nepal]], [[Serbia|🟢 Serbia]], [[Solomon Islands|🟢 Solomon Islands]], [[Australia|🟢 Australia]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[China|🟢 China]] (2)
 
 ## Topics
 [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]], [[Interagency Coordination|🟣 Interagency Coordination]]

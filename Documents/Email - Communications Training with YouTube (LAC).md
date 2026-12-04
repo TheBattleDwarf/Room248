@@ -12,6 +12,7 @@ source_file: "re-coms-training-with-yt-cacbdc9abac1.pdf"
 pages: 4
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[Colombia]]"]
 compiled: "2026-11-27"
 states: ["[[New York]]"]
 social_media: ["[[YouTube]]", "[[YouTube Creator Cohorts]]"]
@@ -34,6 +35,11 @@ social_media: ["[[YouTube]]", "[[YouTube Creator Cohorts]]"]
 
 ## Organizations
 [[YouTube|📱 YouTube]], [[Google|🔵 Google]], [[USAID LAC Bureau|🔵 USAID LAC Bureau]], [[Internews|🔵 Internews]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Colombia|🟢 Colombia]] (1)
 
 ## Topics
 [[Platform Engagement|🟣 Platform Engagement]], [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]]

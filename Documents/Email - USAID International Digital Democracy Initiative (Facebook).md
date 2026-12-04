@@ -12,6 +12,7 @@ source_file: "re-usaid-international-digital-democracy-initiative-6024b9c59f9e.p
 pages: 5
 text_extraction: "OCR"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 social_media: ["[[Facebook]]", "[[Twitter]]"]
 ---
@@ -33,6 +34,11 @@ social_media: ["[[Facebook]]", "[[Twitter]]"]
 
 ## Organizations
 [[Facebook|📱 Facebook]], [[National Security Commission on Artificial Intelligence|🔵 National Security Commission on Artificial Intelligence]], [[USAID DDI-DRG|🔵 USAID DDI/DRG]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (1)
 
 ## Topics
 [[Digital Democracy|🟣 Digital Democracy]], [[Summit for Democracy|🟣 Summit for Democracy]], [[Platform Engagement|🟣 Platform Engagement]]

@@ -12,6 +12,7 @@ source_file: "re-thanks-for-the-discussion-d784a718202f.pdf"
 pages: 3
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 social_media: ["[[Facebook]]", "[[Social Media Use Index]]"]
 ---
@@ -33,6 +34,11 @@ social_media: ["[[Facebook]]", "[[Social Media Use Index]]"]
 
 ## Organizations
 [[Meta|🔵 Meta]], [[Facebook|📱 Facebook]], [[USAID DDI-ITR Technology Division|🔵 USAID DDI/ITR Technology Division]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (3)
 
 ## Topics
 [[Platform Engagement|🟣 Platform Engagement]]

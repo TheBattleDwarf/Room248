@@ -14,6 +14,7 @@ pages: 6
 text_extraction: "PDF text layer"
 tags: ["document", "spreadsheet", "batch-2"]
 batch: 2
+countries_mentioned: ["[[Kenya]]"]
 compiled: "2026-12-03"
 ---
 
@@ -36,6 +37,11 @@ compiled: "2026-12-03"
 
 ## Organizations
 [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]], [[NORC at the University of Chicago|🔵 NORC at the University of Chicago]], [[Foreign Service Institute|🔵 Foreign Service Institute]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Kenya|🟢 Kenya]] (1)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Research & Monitoring|🟣 Research & Monitoring]], [[Staff & Partner Security|🟣 Staff & Partner Security]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]]

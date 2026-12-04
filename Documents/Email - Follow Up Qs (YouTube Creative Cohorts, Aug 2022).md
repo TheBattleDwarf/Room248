@@ -12,6 +12,7 @@ source_file: "re-follow-up-qs-20220801-39ce767e7201.pdf"
 pages: 3
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[Brazil]]", "[[Guatemala]]", "[[Honduras]]", "[[Indonesia]]", "[[Mexico]]"]
 compiled: "2026-11-27"
 social_media: ["[[YouTube]]", "[[YouTube Creator Cohorts]]", "[[Social Media Use Index]]"]
 ---
@@ -36,6 +37,11 @@ social_media: ["[[YouTube]]", "[[YouTube Creator Cohorts]]", "[[Social Media Use
 
 ## Countries
 [[Thailand|🟢 Thailand]], [[Moldova|🟢 Moldova]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Brazil|🟢 Brazil]] (1), [[Guatemala|🟢 Guatemala]] (1), [[Honduras|🟢 Honduras]] (1), [[Indonesia|🟢 Indonesia]] (1), [[Mexico|🟢 Mexico]] (1)
 
 ## Topics
 [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]], [[Independent Media|🟣 Independent Media]], [[Platform Engagement|🟣 Platform Engagement]]

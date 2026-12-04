@@ -13,6 +13,7 @@ pages: 9
 text_extraction: "PDF text layer"
 tags: ["document", "talking-points"]
 line_items: ["[[Line Item - Google for Startups Ukraine Support Fund (USD 5 million) - Ukraine]]", "[[Line Item - Google misinformation research and fact-checking funding (Ukraine crisis) (USD 10 million) - Ukraine]]"]
+countries_mentioned: ["[[Burkina Faso]]", "[[Central African Republic]]", "[[Mali]]", "[[United States]]"]
 compiled: "2026-11-27"
 media: ["[[Financial Times]]", "[[International Fact-Checking Network]]", "[[Poynter Institute]]", "[[RT]]", "[[Sputnik]]"]
 financial_institutions: ["[[International Monetary Fund]]", "[[World Bank]]"]
@@ -39,6 +40,11 @@ social_media: ["[[YouTube]]", "[[Media Program in Ukraine (MPU)]]", "[[YouTube T
 
 ## Countries
 [[Ukraine|🟢 Ukraine]], [[Belarus|🟢 Belarus]], [[Moldova|🟢 Moldova]], [[Russia|🟢 Russia]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Burkina Faso|🟢 Burkina Faso]] (1), [[Central African Republic|🟢 Central African Republic]] (1), [[Mali|🟢 Mali]] (1), [[United States|🟢 United States]] (2)
 
 ## Topics
 [[Content Moderation|🟣 Content Moderation]], [[Platform Engagement|🟣 Platform Engagement]], [[Independent Media|🟣 Independent Media]], [[Summit for Democracy|🟣 Summit for Democracy]]

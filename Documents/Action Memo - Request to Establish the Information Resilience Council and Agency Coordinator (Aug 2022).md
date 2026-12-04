@@ -15,6 +15,7 @@ text_extraction: "PDF text layer"
 tags: ["document", "memo", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - State Global Engagement Center budget (USD 12 million) - United States]]"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 ---
@@ -38,6 +39,11 @@ states: ["[[Washington, D.C.]]"]
 
 ## Organizations
 [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]], [[USAID DDI-DRG|🔵 USAID DDI/DRG]], [[National Security Council|🔵 National Security Council]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (1)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]]

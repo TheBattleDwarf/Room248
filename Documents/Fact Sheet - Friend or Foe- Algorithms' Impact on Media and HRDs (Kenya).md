@@ -12,6 +12,7 @@ source_file: "friend-or-foe-one-pager-30c8dde11599.pdf"
 pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "fact-sheet"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 states: ["[[Washington, D.C.]]"]
 social_media: ["[[Social Media Use Index]]"]
@@ -34,6 +35,11 @@ social_media: ["[[Social Media Use Index]]"]
 
 ## Countries
 [[Kenya|🟢 Kenya]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (1)
 
 ## Topics
 [[Platform Accountability|🟣 Platform Accountability]], [[Independent Media|🟣 Independent Media]], [[Human Rights Defenders & Civic Space|🟣 Human Rights Defenders & Civic Space]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]]

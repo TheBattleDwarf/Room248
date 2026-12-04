@@ -12,6 +12,7 @@ source_file: "fwd-readout-12-7-alphabet-global-election-protection-lessons-learn
 pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[Brazil]]", "[[United States]]"]
 compiled: "2026-11-27"
 ---
 
@@ -32,6 +33,11 @@ compiled: "2026-11-27"
 
 ## Organizations
 [[Alphabet|🔵 Alphabet]], [[Google|🔵 Google]], [[State Department Global Engagement Center|🔵 State Department Global Engagement Center]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Brazil|🟢 Brazil]] (1), [[United States|🟢 United States]] (1)
 
 ## Topics
 [[Election Integrity|🟣 Election Integrity]], [[Atrocity Prevention|🟣 Atrocity Prevention]], [[Interagency Coordination|🟣 Interagency Coordination]], [[Platform Engagement|🟣 Platform Engagement]]

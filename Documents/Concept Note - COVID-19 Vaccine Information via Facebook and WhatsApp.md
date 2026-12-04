@@ -13,6 +13,7 @@ pages: 3
 text_extraction: "PDF text layer"
 tags: ["document", "concept-note"]
 line_items: ["[[Line Item - Facebook ad credits for COVID-19 vaccine information (more than USD 30 million) - Global]]"]
+countries_mentioned: ["[[Argentina]]", "[[Brazil]]", "[[India]]", "[[Indonesia]]", "[[South Africa]]"]
 compiled: "2026-11-27"
 social_media: ["[[Facebook]]", "[[WhatsApp]]"]
 ---
@@ -31,6 +32,11 @@ social_media: ["[[Facebook]]", "[[WhatsApp]]"]
 
 ## Organizations
 [[Facebook|📱 Facebook]], [[WhatsApp|📱 WhatsApp]], [[WHO|🔵 WHO]], [[USAID COVID-19 Task Force|🔵 USAID COVID-19 Task Force]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Argentina|🟢 Argentina]] (2), [[Brazil|🟢 Brazil]] (1), [[India|🟢 India]] (1), [[Indonesia|🟢 Indonesia]] (2), [[South Africa|🟢 South Africa]] (1)
 
 ## Topics
 [[COVID-19 Information|🟣 COVID-19 Information]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[Platform Engagement|🟣 Platform Engagement]]

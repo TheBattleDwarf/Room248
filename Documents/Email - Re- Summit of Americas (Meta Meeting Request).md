@@ -12,6 +12,7 @@ source_file: "re-summit-of-americas-9dd45b91529d.pdf"
 pages: 5
 text_extraction: "PDF text layer + OCR (3 pages)"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[Costa Rica]]", "[[Dominican Republic]]", "[[El Salvador]]", "[[Guatemala]]", "[[Honduras]]", "[[Moldova]]", "[[Panama]]", "[[Slovakia]]"]
 compiled: "2026-11-27"
 ---
 
@@ -35,6 +36,11 @@ compiled: "2026-11-27"
 
 ## Countries
 [[United States|🟢 United States]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Costa Rica|🟢 Costa Rica]] (1), [[Dominican Republic|🟢 Dominican Republic]] (1), [[El Salvador|🟢 El Salvador]] (1), [[Guatemala|🟢 Guatemala]] (1), [[Honduras|🟢 Honduras]] (1), [[Moldova|🟢 Moldova]] (1), [[Panama|🟢 Panama]] (1), [[Slovakia|🟢 Slovakia]] (1)
 
 ## Topics
 [[Platform Engagement|🟣 Platform Engagement]]

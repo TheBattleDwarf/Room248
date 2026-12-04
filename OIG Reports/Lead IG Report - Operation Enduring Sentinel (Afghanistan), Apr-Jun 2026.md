@@ -19,6 +19,7 @@ pages: 26
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/oes-q3-2026"]
 line_items: ["[[Line Item - Afghan education programs (USD 50 million) - Afghanistan and Oman]]", "[[Line Item - Afghan relocation wind-down funds and repatriation payments (USD 490 million - USD 462 million) - Afghanistan and Qatar]]", "[[Line Item - Operation Enduring Sentinel funding (more than USD 4.2 billion) - Afghanistan]]", "[[Line Item - USAGM Afghanistan budget (USD 25 million) - Afghanistan]]", "[[Line Item - Fund for the Afghan People (more than USD 4.1 billion) - Afghanistan and Switzerland]]", "[[Line Item - Lead IG oversight sunset threshold (USD 100,000,000) - Global]]", "[[Line Item - Rewards for kidnapped U.S. citizen Paul Overby (USD 1 million) - Afghanistan]]"]
+countries_mentioned: ["[[China]]", "[[El Salvador]]", "[[France]]", "[[Germany]]", "[[Iraq]]", "[[Israel]]", "[[Qatar]]", "[[South Africa]]", "[[Syria]]", "[[Tajikistan]]", "[[Thailand]]", "[[United Arab Emirates]]", "[[United States]]", "[[Uzbekistan]]"]
 compiled: "2026-11-29"
 ---
 
@@ -63,6 +64,11 @@ Each linked note is tagged `#oig/oes-q3-2026` and lists this report in its OIG r
 ## Passing mentions (not tagged)
 - Qatar (no vault note)
 - Mis/Dis/Malinformation (USAGM's Afghan service countering disinformation)
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[China|🟢 China]] (1), [[El Salvador|🟢 El Salvador]] (1), [[France|🟢 France]] (1), [[Germany|🟢 Germany]] (1), [[Iraq|🟢 Iraq]] (3), [[Israel|🟢 Israel]] (1), [[Qatar|🟢 Qatar]] (6), [[South Africa|🟢 South Africa]] (1), [[Syria|🟢 Syria]] (3), [[Tajikistan|🟢 Tajikistan]] (1), [[Thailand|🟢 Thailand]] (1), [[United Arab Emirates|🟢 United Arab Emirates]] (1), [[United States|🟢 United States]] (121), [[Uzbekistan|🟢 Uzbekistan]] (4)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

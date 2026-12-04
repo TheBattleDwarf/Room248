@@ -12,6 +12,7 @@ source_file: "re-tomorrow-s-meeting-f404b2d2d3a2.pdf"
 pages: 3
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[Moldova]]", "[[United States]]"]
 compiled: "2026-11-27"
 social_media: ["[[Twitter]]", "[[YouTube]]"]
 ---
@@ -36,6 +37,11 @@ social_media: ["[[Twitter]]", "[[YouTube]]"]
 
 ## Countries
 [[Guatemala|🟢 Guatemala]], [[Honduras|🟢 Honduras]], [[El Salvador|🟢 El Salvador]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Moldova|🟢 Moldova]] (1), [[United States|🟢 United States]] (1)
 
 ## Topics
 [[Interagency Coordination|🟣 Interagency Coordination]], [[Platform Engagement|🟣 Platform Engagement]]

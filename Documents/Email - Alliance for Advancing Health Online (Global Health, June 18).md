@@ -13,6 +13,7 @@ pages: 2
 text_extraction: "OCR"
 tags: ["document", "email-thread"]
 line_items: ["[[Line Item - Facebook and Merck contribution to the Alliance for Advancing Health Online (USD 40M) - Global]]"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 universities: ["[[Massachusetts Institute of Technology]]"]
 financial_institutions: ["[[World Bank]]"]
@@ -39,6 +40,11 @@ social_media: ["[[Facebook]]"]
 
 ## Countries
 [[Nigeria|🟢 Nigeria]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (1)
 
 ## Topics
 [[COVID-19 Information|🟣 COVID-19 Information]], [[Platform Engagement|🟣 Platform Engagement]]

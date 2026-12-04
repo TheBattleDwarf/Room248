@@ -12,6 +12,7 @@ source_file: "second-summit-for-democracy-social-media-call-to-action-influencer
 pages: 3
 text_extraction: "PDF text layer + OCR (2 pages)"
 tags: ["document", "policy-draft"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 states: ["[[Washington, D.C.]]"]
 social_media: ["[[Facebook]]", "[[Instagram]]", "[[Twitter]]", "[[Second Summit for Democracy Social Media Influencer Campaign]]", "[[Social Media Use Index]]"]
@@ -31,6 +32,11 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[Twitter]]", "[[Second Summit 
 
 ## Organizations
 [[USAID Bureau for Legislative and Public Affairs|🔵 USAID Bureau for Legislative and Public Affairs]], [[State Department|🔵 State Department]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (5)
 
 ## Topics
 [[Summit for Democracy|🟣 Summit for Democracy]], [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]]

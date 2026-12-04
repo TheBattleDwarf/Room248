@@ -15,6 +15,7 @@ text_extraction: "PDF text layer"
 tags: ["document", "briefer", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - Advancing Digital Democracy five-year mechanism (USD 165 million) - Global]]", "[[Line Item - Transform Digital Spaces (TFGBV) (USD 6 million) - Global]]", "[[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions]]", "[[Line Item - Counter PRC Influence Fund support for Zambia telecommunications (USD 6 million) - Zambia]]", "[[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global]]", "[[Line Item - Targeted private telecommunications investment in Zambia (USD 100 million) - Zambia]]"]
+countries_mentioned: ["[[Canada]]", "[[China]]", "[[Colombia]]", "[[Denmark]]", "[[Dominican Republic]]", "[[Estonia]]", "[[Gambia]]", "[[Georgia]]", "[[Guatemala]]", "[[Kenya]]", "[[Kyrgyzstan]]", "[[Moldova]]", "[[Netherlands]]", "[[North Macedonia]]", "[[Serbia]]", "[[Slovakia]]", "[[Solomon Islands]]", "[[United States]]", "[[Zambia]]"]
 compiled: "2026-12-03"
 social_media: ["[[WhatsApp]]", "[[Social Media Use Index]]"]
 ---
@@ -38,6 +39,11 @@ social_media: ["[[WhatsApp]]", "[[Social Media Use Index]]"]
 
 ## Organizations
 [[State Department|🔵 State Department]], [[State Department Global Engagement Center|🔵 State Department Global Engagement Center]], [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]], [[USAID Bureau for Policy, Planning and Learning|🔵 USAID Bureau for Policy, Planning and Learning]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Canada|🟢 Canada]] (1), [[China|🟢 China]] (3), [[Colombia|🟢 Colombia]] (1), [[Denmark|🟢 Denmark]] (1), [[Dominican Republic|🟢 Dominican Republic]] (1), [[Estonia|🟢 Estonia]] (1), [[Gambia|🟢 Gambia]] (1), [[Georgia|🟢 Georgia]] (1), [[Guatemala|🟢 Guatemala]] (1), [[Kenya|🟢 Kenya]] (3), [[Kyrgyzstan|🟢 Kyrgyzstan]] (1), [[Moldova|🟢 Moldova]] (1), [[Netherlands|🟢 Netherlands]] (1), [[North Macedonia|🟢 North Macedonia]] (1), [[Serbia|🟢 Serbia]] (3), [[Slovakia|🟢 Slovakia]] (1), [[Solomon Islands|🟢 Solomon Islands]] (1), [[United States|🟢 United States]] (4), [[Zambia|🟢 Zambia]] (4)
 
 ## Topics
 [[Interagency Coordination|🟣 Interagency Coordination]], [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]]

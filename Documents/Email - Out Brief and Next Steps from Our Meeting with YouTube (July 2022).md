@@ -12,6 +12,7 @@ source_file: "re-out-brief-and-next-steps-from-our-meeting-with-yt-eedc4415d9d9.
 pages: 3
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[Belarus]]", "[[Brazil]]", "[[India]]", "[[Indonesia]]", "[[Kenya]]", "[[Moldova]]", "[[Ukraine]]", "[[United States]]"]
 compiled: "2026-11-27"
 social_media: ["[[YouTube]]", "[[YouTube Creator Cohorts]]", "[[YouTube Trusted Flagger Program]]"]
 ---
@@ -33,6 +34,11 @@ social_media: ["[[YouTube]]", "[[YouTube Creator Cohorts]]", "[[YouTube Trusted 
 
 ## Organizations
 [[YouTube|📱 YouTube]], [[Google|🔵 Google]], [[USAID DDI-DRG|🔵 USAID DDI/DRG]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Belarus|🟢 Belarus]] (1), [[Brazil|🟢 Brazil]] (1), [[India|🟢 India]] (1), [[Indonesia|🟢 Indonesia]] (1), [[Kenya|🟢 Kenya]] (1), [[Moldova|🟢 Moldova]] (1), [[Ukraine|🟢 Ukraine]] (1), [[United States|🟢 United States]] (1)
 
 ## Topics
 [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]], [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]], [[Platform Engagement|🟣 Platform Engagement]]

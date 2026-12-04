@@ -18,6 +18,7 @@ source_file: "_Sources/OIG Reports/USAID FY25 PIIA Memo - 7-29-2026_0.pdf"
 pages: 1
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/piia-2025"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-29"
 ---
 
@@ -49,6 +50,11 @@ Eric Ueland, Gabriele Tonsil
 Each linked note is tagged `#oig/piia-2025` and lists this report in its OIG reports section.
 
 **Related OIG reports:** [[0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements|🔍 0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements]]  
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (1)
 
 ## Original document
 ![[_Sources/OIG Reports/USAID FY25 PIIA Memo - 7-29-2026_0.pdf#height=700]]

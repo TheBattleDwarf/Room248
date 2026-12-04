@@ -13,6 +13,7 @@ pages: 3
 text_extraction: "PDF text layer + OCR (2 pages)"
 tags: ["document", "email-thread"]
 line_items: ["[[Line Item - Speaker honorarium for Daniel Rogers (USD 1000) - United States]]"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 universities: ["[[Johns Hopkins University]]", "[[New York University]]"]
 states: ["[[Washington, D.C.]]"]
@@ -35,6 +36,11 @@ states: ["[[Washington, D.C.]]"]
 
 ## Organizations
 [[USAID Office of Security|🔵 USAID Office of Security]], [[Global Disinformation Index|🔵 Global Disinformation Index]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (2)
 
 ## Topics
 [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]]

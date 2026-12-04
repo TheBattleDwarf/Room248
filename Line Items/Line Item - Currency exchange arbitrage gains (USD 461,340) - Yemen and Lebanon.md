@@ -5,7 +5,7 @@ title: "Line Item - Currency exchange arbitrage gains (USD 461,340) - Yemen and 
 amount: "$461,340 (Yemen); more than $33,000 (Lebanon)"
 status: "Retained (undeclared or fraudulent gains)"
 kind: "Fraud, settlement or recovery"
-where: ["Yemen", "[[Lebanon]]"]
+where: ["[[Yemen]]", "[[Lebanon]]"]
 period: "2023"
 sources: ["[[Referral Memo - Currency Exchange Arbitrage in Complex Emergencies, Sep 2023]]"]
 source_count: 1
@@ -22,7 +22,7 @@ compiled: "2026-12-04"
 | Amount | \$461,340 (Yemen); more than \$33,000 (Lebanon) |
 | Status | Retained (undeclared or fraudulent gains) |
 | Kind | Fraud, settlement or recovery |
-| Where | Yemen, [[Lebanon\|🟢 Lebanon]] |
+| Where | [[Yemen\|🟢 Yemen]], [[Lebanon\|🟢 Lebanon]] |
 | When | 2023 |
 | Mentioned in | 1 note |
 

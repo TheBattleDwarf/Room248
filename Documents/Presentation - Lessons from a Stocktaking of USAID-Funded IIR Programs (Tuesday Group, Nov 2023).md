@@ -14,6 +14,7 @@ pages: 45
 text_extraction: "PDF text layer"
 tags: ["document", "presentation", "batch-2"]
 batch: 2
+countries_mentioned: ["[[Azerbaijan]]", "[[Democratic Republic of the Congo]]", "[[Ecuador]]"]
 compiled: "2026-12-03"
 social_media: ["[[Georgia Information Integrity Project]]", "[[Media Program in Ukraine (MPU)]]"]
 ---
@@ -40,6 +41,11 @@ social_media: ["[[Georgia Information Integrity Project]]", "[[Media Program in 
 
 ## Countries
 [[Ukraine|🟢 Ukraine]], [[Georgia|🟢 Georgia]], [[Serbia|🟢 Serbia]], [[Libya|🟢 Libya]], [[Nicaragua|🟢 Nicaragua]], [[Indonesia|🟢 Indonesia]], [[Tanzania|🟢 Tanzania]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Azerbaijan|🟢 Azerbaijan]] (1), [[Democratic Republic of the Congo|🟢 Democratic Republic of the Congo]] (1), [[Ecuador|🟢 Ecuador]] (1)
 
 ## Topics
 [[Research & Monitoring|🟣 Research & Monitoring]], [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Independent Media|🟣 Independent Media]], [[Media & Digital Literacy|🟣 Media & Digital Literacy]]

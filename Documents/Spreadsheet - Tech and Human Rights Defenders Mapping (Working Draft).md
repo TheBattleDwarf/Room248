@@ -12,6 +12,7 @@ source_file: "tech-hr-defenders-mapping-spreadsheet-working-draft-45f510733cb1.x
 pages: 0
 text_extraction: "Spreadsheet"
 tags: ["document", "spreadsheet"]
+countries_mentioned: ["[[Bangladesh]]", "[[India]]", "[[Vietnam]]"]
 compiled: "2026-11-27"
 media: ["[[International Center for Journalists]]"]
 social_media: ["[[Facebook]]", "[[Instagram]]", "[[LinkedIn]]", "[[Reddit]]", "[[Signal]]", "[[Telegram]]", "[[TikTok]]", "[[Twitter]]", "[[WhatsApp]]", "[[YouTube]]", "[[Meta Trusted Partner Program]]"]
@@ -30,6 +31,11 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[LinkedIn]]", "[[Reddit]]", "[
 
 ## Organizations
 [[YouTube|📱 YouTube]], [[Facebook|📱 Facebook]], [[WhatsApp|📱 WhatsApp]], [[Twitter|📱 Twitter]], [[TikTok|📱 TikTok]], [[Signal|📱 Signal]], [[Telegram|📱 Telegram]], [[Global Network Initiative|🔵 Global Network Initiative]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Bangladesh|🟢 Bangladesh]] (2), [[India|🟢 India]] (2), [[Vietnam|🟢 Vietnam]] (2)
 
 ## Topics
 [[Human Rights Defenders & Civic Space|🟣 Human Rights Defenders & Civic Space]], [[Platform Engagement|🟣 Platform Engagement]], [[Content Moderation|🟣 Content Moderation]]

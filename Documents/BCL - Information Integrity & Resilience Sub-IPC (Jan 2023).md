@@ -14,6 +14,7 @@ pages: 4
 text_extraction: "PDF text layer"
 tags: ["document", "briefer", "batch-2"]
 batch: 2
+countries_mentioned: ["[[China]]"]
 compiled: "2026-12-03"
 social_media: ["[[Social Media Use Index]]"]
 ---
@@ -40,6 +41,11 @@ social_media: ["[[Social Media Use Index]]"]
 
 ## Countries
 [[United Kingdom|🟢 United Kingdom]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[China|🟢 China]] (1)
 
 ## Topics
 [[Interagency Coordination|🟣 Interagency Coordination]], [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Foreign Malign Influence|🟣 Foreign Malign Influence]]

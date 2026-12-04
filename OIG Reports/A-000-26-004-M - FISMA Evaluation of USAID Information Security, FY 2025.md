@@ -18,6 +18,7 @@ source_file: "_Sources/OIG Reports/A-000-26-004-M_0.pdf"
 pages: 16
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/fisma-2025"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-29"
 ---
 
@@ -62,6 +63,11 @@ Each linked note is tagged `#oig/fisma-2025` and lists this report in its OIG re
 **Organizations:** [[State Department|🔵 State Department]], [[USAID Office of the Chief Information Officer|🔵 USAID Office of the Chief Information Officer]]  
 **Topics:** [[Cybersecurity|🟣 Cybersecurity]]  
 **Related OIG reports:** [[A-000-27-001-M - FISMA Evaluation of USAID Information Security, FY 2026|🔍 A-000-27-001-M - FISMA Evaluation of USAID Information Security, FY 2026]]  
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (6)
 
 ## Original document
 ![[_Sources/OIG Reports/A-000-26-004-M_0.pdf#height=700]]

@@ -5,7 +5,7 @@ title: "Line Item - False Claims Act settlements over support to designated grou
 amount: "over $2 million (Norwegian People's Aid, 2018); $700,000 (American University of Beirut, 2017)"
 status: "Settled"
 kind: "Fraud, settlement or recovery"
-where: ["[[Lebanon]]", "West Bank and Gaza", "[[Iran]]"]
+where: ["[[Lebanon]]", "[[West Bank and Gaza]]", "[[Iran]]"]
 sources: ["[[Fraud Awareness - Diversion of Gaza Aid to Hamas and Other Terrorist Groups, Nov 2023]]"]
 source_count: 1
 tags: ["line-item", "line-item/fraud-settlement-or-recovery"]
@@ -21,7 +21,7 @@ compiled: "2026-12-04"
 | Amount | over \$2 million (Norwegian People's Aid, 2018); \$700,000 (American University of Beirut, 2017) |
 | Status | Settled |
 | Kind | Fraud, settlement or recovery |
-| Where | [[Lebanon\|🟢 Lebanon]], West Bank and Gaza, [[Iran\|🟢 Iran]] |
+| Where | [[Lebanon\|🟢 Lebanon]], [[West Bank and Gaza\|🟢 West Bank and Gaza]], [[Iran\|🟢 Iran]] |
 | Mentioned in | 1 note |
 
 ## Source

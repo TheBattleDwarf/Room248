@@ -12,6 +12,7 @@ source_file: "usaid-libya-desk-re-libya-884c1a74dcb0.pdf"
 pages: 4
 text_extraction: "PDF text layer + OCR (2 pages)"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 social_media: ["[[Facebook]]"]
 ---
@@ -36,6 +37,11 @@ social_media: ["[[Facebook]]"]
 
 ## Countries
 [[Libya|🟢 Libya]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (4)
 
 ## Topics
 [[Election Integrity|🟣 Election Integrity]], [[Hate Speech & Harmful Speech|🟣 Hate Speech & Harmful Speech]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[Platform Engagement|🟣 Platform Engagement]]

@@ -12,6 +12,7 @@ source_file: "re-gdi-redacted-16e879d98799.pdf"
 pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 ---
 
@@ -32,6 +33,11 @@ compiled: "2026-11-27"
 
 ## Organizations
 [[Global Disinformation Index|🔵 Global Disinformation Index]], [[USAID DDI-DRG|🔵 USAID DDI/DRG]], [[National Security Council|🔵 National Security Council]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (2)
 
 ## Topics
 [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[Interagency Coordination|🟣 Interagency Coordination]], [[Staff & Partner Security|🟣 Staff & Partner Security]]

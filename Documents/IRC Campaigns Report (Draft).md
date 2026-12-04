@@ -15,6 +15,7 @@ text_extraction: "PDF text layer"
 tags: ["document", "report", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - Kenya ad pilot, digital ad buys (USD 20,000) - Kenya]]", "[[Line Item - Kenya ad pilot, first week of Facebook ads (USD 2,000) - Kenya]]", "[[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya]]", "[[Line Item - Nepal strategic communications campaign (USD 207,638) - Nepal]]", "[[Line Item - Serbia -Connected- campaign (USD 80,000) - Serbia]]"]
+countries_mentioned: ["[[China]]", "[[Russia]]", "[[Ukraine]]", "[[United States]]"]
 compiled: "2026-12-03"
 social_media: ["[[Facebook]]", "[[Instagram]]", "[[WhatsApp]]", "[[Social Media Use Index]]"]
 ---
@@ -38,6 +39,11 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[WhatsApp]]", "[[Social Media 
 
 ## Countries
 [[Kenya|🟢 Kenya]], [[Nepal|🟢 Nepal]], [[Serbia|🟢 Serbia]], [[Solomon Islands|🟢 Solomon Islands]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[China|🟢 China]] (1), [[Russia|🟢 Russia]] (1), [[Ukraine|🟢 Ukraine]] (1), [[United States|🟢 United States]] (11)
 
 ## Topics
 [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]], [[Advertising & Demonetization|🟣 Advertising & Demonetization]], [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]]

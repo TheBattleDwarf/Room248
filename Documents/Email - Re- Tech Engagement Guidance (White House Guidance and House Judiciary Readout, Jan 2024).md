@@ -14,6 +14,7 @@ pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread", "batch-2"]
 batch: 2
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 ---
@@ -37,6 +38,11 @@ states: ["[[Washington, D.C.]]"]
 
 ## Organizations
 [[National Security Council|🔵 National Security Council]], [[White House|🔵 White House]], [[USAID Office of the General Counsel|🔵 USAID Office of the General Counsel]], [[US Congress|🔵 US Congress]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (3)
 
 ## Topics
 [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]], [[Platform Engagement|🟣 Platform Engagement]], [[Interagency Coordination|🟣 Interagency Coordination]]

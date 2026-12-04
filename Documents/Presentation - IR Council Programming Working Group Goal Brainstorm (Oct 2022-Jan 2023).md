@@ -15,6 +15,7 @@ text_extraction: "PDF text layer"
 tags: ["document", "presentation", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - Disinformation fund for the Presidential Initiative for Democratic Renewal (~USD 8 to 10M annually) - Global]]"]
+countries_mentioned: ["[[Georgia]]", "[[Indonesia]]", "[[Kenya]]", "[[Moldova]]", "[[Serbia]]", "[[Ukraine]]"]
 compiled: "2026-12-03"
 ---
 
@@ -37,6 +38,11 @@ compiled: "2026-12-03"
 
 ## Organizations
 [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Georgia|🟢 Georgia]] (1), [[Indonesia|🟢 Indonesia]] (2), [[Kenya|🟢 Kenya]] (1), [[Moldova|🟢 Moldova]] (1), [[Serbia|🟢 Serbia]] (1), [[Ukraine|🟢 Ukraine]] (3)
 
 ## Topics
 [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[Disinformation Primer|🟣 Disinformation Primer]], [[Research & Monitoring|🟣 Research & Monitoring]]

@@ -13,6 +13,7 @@ pages: 17
 text_extraction: "PDF text layer + OCR (15 pages)"
 tags: ["document", "presentation", "map/va-elections"]
 line_items: ["[[Line Item - GDI ad revenue redirected (nearly USD 100M) - Global]]"]
+countries_mentioned: ["[[Argentina]]", "[[Australia]]", "[[Brazil]]", "[[Canada]]", "[[Estonia]]", "[[France]]", "[[Georgia]]", "[[Germany]]", "[[India]]", "[[Italy]]", "[[Kenya]]", "[[Latvia]]", "[[Malaysia]]", "[[Mexico]]", "[[Nigeria]]", "[[Russia]]", "[[South Africa]]", "[[Spain]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[VA Elections]]"]
 states: ["[[California]]", "[[Florida]]", "[[Michigan]]", "[[Texas]]"]
@@ -40,6 +41,11 @@ social_media: ["[[Facebook]]", "[[Social Media Use Index]]"]
 
 ## Countries
 [[United States|🟢 United States]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Argentina|🟢 Argentina]] (1), [[Australia|🟢 Australia]] (1), [[Brazil|🟢 Brazil]] (1), [[Canada|🟢 Canada]] (1), [[Estonia|🟢 Estonia]] (1), [[France|🟢 France]] (1), [[Georgia|🟢 Georgia]] (1), [[Germany|🟢 Germany]] (1), [[India|🟢 India]] (1), [[Italy|🟢 Italy]] (1), [[Kenya|🟢 Kenya]] (1), [[Latvia|🟢 Latvia]] (1), [[Malaysia|🟢 Malaysia]] (1), [[Mexico|🟢 Mexico]] (1), [[Nigeria|🟢 Nigeria]] (1), [[Russia|🟢 Russia]] (1), [[South Africa|🟢 South Africa]] (1), [[Spain|🟢 Spain]] (1)
 
 ## Topics
 [[Advertising & Demonetization|🟣 Advertising & Demonetization]], [[Platform Regulation|🟣 Platform Regulation]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]]

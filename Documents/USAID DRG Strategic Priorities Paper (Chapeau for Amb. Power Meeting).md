@@ -12,6 +12,7 @@ source_file: "draft-chapeau-for-amb-power-meeting-21a84e120c47.pdf"
 pages: 3
 text_extraction: "PDF text layer"
 tags: ["document", "policy-draft"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 financial_institutions: ["[[U.S. International Development Finance Corporation]]"]
 ---
@@ -36,6 +37,11 @@ financial_institutions: ["[[U.S. International Development Finance Corporation]]
 
 ## Countries
 [[Russia|🟢 Russia]], [[China|🟢 China]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (4)
 
 ## Topics
 [[Democratic Backsliding & Authoritarianism|🟣 Democratic Backsliding & Authoritarianism]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]]

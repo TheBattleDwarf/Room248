@@ -14,6 +14,7 @@ pages: 8
 text_extraction: "PDF text layer"
 tags: ["document", "policy-draft", "batch-2"]
 batch: 2
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 media: ["[[Reporters Without Borders]]"]
@@ -35,6 +36,11 @@ media: ["[[Reporters Without Borders]]"]
 
 ## Organizations
 [[State Department|🔵 State Department]], [[State Department Global Engagement Center|🔵 State Department Global Engagement Center]], [[OECD|🔵 OECD]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (10)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Foreign Malign Influence|🟣 Foreign Malign Influence]], [[Interagency Coordination|🟣 Interagency Coordination]], [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]]

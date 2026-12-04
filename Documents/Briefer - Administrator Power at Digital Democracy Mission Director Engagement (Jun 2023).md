@@ -15,6 +15,7 @@ text_extraction: "PDF text layer + OCR (4 pages)"
 tags: ["document", "briefer", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - Advancing Digital Democracy five-year mechanism (USD 165 million) - Global]]", "[[Line Item - Transform Digital Spaces (TFGBV) (USD 6 million) - Global]]", "[[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions]]", "[[Line Item - Counter PRC Influence Fund support for Zambia telecommunications (USD 6 million) - Zambia]]", "[[Line Item - Mission communications budget range (from a few USD 1,000 to several million dollars) - Global]]", "[[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global]]", "[[Line Item - Targeted private telecommunications investment in Zambia (USD 100 million) - Zambia]]"]
+countries_mentioned: ["[[Afghanistan]]", "[[Armenia]]", "[[Azerbaijan]]", "[[Bangladesh]]", "[[Brazil]]", "[[Canada]]", "[[China]]", "[[Colombia]]", "[[Denmark]]", "[[Dominican Republic]]", "[[Estonia]]", "[[Gambia]]", "[[Georgia]]", "[[India]]", "[[Iraq]]", "[[Kazakhstan]]", "[[Kenya]]", "[[Kyrgyzstan]]", "[[Libya]]", "[[Netherlands]]", "[[North Macedonia]]", "[[Slovakia]]", "[[Solomon Islands]]", "[[Tajikistan]]", "[[United States]]", "[[Uzbekistan]]", "[[Zambia]]", "[[Zimbabwe]]"]
 compiled: "2026-12-03"
 universities: ["[[University of Maryland]]"]
 states: ["[[Washington, D.C.]]"]
@@ -44,6 +45,11 @@ social_media: ["[[Facebook]]", "[[WhatsApp]]", "[[El Kul]]", "[[Social Media Use
 
 ## Countries
 [[Uganda|🟢 Uganda]], [[Moldova|🟢 Moldova]], [[Indonesia|🟢 Indonesia]], [[Peru|🟢 Peru]], [[Philippines|🟢 Philippines]], [[Ukraine|🟢 Ukraine]], [[Honduras|🟢 Honduras]], [[Nepal|🟢 Nepal]], [[Guatemala|🟢 Guatemala]], [[Serbia|🟢 Serbia]], [[Nigeria|🟢 Nigeria]], [[Sri Lanka|🟢 Sri Lanka]], [[Mali|🟢 Mali]], [[El Salvador|🟢 El Salvador]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Afghanistan|🟢 Afghanistan]] (1), [[Armenia|🟢 Armenia]] (1), [[Azerbaijan|🟢 Azerbaijan]] (1), [[Bangladesh|🟢 Bangladesh]] (2), [[Brazil|🟢 Brazil]] (1), [[Canada|🟢 Canada]] (1), [[China|🟢 China]] (3), [[Colombia|🟢 Colombia]] (2), [[Denmark|🟢 Denmark]] (1), [[Dominican Republic|🟢 Dominican Republic]] (2), [[Estonia|🟢 Estonia]] (1), [[Gambia|🟢 Gambia]] (2), [[Georgia|🟢 Georgia]] (3), [[India|🟢 India]] (1), [[Iraq|🟢 Iraq]] (3), [[Kazakhstan|🟢 Kazakhstan]] (1), [[Kenya|🟢 Kenya]] (5), [[Kyrgyzstan|🟢 Kyrgyzstan]] (1), [[Libya|🟢 Libya]] (4), [[Netherlands|🟢 Netherlands]] (1), [[North Macedonia|🟢 North Macedonia]] (4), [[Slovakia|🟢 Slovakia]] (1), [[Solomon Islands|🟢 Solomon Islands]] (1), [[Tajikistan|🟢 Tajikistan]] (1), [[United States|🟢 United States]] (1), [[Uzbekistan|🟢 Uzbekistan]] (1), [[Zambia|🟢 Zambia]] (5), [[Zimbabwe|🟢 Zimbabwe]] (1)
 
 ## Topics
 [[Digital Democracy|🟣 Digital Democracy]], [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]]

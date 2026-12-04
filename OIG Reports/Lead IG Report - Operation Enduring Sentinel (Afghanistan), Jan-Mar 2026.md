@@ -19,6 +19,7 @@ pages: 26
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/oes-q2-2026"]
 line_items: ["[[Line Item - Afghan education programs (USD 50 million) - Afghanistan and Oman]]", "[[Line Item - Afghan relocation wind-down funds and repatriation payments (USD 490 million - USD 462 million) - Afghanistan and Qatar]]", "[[Line Item - Operation Enduring Sentinel funding (more than USD 4.2 billion) - Afghanistan]]", "[[Line Item - USAGM Afghanistan budget (USD 25 million) - Afghanistan]]", "[[Line Item - Fund for the Afghan People (more than USD 4.1 billion) - Afghanistan and Switzerland]]", "[[Line Item - Lead IG oversight sunset threshold (USD 100,000,000) - Global]]", "[[Line Item - Afghanistan humanitarian aid shortfall (USD 1 billion) - Afghanistan]]"]
+countries_mentioned: ["[[Bahrain]]", "[[El Salvador]]", "[[Germany]]", "[[India]]", "[[Iraq]]", "[[Israel]]", "[[Kuwait]]", "[[New Zealand]]", "[[Oman]]", "[[Qatar]]", "[[South Africa]]", "[[Suriname]]", "[[Switzerland]]", "[[Syria]]", "[[Tajikistan]]", "[[Thailand]]", "[[United States]]", "[[Uzbekistan]]"]
 compiled: "2026-11-29"
 ---
 
@@ -65,6 +66,11 @@ Each linked note is tagged `#oig/oes-q2-2026` and lists this report in its OIG r
 - Qatar (no vault note)
 - India (AQIS recruitment)
 - Artificial Intelligence (terrorist groups' use of AI for propaganda)
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Bahrain|🟢 Bahrain]] (1), [[El Salvador|🟢 El Salvador]] (1), [[Germany|🟢 Germany]] (1), [[India|🟢 India]] (1), [[Iraq|🟢 Iraq]] (2), [[Israel|🟢 Israel]] (2), [[Kuwait|🟢 Kuwait]] (1), [[New Zealand|🟢 New Zealand]] (1), [[Oman|🟢 Oman]] (1), [[Qatar|🟢 Qatar]] (16), [[South Africa|🟢 South Africa]] (1), [[Suriname|🟢 Suriname]] (1), [[Switzerland|🟢 Switzerland]] (1), [[Syria|🟢 Syria]] (2), [[Tajikistan|🟢 Tajikistan]] (1), [[Thailand|🟢 Thailand]] (1), [[United States|🟢 United States]] (135), [[Uzbekistan|🟢 Uzbekistan]] (5)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

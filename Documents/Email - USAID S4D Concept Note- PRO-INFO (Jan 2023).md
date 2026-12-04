@@ -12,6 +12,7 @@ source_file: "usaid-s4d-concept-note-pro-info-cf8db2517234.pdf"
 pages: 3
 text_extraction: "OCR"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 ---
 
@@ -32,6 +33,11 @@ compiled: "2026-11-27"
 
 ## Organizations
 [[National Security Council|🔵 National Security Council]], [[State Department|🔵 State Department]], [[OECD|🔵 OECD]], [[G7 Rapid Response Mechanism|🔵 G7 Rapid Response Mechanism]], [[USAID DDI-DRG|🔵 USAID DDI/DRG]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (3)
 
 ## Topics
 [[Summit for Democracy|🟣 Summit for Democracy]], [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Interagency Coordination|🟣 Interagency Coordination]]

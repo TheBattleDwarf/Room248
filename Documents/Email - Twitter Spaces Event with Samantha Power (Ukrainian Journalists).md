@@ -12,6 +12,7 @@ source_file: "re-twitter-spaces-event-w-samantha-power-d85574b9c4b0.pdf"
 pages: 4
 text_extraction: "PDF text layer + OCR (2 pages)"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[Canada]]"]
 compiled: "2026-11-27"
 media: ["[[Institute of Mass Information]]", "[[Suspilne (UA-PBC)]]", "[[UkraineWorld]]", "[[Volodymyr Yermolenko]]"]
 social_media: ["[[Twitter]]", "[[Twitter Spaces Event with Administrator Power (May 2022)]]", "[[Social Media Use Index]]"]
@@ -37,6 +38,11 @@ social_media: ["[[Twitter]]", "[[Twitter Spaces Event with Administrator Power (
 
 ## Countries
 [[Ukraine|🟢 Ukraine]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Canada|🟢 Canada]] (2)
 
 ## Topics
 [[Independent Media|🟣 Independent Media]], [[Platform Engagement|🟣 Platform Engagement]]

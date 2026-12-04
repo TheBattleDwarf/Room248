@@ -12,6 +12,7 @@ source_file: "s4d2-usaid-call-to-action-campaign-influencer-message-2-a19ec05f88
 pages: 3
 text_extraction: "PDF text layer"
 tags: ["document", "talking-points"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 social_media: ["[[Facebook]]", "[[Instagram]]", "[[TikTok]]", "[[Twitter]]", "[[Second Summit for Democracy Social Media Influencer Campaign]]", "[[Social Media Use Index]]"]
 ---
@@ -36,6 +37,11 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[TikTok]]", "[[Twitter]]", "[[
 
 ## Countries
 [[Costa Rica|🟢 Costa Rica]], [[Netherlands|🟢 Netherlands]], [[South Korea|🟢 South Korea]], [[Zambia|🟢 Zambia]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (2)
 
 ## Topics
 [[Summit for Democracy|🟣 Summit for Democracy]], [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]]

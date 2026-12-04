@@ -12,6 +12,7 @@ source_file: "re-the-next-guest-speaker-for-sec-e1193ff0754a.pdf"
 pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 universities: ["[[Johns Hopkins University]]", "[[New York University]]"]
 ---
@@ -33,6 +34,11 @@ universities: ["[[Johns Hopkins University]]", "[[New York University]]"]
 
 ## Organizations
 [[USAID Office of Security|🔵 USAID Office of Security]], [[USAID DDI-DRG|🔵 USAID DDI/DRG]], [[State Department Global Engagement Center|🔵 State Department Global Engagement Center]], [[Global Disinformation Index|🔵 Global Disinformation Index]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (3)
 
 ## Topics
 [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[Interagency Coordination|🟣 Interagency Coordination]]

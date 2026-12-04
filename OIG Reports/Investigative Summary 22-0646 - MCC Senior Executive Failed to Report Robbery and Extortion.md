@@ -18,6 +18,7 @@ source_file: "_Sources/OIG Reports/Investigative Summary 22-0646_0.pdf"
 pages: 1
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/inv-22-0646"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-29"
 ---
 
@@ -47,6 +48,11 @@ Each linked note is tagged `#oig/inv-22-0646` and lists this report in its OIG r
 
 ## Passing mentions (not tagged)
 - Millennium Challenge Corporation (no vault note)
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (1)
 
 ## Original document
 ![[_Sources/OIG Reports/Investigative Summary 22-0646_0.pdf#height=700]]

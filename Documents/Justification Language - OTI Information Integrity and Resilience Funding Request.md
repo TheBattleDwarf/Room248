@@ -15,6 +15,7 @@ text_extraction: "PDF text layer"
 tags: ["document", "concept-note", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - OTI information integrity funding request (USD 10M USD) - Five OTI countries]]"]
+countries_mentioned: ["[[Benin]]", "[[Ghana]]", "[[Russia]]", "[[Togo]]"]
 compiled: "2026-12-03"
 social_media: ["[[Telegram]]", "[[TikTok]]", "[[YouTube]]"]
 ---
@@ -38,6 +39,11 @@ social_media: ["[[Telegram]]", "[[TikTok]]", "[[YouTube]]"]
 
 ## Countries
 [[Moldova|🟢 Moldova]], [[Ukraine|🟢 Ukraine]], [[Sri Lanka|🟢 Sri Lanka]], [[Ecuador|🟢 Ecuador]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Benin|🟢 Benin]] (4), [[Ghana|🟢 Ghana]] (5), [[Russia|🟢 Russia]] (3), [[Togo|🟢 Togo]] (3)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Fact-Checking|🟣 Fact-Checking]], [[Hate Speech & Harmful Speech|🟣 Hate Speech & Harmful Speech]], [[Media & Digital Literacy|🟣 Media & Digital Literacy]]

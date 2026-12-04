@@ -19,6 +19,7 @@ pages: 56
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/oir-q2-2026"]
 line_items: ["[[Line Item - Foreign Military Financing for Iraq (USD 1.35 billion) - Iraq]]", "[[Line Item - Operation Inherent Resolve funding (approximately USD 15.9 billion enacted) - Iraq and Syria]]", "[[Line Item - State request to resume presence in Syria (USD 20 million) - Syria]]", "[[Line Item - State security assistance in Iraq (USD 19 million) - Iraq]]", "[[Line Item - U.S. contribution to OCHA's humanitarian framework (USD 2 billion) - Global]]", "[[Line Item - U.S. humanitarian assistance for Syria (USD 187 million) - Syria]]", "[[Line Item - Commodity storage findings cited in the OIR report (USD 4 million) - Global]]", "[[Line Item - Iraq and Syria program management issues (USD 419,000) - Iraq and Syria]]", "[[Line Item - State award tables for Iraq and Syria (Jan–Mar 2026) (USD 250,000.00 – USD 5,114,355.00) - Iraq and Syria]]", "[[Line Item - Syria humanitarian awards transferred from USAID to State (USD 88.1M) - Syria]]", "[[Line Item - Lead IG oversight sunset threshold (USD 100,000,000) - Global]]", "[[Line Item - Iraq context figures (USD 252 million) - Iraq]]"]
+countries_mentioned: ["[[Bahrain]]", "[[Burkina Faso]]", "[[Canada]]", "[[China]]", "[[Democratic Republic of the Congo]]", "[[El Salvador]]", "[[France]]", "[[Germany]]", "[[Haiti]]", "[[Israel]]", "[[Kenya]]", "[[Kuwait]]", "[[Lebanon]]", "[[Madagascar]]", "[[Qatar]]", "[[Saudi Arabia]]", "[[South Africa]]", "[[South Sudan]]", "[[Sudan]]", "[[Switzerland]]", "[[Thailand]]", "[[Turkey]]", "[[Ukraine]]", "[[United Arab Emirates]]", "[[United Kingdom]]", "[[United States]]", "[[West Bank and Gaza]]", "[[Yemen]]"]
 compiled: "2026-11-29"
 ---
 
@@ -63,6 +64,11 @@ Each linked note is tagged `#oig/oir-q2-2026` and lists this report in its OIG r
 - Syria (no vault note)
 - Office of the Director of National Intelligence, National Security Council (Iraq's), Turkey (incidental)
 - Artificial Intelligence (a DoW OIG evaluation of USCENTCOM's AI integration)
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Bahrain|🟢 Bahrain]] (3), [[Burkina Faso|🟢 Burkina Faso]] (1), [[Canada|🟢 Canada]] (2), [[China|🟢 China]] (1), [[Democratic Republic of the Congo|🟢 Democratic Republic of the Congo]] (1), [[El Salvador|🟢 El Salvador]] (1), [[France|🟢 France]] (2), [[Germany|🟢 Germany]] (3), [[Haiti|🟢 Haiti]] (1), [[Israel|🟢 Israel]] (16), [[Kenya|🟢 Kenya]] (2), [[Kuwait|🟢 Kuwait]] (6), [[Lebanon|🟢 Lebanon]] (4), [[Madagascar|🟢 Madagascar]] (1), [[Qatar|🟢 Qatar]] (3), [[Saudi Arabia|🟢 Saudi Arabia]] (4), [[South Africa|🟢 South Africa]] (1), [[South Sudan|🟢 South Sudan]] (1), [[Sudan|🟢 Sudan]] (1), [[Switzerland|🟢 Switzerland]] (1), [[Thailand|🟢 Thailand]] (1), [[Turkey|🟢 Turkey]] (15), [[Ukraine|🟢 Ukraine]] (1), [[United Arab Emirates|🟢 United Arab Emirates]] (7), [[United Kingdom|🟢 United Kingdom]] (2), [[United States|🟢 United States]] (396), [[West Bank and Gaza|🟢 West Bank and Gaza]] (2), [[Yemen|🟢 Yemen]] (1)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

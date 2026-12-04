@@ -12,6 +12,7 @@ source_file: "fwd-usaid-disinformation-primer-f0b0e012dfeb.pdf"
 pages: 3
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 ---
 
@@ -32,6 +33,11 @@ compiled: "2026-11-27"
 
 ## Organizations
 [[Foreign Service Institute|🔵 Foreign Service Institute]], [[State Department Global Engagement Center|🔵 State Department Global Engagement Center]], [[USAID Europe & Eurasia Bureau|🔵 USAID Europe & Eurasia Bureau]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (1)
 
 ## Topics
 [[Disinformation Primer|🟣 Disinformation Primer]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]]

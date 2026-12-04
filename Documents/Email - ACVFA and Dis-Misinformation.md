@@ -12,6 +12,7 @@ source_file: "acvfa-dis-misinformation-2dd981ce973d.pdf"
 pages: 37
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 ---
 
@@ -32,6 +33,11 @@ compiled: "2026-11-27"
 
 ## Organizations
 [[ACVFA|🔵 ACVFA]], [[USAID Bureau for Legislative and Public Affairs|🔵 USAID Bureau for Legislative and Public Affairs]], [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (38)
 
 ## Topics
 [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]]

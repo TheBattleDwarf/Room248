@@ -14,6 +14,7 @@ pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "meeting-notes", "batch-2"]
 batch: 2
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 social_media: ["[[Social Media Use Index]]"]
@@ -41,6 +42,11 @@ social_media: ["[[Social Media Use Index]]"]
 
 ## Countries
 [[Russia|🟢 Russia]], [[China|🟢 China]], [[Brazil|🟢 Brazil]], [[Colombia|🟢 Colombia]], [[Ecuador|🟢 Ecuador]], [[Ukraine|🟢 Ukraine]], [[Canada|🟢 Canada]], [[Netherlands|🟢 Netherlands]], [[Japan|🟢 Japan]], [[South Korea|🟢 South Korea]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (2)
 
 ## Topics
 [[Foreign Malign Influence|🟣 Foreign Malign Influence]], [[Interagency Coordination|🟣 Interagency Coordination]], [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]]

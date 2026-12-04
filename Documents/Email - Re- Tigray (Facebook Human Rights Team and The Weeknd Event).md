@@ -12,6 +12,7 @@ source_file: "re-tigray-4abf3e32f0b6.pdf"
 pages: 3
 text_extraction: "PDF text layer + OCR (2 pages)"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[Turkey]]"]
 compiled: "2026-11-27"
 social_media: ["[[Facebook]]", "[[Instagram]]"]
 ---
@@ -36,6 +37,11 @@ social_media: ["[[Facebook]]", "[[Instagram]]"]
 
 ## Countries
 [[Ethiopia|🟢 Ethiopia]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Turkey|🟢 Turkey]] (1)
 
 ## Topics
 [[Atrocity Prevention|🟣 Atrocity Prevention]], [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]], [[Platform Engagement|🟣 Platform Engagement]]

@@ -19,6 +19,7 @@ pages: 18
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/wbg-cash"]
 line_items: ["[[Line Item - West Bank and Gaza multipurpose cash assistance (about USD 36 million) - West Bank and Gaza]]"]
+countries_mentioned: ["[[Israel]]", "[[United States]]", "[[Venezuela]]"]
 compiled: "2026-11-29"
 ---
 
@@ -64,6 +65,11 @@ Each linked note is tagged `#oig/wbg-cash` and lists this report in its OIG repo
 ## Passing mentions (not tagged)
 - Israel, West Bank and Gaza (no vault notes)
 - PayPal (named only as an example of a payment method)
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Israel|🟢 Israel]] (4), [[United States|🟢 United States]] (19), [[Venezuela|🟢 Venezuela]] (2)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

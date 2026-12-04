@@ -19,6 +19,7 @@ pages: 15
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/thailand-assets"]
 line_items: ["[[Line Item - Thailand terminated-award assets (USD 215,059.52) - Thailand]]", "[[Line Item - USAID award terminations, 2025 (over USD 76.5 billion of USD 159 billion) - Global]]", "[[Line Item - USAID-RDMA portfolio and Thailand terminations (about USD 666 million) - Thailand]]", "[[Line Item - Asset disposition thresholds (USD 500) - Global]]"]
+countries_mentioned: ["[[Egypt]]", "[[El Salvador]]", "[[Haiti]]", "[[Pakistan]]", "[[Philippines]]", "[[Ukraine]]", "[[United States]]"]
 compiled: "2026-11-29"
 ---
 
@@ -66,6 +67,11 @@ Each linked note is tagged `#oig/thailand-assets` and lists this report in its O
 
 ## Passing mentions (not tagged)
 - Egypt, El Salvador, Haiti, Pakistan, Southern Africa, Ukraine, Philippines (missions covered by the other audits in the series)
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Egypt|🟢 Egypt]] (1), [[El Salvador|🟢 El Salvador]] (1), [[Haiti|🟢 Haiti]] (1), [[Pakistan|🟢 Pakistan]] (1), [[Philippines|🟢 Philippines]] (1), [[Ukraine|🟢 Ukraine]] (1), [[United States|🟢 United States]] (15)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

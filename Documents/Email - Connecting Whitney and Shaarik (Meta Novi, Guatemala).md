@@ -12,6 +12,7 @@ source_file: "re-connecting-whitney-shaarik-7a8b073300de.pdf"
 pages: 2
 text_extraction: "OCR"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 ---
 
@@ -35,6 +36,11 @@ compiled: "2026-11-27"
 
 ## Countries
 [[Guatemala|🟢 Guatemala]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (1)
 
 ## Topics
 [[Platform Engagement|🟣 Platform Engagement]]

@@ -20,6 +20,7 @@ companion_files: ["_Sources/OIG Reports/Fraud Alert Ukraine Conflict of Interest
 pages: 2
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/alert-ukraine-coi"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-29"
 ---
 
@@ -52,6 +53,11 @@ Each linked note is tagged `#oig/alert-ukraine-coi` and lists this report in its
 
 **Countries:** [[Ukraine|🟢 Ukraine]]  
 **Related OIG reports:** [[9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund|🔍 9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund]]  
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (1)
 
 ## Original document
 ![[_Sources/OIG Reports/Fraud Alert Ukraine Dec 2023.pdf#height=700]]

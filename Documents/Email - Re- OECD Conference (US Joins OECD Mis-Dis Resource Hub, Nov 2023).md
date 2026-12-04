@@ -14,6 +14,7 @@ pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread", "batch-2"]
 batch: 2
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-12-03"
 ---
 
@@ -36,6 +37,11 @@ compiled: "2026-12-03"
 
 ## Organizations
 [[OECD|🔵 OECD]], [[State Department|🔵 State Department]], [[US Congress|🔵 US Congress]], [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (3)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Interagency Coordination|🟣 Interagency Coordination]], [[Summit for Democracy|🟣 Summit for Democracy]], [[Artificial Intelligence|🟣 Artificial Intelligence]]

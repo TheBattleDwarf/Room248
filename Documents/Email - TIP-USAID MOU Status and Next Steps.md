@@ -12,6 +12,7 @@ source_file: "re-tip-usaid-mou-status-and-next-steps-cf0db83c36e2.pdf"
 pages: 3
 text_extraction: "PDF text layer + OCR (2 pages)"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[United Kingdom]]"]
 compiled: "2026-11-27"
 ---
 
@@ -35,6 +36,11 @@ compiled: "2026-11-27"
 
 ## Countries
 [[Philippines|🟢 Philippines]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United Kingdom|🟢 United Kingdom]] (1)
 
 ## Topics
 [[Digital Democracy|🟣 Digital Democracy]]

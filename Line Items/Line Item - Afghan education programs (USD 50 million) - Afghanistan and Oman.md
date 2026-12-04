@@ -5,7 +5,7 @@ title: "Line Item - Afghan education programs (USD 50 million) - Afghanistan and
 amount: "$50 million (Women's Scholarship Endowment); nearly $20 million (Supporting Student Success in Afghanistan); $3 million (one-time obligation, $4.72 million short)"
 status: "Funded (the two programs kept after the April 2025 freeze)"
 kind: "U.S. government appropriation"
-where: ["[[Afghanistan]]", "Oman"]
+where: ["[[Afghanistan]]", "[[Oman]]"]
 who: ["[[State Department]]"]
 period: "2018 – 2028"
 sources: ["[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]]"]
@@ -23,7 +23,7 @@ compiled: "2026-12-04"
 | Amount | \$50 million (Women's Scholarship Endowment); nearly \$20 million (Supporting Student Success in Afghanistan); \$3 million (one-time obligation, \$4.72 million short) |
 | Status | Funded (the two programs kept after the April 2025 freeze) |
 | Kind | U.S. government appropriation |
-| Where | [[Afghanistan\|🟢 Afghanistan]], Oman |
+| Where | [[Afghanistan\|🟢 Afghanistan]], [[Oman\|🟢 Oman]] |
 | Who | [[State Department\|🔵 State Department]] |
 | When | 2018 – 2028 |
 | Mentioned in | 2 notes |

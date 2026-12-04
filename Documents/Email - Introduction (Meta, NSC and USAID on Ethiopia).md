@@ -12,6 +12,7 @@ source_file: "re-introduction-a59819a42ba6.pdf"
 pages: 2
 text_extraction: "OCR"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 ---
 
@@ -35,6 +36,11 @@ compiled: "2026-11-27"
 
 ## Countries
 [[Ethiopia|🟢 Ethiopia]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (1)
 
 ## Topics
 [[Platform Engagement|🟣 Platform Engagement]], [[Hate Speech & Harmful Speech|🟣 Hate Speech & Harmful Speech]], [[Atrocity Prevention|🟣 Atrocity Prevention]]

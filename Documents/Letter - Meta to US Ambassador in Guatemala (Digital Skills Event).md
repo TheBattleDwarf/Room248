@@ -12,6 +12,7 @@ source_file: "u-s-ambassador-in-guatemala-2b8f885b99f1.pdf"
 pages: 1
 text_extraction: "OCR"
 tags: ["document", "letter"]
+countries_mentioned: ["[[Mexico]]", "[[United States]]"]
 compiled: "2026-11-27"
 ---
 
@@ -35,6 +36,11 @@ compiled: "2026-11-27"
 
 ## Countries
 [[Guatemala|🟢 Guatemala]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Mexico|🟢 Mexico]] (2), [[United States|🟢 United States]] (1)
 
 ## Topics
 [[Platform Engagement|🟣 Platform Engagement]]

@@ -12,6 +12,7 @@ source_file: "re-making-a-connection-mic-and-meta-6f7e653a95a4.pdf"
 pages: 4
 text_extraction: "OCR"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[Mexico]]"]
 compiled: "2026-11-27"
 states: ["[[Washington, D.C.]]"]
 media: ["[[Kiran Maharaj]]", "[[Media Institute of the Caribbean]]"]
@@ -37,6 +38,11 @@ media: ["[[Kiran Maharaj]]", "[[Media Institute of the Caribbean]]"]
 
 ## Countries
 [[Trinidad and Tobago|🟢 Trinidad and Tobago]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Mexico|🟢 Mexico]] (1)
 
 ## Topics
 [[Independent Media|🟣 Independent Media]], [[Platform Engagement|🟣 Platform Engagement]]

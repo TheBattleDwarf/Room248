@@ -14,6 +14,7 @@ pages: 5
 text_extraction: "PDF text layer"
 tags: ["document", "report", "batch-2"]
 batch: 2
+countries_mentioned: ["[[Argentina]]", "[[Georgia]]", "[[Moldova]]", "[[Slovakia]]", "[[South Africa]]"]
 compiled: "2026-12-03"
 media: ["[[Africa Check]]", "[[First Draft]]", "[[International Fact-Checking Network]]", "[[StopFake]]", "[[Vera Files]]"]
 social_media: ["[[Facebook]]", "[[Social Media Use Index]]"]
@@ -38,6 +39,11 @@ social_media: ["[[Facebook]]", "[[Social Media Use Index]]"]
 
 ## Countries
 [[India|🟢 India]], [[Mexico|🟢 Mexico]], [[Philippines|🟢 Philippines]], [[Ukraine|🟢 Ukraine]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Argentina|🟢 Argentina]] (1), [[Georgia|🟢 Georgia]] (1), [[Moldova|🟢 Moldova]] (1), [[Slovakia|🟢 Slovakia]] (1), [[South Africa|🟢 South Africa]] (1)
 
 ## Topics
 [[Artificial Intelligence|🟣 Artificial Intelligence]], [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Election Integrity|🟣 Election Integrity]], [[Fact-Checking|🟣 Fact-Checking]], [[Media & Digital Literacy|🟣 Media & Digital Literacy]]

@@ -15,6 +15,7 @@ text_extraction: "PDF text layer"
 tags: ["document", "presentation", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - IRC strategic communications campaigns, front-office total (USD 299,000) - Kenya, Serbia, Nepal and Solomon Islands]]", "[[Line Item - EU vs USAID communications budget comparison (EUR 2.5 million) - Nigeria and Kenya]]"]
+countries_mentioned: ["[[Papua New Guinea]]", "[[United States]]", "[[Vanuatu]]"]
 compiled: "2026-12-03"
 social_media: ["[[Facebook]]", "[[Social Media Use Index]]"]
 ---
@@ -41,6 +42,11 @@ social_media: ["[[Facebook]]", "[[Social Media Use Index]]"]
 
 ## Countries
 [[Serbia|🟢 Serbia]], [[Nepal|🟢 Nepal]], [[Solomon Islands|🟢 Solomon Islands]], [[Kenya|🟢 Kenya]], [[Nigeria|🟢 Nigeria]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Papua New Guinea|🟢 Papua New Guinea]] (1), [[United States|🟢 United States]] (2), [[Vanuatu|🟢 Vanuatu]] (1)
 
 ## Topics
 [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]], [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]], [[Advertising & Demonetization|🟣 Advertising & Demonetization]]

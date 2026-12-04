@@ -12,6 +12,7 @@ source_file: "sub-ipc-on-tech-atrocity-prevention-key-events-26070e5ab7d2.pdf"
 pages: 59
 text_extraction: "PDF text layer + OCR (45 pages)"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[Democratic Republic of the Congo]]", "[[El Salvador]]", "[[Ethiopia]]", "[[Mali]]", "[[Pakistan]]", "[[United States]]", "[[Zimbabwe]]"]
 compiled: "2026-11-27"
 ---
 
@@ -35,6 +36,11 @@ compiled: "2026-11-27"
 
 ## Countries
 [[Burma|🟢 Burma]], [[Bangladesh|🟢 Bangladesh]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Democratic Republic of the Congo|🟢 Democratic Republic of the Congo]] (27), [[El Salvador|🟢 El Salvador]] (27), [[Ethiopia|🟢 Ethiopia]] (19), [[Mali|🟢 Mali]] (19), [[Pakistan|🟢 Pakistan]] (61), [[United States|🟢 United States]] (12), [[Zimbabwe|🟢 Zimbabwe]] (27)
 
 ## Topics
 [[Atrocity Prevention|🟣 Atrocity Prevention]], [[Interagency Coordination|🟣 Interagency Coordination]], [[Platform Engagement|🟣 Platform Engagement]]

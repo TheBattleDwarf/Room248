@@ -5,7 +5,7 @@ title: "Line Item - Afghan relocation wind-down funds and repatriation payments 
 amount: "$490 million / $462 million (unobligated balance); $4,575 per main applicant; $1,145 per extra household member; $381 per member above nine"
 status: "Unobligated balance; payments offered"
 kind: "U.S. government appropriation"
-where: ["[[Afghanistan]]", "Qatar"]
+where: ["[[Afghanistan]]", "[[Qatar]]"]
 who: ["[[State Department]]"]
 period: "2026"
 sources: ["[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]]"]
@@ -23,7 +23,7 @@ compiled: "2026-12-04"
 | Amount | \$490 million / \$462 million (unobligated balance); \$4,575 per main applicant; \$1,145 per extra household member; \$381 per member above nine |
 | Status | Unobligated balance; payments offered |
 | Kind | U.S. government appropriation |
-| Where | [[Afghanistan\|🟢 Afghanistan]], Qatar |
+| Where | [[Afghanistan\|🟢 Afghanistan]], [[Qatar\|🟢 Qatar]] |
 | Who | [[State Department\|🔵 State Department]] |
 | When | 2026 |
 | Mentioned in | 2 notes |

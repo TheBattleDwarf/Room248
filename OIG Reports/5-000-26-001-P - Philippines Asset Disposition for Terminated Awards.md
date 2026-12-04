@@ -19,6 +19,7 @@ pages: 15
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/philippines-assets"]
 line_items: ["[[Line Item - Philippines terminated-award assets (about USD 1.5 million) - Philippines]]", "[[Line Item - USAID award terminations, 2025 (over USD 76.5 billion of USD 159 billion) - Global]]", "[[Line Item - USAID Philippines portfolio and terminations (about USD 600 million) - Philippines]]"]
+countries_mentioned: ["[[Egypt]]", "[[El Salvador]]", "[[Haiti]]", "[[Pakistan]]", "[[Thailand]]", "[[Ukraine]]", "[[United States]]"]
 compiled: "2026-11-29"
 ---
 
@@ -63,6 +64,11 @@ Each linked note is tagged `#oig/philippines-assets` and lists this report in it
 
 ## Passing mentions (not tagged)
 - Egypt, El Salvador, Haiti, Pakistan, Ukraine (missions covered by the other audits in the series)
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Egypt|🟢 Egypt]] (1), [[El Salvador|🟢 El Salvador]] (1), [[Haiti|🟢 Haiti]] (1), [[Pakistan|🟢 Pakistan]] (1), [[Thailand|🟢 Thailand]] (2), [[Ukraine|🟢 Ukraine]] (1), [[United States|🟢 United States]] (18)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

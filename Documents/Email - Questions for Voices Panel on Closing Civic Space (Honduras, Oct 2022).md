@@ -12,6 +12,7 @@ source_file: "re-questions-for-wednesday-october-26-panel-on-closing-civic-space
 pages: 3
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[Brazil]]", "[[United States]]"]
 compiled: "2026-11-27"
 media: ["[[The Guardian]]"]
 social_media: ["[[Facebook]]"]
@@ -37,6 +38,11 @@ social_media: ["[[Facebook]]"]
 
 ## Countries
 [[Honduras|🟢 Honduras]], [[Guatemala|🟢 Guatemala]], [[El Salvador|🟢 El Salvador]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Brazil|🟢 Brazil]] (1), [[United States|🟢 United States]] (1)
 
 ## Topics
 [[Human Rights Defenders & Civic Space|🟣 Human Rights Defenders & Civic Space]], [[Platform Engagement|🟣 Platform Engagement]]

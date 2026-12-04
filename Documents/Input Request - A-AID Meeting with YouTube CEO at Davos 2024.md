@@ -12,6 +12,7 @@ source_file: "a-aid-meeting-with-yt-ceo-dbfbc1667db9.pdf"
 pages: 1
 text_extraction: "PDF text layer"
 tags: ["document", "talking-points"]
+countries_mentioned: ["[[Moldova]]"]
 compiled: "2026-11-27"
 social_media: ["[[YouTube]]"]
 ---
@@ -36,6 +37,11 @@ social_media: ["[[YouTube]]"]
 
 ## Countries
 [[Russia|🟢 Russia]], [[Belarus|🟢 Belarus]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Moldova|🟢 Moldova]] (3)
 
 ## Topics
 [[Platform Engagement|🟣 Platform Engagement]], [[Independent Media|🟣 Independent Media]], [[Tech Sanctions & Access|🟣 Tech Sanctions & Access]], [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]]

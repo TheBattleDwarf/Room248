@@ -15,6 +15,7 @@ text_extraction: "PDF text layer"
 tags: ["document", "presentation", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - Mission communications budgets ($25,000 or less) (USD 25,000 or less) - Global]]", "[[Line Item - Kenya ad pilot, digital ad buys (USD 20,000) - Kenya]]"]
+countries_mentioned: ["[[Georgia]]", "[[Indonesia]]", "[[Moldova]]", "[[Peru]]", "[[Philippines]]", "[[Uganda]]", "[[Ukraine]]", "[[United States]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 media: ["[[Voice of America]]"]
@@ -43,6 +44,11 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[Twitter]]", "[[WhatsApp]]", "
 
 ## Countries
 [[Mali|🟢 Mali]], [[Kenya|🟢 Kenya]], [[Russia|🟢 Russia]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Georgia|🟢 Georgia]] (2), [[Indonesia|🟢 Indonesia]] (2), [[Moldova|🟢 Moldova]] (1), [[Peru|🟢 Peru]] (1), [[Philippines|🟢 Philippines]] (1), [[Uganda|🟢 Uganda]] (1), [[Ukraine|🟢 Ukraine]] (2), [[United States|🟢 United States]] (1)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]], [[Staff & Partner Security|🟣 Staff & Partner Security]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]]

@@ -12,6 +12,7 @@ source_file: "disinfo-primer-draft-outline-references-6cc885b5e57c.pdf"
 pages: 4
 text_extraction: "PDF text layer + OCR (2 pages)"
 tags: ["document", "policy-draft"]
+countries_mentioned: ["[[China]]", "[[Finland]]", "[[Georgia]]", "[[Germany]]", "[[India]]", "[[Nigeria]]", "[[Philippines]]", "[[Sri Lanka]]", "[[Sweden]]", "[[Ukraine]]"]
 compiled: "2026-11-27"
 universities: ["[[Harvard University]]", "[[Massachusetts Institute of Technology]]", "[[University of Notre Dame]]", "[[University of Oxford]]"]
 media: ["[[Bellingcat]]", "[[First Draft]]", "[[International Center for Journalists]]", "[[Rappler]]", "[[RT]]", "[[Sputnik]]"]
@@ -38,6 +39,11 @@ social_media: ["[[Facebook]]", "[[Telegram]]", "[[Twitter]]", "[[WhatsApp]]", "[
 
 ## Countries
 [[Russia|🟢 Russia]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[China|🟢 China]] (2), [[Finland|🟢 Finland]] (1), [[Georgia|🟢 Georgia]] (1), [[Germany|🟢 Germany]] (1), [[India|🟢 India]] (1), [[Nigeria|🟢 Nigeria]] (2), [[Philippines|🟢 Philippines]] (1), [[Sri Lanka|🟢 Sri Lanka]] (1), [[Sweden|🟢 Sweden]] (1), [[Ukraine|🟢 Ukraine]] (2)
 
 ## Topics
 [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[Disinformation Primer|🟣 Disinformation Primer]]

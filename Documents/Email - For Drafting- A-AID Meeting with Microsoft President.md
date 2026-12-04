@@ -12,6 +12,7 @@ source_file: "re-for-drafting-a-aid-mtg-w-microsoft-president-baeb2310e344.pdf"
 pages: 3
 text_extraction: "PDF text layer + OCR (2 pages)"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 social_media: ["[[Twitter]]"]
 ---
@@ -33,6 +34,11 @@ social_media: ["[[Twitter]]"]
 
 ## Organizations
 [[Microsoft|🔵 Microsoft]], [[USAID DDI-DRG|🔵 USAID DDI/DRG]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (4)
 
 ## Topics
 [[Platform Engagement|🟣 Platform Engagement]]

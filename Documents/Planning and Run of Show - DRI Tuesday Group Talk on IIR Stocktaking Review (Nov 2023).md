@@ -15,6 +15,7 @@ text_extraction: "PDF text layer"
 tags: ["document", "briefer", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - Bea Reaud's past program portfolio (over USD 60 million) - Nigeria]]"]
+countries_mentioned: ["[[Bangladesh]]", "[[Bosnia and Herzegovina]]", "[[China]]", "[[Hungary]]", "[[Jordan]]", "[[Mozambique]]", "[[Nigeria]]", "[[North Macedonia]]", "[[Serbia]]", "[[Somalia]]", "[[Ukraine]]", "[[United States]]", "[[Zimbabwe]]"]
 compiled: "2026-12-03"
 universities: ["[[Central European University]]", "[[University of Chicago]]", "[[University of Pennsylvania]]", "[[University of Westminster]]"]
 states: ["[[Washington, D.C.]]"]
@@ -39,6 +40,11 @@ states: ["[[Washington, D.C.]]"]
 
 ## Organizations
 [[NORC at the University of Chicago|🔵 NORC at the University of Chicago]], [[USAID DRG Bureau|🔵 USAID DRG Bureau]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Bangladesh|🟢 Bangladesh]] (1), [[Bosnia and Herzegovina|🟢 Bosnia and Herzegovina]] (1), [[China|🟢 China]] (1), [[Hungary|🟢 Hungary]] (1), [[Jordan|🟢 Jordan]] (1), [[Mozambique|🟢 Mozambique]] (1), [[Nigeria|🟢 Nigeria]] (1), [[North Macedonia|🟢 North Macedonia]] (1), [[Serbia|🟢 Serbia]] (1), [[Somalia|🟢 Somalia]] (1), [[Ukraine|🟢 Ukraine]] (1), [[United States|🟢 United States]] (2), [[Zimbabwe|🟢 Zimbabwe]] (1)
 
 ## Topics
 [[Research & Monitoring|🟣 Research & Monitoring]], [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]]

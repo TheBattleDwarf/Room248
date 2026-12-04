@@ -14,6 +14,7 @@ pages: 5
 text_extraction: "PDF text layer"
 tags: ["document", "policy-draft", "batch-2"]
 batch: 2
+countries_mentioned: ["[[El Salvador]]", "[[Indonesia]]", "[[Moldova]]", "[[Nicaragua]]", "[[Philippines]]", "[[Ukraine]]", "[[Zimbabwe]]"]
 compiled: "2026-12-03"
 social_media: ["[[Social Media Use Index]]"]
 ---
@@ -37,6 +38,11 @@ social_media: ["[[Social Media Use Index]]"]
 
 ## Organizations
 [[USAID DRG Bureau|🔵 USAID DRG Bureau]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[El Salvador|🟢 El Salvador]] (1), [[Indonesia|🟢 Indonesia]] (1), [[Moldova|🟢 Moldova]] (1), [[Nicaragua|🟢 Nicaragua]] (1), [[Philippines|🟢 Philippines]] (1), [[Ukraine|🟢 Ukraine]] (1), [[Zimbabwe|🟢 Zimbabwe]] (1)
 
 ## Topics
 [[Disinformation Primer|🟣 Disinformation Primer]], [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Media & Digital Literacy|🟣 Media & Digital Literacy]], [[Artificial Intelligence|🟣 Artificial Intelligence]]

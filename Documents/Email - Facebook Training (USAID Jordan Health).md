@@ -12,6 +12,7 @@ source_file: "re-facebook-training-ce382991c2b6.pdf"
 pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 social_media: ["[[Facebook]]", "[[Facebook for Health Behavior Change]]"]
 ---
@@ -36,6 +37,11 @@ social_media: ["[[Facebook]]", "[[Facebook for Health Behavior Change]]"]
 
 ## Countries
 [[Jordan|🟢 Jordan]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (2)
 
 ## Topics
 [[COVID-19 Information|🟣 COVID-19 Information]], [[Platform Engagement|🟣 Platform Engagement]]

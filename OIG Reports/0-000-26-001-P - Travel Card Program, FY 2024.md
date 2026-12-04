@@ -19,6 +19,7 @@ pages: 11
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/travel-card"]
 line_items: ["[[Line Item - USAID travel card spending, FY 2024 (approximately USD 83.2 million) - Global]]"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-29"
 ---
 
@@ -55,6 +56,11 @@ Each linked note is tagged `#oig/travel-card` and lists this report in its OIG r
 
 **Organizations:** [[State Department|🔵 State Department]]  
 **Related OIG reports:** [[1-000-26-002-A - Interest Payments to Vendors in 2025|🔍 1-000-26-002-A - Interest Payments to Vendors in 2025]]  
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (8)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

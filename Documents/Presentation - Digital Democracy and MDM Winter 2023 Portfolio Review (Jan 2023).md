@@ -14,6 +14,7 @@ pages: 11
 text_extraction: "PDF text layer"
 tags: ["document", "presentation", "batch-2"]
 batch: 2
+countries_mentioned: ["[[Kenya]]", "[[Serbia]]", "[[Zambia]]"]
 compiled: "2026-12-03"
 ---
 
@@ -36,6 +37,11 @@ compiled: "2026-12-03"
 
 ## Organizations
 [[USAID DDI-DRG|🔵 USAID DDI/DRG]], [[State Department Global Engagement Center|🔵 State Department Global Engagement Center]], [[Freedom Online Coalition|🔵 Freedom Online Coalition]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Kenya|🟢 Kenya]] (1), [[Serbia|🟢 Serbia]] (2), [[Zambia|🟢 Zambia]] (1)
 
 ## Topics
 [[Digital Democracy|🟣 Digital Democracy]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[Internet Freedom|🟣 Internet Freedom]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]]

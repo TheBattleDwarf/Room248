@@ -12,6 +12,7 @@ source_file: "3h-im-on-disinformation-response-ddi-drg-july-12-2022-12524f7fd14f
 pages: 10
 text_extraction: "OCR (text layer damaged)"
 tags: ["document", "memo"]
+countries_mentioned: ["[[Georgia]]", "[[Russia]]", "[[Ukraine]]", "[[United States]]"]
 compiled: "2026-11-27"
 universities: ["[[Columbia University]]", "[[New York University]]"]
 states: ["[[Iowa]]", "[[Missouri]]", "[[Pennsylvania]]", "[[Tennessee]]", "[[Washington, D.C.]]"]
@@ -36,6 +37,11 @@ social_media: ["[[Twitter]]", "[[Social Media Use Index]]"]
 
 ## Organizations
 [[USAID DDI-DRG|🔵 USAID DDI/DRG]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Georgia|🟢 Georgia]] (1), [[Russia|🟢 Russia]] (2), [[Ukraine|🟢 Ukraine]] (1), [[United States|🟢 United States]] (3)
 
 ## Topics
 [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]]

@@ -13,6 +13,7 @@ pages: 147
 text_extraction: "PDF text layer"
 tags: ["document", "report", "map/black-rock", "map/dominion-software-systems", "map/eric", "map/ga-vote-fraud"]
 line_items: ["[[Line Item - Georgia Information Integrity Program (GIIP) (USD 7.5 million) - Georgia]]", "[[Line Item - Media Innovation Activity (Serbia) (USD 14 million) - Serbia]]", "[[Line Item - Media Program in Ukraine (MPU) (USD 35 million) - Ukraine]]", "[[Line Item - Media Strengthening Program (country withheld) (USD 9,400,000) - Withheld]]", "[[Line Item - MPU subgrant to Internews Ukraine (USD 1.6 million) - Ukraine]]", "[[Line Item - MPU subgrant to the National Association of Media (USD 779,000) - Ukraine]]", "[[Line Item - Strengthening Media Systems (Serbia) results (USD 3,438,124) - Serbia]]", "[[Line Item - Tanzania Media and Civil Society Strengthening (Boresha Habari) (USD 9.7 million) - Tanzania]]", "[[Line Item - Voices for All (country withheld) (USD 10,350,000) - Withheld]]", "[[Line Item - Serbia media advertising market (about USD 224 million) - Serbia]]"]
+countries_mentioned: ["[[Argentina]]", "[[Azerbaijan]]", "[[Canada]]", "[[Côte d'Ivoire]]", "[[Democratic Republic of the Congo]]", "[[Dominican Republic]]", "[[Ecuador]]", "[[El Salvador]]", "[[Guatemala]]", "[[Indonesia]]", "[[Kyrgyzstan]]", "[[Libya]]", "[[Mali]]", "[[Mexico]]", "[[Moldova]]", "[[Nicaragua]]", "[[Nigeria]]", "[[North Macedonia]]", "[[Peru]]", "[[Philippines]]", "[[Russia]]", "[[Rwanda]]", "[[Serbia]]", "[[South Africa]]", "[[Tanzania]]", "[[United Kingdom]]", "[[United States]]", "[[Venezuela]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[Black Rock]]", "[[Dominion Software Systems 7]]", "[[ERIC]]", "[[GA VOTE FRAUD Update]]"]
 universities: ["[[Harvard University]]", "[[University of Chicago]]", "[[University of Notre Dame]]", "[[University of Texas]]", "[[University of Westminster]]"]
@@ -41,6 +42,11 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[TikTok]]", "[[Twitter]]", "[[
 
 ## Countries
 [[Ukraine|🟢 Ukraine]], [[Georgia|🟢 Georgia]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Argentina|🟢 Argentina]] (1), [[Azerbaijan|🟢 Azerbaijan]] (7), [[Canada|🟢 Canada]] (1), [[Côte d'Ivoire|🟢 Côte d'Ivoire]] (1), [[Democratic Republic of the Congo|🟢 Democratic Republic of the Congo]] (10), [[Dominican Republic|🟢 Dominican Republic]] (1), [[Ecuador|🟢 Ecuador]] (16), [[El Salvador|🟢 El Salvador]] (1), [[Guatemala|🟢 Guatemala]] (2), [[Indonesia|🟢 Indonesia]] (40), [[Kyrgyzstan|🟢 Kyrgyzstan]] (7), [[Libya|🟢 Libya]] (27), [[Mali|🟢 Mali]] (3), [[Mexico|🟢 Mexico]] (1), [[Moldova|🟢 Moldova]] (6), [[Nicaragua|🟢 Nicaragua]] (20), [[Nigeria|🟢 Nigeria]] (1), [[North Macedonia|🟢 North Macedonia]] (8), [[Peru|🟢 Peru]] (2), [[Philippines|🟢 Philippines]] (5), [[Russia|🟢 Russia]] (13), [[Rwanda|🟢 Rwanda]] (1), [[Serbia|🟢 Serbia]] (40), [[South Africa|🟢 South Africa]] (1), [[Tanzania|🟢 Tanzania]] (22), [[United Kingdom|🟢 United Kingdom]] (1), [[United States|🟢 United States]] (22), [[Venezuela|🟢 Venezuela]] (8)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Research & Monitoring|🟣 Research & Monitoring]], [[Independent Media|🟣 Independent Media]], [[Media & Digital Literacy|🟣 Media & Digital Literacy]]

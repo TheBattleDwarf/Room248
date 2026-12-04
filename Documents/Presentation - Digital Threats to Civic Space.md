@@ -13,6 +13,7 @@ pages: 17
 text_extraction: "OCR"
 tags: ["document", "presentation"]
 line_items: ["[[Line Item - Keyboard army pay and troll farm budget (USD 10 per day) - Philippines and Russia]]"]
+countries_mentioned: ["[[Angola]]", "[[Australia]]", "[[Azerbaijan]]", "[[Bahrain]]", "[[Bangladesh]]", "[[Belarus]]", "[[Brazil]]", "[[Cambodia]]", "[[Colombia]]", "[[Cuba]]", "[[Ecuador]]", "[[Egypt]]", "[[Ethiopia]]", "[[France]]", "[[Georgia]]", "[[Germany]]", "[[Hungary]]", "[[India]]", "[[Indonesia]]", "[[Iran]]", "[[Mexico]]", "[[Philippines]]", "[[Turkey]]"]
 compiled: "2026-11-27"
 universities: ["[[University of Oxford]]"]
 social_media: ["[[Twitter]]", "[[Internet Research Agency]]", "[[Social Media Use Index]]"]
@@ -38,6 +39,11 @@ social_media: ["[[Twitter]]", "[[Internet Research Agency]]", "[[Social Media Us
 
 ## Countries
 [[China|🟢 China]], [[Russia|🟢 Russia]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Angola|🟢 Angola]] (1), [[Australia|🟢 Australia]] (1), [[Azerbaijan|🟢 Azerbaijan]] (1), [[Bahrain|🟢 Bahrain]] (1), [[Bangladesh|🟢 Bangladesh]] (1), [[Belarus|🟢 Belarus]] (1), [[Brazil|🟢 Brazil]] (1), [[Cambodia|🟢 Cambodia]] (1), [[Colombia|🟢 Colombia]] (1), [[Cuba|🟢 Cuba]] (1), [[Ecuador|🟢 Ecuador]] (1), [[Egypt|🟢 Egypt]] (1), [[Ethiopia|🟢 Ethiopia]] (1), [[France|🟢 France]] (1), [[Georgia|🟢 Georgia]] (1), [[Germany|🟢 Germany]] (1), [[Hungary|🟢 Hungary]] (1), [[India|🟢 India]] (1), [[Indonesia|🟢 Indonesia]] (1), [[Iran|🟢 Iran]] (1), [[Mexico|🟢 Mexico]] (1), [[Philippines|🟢 Philippines]] (1), [[Turkey|🟢 Turkey]] (1)
 
 ## Topics
 [[Human Rights Defenders & Civic Space|🟣 Human Rights Defenders & Civic Space]], [[Democratic Backsliding & Authoritarianism|🟣 Democratic Backsliding & Authoritarianism]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[Internet Freedom|🟣 Internet Freedom]]

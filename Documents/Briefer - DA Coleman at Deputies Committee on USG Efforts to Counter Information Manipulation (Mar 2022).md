@@ -15,6 +15,7 @@ text_extraction: "PDF text layer"
 tags: ["document", "briefer", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - USAID information integrity programs in over 40 countries (approximately USD 150 million) - Global]]", "[[Line Item - USAID-Kosovo COVID-19 vaccine disinformation programming (USD 1,000,000) - Kosovo]]"]
+countries_mentioned: ["[[Afghanistan]]", "[[Armenia]]", "[[Belarus]]", "[[Bolivia]]", "[[Bosnia and Herzegovina]]", "[[Burma]]", "[[Cambodia]]", "[[China]]", "[[Czech Republic]]", "[[El Salvador]]", "[[Ethiopia]]", "[[Georgia]]", "[[Honduras]]", "[[Indonesia]]", "[[Iraq]]", "[[Kenya]]", "[[Kosovo]]", "[[Kyrgyzstan]]", "[[Malaysia]]", "[[Moldova]]", "[[Netherlands]]", "[[Nicaragua]]", "[[Nigeria]]", "[[North Macedonia]]", "[[Peru]]", "[[Philippines]]", "[[Serbia]]", "[[Sudan]]", "[[United Kingdom]]", "[[Zambia]]"]
 compiled: "2026-12-03"
 universities: ["[[Harvard University]]", "[[University of Notre Dame]]", "[[University of Oxford]]"]
 states: ["[[Washington, D.C.]]"]
@@ -43,6 +44,11 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[Twitter]]", "[[Georgia Inform
 
 ## Countries
 [[United States|🟢 United States]], [[Russia|🟢 Russia]], [[Ukraine|🟢 Ukraine]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Afghanistan|🟢 Afghanistan]] (1), [[Armenia|🟢 Armenia]] (2), [[Belarus|🟢 Belarus]] (1), [[Bolivia|🟢 Bolivia]] (1), [[Bosnia and Herzegovina|🟢 Bosnia and Herzegovina]] (1), [[Burma|🟢 Burma]] (2), [[Cambodia|🟢 Cambodia]] (2), [[China|🟢 China]] (1), [[Czech Republic|🟢 Czech Republic]] (1), [[El Salvador|🟢 El Salvador]] (1), [[Ethiopia|🟢 Ethiopia]] (8), [[Georgia|🟢 Georgia]] (8), [[Honduras|🟢 Honduras]] (1), [[Indonesia|🟢 Indonesia]] (7), [[Iraq|🟢 Iraq]] (1), [[Kenya|🟢 Kenya]] (2), [[Kosovo|🟢 Kosovo]] (4), [[Kyrgyzstan|🟢 Kyrgyzstan]] (1), [[Malaysia|🟢 Malaysia]] (2), [[Moldova|🟢 Moldova]] (3), [[Netherlands|🟢 Netherlands]] (1), [[Nicaragua|🟢 Nicaragua]] (1), [[Nigeria|🟢 Nigeria]] (1), [[North Macedonia|🟢 North Macedonia]] (1), [[Peru|🟢 Peru]] (1), [[Philippines|🟢 Philippines]] (2), [[Serbia|🟢 Serbia]] (3), [[Sudan|🟢 Sudan]] (3), [[United Kingdom|🟢 United Kingdom]] (1), [[Zambia|🟢 Zambia]] (1)
 
 ## Topics
 [[Interagency Coordination|🟣 Interagency Coordination]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Foreign Malign Influence|🟣 Foreign Malign Influence]]

@@ -14,6 +14,7 @@ pages: 5
 text_extraction: "PDF text layer"
 tags: ["document", "meeting-notes", "batch-2"]
 batch: 2
+countries_mentioned: ["[[Indonesia]]", "[[United States]]"]
 compiled: "2026-12-03"
 social_media: ["[[YouTube]]"]
 ---
@@ -40,6 +41,11 @@ social_media: ["[[YouTube]]"]
 
 ## Countries
 [[China|🟢 China]], [[Russia|🟢 Russia]], [[Moldova|🟢 Moldova]], [[Belarus|🟢 Belarus]], [[Kenya|🟢 Kenya]], [[Georgia|🟢 Georgia]], [[Solomon Islands|🟢 Solomon Islands]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Indonesia|🟢 Indonesia]] (1), [[United States|🟢 United States]] (3)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Platform Engagement|🟣 Platform Engagement]], [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]], [[Foreign Malign Influence|🟣 Foreign Malign Influence]], [[Artificial Intelligence|🟣 Artificial Intelligence]]

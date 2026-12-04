@@ -12,6 +12,7 @@ source_file: "disinformation-66891e81ac30.pdf"
 pages: 19
 text_extraction: "PDF text layer + OCR (13 pages)"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[Ethiopia]]", "[[Nepal]]", "[[Ukraine]]", "[[United States]]"]
 compiled: "2026-11-27"
 ---
 
@@ -32,6 +33,11 @@ compiled: "2026-11-27"
 
 ## Organizations
 [[USAID DDI-DRG|🔵 USAID DDI/DRG]], [[USAID Office of the Administrator|🔵 USAID Office of the Administrator]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Ethiopia|🟢 Ethiopia]] (10), [[Nepal|🟢 Nepal]] (10), [[Ukraine|🟢 Ukraine]] (10), [[United States|🟢 United States]] (11)
 
 ## Topics
 [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]]

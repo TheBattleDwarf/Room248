@@ -3,6 +3,9 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Europe & Eurasia"
 document_count: 39
+subject_count: 48
+mention_count: 50
+mentioned_in: ["[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[Draft Outline - Disinformation Primer ('Disinformation for Dummies')]]", "[[Consolidated Q&A - Confirmation Hot Topics (DRG Input)]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Notes - DRG Briefing for Ambassador Power before Confirmation (Feb 2021)]]", "[[Email - Quick After Action on Platform Accountability- What's Our Role-]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[Draft White Paper - USAID's Approach to Addressing MDM, Current Gaps and Recommendations]]", "[[Email - Disinformation (Raising MDM to the Administrator)]]", "[[Email - Slovakia Disinfo (NSC and Administrator Power, Apr 2022)]]", "[[Email - Out Brief and Next Steps from Our Meeting with YouTube (July 2022)]]", "[[Info Memo - USAID Initial Response to Disinformation (DDI-DRG, July 2022, scanned copy)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[Email - USAID-YouTube Call on 'Creative Cohorts' Concept]]", "[[Email - USAID-YouTube Call to Discuss Creator List]]", "[[Session Design - Democracy and Anticorruption- Backsliding and Opportunities (MD Conference)]]", "[[Presentation - IR Council Programming Working Group Goal Brainstorm (Oct 2022-Jan 2023)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Presentation - IR Council Briefing (SBU, Dec 2022)]]", "[[Presentation - IR Council Briefing to DA Coleman (Dec 2022, Copy)]]", "[[Alphabet Global Election Protection - Lessons Learned Brief (Dec 2022)]]", "[[Big Tech Engagement Action Plan (Russia)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Concept Note - Disinformation Pilot Campaigns (Mar 2023)]]", "[[Briefer - AA Schiffer at Internal Webinar on Disinformation as Foreign Malign Influence in E&E and Asia (Mar 2023)]]", "[[Notes - USG Meeting with YouTube on Violence and Atrocity Prevention Pilot (Apr 2023)]]", "[[Memo - Information Resilience Mission Findings Read-Out (Backup Draft, May 2023)]]", "[[Trip Report - Counselor White to Brussels and the Middle East (May 2023)]]", "[[DRI Information Resilience Workplan and Calendar (Jun-Dec 2023)]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[Talking Points - NORC Program Review Findings for Vera Zakem at OGP Conference (Sep 2023)]]", "[[BCL - Vera Zakem Meeting with GEC Special Envoy Jamie Rubin (Sep 2023)]]", "[[Referral Memo - Currency Exchange Arbitrage in Complex Emergencies, Sep 2023]]", "[[Planning and Run of Show - DRI Tuesday Group Talk on IIR Stocktaking Review (Nov 2023)]]", "[[Draft Outline - Information Integrity and Resilience Technical Update (Disinformation Primer Update, 2024)]]", "[[IIR Primer Draft - Information Integrity and Resilience in Electoral Processes]]", "[[IRC Campaigns Report (Draft)]]", "[[Belarusian Independent Media and BigTech - Briefing Paper (Jan 2024)]]", "[[Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024)]]", "[[Briefer - Administrator Power at IRC Senior-Level Meeting and IIR Guidance Launch (Jul 2024)]]", "[[Info Memo - Strategic Communications Campaign Outcomes in Kenya, Nepal, Serbia and Solomon Islands (DAPP Queries, Oct 2024)]]", "[[Report - IRC Strategic Communications Campaigns Summary Report (Oct 2024, Final Layout)]]", "[[Report - Information Resilience Council Strategic Communications Campaigns Summary (Oct 2024)]]", "[[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]]", "[[5-000-26-001-P - Philippines Asset Disposition for Terminated Awards]]", "[[5-000-26-002-P - Thailand Asset Disposition for Terminated Awards]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]]", "[[4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards]]", "[[0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements]]"]
 tags: ["country", "europe-eurasia", "map/black-rock", "reports/botnets", "oig/alert-ukraine-coi", "oig/ukraine-budget-support", "oig/oar-q2-2026", "oig/oar-q3-2026", "oig/nfa-questioned-costs", "oig/third-party-monitoring", "oig/key-lessons"]
 reports: ["[[Cyber Espionage Through Botnets (Security Journal)]]"]
 oig_reports: ["[[Fraud Alert - Conflicts of Interest in USAID's Ukraine Response, Dec 2023]]", "[[9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]", "[[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]]", "[[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
@@ -13,9 +16,13 @@ mind_maps: ["[[Black Rock]]"]
 
 # 🟢 Ukraine
 
-> Europe & Eurasia. Named in 39 documents.
+> Europe & Eurasia. Subject of 48 notes; mentioned in 50 others.
 
-## Documents
+## Subject of
+Notes that are about Ukraine: tagged with it when they were compiled, or named in the title.
+
+**Documents (39)**
+
 - 22 Feb 2022 · [[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)|🟠 Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]] — *Memo*
 - Mar 2022 · [[Talking Points and Asks for Google and YouTube (Ukraine Crisis, 2022)|🟠 Talking Points and Asks for Google and YouTube (Ukraine Crisis, 2022)]] — *Talking points*
 - 1 Mar 2022 · [[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)|🟠 Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]] — *Briefer*
@@ -55,6 +62,133 @@ mind_maps: ["[[Black Rock]]"]
 - 2024 · [[Justification Language - OTI Information Integrity and Resilience Funding Request|🟠 Justification Language - OTI Information Integrity and Resilience Funding Request]] — *Concept note*
 - 2024 · [[Primer - AI, Information Integrity, and Threats to Global Development|🟠 Primer - AI, Information Integrity, and Threats to Global Development]] — *Report*
 - 23 Jul 2024 · [[Talking Points - Administrator Power Drop-By at IRC Senior-Level Meeting (Jul 2024)|🟠 Talking Points - Administrator Power Drop-By at IRC Senior-Level Meeting (Jul 2024)]] — *Talking points*
+
+**OIG reports (7)**
+
+- 22 Dec 2023 · [[Fraud Alert - Conflicts of Interest in USAID's Ukraine Response, Dec 2023|🔍 Fraud Alert - Conflicts of Interest in USAID's Ukraine Response, Dec 2023]] — *Fraud alert*
+- 3 Mar 2026 · [[9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund|🔍 9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund]] — *Audit (performance)*
+- 31 Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — *Special Inspector General quarterly report to Congress*
+- 30 Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — *Special Inspector General quarterly report to Congress*
+- 24 Aug 2026 · [[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs|🔍 8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]] — *Information brief*
+- 29 Oct 2026 · [[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future|🔍 E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]] — *Information brief (lessons learned)*
+- 3 Nov 2026 · [[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards|🔍 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]] — *Evaluation*
+
+**Reports (1)**
+
+- 24 Sep 2019 · [[Cyber Espionage Through Botnets (Security Journal)|📑 Cyber Espionage Through Botnets (Security Journal)]] — *Academic article (peer-reviewed, open access)*
+
+**Mind maps (1)**
+
+- [[Black Rock|⚪ Black Rock]] — *Mind map*
+
+## Mentioned in
+Notes that name Ukraine in their text but are not about it. Each quotes the first mention.
+
+**Documents (44)**
+
+- Aug 2019 · [[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)|🟠 IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]] — *Report* · 7 mentions
+    - …public figures in pro-Western regimes or contested spheres of influence. For example, IFES social media research in **Ukraine** identified up to 35 percent of overall online violence against in elections content around the general elections…
+- 2020 · [[Draft Outline - Disinformation Primer ('Disinformation for Dummies')|🟠 Draft Outline - Disinformation Primer ('Disinformation for Dummies')]] — *Policy draft* · 2 mentions
+    - …regulatory measures (are these good or bad/rights-respecting approaches?) Examples, nigeria, singapore, draft law in **Ukraine**, Germany's Net ZD, Internet shutdowns (Sri Lanka, India) Govemment Strategic Communications (reference: EU vs.…
+- 2021 · [[Consolidated Q&A - Confirmation Hot Topics (DRG Input)|🟠 Consolidated Q&A - Confirmation Hot Topics (DRG Input)]] — *Talking points* · 1 mention
+    - …ones that instead build systemic accountability to citizens. • USAID programs in countries such as El Salvador, **Ukraine**, the Philippines, Haiti, and Ghana are supporting systems and practices that build the capacity of goveming institutions…
+- Feb 2021 · [[USAID Disinformation Primer (Feb 2021, Public)|🟠 USAID Disinformation Primer (Feb 2021, Public)]] — *Report* · 10 mentions
+    - …elections is now correlated with a political actors' capacity to manage social media platform messaging. For example, **Ukraine**’s staggering landslide election of both President Volodymyr Zelenskyy and his Servant of the People Party in 2019—sweeping…
+- 2 Feb 2021 · [[Notes - DRG Briefing for Ambassador Power before Confirmation (Feb 2021)|🟠 Notes - DRG Briefing for Ambassador Power before Confirmation (Feb 2021)]] — *Meeting notes* · 1 mention
+    - …much every issue beyond OGP. AP and corruption. Would love to know how those lessons have been applied or not in **Ukraine**. 5 **— Page 6 —** Finding those specific country examples and drilling in. I want to understand better why there…
+- 18 Mar 2021 · [[Email - Quick After Action on Platform Accountability- What's Our Role-|🟠 Email - Quick After Action on Platform Accountability: What's Our Role?]] — *Email thread* · 2 mentions
+    - …cadre is so nascent, but even for folks aware of the issues, it's a huge operational challenge to engage -- in **Ukraine** it was PAS and FCS who held (and were very proprietary about) relationships with the tech platforms and there…
+- May 2021 · [[Disinformation Activity Data Sheet (Agency Inventory)|🟠 Disinformation Activity Data Sheet (Agency Inventory)]] — *Spreadsheet* · 18 mentions
+    - …(secondary) n/a To ensure that Moldova’s reform efforts withstand the destabilizing effects of Russia’s war in **Ukraine** and the associated crisis. Objectives include: Activity Objective(s): Summary of Activity (under 250 words) Theory…
+- 22 Oct 2021 · [[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)|🟠 IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]] — *Report* · 3 mentions
+    - …Assessment (nist.gov) 3 India’s electoral democracy: How EVMs curb electoral fraud (brookings.edu) 4 The attacks on **Ukraine** in 2014 and the United States in 2016 are particularly illuminating. See, for instance, MartinRozumilowicz and…
+- 2022 · [[Draft White Paper - USAID's Approach to Addressing MDM, Current Gaps and Recommendations|🟠 Draft White Paper - USAID's Approach to Addressing MDM, Current Gaps and Recommendations]] — *Policy draft* · 1 mention
+    - …disinformation for elections in Ethiopia, Zambia, Honduras, Peru, Iraq, Armenia, Georgia, Kyrgyzstan, Moldova, and **Ukraine**, among others. ● USAID Tools. USAID/DRG has developed a number of tools currently available to cadre in the field,…
+- 18 Jan 2022 · [[Email - Disinformation (Raising MDM to the Administrator)|🟠 Email - Disinformation (Raising MDM to the Administrator)]] — *Email thread* · 10 mentions
+    - …then it's probably a good idea to collect info on what we've actually done (if anything) in places like Ethiopia, **Ukraine**, and Nepal to counter disinformation. This would be mini-case studies to better understand what we do/ don't do.…
+- 26 Apr 2022 · [[Email - Slovakia Disinfo (NSC and Administrator Power, Apr 2022)|🟠 Email - Slovakia Disinfo (NSC and Administrator Power, Apr 2022)]] — *Email thread* · 1 mention
+    - …in the coming week – Anne Neuberger and I met with their head of security policy last week on all things Russia-**Ukraine**, so can push him on the lack of content moderators. If anything comes of your conversation with Clegg I would…
+- 12 Jul 2022 · [[Email - Out Brief and Next Steps from Our Meeting with YouTube (July 2022)|🟠 Email - Out Brief and Next Steps from Our Meeting with YouTube (July 2022)]] — *Email thread* · 1 mention
+    - …cohort of creators receiving training and startup funds. Johnny / Troika - thoughts? Initial ideas for pilots are: **Ukraine**, Moldova, Belarus, where USAID has robust media programs that also include support to creators as well as newsrooms…
+- 12 Jul 2022 · [[Info Memo - USAID Initial Response to Disinformation (DDI-DRG, July 2022, scanned copy)|🟠 Info Memo - USAID Initial Response to Disinformation (DDI-DRG, July 2022, scanned copy)]] — *Memo* · 1 mention
+    - …Doug Mills/ The New York Times A prominent author and researcher in the field of disinformation, who once advised **Ukraine**'s government, Ms. Jankowicz became a focus of the furor, targeted online by false or misleading information about…
+- Aug 2022 · [[Briefer - Information Resilience Council Agency Kick-Off|🟠 Briefer - Information Resilience Council Agency Kick-Off]] — *Briefer* · 5 mentions
+    - …Development Objectives, or even create backsliding. 11 **— Page 28 · OCR —** (S USAID USAtC FROM THE AMERICAN PEOPLE **Ukraine** & Belarus Risk: Russia's malign influence, including its ongoing, full-scale invasion, could lead to greater political,…
+- 2 Aug 2022 · [[Email - USAID-YouTube Call on 'Creative Cohorts' Concept|🟠 Email - USAID-YouTube Call on 'Creative Cohorts' Concept]] — *Email thread* · 1 mention
+    - …2 —** Thanks for your email this morning! I'd like to connect you directly to our Country Representatives for **Ukraine** and Moldova, Shadrach Ludeman and Ben Long (in copy here). Do any of the following dates/times work for you? They…
+- 3 Oct 2022 · [[Email - USAID-YouTube Call to Discuss Creator List|🟠 Email - USAID-YouTube Call to Discuss Creator List]] — *Email thread* · 1 mention
+    - …&lt;amalessa@usaid.gov> wrote: Hi Josh and Meredith, Thanks again for our call earlier this month! Our programs in **Ukraine** and Moldova compiled a list of YouTube creators who we think could benefit from training and support. It's a diverse…
+- 25 Oct 2022 · [[Session Design - Democracy and Anticorruption- Backsliding and Opportunities (MD Conference)|🟠 Session Design - Democracy and Anticorruption: Backsliding and Opportunities (MD Conference)]] — *Briefer* · 2 mentions
+    - …Agency's largest and most sensitive missions, including Afghanistan, Belarus, Moldova, West Bank/Gaza, Serbia, and **Ukraine**. Prior to joining USAID in 2002, Mr. Wiebler led Freedom House’s Budapest Regional Office for seven years, spearheading…
+- 26 Oct 2022 · [[Presentation - IR Council Programming Working Group Goal Brainstorm (Oct 2022-Jan 2023)|🟠 Presentation - IR Council Programming Working Group Goal Brainstorm (Oct 2022-Jan 2023)]] — *Presentation* · 3 mentions
+    - …– do we have indicators or proxy indicators – are there case studies we could extrapolate from? Look at L2D in **Ukraine** – triage information from different sources. It’s hard to show attribution and causation. Ukraine has had 30+…
+- Dec 2022 · [[Authoritarianism Reading List (Dec 2022)|🟠 Authoritarianism Reading List (Dec 2022)]] — *Reading list* · 5 mentions
+    - …global erosion of democracy the last 15+ years. He then goes on to discuss the impact of Russia’s invasion of **Ukraine** on the liberal world order. Although he acknowledges that it is early days yet, he argues that the unprecedented…
+- 6 Dec 2022 · [[Presentation - IR Council Briefing (SBU, Dec 2022)|🟠 Presentation - IR Council Briefing (SBU, Dec 2022)]] — *Presentation* · 2 mentions
+    - …assistance, and put out a detailed press release that went viral. – Voice of America Bambara radio show about **Ukraine** supplemental. – Kept up a social media drumbeat. • Despite this, Malian public approval of the United States is…
+- 6 Dec 2022 · [[Presentation - IR Council Briefing to DA Coleman (Dec 2022, Copy)|🟠 Presentation - IR Council Briefing to DA Coleman (Dec 2022, Copy)]] — *Presentation* · 2 mentions
+    - …assistance, and put out a detailed press release that went viral. – Voice of America Bambara radio show about **Ukraine** supplemental. – Kept up a social media drumbeat. • Despite this, Malian public approval of the United States is…
+- 7 Dec 2022 · [[Alphabet Global Election Protection - Lessons Learned Brief (Dec 2022)|🟠 Alphabet Global Election Protection - Lessons Learned Brief (Dec 2022)]] — *Meeting notes* · 1 mention
+    - …the US; most of what Alphabet saw were narratives that were tangentially related to other ongoing crises (like **Ukraine**) and linked to videos already published. • (SBU) Alphabet complements its policy and authoritative content work…
+- 2023 · [[Big Tech Engagement Action Plan (Russia)|🟠 Big Tech Engagement Action Plan (Russia)]] — *Policy draft* · 1 mention
+    - …content to lead into propaganda narratives (such as news about holiday payments to mobilized people fighting in **Ukraine** that highlights Putin's so-called achievements) continues to be recommended to millions of people daily. Recommendation:…
+- 10 Jan 2023 · [[Democratic Openings FY23 Country List (SEGA Work Order 3)|🟠 Democratic Openings FY23 Country List (SEGA Work Order 3)]] — *Report* · 36 mentions
+    - …The seven countries removed from consideration were Hungary, India, Mauritius, Pakistan, Poland, Slovenia, and **Ukraine**. USAID.GOV USAID SEGA DEMOCRATIC OPENINGS \| 6 **— Page 12 —** LIST OF POTENTIAL DEMOCRATIC OPENINGS, RANKED BY…
+- Mar 2023 · [[Concept Note - Disinformation Pilot Campaigns (Mar 2023)|🟠 Concept Note - Disinformation Pilot Campaigns (Mar 2023)]] — *Concept note* · 2 mentions
+    - …Country/Region Strategic Importance Disinformation DOC Threat/Issues Capacity Western Balkans ● Russia’s War on **Ukraine** Solomon Islands ● Increasing PRC influence ● anti-USG messages are numerous ● Losing this space rapidly ● USAID…
+- 27 Mar 2023 · [[Briefer - AA Schiffer at Internal Webinar on Disinformation as Foreign Malign Influence in E&E and Asia (Mar 2023)|🟠 Briefer - AA Schiffer at Internal Webinar on Disinformation as Foreign Malign Influence in E&E and Asia (Mar 2023)]] — *Briefer* · 3 mentions
+    - …Page 5 —** DRAFT world. Russia also influences the media environment in Asia. For the Kremlin, its invasion of **Ukraine** has led to both an increase of its efforts to manipulate the narrative to its advantage and in some cases, to…
+- 20 Apr 2023 · [[Notes - USG Meeting with YouTube on Violence and Atrocity Prevention Pilot (Apr 2023)|🟠 Notes - USG Meeting with YouTube on Violence and Atrocity Prevention Pilot (Apr 2023)]] — *Meeting notes* · 1 mention
+    - …approach in Brazil but still couldn’t predict the level of violence ○ YouTube has a Major Event Policy - Holocaust, **Ukraine**, mass/school shootings, etc. allows YouTube to remove content that claims the event didn’t happen ○ Working together…
+- May 2023 · [[Memo - Information Resilience Mission Findings Read-Out (Backup Draft, May 2023)|🟠 Memo - Information Resilience Mission Findings Read-Out (Backup Draft, May 2023)]] — *Report* · 5 mentions
+    - …Russia commands the attention of the economy. Uses media might and reach to promulgate its narratives: U.S. bad, **Ukraine** bad, democracy, human rights bad, etc. ● Hard to establish positive democratic messaging given Russia’s relentless…
+- May 2023 · [[Trip Report - Counselor White to Brussels and the Middle East (May 2023)|🟠 Trip Report - Counselor White to Brussels and the Middle East (May 2023)]] — *Report* · 2 mentions
+    - …Jordan’s digital ecosystem and how bilateral MOU goals and benchmarks help to advance digital democracy. Similar to **Ukraine**’s Diia app, Jordan also has an app through which citizens can access most of the government services that they…
+- Jun 2023 · [[DRI Information Resilience Workplan and Calendar (Jun-Dec 2023)|🟠 DRI Information Resilience Workplan and Calendar (Jun-Dec 2023)]] — *Policy draft* · 1 mention
+    - …preliminary research typology and updates on their review of programs and give status updates for the 7 case studies – **Ukraine**, Serbia, Georgia, Indonesia, Nicaragua, ???, Tanzania, Libya June 19 – All KIIs by NORC were done by June 19th.…
+- 8 Jun 2023 · [[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)|🟠 Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]] — *Memo* · 4 mentions
+    - …Kenya Azerbaijan India Mali Georgia Indonesia Uganda Macedonia Kazakhstan Moldova Philippines Serbia Tajikistan **Ukraine** Uzbekistan MENA Iraq Libya LAC El Salvador Peru **— Page 11 · OCR —** Mission Consultations Core Questions: Mission…
+- 6 Sep 2023 · [[Talking Points - NORC Program Review Findings for Vera Zakem at OGP Conference (Sep 2023)|🟠 Talking Points - NORC Program Review Findings for Vera Zakem at OGP Conference (Sep 2023)]] — *Talking points* · 10 mentions
+    - …disengagement, distrust in political institutions, distrust in the media. ● Building on its long history of programming in **Ukraine**’s media environment, USAID’s Media Program in Ukraine (MPU) has contributed to a number of standout successes.…
+- 13 Sep 2023 · [[BCL - Vera Zakem Meeting with GEC Special Envoy Jamie Rubin (Sep 2023)|🟠 BCL - Vera Zakem Meeting with GEC Special Envoy Jamie Rubin (Sep 2023)]] — *Briefer* · 1 mention
+    - …Russian and PRC state-backed messengers continue to spread disinformation on food insecurity related to the war in **Ukraine**. This disinformation is particularly targeted at African populations via social media. GEC has reported on these…
+- Nov 2023 · [[Planning and Run of Show - DRI Tuesday Group Talk on IIR Stocktaking Review (Nov 2023)|🟠 Planning and Run of Show - DRI Tuesday Group Talk on IIR Stocktaking Review (Nov 2023)]] — *Briefer* · 1 mention
+    - …experience in Bangladesh, Bosnia and Herzegovina, Hungary, Jordan, Mozambique, North Macedonia, Serbia, Somalia, **Ukraine**, and Zimbabwe as well on many global/international advocacy and network projects. Abbott has worked on projects…
+- 2024 · [[Draft Outline - Information Integrity and Resilience Technical Update (Disinformation Primer Update, 2024)|🟠 Draft Outline - Information Integrity and Resilience Technical Update (Disinformation Primer Update, 2024)]] — *Policy draft* · 1 mention
+    - …am Mission Central Asia Sahel 12/11/23 8:00 am 12/12/23 8:00 am 12/13/23 9:00 am 12/13/23 4:00 pm West Africa **Ukraine** Zimbabwe Nicaragua/El Salvador 12/13/23 8:00 pm 12/18/23 8:00 pm 12/21/23 9:00 am (TBC) Philippines Indonesia…
+- 2024 · [[IIR Primer Draft - Information Integrity and Resilience in Electoral Processes|🟠 IIR Primer Draft - Information Integrity and Resilience in Electoral Processes]] — *Policy draft* · 1 mention
+    - …Example: USAID has supported citizen election observation groups in several countries, including Nepal, Georgia, and **Ukraine**, to develop innovative methods and tools for monitoring information manipulation in elections. ● Example: USAID…
+- 2024 · [[IRC Campaigns Report (Draft)|🟠 IRC Campaigns Report (Draft)]] — *Report* · 1 mention
+    - …other pieces of content is unlikely to markedly change one's opinion. ● Fewer people believed Russia’s war in **Ukraine** caused the food crisis after the campaign than before it. This could be a result of decreased news reporting on…
+- Jan 2024 · [[Belarusian Independent Media and BigTech - Briefing Paper (Jan 2024)|🟠 Belarusian Independent Media and BigTech - Briefing Paper (Jan 2024)]] — *Report* · 7 mentions
+    - …society The actions of the Belarusian authorities after August 2020 in Belarus and the full scale invasion of **Ukraine** unleashed by Russia have completely reshaped the Belarusian media market. The regime pursues unrelenting and systemic…
+- 19 Mar 2024 · [[Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024)|🟠 Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024)]] — *Briefer* · 1 mention
+    - …manipulation monitoring efforts by citizen election observer groups in several countries, including Nepal, Georgia, and **Ukraine**. ○ Third, we are supporting independent media and civil society to increase the supply of accurate information,…
+- 23 Jul 2024 · [[Briefer - Administrator Power at IRC Senior-Level Meeting and IIR Guidance Launch (Jul 2024)|🟠 Briefer - Administrator Power at IRC Senior-Level Meeting and IIR Guidance Launch (Jul 2024)]] — *Briefer* · 1 mention
+    - …— and in light of advances in generative Artificial Intelligence, ongoing conflicts such as those in Gaza and **Ukraine**, and increasingly polarized societies — this work is perhaps more important now than ever, and demand is increasing…
+- 1 Oct 2024 · [[Info Memo - Strategic Communications Campaign Outcomes in Kenya, Nepal, Serbia and Solomon Islands (DAPP Queries, Oct 2024)|🟠 Info Memo - Strategic Communications Campaign Outcomes in Kenya, Nepal, Serbia and Solomon Islands (DAPP Queries, Oct 2024)]] — *Memo* · 1 mention
+    - …Sensitive But Unclassified (SBU) address information manipulation as part of their existing programs. Programs in **Ukraine**, Georgia, Sudan, Mali, and other countries also demonstrate the positive impact that targeted communications campaigns…
+- 1 Oct 2024 · [[Report - IRC Strategic Communications Campaigns Summary Report (Oct 2024, Final Layout)|🟠 Report - IRC Strategic Communications Campaigns Summary Report (Oct 2024, Final Layout)]] — *Report* · 1 mention
+    - …messaging, including value-based narratives on democracy to address information manipulation work. Programs in **Ukraine**, Georgia, Sudan, Mali, and other countries also demonstrate the positive impact that targeted communications campaigns…
+- 1 Oct 2024 · [[Report - Information Resilience Council Strategic Communications Campaigns Summary (Oct 2024)|🟠 Report - Information Resilience Council Strategic Communications Campaigns Summary (Oct 2024)]] — *Report* · 1 mention
+    - …Sensitive But Unclassified (SBU) address information manipulation as part of their existing programs. Programs in **Ukraine**, Georgia, Sudan, Mali, and other countries also demonstrate the positive impact that targeted communications campaigns…
+- 22 Nov 2024 · [[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID|🟠 FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]] — *Talking points* · 4 mentions
+    - …that the United States and many other countries have imposed in response to Russia’s horrific aggression against **Ukraine**.” → Content examples: Russian Embassy in Kenya on Twitter; Sputnik Turkiye (SBU) The response: Please see here.…
+
+**OIG reports (6)**
+
+- 27 Sep 2023 · [[Referral Memo - Currency Exchange Arbitrage in Complex Emergencies, Sep 2023|🔍 Referral Memo - Currency Exchange Arbitrage in Complex Emergencies, Sep 2023]] — *Referral memorandum (situation alert)* · 1 mention
+    - …Ethiopia, Horn of Africa, Iraq, Lake Chad Basin, Libya, Mali, Pakistan, Philippines, South Sudan, Sudan, Syria, **Ukraine**, and Yemen. 3 **— Page 4 —** Conclusion The allowance of currency arbitrage without transparency and oversight…
+- 9 Mar 2026 · [[5-000-26-001-P - Philippines Asset Disposition for Terminated Awards|🔍 5-000-26-001-P - Philippines Asset Disposition for Terminated Awards]] — *Audit (performance)* · 1 mention
+    - …\$600 1 The other seven audits cover USAID missions for Egypt, El Salvador, Haiti, Pakistan, Southern Africa, and **Ukraine**, and the Regional Development Mission for Asia located in Thailand. 2 We selected the awards based on their high…
+- 11 Mar 2026 · [[5-000-26-002-P - Thailand Asset Disposition for Terminated Awards|🔍 5-000-26-002-P - Thailand Asset Disposition for Terminated Awards]] — *Audit (performance)* · 1 mention
+    - …methodology. 1 The other seven audits cover USAID missions for Egypt, El Salvador, Haiti, Pakistan, Southern Africa, **Ukraine**, and the Philippines. 2 USAID/RDMA was a regional mission with awards in multiple Asian countries; however, our…
+- 31 Mar 2026 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …State OIG request for information, 4/6/2026. 252. U.S. Mission to the UN in Rome, cable, “WFP Hotspots Update: **Ukraine**, Gaza, South Sudan, Sudan, Yemen, Syria, Madagascar, DRC, Haiti, Burkina Faso, and Kenya,” 26 UN ROME 44, 2/20/2026.…
+- 22 Apr 2026 · [[4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards|🔍 4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards]] — *Audit (performance)* · 1 mention
+    - …2025. 2 The other seven audits cover USAID missions for Egypt, El Salvador, Haiti, Pakistan, the Philippines, **Ukraine** and the Regional Development Mission for Asia located in Thailand. 3 USAID/SA was based in Pretoria, South Africa,…
+- 16 Nov 2026 · [[0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements|🔍 0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements]] — *Audit (financial statements)* · 14 mentions
+    - …include the Israel Loan Guarantee Program and the Extraordinary Revenue Acceleration (ERA) Loan Guarantee for **Ukraine**. ● Israel Loan Guarantee Program Congress authorized the Israel Loan Guarantee Program in Section 226 of the Foreign…
 
 ## Organizations
 - [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (10)
@@ -96,28 +230,11 @@ mind_maps: ["[[Black Rock]]"]
 - [[Fact-Checking|🟣 Fact-Checking]] (4)
 - [[Hate Speech & Harmful Speech|🟣 Hate Speech & Harmful Speech]] (3)
 
-## Mind maps
-- [[Black Rock|⚪ Black Rock]]
-
-## Reports
-
-- 24 Sep 2019 · [[Cyber Espionage Through Botnets (Security Journal)|📑 Cyber Espionage Through Botnets (Security Journal)]] — Academic article (peer-reviewed, open access)
-
 ## Media based here
 [[Detector Media|📰 Detector Media]], [[Euromaidan Press|📰 Euromaidan Press]], [[Hromadske|📰 Hromadske]], [[Institute of Mass Information|📰 Institute of Mass Information]], [[Interfax-Ukraine|📰 Interfax-Ukraine]], [[Roman Tsymbalyuk|📰 Roman Tsymbalyuk]], [[StopFake|📰 StopFake]], [[Suspilne (UA-PBC)|📰 Suspilne (UA-PBC)]], [[Texty.org|📰 Texty.org]], [[UkraineWorld|📰 UkraineWorld]], [[Volodymyr Yermolenko|📰 Volodymyr Yermolenko]], [[VoxCheck|📰 VoxCheck]]
 
 ## Social media
 - **Programs, accounts and influencers here:** [[Anatoly Shariy|📱 Anatoly Shariy]], [[Media Program in Ukraine (MPU)|📱 Media Program in Ukraine (MPU)]], [[Twitter Spaces Event with Administrator Power (May 2022)|📱 Twitter Spaces Event with Administrator Power (May 2022)]], [[Unscammed|📱 Unscammed]]
-
-## OIG reports
-
-- Dec 2023 · [[Fraud Alert - Conflicts of Interest in USAID's Ukraine Response, Dec 2023|🔍 Fraud Alert - Conflicts of Interest in USAID's Ukraine Response, Dec 2023]] — Fraud alert
-- 3 Mar 2026 · [[9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund|🔍 9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund]] — Audit (performance)
-- Jan–Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — Special Inspector General quarterly report to Congress
-- Apr–Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — Special Inspector General quarterly report to Congress
-- 24 Aug 2026 · [[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs|🔍 8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]] — Information brief
-- 29 Oct 2026 · [[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future|🔍 E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]] — Information brief (lessons learned)
-- 3 Nov 2026 · [[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards|🔍 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]] — Evaluation
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

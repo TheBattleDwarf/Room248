@@ -19,6 +19,7 @@ pages: 3
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/severance"]
 line_items: ["[[Line Item - Severance paid to terminated local staff (approximately USD 10 million) - Mozambique and Philippines]]"]
+countries_mentioned: ["[[El Salvador]]", "[[Mozambique]]", "[[United States]]"]
 compiled: "2026-11-29"
 ---
 
@@ -65,6 +66,11 @@ Each linked note is tagged `#oig/severance` and lists this report in its OIG rep
 
 ## Passing mentions (not tagged)
 - Mozambique (no vault note)
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[El Salvador|🟢 El Salvador]] (1), [[Mozambique|🟢 Mozambique]] (13), [[United States|🟢 United States]] (7)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

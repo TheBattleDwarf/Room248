@@ -12,6 +12,7 @@ source_file: "a-aid-mdm-memo-es-88e831293f3e.pdf"
 pages: 5
 text_extraction: "PDF text layer"
 tags: ["document", "memo"]
+countries_mentioned: ["[[Georgia]]", "[[United States]]"]
 compiled: "2026-11-27"
 states: ["[[Washington, D.C.]]"]
 ---
@@ -33,6 +34,11 @@ states: ["[[Washington, D.C.]]"]
 
 ## Organizations
 [[USAID DDI-DRG|🔵 USAID DDI/DRG]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Georgia|🟢 Georgia]] (1), [[United States|🟢 United States]] (1)
 
 ## Topics
 [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]], [[Platform Engagement|🟣 Platform Engagement]]

@@ -3,6 +3,9 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Europe & Eurasia"
 document_count: 5
+subject_count: 5
+mention_count: 18
+mentioned_in: ["[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Talking Points - Vera Zakem for MDM Webinar (Mar 2023)]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[Info Memo Draft - Digital Democracy Update (Jun 2023)]]", "[[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]]", "[[Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023)]]", "[[NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)]]", "[[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]]", "[[Email - Comments Requested, DRG LER II IIR Program Review Final Draft (NORC, Oct 2023)]]", "[[Planning and Run of Show - DRI Tuesday Group Talk on IIR Stocktaking Review (Nov 2023)]]", "[[IIR Primer Draft - Information Integrity and Resilience in Electoral Processes]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
 tags: ["country", "europe-eurasia"]
 line_items: ["[[Line Item - Balkan Media Assistance Program Forward (USD 10 million) - Western Balkans]]", "[[Line Item - YouThink (North Macedonia) (USD 4.4 million) - North Macedonia]]", "[[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions]]"]
 compiled: "2026-11-27"
@@ -10,14 +13,63 @@ compiled: "2026-11-27"
 
 # 🟢 North Macedonia
 
-> Europe & Eurasia. Named in 5 documents.
+> Europe & Eurasia. Subject of 5 notes; mentioned in 18 others.
 
-## Documents
+## Subject of
+Notes that are about North Macedonia: tagged with it when they were compiled, or named in the title.
+
+**Documents (5)**
+
 - May 2021 · [[Disinformation Activity Data Sheet (Agency Inventory)|🟠 Disinformation Activity Data Sheet (Agency Inventory)]] — *Spreadsheet*
 - 4 Oct 2022 · [[Email - Re- FOUO Update on USAID's Information Resilience Council (E&E, Oct 2022)|🟠 Email - Re: FOUO Update on USAID's Information Resilience Council (E&E, Oct 2022)]] — *Email thread*
 - 2023 · [[Talking Points - Vera Zakem for Administrator's Mission Director Meeting (Digital Democracy, 2023)|🟠 Talking Points - Vera Zakem for Administrator's Mission Director Meeting (Digital Democracy, 2023)]] — *Talking points*
 - Mar 2023 · [[Presentation - Information Resilience Mission Consultations Findings, Recommendations and Next Steps|🟠 Presentation - Information Resilience Mission Consultations Findings, Recommendations and Next Steps]] — *Presentation*
 - Mar 2023 · [[Presentation - Mission Consultation PPT (Information Resilience Findings)|🟠 Presentation - Mission Consultation PPT (Information Resilience Findings)]] — *Presentation*
+
+## Mentioned in
+Notes that name North Macedonia in their text but are not about it. Each quotes the first mention.
+
+**Documents (16)**
+
+- Feb 2021 · [[USAID Disinformation Primer (Feb 2021, Public)|🟠 USAID Disinformation Primer (Feb 2021, Public)]] — *Report* · 2 mentions
+    - …this is the concerted response to the discovery of the websites traced to the village of Veles outside of Skopje, **Macedonia**, which showed how easy it was to exploit the digital advertising model to flood the news ecosystem with fabricated…
+- 22 Oct 2021 · [[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)|🟠 IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]] — *Report* · 1 mention
+    - …State of Georgia, USA, 2020 https://edition.cnn.com/2020/10/22/tech/ransomware-election-georgia/index.html and **North Macedonia**, 2019 https://www.osce.org/files/f/documents/1/7/428369_1.pdf 125 Bitdefender, More Evidence of APT Hackers-for-Hire…
+- 22 Feb 2022 · [[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)|🟠 Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]] — *Memo* · 3 mentions
+    - …and Eurasia Bureau. It operates in Albania, Armenia, Azerbaijan, Belarus, Bosnia-Herzegovina, Georgia, Kosovo, **North Macedonia**, Moldova, Montenegro, Serbia, and Ukraine, while also coordinating and leveraging ties to organizations and experts…
+- 1 Mar 2022 · [[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)|🟠 Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]] — *Briefer* · 1 mention
+    - …activities, as well as stand-alone programs, for example in Indonesia, Moldova, Armenia, Ukraine, Serbia, and **North Macedonia**. These programs not only strengthen critical thinking skills, but help audiences become more digitally savvy,…
+- Aug 2022 · [[Briefer - Information Resilience Council Agency Kick-Off|🟠 Briefer - Information Resilience Council Agency Kick-Off]] — *Briefer* · 1 mention
+    - …Trade Organization Trade Facilitation Agreement 10 **— Page 27 · OCR —** (S USAID USAtC FROM THE AMERICAN PEOPLE **North Macedonia** Risk: and the EU/Moldova Deep and Comprehensive Free Trade Agreement Promoting energy security against malign…
+- 10 Jan 2023 · [[Democratic Openings FY23 Country List (SEGA Work Order 3)|🟠 Democratic Openings FY23 Country List (SEGA Work Order 3)]] — *Report* · 1 mention
+    - …0.122 0.120 Egypt 0.117 0.123 Cameroon 0.113 0.126 Burundi 0.185 0.076 Austria 0.018 0.749 Turkey 0.116 0.115 **North Macedonia** 0.034 0.396 Kuwait 0.048 0.272 COMBINED SCORES 0.146 0.145 0.144 0.143 0.143 0.142 0.142 0.142 0.141 0.140 0.138…
+- 27 Mar 2023 · [[Talking Points - Vera Zakem for MDM Webinar (Mar 2023)|🟠 Talking Points - Vera Zakem for MDM Webinar (Mar 2023)]] — *Talking points* · 1 mention
+    - …are undertaking pilots in Serbia and Zambia, and are now expanding to a number of countries globally (Gambia, **North Macedonia**, Indonesia, Colombia, Dominican Republic, Kenya, and the Association of Southeast Asian Nations (ASEAN) ). **—…
+- 8 Jun 2023 · [[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)|🟠 Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]] — *Memo* · 2 mentions
+    - …\$12 million in field allowances for Regional Development Mission for Asia, Colombia, Dominican Republic, Kenya, **North Macedonia**, Serbia, Gambia, and Zambia. POTENTIAL AREAS OF FRONT OFFICE ENGAGEMENT ● In December 2022 the CDDRO submitted…
+- 8 Jun 2023 · [[Info Memo Draft - Digital Democracy Update (Jun 2023)|🟠 Info Memo Draft - Digital Democracy Update (Jun 2023)]] — *Memo* · 1 mention
+    - …\$12 million in field allowances for Regional Development Mission for Asia, Colombia, Dominican Republic, Kenya, **North Macedonia**, Serbia, Gambia, and Zambia. POTENTIAL AREAS OF FRONT OFFICE ENGAGEMENT ● In December 2022 the CDDRO submitted…
+- 9 Jun 2023 · [[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)|🟠 Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]] — *Briefer* · 4 mentions
+    - …interlay with online hate and harassment? Background and Possible Issues: Many of these Missions on this call (**Macedonia**, Moldova, Serbia, Ukraine, Indonesia, Central Asia, Philippines, Uganda, Mali, Libya, El Salvador, and Peru) were…
+- 16 Jun 2023 · [[Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023)|🟠 Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023)]] — *Briefer* · 1 mention
+    - …\$12 million in field allowances for Regional Development Mission for Asia, Colombia, Dominican Republic, Kenya, **North Macedonia**, Serbia, Gambia, and Zambia. POTENTIAL AREAS OF FRONT OFFICE ENGAGEMENT ● In December 2022 the CDDRO submitted…
+- 7 Jul 2023 · [[NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)|🟠 NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)]] — *Report* · 7 mentions
+    - …divides and polarizes, resulting in increased resilience to disinformation and efforts to undermine democracy. (**North Macedonia**, YouThink) 2. Systemic and organizational support to media. Programs sometimes draw an explicit link between audience…
+- 14 Aug 2023 · [[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)|🟠 NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]] — *Report* · 8 mentions
+    - …Media Initiatives and Partnerships Support (MIPS); Strengthening Media Systems; Media Innovation Activity (MIA) N. **Macedonia** YouThink Moldova Media Enabling Democracy, Inclusion, and Accountability in Moldova (Media-M) Kyrgyz Rep. Cultivating…
+- 6 Oct 2023 · [[Email - Comments Requested, DRG LER II IIR Program Review Final Draft (NORC, Oct 2023)|🟠 Email - Comments Requested, DRG LER II IIR Program Review Final Draft (NORC, Oct 2023)]] — *Email thread* · 1 mention
+    - …this...easier to talk!) Minor point, but pages 31 on evidence of meanintful GESI incorporation didn't include YouThink in **North Macedonia** in the text box, which I found odd...perhaps an oversight? Overall, I found this version to be FAR more nuanced…
+- Nov 2023 · [[Planning and Run of Show - DRI Tuesday Group Talk on IIR Stocktaking Review (Nov 2023)|🟠 Planning and Run of Show - DRI Tuesday Group Talk on IIR Stocktaking Review (Nov 2023)]] — *Briefer* · 1 mention
+    - …to Development. Abbott has work experience in Bangladesh, Bosnia and Herzegovina, Hungary, Jordan, Mozambique, **North Macedonia**, Serbia, Somalia, Ukraine, and Zimbabwe as well on many global/international advocacy and network projects. Abbott…
+- 2024 · [[IIR Primer Draft - Information Integrity and Resilience in Electoral Processes|🟠 IIR Primer Draft - Information Integrity and Resilience in Electoral Processes]] — *Policy draft* · 2 mentions
+    - …the demand for high-quality information, particularly in periods leading up to elections. ● Example: YouThink in **North Macedonia** seeks to increase youths’ resilience towards disinformation campaigns and political manipulation by enhancing…
+
+**OIG reports (2)**
+
+- 31 Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — *Special Inspector General quarterly report to Congress* · 1 mention
+    - …31,298,949.63 Lithuania 30,765,337.00 Croatia 17,649,000.00 Estonia 11,640,000.00 Latvia 8,374,900.00 Iceland 6,671,719.44 **North Macedonia** 1,000,000.00 Undisclosed 1,170,000.00 TOTAL \$4,151,515,848.52 Source: OUSW(C), response to DoW OIG request for…
+- 30 Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — *Special Inspector General quarterly report to Congress* · 3 mentions
+    - …readiness TROJAN FOOTPRINT 26 May 11–21 Bulgaria, Croatia, Estonia, Georgia, Greece, Hungary, Lithuania, Latvia, **North Macedonia**, Poland, and Romania Led by U.S. Special Operations Command Europe 960 participants from the United States 2,000…
 
 ## Organizations
 - [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (4)

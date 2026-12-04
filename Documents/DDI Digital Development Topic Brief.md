@@ -13,6 +13,7 @@ pages: 4
 text_extraction: "PDF text layer"
 tags: ["document", "briefer"]
 line_items: ["[[Line Item - DDI Technology Division digital programming budget (less than USD 5 million) - Global]]", "[[Line Item - Digital Strategy budget requests (upwards of USD 82 million per year) - Global]]", "[[Line Item - Broadband financing gap in Africa (over USD 100 billion) - Africa]]"]
+countries_mentioned: ["[[China]]", "[[India]]", "[[Liberia]]", "[[United States]]"]
 compiled: "2026-11-27"
 financial_institutions: ["[[Mastercard]]", "[[World Bank]]"]
 ---
@@ -34,6 +35,11 @@ financial_institutions: ["[[Mastercard]]", "[[World Bank]]"]
 
 ## Organizations
 [[USAID DDI-ITR Technology Division|🔵 USAID DDI/ITR Technology Division]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[China|🟢 China]] (3), [[India|🟢 India]] (1), [[Liberia|🟢 Liberia]] (1), [[United States|🟢 United States]] (2)
 
 ## Topics
 [[Digital Democracy|🟣 Digital Democracy]], [[Democratic Backsliding & Authoritarianism|🟣 Democratic Backsliding & Authoritarianism]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]]

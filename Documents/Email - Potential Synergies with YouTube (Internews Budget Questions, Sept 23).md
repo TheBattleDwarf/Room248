@@ -13,6 +13,7 @@ pages: 6
 text_extraction: "PDF text layer + OCR (1 page)"
 tags: ["document", "email-thread"]
 line_items: ["[[Line Item - YouTube funding for the Internews-RDMA concept (approximately USD 170K) - Asia]]"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 states: ["[[Washington, D.C.]]"]
 social_media: ["[[Facebook]]", "[[YouTube]]"]
@@ -38,6 +39,11 @@ social_media: ["[[Facebook]]", "[[YouTube]]"]
 
 ## Countries
 [[Thailand|🟢 Thailand]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (1)
 
 ## Topics
 [[Independent Media|🟣 Independent Media]], [[Platform Engagement|🟣 Platform Engagement]]

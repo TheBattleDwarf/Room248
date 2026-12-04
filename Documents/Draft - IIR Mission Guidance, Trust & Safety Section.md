@@ -14,6 +14,7 @@ pages: 3
 text_extraction: "PDF text layer"
 tags: ["document", "policy-draft", "batch-2"]
 batch: 2
+countries_mentioned: ["[[Burma]]"]
 compiled: "2026-12-03"
 states: ["[[Missouri]]"]
 social_media: ["[[Facebook]]", "[[Twitter]]", "[[Meta Trusted Partner Program]]"]
@@ -38,6 +39,11 @@ social_media: ["[[Facebook]]", "[[Twitter]]", "[[Meta Trusted Partner Program]]"
 
 ## Countries
 [[United States|🟢 United States]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Burma|🟢 Burma]] (1)
 
 ## Topics
 [[Content Moderation|🟣 Content Moderation]], [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]], [[Platform Engagement|🟣 Platform Engagement]], [[Human Rights Defenders & Civic Space|🟣 Human Rights Defenders & Civic Space]], [[Child Online Safety|🟣 Child Online Safety]]

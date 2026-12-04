@@ -19,6 +19,7 @@ pages: 1
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/inv-17-0186"]
 line_items: ["[[Line Item - USAID project in Africa under investigation (17-0186) (USD 4.7M) - Africa]]"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-29"
 ---
 
@@ -45,6 +46,11 @@ compiled: "2026-11-29"
 Each linked note is tagged `#oig/inv-17-0186` and lists this report in its OIG reports section.
 
 **Related OIG reports:** [[Investigative Summary 22-0646 - MCC Senior Executive Failed to Report Robbery and Extortion|🔍 Investigative Summary 22-0646 - MCC Senior Executive Failed to Report Robbery and Extortion]]  
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (1)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

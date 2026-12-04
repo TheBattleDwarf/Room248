@@ -3,6 +3,9 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Asia"
 document_count: 20
+subject_count: 21
+mention_count: 18
+mentioned_in: ["[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[Email - Disinformation (Raising MDM to the Administrator)]]", "[[Email - Great Talking to You (GDI and USAID, July 2022)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[Email - Meeting Request- Ayesha Hashem, Head of Meta's Afghanistan Policy]]", "[[Email - Re- ACTION- Strategic Comms for Bright Spots (Zambia, Nov 2022)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Information Integrity and Resilience OKRs (Jan 2023)]]", "[[BCL - Vera Zakem Meeting with GEC Special Envoy Jamie Rubin (Sep 2023)]]", "[[Talking Points - Agency Information Integrity and Resilience OKRs Session (Sep 2023)]]", "[[Talking Points - Vera Zakem at the Policy Advisory Council on IIR Position Paper]]", "[[IIR Primer Draft - Information Integrity and Resilience in Electoral Processes]]", "[[IIR Primer Section - Regional Best Practices]]", "[[Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024)]]", "[[Briefer - Administrator Power Remarks at IRC Senior-Level Meeting (Final, Jul 2024)]]", "[[Briefer - Administrator Power at IRC Senior-Level Meeting and IIR Guidance Launch (Jul 2024)]]", "[[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]]"]
 tags: ["country", "asia", "oig/third-party-monitoring"]
 oig_reports: ["[[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]]"]
 line_items: ["[[Line Item - Nepal Hydropower Development Project investment (more than USD 1.7 billion) - Nepal]]", "[[Line Item - Next-phase reputation campaigns, per-country allocation (up to USD 80,000 per country) - Nepal, Serbia and Solomon Islands]]", "[[Line Item - IRC strategic communications campaigns, front-office total (USD 299,000) - Kenya, Serbia, Nepal and Solomon Islands]]", "[[Line Item - Nepal strategic communications campaign (USD 207,638) - Nepal]]", "[[Line Item - USAID-Nepal boosted Facebook posts (USD 3,725) - Nepal]]", "[[Line Item - MCC Nepal Compact (USD 500 million) - Nepal]]", "[[Line Item - Government of Nepal contribution to the MCC compact (USD 130 million) - Nepal]]"]
@@ -11,9 +14,13 @@ compiled: "2026-11-27"
 
 # 🟢 Nepal
 
-> Asia. Named in 20 documents.
+> Asia. Subject of 21 notes; mentioned in 18 others.
 
-## Documents
+## Subject of
+Notes that are about Nepal: tagged with it when they were compiled, or named in the title.
+
+**Documents (20)**
+
 - 15 Nov 2021 · [[AEO Presentation - How Information Disorder Destabilizes Democracy (Asia-Pacific)|🟠 AEO Presentation - How Information Disorder Destabilizes Democracy (Asia-Pacific)]] — *Presentation*
 - 22 Feb 2022 · [[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)|🟠 Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]] — *Memo*
 - 4 Oct 2022 · [[Email - Re- Guidance for Field Missions on Disinformation Campaigns (Nepal Fake USAID Documents, Oct 2022)|🟠 Email - Re: Guidance for Field Missions on Disinformation Campaigns (Nepal Fake USAID Documents, Oct 2022)]] — *Email thread*
@@ -34,6 +41,55 @@ compiled: "2026-11-27"
 - 30 Oct 2024 · [[Response to Deputy Administrator's Questions on Strategic Communications Campaign Outcomes (Oct 2024)|🟠 Response to Deputy Administrator's Questions on Strategic Communications Campaign Outcomes (Oct 2024)]] — *Memo*
 - 15 Nov 2024 · [[Email - IIR Campaign Report (Final IRC Comms Campaign Report, Nov 2024)|🟠 Email - IIR Campaign Report (Final IRC Comms Campaign Report, Nov 2024)]] — *Email thread*
 - 3 Jan 2025 · [[Email - IRC Strategic Communications Report to CPS (Vera Zakem's Departure, Jan 2025)|🟠 Email - IRC Strategic Communications Report to CPS (Vera Zakem's Departure, Jan 2025)]] — *Email thread*
+
+**OIG reports (1)**
+
+- 29 Oct 2026 · [[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future|🔍 E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]] — *Information brief (lessons learned)*
+
+## Mentioned in
+Notes that name Nepal in their text but are not about it. Each quotes the first mention.
+
+**Documents (17)**
+
+- May 2021 · [[Disinformation Activity Data Sheet (Agency Inventory)|🟠 Disinformation Activity Data Sheet (Agency Inventory)]] — *Spreadsheet* · 2 mentions
+    - …Activity Name: Asia Emerging Opportunities; \# 1011.1017 OU of issue Asia Bureau Case Studies (Kyrgyz Republic, **Nepal**, Country of Activity: Papua New Guinea, and Thailand) Dates of Activity: December 2021 Funding Amount: Fiscal…
+- 18 Jan 2022 · [[Email - Disinformation (Raising MDM to the Administrator)|🟠 Email - Disinformation (Raising MDM to the Administrator)]] — *Email thread* · 10 mentions
+    - …probably a good idea to collect info on what we've actually done (if anything) in places like Ethiopia, Ukraine, and **Nepal** to counter disinformation. This would be mini-case studies to better understand what we do/ don't do. And then…
+- 14 Jul 2022 · [[Email - Great Talking to You (GDI and USAID, July 2022)|🟠 Email - Great Talking to You (GDI and USAID, July 2022)]] — *Email thread* · 1 mention
+    - …collaborate to help them. Looking forward to talking again! Zambia Malawi Tanzania Dominican Republic Ecuador Honduras **Nepal** Maldives Moldova Armenia -Johnny Walsh Deputy Assistant Administrator for Democracy, Human Rights, and Governance…
+- Aug 2022 · [[Briefer - Information Resilience Council Agency Kick-Off|🟠 Briefer - Information Resilience Council Agency Kick-Off]] — *Briefer* · 3 mentions
+    - …society and free media, including the GOI attempting to pre-approve specific implementers for USAID programs. **Nepal** Risk: If local organizations are awarded to implement USAID programs, then the GON and/or political parties may…
+- 29 Sep 2022 · [[Email - Meeting Request- Ayesha Hashem, Head of Meta's Afghanistan Policy|🟠 Email - Meeting Request: Ayesha Hashem, Head of Meta's Afghanistan Policy]] — *Email thread* · 2 mentions
+    - …Hashem is part of Meta’s APAC Public Policy Emerging Markets team where she leads Public Policy for Afghanistan and **Nepal**. Ayesha has been with Meta for almost four years, initially working on global content policy issues such as civic…
+- 16 Nov 2022 · [[Email - Re- ACTION- Strategic Comms for Bright Spots (Zambia, Nov 2022)|🟠 Email - Re: ACTION: Strategic Comms for Bright Spots (Zambia, Nov 2022)]] — *Email thread* · 2 mentions
+    - …info together on Zambia and Moldova, and then move on to the other joint PDD - Bright Spots countries (Malawi, **Nepal**, Armenia, the DR, and Ecuador)? On a related note, I'd love to learn more about the Information Resilience Council…
+- Dec 2022 · [[Authoritarianism Reading List (Dec 2022)|🟠 Authoritarianism Reading List (Dec 2022)]] — *Reading list* · 1 mention
+    - …Opportunities Project. They analyzed the dynamics, causes, and potential solutions to disinformation in Kyrgyz Republic, **Nepal**, Papua New Guinea, and Thailand. Several common themes: historical perspective is important, the negative message…
+- 10 Jan 2023 · [[Democratic Openings FY23 Country List (SEGA Work Order 3)|🟠 Democratic Openings FY23 Country List (SEGA Work Order 3)]] — *Report* · 1 mention
+    - …0.311 0.093 Honduras 0.119 0.239 Congo 0.260 0.109 Singapore 0.085 0.332 Angola 0.146 0.190 Paraguay 0.065 0.426 **Nepal** 0.060 0.464 DR Congo 0.167 0.160 Argentina 0.037 0.658 Jordan 0.096 0.250 Vietnam 0.190 0.126 Uzbekistan 0.255…
+- 20 Jan 2023 · [[Information Integrity and Resilience OKRs (Jan 2023)|🟠 Information Integrity and Resilience OKRs (Jan 2023)]] — *Presentation* · 1 mention
+    - …reputational campaigns, increasing resilience to information manipulation ● 2.1.2.1: Launch Solomon Islands, Serbia, and **Nepal** in Q4 2023 - Q2 2024 LPA w/Missions completed funded Q4 23 - Q3 24 2.1.2 Set policy to establish a minimum of…
+- 13 Sep 2023 · [[BCL - Vera Zakem Meeting with GEC Special Envoy Jamie Rubin (Sep 2023)|🟠 BCL - Vera Zakem Meeting with GEC Special Envoy Jamie Rubin (Sep 2023)]] — *Briefer* · 1 mention
+    - …entire previous fiscal year on Facebook. ■ Our next set of campaigns will be in the Solomon Islands, Serbia, and **Nepal**. The campaigns will start in the coming months and into early 2024. ○ ASK: Can you share the latest update on…
+- 28 Sep 2023 · [[Talking Points - Agency Information Integrity and Resilience OKRs Session (Sep 2023)|🟠 Talking Points - Agency Information Integrity and Resilience OKRs Session (Sep 2023)]] — *Talking points* · 1 mention
+    - …entire previous fiscal year on Facebook. ■ Our next set of campaigns will be in the Solomon Islands, Serbia, and **Nepal**. The campaigns will start in the coming months and into early 2024. ■ I’ll turn to Lauren Shaw, Director of Intl…
+- Nov 2023 · [[Talking Points - Vera Zakem at the Policy Advisory Council on IIR Position Paper|🟠 Talking Points - Vera Zakem at the Policy Advisory Council on IIR Position Paper]] — *Talking points* · 1 mention
+    - …risk to the Agency. At USAID, for example, we have kicked off communications campaigns in the Solomon Islands, **Nepal**, and Serbia that will address specific needs. We had amazing success in our short campaign in Kenya on food security…
+- 2024 · [[IIR Primer Draft - Information Integrity and Resilience in Electoral Processes|🟠 IIR Primer Draft - Information Integrity and Resilience in Electoral Processes]] — *Policy draft* · 1 mention
+    - …malign actors. ● Example: USAID has supported citizen election observation groups in several countries, including **Nepal**, Georgia, and Ukraine, to develop innovative methods and tools for monitoring information manipulation in elections.…
+- 2024 · [[IIR Primer Section - Regional Best Practices|🟠 IIR Primer Section - Regional Best Practices]] — *Policy draft* · 3 mentions
+    - …service provision, and clarifies the benefits of civil society to a democracy would help counter disinformation.9 **Nepal** The USAID-supported SDR Tool identified the importance of building media literacy in Nepal. One specific track…
+- 19 Mar 2024 · [[Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024)|🟠 Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024)]] — *Briefer* · 2 mentions
+    - …information manipulation monitoring efforts by citizen election observer groups in several countries, including **Nepal**, Georgia, and Ukraine. ○ Third, we are supporting independent media and civil society to increase the supply of…
+- 23 Jul 2024 · [[Briefer - Administrator Power Remarks at IRC Senior-Level Meeting (Final, Jul 2024)|🟠 Briefer - Administrator Power Remarks at IRC Senior-Level Meeting (Final, Jul 2024)]] — *Briefer* · 7 mentions
+    - …communications strategy, LPA and DRG have worked with four USAID Missions (USAID/Kenya and East Africa, USAID/Serbia, USAID/**Nepal**, and USAID/Papua New Guinea, Solomon Islands, and Vanuatu) to launch strategic communications campaigns in countries…
+- 23 Jul 2024 · [[Briefer - Administrator Power at IRC Senior-Level Meeting and IIR Guidance Launch (Jul 2024)|🟠 Briefer - Administrator Power at IRC Senior-Level Meeting and IIR Guidance Launch (Jul 2024)]] — *Briefer* · 8 mentions
+    - …carrying out successful strategic communications campaigns in Kenya and Serbia — and with ongoing campaigns in **Nepal** and the Solomon Islands — to elevating USAID’s leadership on this topic at the NSC and the interagency … From…
+
+**OIG reports (1)**
+
+- 17 Sep 2026 · [[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards|🔍 8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]] — *Information brief* · 2 mentions
+    - …GAO's Center for Audit Excellence. It ended the awards for Armenia, the Dominican Republic, El Salvador, Georgia, **Nepal**, the Philippines and Zimbabwe after the January 2025 foreign-assistance pause. \#\# Considerations for the State…
 
 ## Organizations
 - [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]] (18)
@@ -77,10 +133,6 @@ compiled: "2026-11-27"
 
 ## Media based here
 [[Federation of Nepali Journalists|📰 Federation of Nepali Journalists]], [[Kanak Mani Dixit|📰 Kanak Mani Dixit]], [[Nepal Fact Check|📰 Nepal Fact Check]], [[Press Council of Nepal|📰 Press Council of Nepal]], [[Rudra Pangeni|📰 Rudra Pangeni]], [[The Kathmandu Post|📰 The Kathmandu Post]]
-
-## OIG reports
-
-- 29 Oct 2026 · [[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future|🔍 E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]] — Information brief (lessons learned)
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

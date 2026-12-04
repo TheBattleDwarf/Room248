@@ -13,6 +13,7 @@ pages: 13
 text_extraction: "PDF text layer"
 tags: ["document", "briefer"]
 line_items: ["[[Line Item - Private-sector commitments for Central America (USD 1 billion) - Central America]]"]
+countries_mentioned: ["[[Costa Rica]]", "[[Dominican Republic]]", "[[Nicaragua]]", "[[United States]]", "[[Venezuela]]"]
 compiled: "2026-11-27"
 universities: ["[[Ibero-American University]]", "[[London School of Economics]]"]
 states: ["[[Colorado]]", "[[Missouri]]", "[[Washington, D.C.]]"]
@@ -40,6 +41,11 @@ social_media: ["[[CrowdTangle]]", "[[Facebook]]", "[[Instagram]]", "[[WhatsApp]]
 
 ## Countries
 [[Guatemala|🟢 Guatemala]], [[Honduras|🟢 Honduras]], [[El Salvador|🟢 El Salvador]], [[Mexico|🟢 Mexico]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Costa Rica|🟢 Costa Rica]] (3), [[Dominican Republic|🟢 Dominican Republic]] (1), [[Nicaragua|🟢 Nicaragua]] (2), [[United States|🟢 United States]] (2), [[Venezuela|🟢 Venezuela]] (1)
 
 ## Topics
 [[Platform Engagement|🟣 Platform Engagement]], [[Election Integrity|🟣 Election Integrity]], [[Migration & Human Smuggling|🟣 Migration & Human Smuggling]], [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]]

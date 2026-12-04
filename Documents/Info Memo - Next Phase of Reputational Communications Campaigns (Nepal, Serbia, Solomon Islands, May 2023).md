@@ -15,6 +15,7 @@ text_extraction: "PDF text layer"
 tags: ["document", "memo", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - Next-phase reputation campaigns, per-country allocation (up to USD 80,000 per country) - Nepal, Serbia and Solomon Islands]]", "[[Line Item - MCC Nepal Compact (USD 500 million) - Nepal]]"]
+countries_mentioned: ["[[China]]", "[[Russia]]", "[[Taiwan]]", "[[United States]]"]
 compiled: "2026-12-03"
 ---
 
@@ -40,6 +41,11 @@ compiled: "2026-12-03"
 
 ## Countries
 [[Kenya|🟢 Kenya]], [[Nepal|🟢 Nepal]], [[Serbia|🟢 Serbia]], [[Solomon Islands|🟢 Solomon Islands]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[China|🟢 China]] (5), [[Russia|🟢 Russia]] (2), [[Taiwan|🟢 Taiwan]] (1), [[United States|🟢 United States]] (4)
 
 ## Topics
 [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]], [[Foreign Malign Influence|🟣 Foreign Malign Influence]], [[Advertising & Demonetization|🟣 Advertising & Demonetization]]

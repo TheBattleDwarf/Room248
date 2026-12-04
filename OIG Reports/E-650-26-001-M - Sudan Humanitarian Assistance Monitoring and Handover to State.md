@@ -19,6 +19,7 @@ pages: 19
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/sudan"]
 line_items: ["[[Line Item - U.S. humanitarian aid to Sudan, 2024 (USD 880.3 million) - Sudan]]", "[[Line Item - Sudan humanitarian awards and monitoring (USD 1.04 billion) - Sudan]]", "[[Line Item - Looting and diversion losses in Sudan (USD 244,000) - Sudan]]"]
+countries_mentioned: ["[[Kenya]]", "[[Senegal]]", "[[South Africa]]", "[[United States]]"]
 compiled: "2026-11-29"
 ---
 
@@ -70,6 +71,11 @@ Each linked note is tagged `#oig/sudan` and lists this report in its OIG reports
 ## Passing mentions (not tagged)
 - Microsoft (Excel, the format of the tracker)
 - World Food Programme, UN agencies (no vault notes)
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Kenya|🟢 Kenya]] (1), [[Senegal|🟢 Senegal]] (1), [[South Africa|🟢 South Africa]] (2), [[United States|🟢 United States]] (18)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

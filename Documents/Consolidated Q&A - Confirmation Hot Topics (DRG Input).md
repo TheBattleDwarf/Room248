@@ -13,6 +13,7 @@ pages: 14
 text_extraction: "OCR"
 tags: ["document", "talking-points"]
 line_items: ["[[Line Item - Northern Triangle assistance, FY 2013–2018 (about USD 2.4 billion) - Northern Triangle]]"]
+countries_mentioned: ["[[Albania]]", "[[Algeria]]", "[[Angola]]", "[[Bangladesh]]", "[[Brazil]]", "[[Burma]]", "[[China]]", "[[Ethiopia]]", "[[Georgia]]", "[[Ghana]]", "[[Haiti]]", "[[Iran]]", "[[Jordan]]", "[[Kosovo]]", "[[Nigeria]]", "[[Paraguay]]", "[[Philippines]]", "[[Russia]]", "[[Sri Lanka]]", "[[Ukraine]]", "[[United States]]"]
 compiled: "2026-11-27"
 states: ["[[Washington, D.C.]]"]
 social_media: ["[[Facebook]]"]
@@ -38,6 +39,11 @@ social_media: ["[[Facebook]]"]
 
 ## Countries
 [[Uganda|🟢 Uganda]], [[Guatemala|🟢 Guatemala]], [[Honduras|🟢 Honduras]], [[El Salvador|🟢 El Salvador]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Albania|🟢 Albania]] (1), [[Algeria|🟢 Algeria]] (1), [[Angola|🟢 Angola]] (1), [[Bangladesh|🟢 Bangladesh]] (9), [[Brazil|🟢 Brazil]] (1), [[Burma|🟢 Burma]] (2), [[China|🟢 China]] (4), [[Ethiopia|🟢 Ethiopia]] (1), [[Georgia|🟢 Georgia]] (1), [[Ghana|🟢 Ghana]] (1), [[Haiti|🟢 Haiti]] (1), [[Iran|🟢 Iran]] (1), [[Jordan|🟢 Jordan]] (1), [[Kosovo|🟢 Kosovo]] (1), [[Nigeria|🟢 Nigeria]] (1), [[Paraguay|🟢 Paraguay]] (1), [[Philippines|🟢 Philippines]] (3), [[Russia|🟢 Russia]] (4), [[Sri Lanka|🟢 Sri Lanka]] (1), [[Ukraine|🟢 Ukraine]] (1), [[United States|🟢 United States]] (7)
 
 ## Topics
 [[USAID Internal Strategy|🟣 USAID Internal Strategy]], [[Election Integrity|🟣 Election Integrity]], [[Human Rights Defenders & Civic Space|🟣 Human Rights Defenders & Civic Space]]

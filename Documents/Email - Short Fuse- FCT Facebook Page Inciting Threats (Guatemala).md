@@ -12,6 +12,7 @@ source_file: "re-short-fuse-fct-fb-page-inciting-threats-854316312bc1.pdf"
 pages: 3
 text_extraction: "PDF text layer + OCR (2 pages)"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 social_media: ["[[Facebook]]", "[[Twitter]]", "[[Social Media Use Index]]"]
 ---
@@ -36,6 +37,11 @@ social_media: ["[[Facebook]]", "[[Twitter]]", "[[Social Media Use Index]]"]
 
 ## Countries
 [[Guatemala|🟢 Guatemala]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (2)
 
 ## Topics
 [[Content Moderation|🟣 Content Moderation]], [[Staff & Partner Security|🟣 Staff & Partner Security]], [[Human Rights Defenders & Civic Space|🟣 Human Rights Defenders & Civic Space]]

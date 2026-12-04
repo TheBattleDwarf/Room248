@@ -12,6 +12,7 @@ source_file: "re-anthropic-23fda6519209.pdf"
 pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 social_media: ["[[YouTube]]"]
 ---
@@ -36,6 +37,11 @@ social_media: ["[[YouTube]]"]
 
 ## Countries
 [[South Korea|🟢 South Korea]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (1)
 
 ## Topics
 [[Summit for Democracy|🟣 Summit for Democracy]], [[Platform Engagement|🟣 Platform Engagement]], [[Artificial Intelligence|🟣 Artificial Intelligence]]

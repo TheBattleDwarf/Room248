@@ -13,6 +13,7 @@ pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "letter"]
 line_items: ["[[Line Item - Meta contribution to We Think Digital Indonesia (USD 250k per year) - Indonesia]]"]
+countries_mentioned: ["[[Singapore]]"]
 compiled: "2026-11-27"
 social_media: ["[[Meta University Challenge (Saring Daring)]]", "[[We Think Digital]]"]
 ---
@@ -37,6 +38,11 @@ social_media: ["[[Meta University Challenge (Saring Daring)]]", "[[We Think Digi
 
 ## Countries
 [[Indonesia|🟢 Indonesia]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Singapore|🟢 Singapore]] (1)
 
 ## Topics
 [[Media & Digital Literacy|🟣 Media & Digital Literacy]], [[Platform Engagement|🟣 Platform Engagement]]

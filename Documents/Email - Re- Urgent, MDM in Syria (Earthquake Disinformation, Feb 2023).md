@@ -14,6 +14,7 @@ pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread", "batch-2"]
 batch: 2
+countries_mentioned: ["[[Libya]]"]
 compiled: "2026-12-03"
 social_media: ["[[Social Media Use Index]]"]
 ---
@@ -40,6 +41,11 @@ social_media: ["[[Social Media Use Index]]"]
 
 ## Countries
 [[Syria|🟢 Syria]], [[Lebanon|🟢 Lebanon]], [[Turkey|🟢 Turkey]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Libya|🟢 Libya]] (2)
 
 ## Topics
 [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]], [[Advertising & Demonetization|🟣 Advertising & Demonetization]]

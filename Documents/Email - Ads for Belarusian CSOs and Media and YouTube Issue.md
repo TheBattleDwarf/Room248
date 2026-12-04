@@ -12,6 +12,7 @@ source_file: "re-ads-for-by-csos-and-media-and-yt-issue-a6243bbdb0c4.pdf"
 pages: 7
 text_extraction: "PDF text layer + OCR (1 page)"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 states: ["[[Washington, D.C.]]"]
 media: ["[[Nasha Niva]]", "[[Press Club Belarus]]", "[[Radio Racyja]]"]
@@ -38,6 +39,11 @@ social_media: ["[[YouTube]]", "[[Social Media Use Index]]"]
 
 ## Countries
 [[Belarus|🟢 Belarus]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (2)
 
 ## Topics
 [[Independent Media|🟣 Independent Media]], [[Platform Engagement|🟣 Platform Engagement]], [[Advertising & Demonetization|🟣 Advertising & Demonetization]]

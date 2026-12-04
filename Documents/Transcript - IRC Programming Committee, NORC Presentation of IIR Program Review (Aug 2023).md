@@ -15,6 +15,7 @@ text_extraction: "PDF text layer"
 tags: ["document", "meeting-notes", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - Strengthening Media Systems (Serbia) results (USD 3,438,124) - Serbia]]"]
+countries_mentioned: ["[[Indonesia]]", "[[Kyrgyzstan]]", "[[Nicaragua]]", "[[Philippines]]", "[[Tanzania]]", "[[United States]]"]
 compiled: "2026-12-03"
 social_media: ["[[Georgia Information Integrity Project]]"]
 ---
@@ -41,6 +42,11 @@ social_media: ["[[Georgia Information Integrity Project]]"]
 
 ## Countries
 [[Ukraine|🟢 Ukraine]], [[Libya|🟢 Libya]], [[Georgia|🟢 Georgia]], [[Serbia|🟢 Serbia]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Indonesia|🟢 Indonesia]] (7), [[Kyrgyzstan|🟢 Kyrgyzstan]] (1), [[Nicaragua|🟢 Nicaragua]] (2), [[Philippines|🟢 Philippines]] (1), [[Tanzania|🟢 Tanzania]] (2), [[United States|🟢 United States]] (15)
 
 ## Topics
 [[Research & Monitoring|🟣 Research & Monitoring]], [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Media & Digital Literacy|🟣 Media & Digital Literacy]], [[Independent Media|🟣 Independent Media]], [[Hate Speech & Harmful Speech|🟣 Hate Speech & Harmful Speech]]

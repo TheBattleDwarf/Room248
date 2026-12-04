@@ -12,6 +12,7 @@ source_file: "fwd-introduction-at-usaid-on-democracy-9819611720f9.pdf"
 pages: 50
 text_extraction: "PDF text layer + OCR (38 pages)"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[Armenia]]", "[[Moldova]]", "[[United States]]", "[[Zambia]]"]
 compiled: "2026-11-27"
 ---
 
@@ -32,6 +33,11 @@ compiled: "2026-11-27"
 
 ## Organizations
 [[Global Disinformation Index|🔵 Global Disinformation Index]], [[USAID DDI-DRG|🔵 USAID DDI/DRG]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Armenia|🟢 Armenia]] (10), [[Moldova|🟢 Moldova]] (10), [[United States|🟢 United States]] (19), [[Zambia|🟢 Zambia]] (10)
 
 ## Topics
 [[Advertising & Demonetization|🟣 Advertising & Demonetization]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]]

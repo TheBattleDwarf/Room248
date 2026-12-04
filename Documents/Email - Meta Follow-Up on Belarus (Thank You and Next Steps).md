@@ -12,6 +12,7 @@ source_file: "fwd-thank-you-and-next-steps-from-today-s-call-c2cd49d4575d.pdf"
 pages: 4
 text_extraction: "PDF text layer + OCR (2 pages)"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 states: ["[[Washington, D.C.]]"]
 social_media: ["[[Facebook]]"]
@@ -37,6 +38,11 @@ social_media: ["[[Facebook]]"]
 
 ## Countries
 [[Belarus|🟢 Belarus]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (2)
 
 ## Topics
 [[Independent Media|🟣 Independent Media]], [[Human Rights Defenders & Civic Space|🟣 Human Rights Defenders & Civic Space]], [[Platform Engagement|🟣 Platform Engagement]]

@@ -12,6 +12,7 @@ source_file: "re-elections-coordination-met-usaid-guatemala-476b1b8a616e.pdf"
 pages: 3
 text_extraction: "OCR"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[Mexico]]"]
 compiled: "2026-11-27"
 states: ["[[Washington, D.C.]]"]
 social_media: ["[[Facebook]]"]
@@ -37,6 +38,11 @@ social_media: ["[[Facebook]]"]
 
 ## Countries
 [[Guatemala|🟢 Guatemala]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Mexico|🟢 Mexico]] (2)
 
 ## Topics
 [[Election Integrity|🟣 Election Integrity]], [[Platform Engagement|🟣 Platform Engagement]]

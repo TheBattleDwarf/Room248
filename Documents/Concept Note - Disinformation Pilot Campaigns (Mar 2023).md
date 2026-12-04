@@ -15,6 +15,7 @@ text_extraction: "PDF text layer"
 tags: ["document", "concept-note", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - Mission communications BPA ceiling (USD 249K) - Candidate Missions]]", "[[Line Item - Mission digital ads through a media partner (roughly USD 5.5K monthly) - Iraq]]"]
+countries_mentioned: ["[[Armenia]]", "[[Bosnia and Herzegovina]]", "[[Fiji]]", "[[Georgia]]", "[[Guatemala]]", "[[Honduras]]", "[[Iran]]", "[[Iraq]]", "[[Kazakhstan]]", "[[Kosovo]]", "[[Kyrgyzstan]]", "[[Malawi]]", "[[Moldova]]", "[[Papua New Guinea]]", "[[Peru]]", "[[Russia]]", "[[Solomon Islands]]", "[[South Africa]]", "[[Syria]]", "[[Taiwan]]", "[[Ukraine]]", "[[United States]]", "[[Uzbekistan]]", "[[Zambia]]"]
 compiled: "2026-12-03"
 social_media: ["[[Social Media Use Index]]"]
 ---
@@ -41,6 +42,11 @@ social_media: ["[[Social Media Use Index]]"]
 
 ## Countries
 [[Tunisia|🟢 Tunisia]], [[Kenya|🟢 Kenya]], [[Nepal|🟢 Nepal]], [[Serbia|🟢 Serbia]], [[China|🟢 China]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Armenia|🟢 Armenia]] (1), [[Bosnia and Herzegovina|🟢 Bosnia and Herzegovina]] (6), [[Fiji|🟢 Fiji]] (1), [[Georgia|🟢 Georgia]] (6), [[Guatemala|🟢 Guatemala]] (3), [[Honduras|🟢 Honduras]] (8), [[Iran|🟢 Iran]] (1), [[Iraq|🟢 Iraq]] (5), [[Kazakhstan|🟢 Kazakhstan]] (5), [[Kosovo|🟢 Kosovo]] (2), [[Kyrgyzstan|🟢 Kyrgyzstan]] (4), [[Malawi|🟢 Malawi]] (7), [[Moldova|🟢 Moldova]] (1), [[Papua New Guinea|🟢 Papua New Guinea]] (2), [[Peru|🟢 Peru]] (3), [[Russia|🟢 Russia]] (11), [[Solomon Islands|🟢 Solomon Islands]] (6), [[South Africa|🟢 South Africa]] (6), [[Syria|🟢 Syria]] (2), [[Taiwan|🟢 Taiwan]] (2), [[Ukraine|🟢 Ukraine]] (2), [[United States|🟢 United States]] (11), [[Uzbekistan|🟢 Uzbekistan]] (1), [[Zambia|🟢 Zambia]] (8)
 
 ## Topics
 [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]], [[Democratic Openings & Bright Spots|🟣 Democratic Openings & Bright Spots]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]]

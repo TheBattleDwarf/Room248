@@ -13,6 +13,7 @@ pages: 7
 text_extraction: "PDF text layer"
 tags: ["document", "meeting-notes"]
 line_items: ["[[Line Item - Countering Chinese Influence Fund (CCIF) (USD 300M) - Global]]"]
+countries_mentioned: ["[[China]]", "[[Georgia]]", "[[Netherlands]]", "[[Russia]]", "[[Ukraine]]"]
 compiled: "2026-11-27"
 states: ["[[Georgia (U.S. state)]]", "[[Washington, D.C.]]"]
 financial_institutions: ["[[International Monetary Fund]]"]
@@ -35,6 +36,11 @@ financial_institutions: ["[[International Monetary Fund]]"]
 
 ## Organizations
 [[USAID DDI-DRG|🔵 USAID DDI/DRG]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[China|🟢 China]] (4), [[Georgia|🟢 Georgia]] (2), [[Netherlands|🟢 Netherlands]] (1), [[Russia|🟢 Russia]] (1), [[Ukraine|🟢 Ukraine]] (1)
 
 ## Topics
 [[Democratic Backsliding & Authoritarianism|🟣 Democratic Backsliding & Authoritarianism]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]]

@@ -19,6 +19,7 @@ pages: 32
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/oir-q3-2026"]
 line_items: ["[[Line Item - Foreign Military Financing for Iraq (USD 1.35 billion) - Iraq]]", "[[Line Item - Operation Inherent Resolve funding (approximately USD 15.9 billion enacted) - Iraq and Syria]]", "[[Line Item - State assistance awards in Iraq and Syria (USD 163.06 million) - Iraq and Syria]]", "[[Line Item - State security assistance in Iraq (USD 19 million) - Iraq]]", "[[Line Item - U.S. humanitarian assistance for Syria (USD 187 million) - Syria]]", "[[Line Item - State award tables for Iraq and Syria (Apr–Jun 2026) (USD 0.50M – USD 150.00M per award) - Iraq and Syria]]", "[[Line Item - Lead IG oversight sunset threshold (USD 100,000,000) - Global]]"]
+countries_mentioned: ["[[El Salvador]]", "[[Germany]]", "[[Israel]]", "[[Lebanon]]", "[[South Africa]]", "[[Thailand]]", "[[Turkey]]", "[[United States]]"]
 compiled: "2026-11-29"
 ---
 
@@ -61,6 +62,11 @@ Each linked note is tagged `#oig/oir-q3-2026` and lists this report in its OIG r
 
 ## Passing mentions (not tagged)
 - Syria (no vault note)
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[El Salvador|🟢 El Salvador]] (1), [[Germany|🟢 Germany]] (1), [[Israel|🟢 Israel]] (3), [[Lebanon|🟢 Lebanon]] (4), [[South Africa|🟢 South Africa]] (1), [[Thailand|🟢 Thailand]] (1), [[Turkey|🟢 Turkey]] (8), [[United States|🟢 United States]] (187)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

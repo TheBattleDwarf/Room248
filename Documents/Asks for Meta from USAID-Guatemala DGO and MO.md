@@ -12,6 +12,7 @@ source_file: "asks-for-meta-from-usaid-guate-dgo-mo-0a28a12a6103.pdf"
 pages: 1
 text_extraction: "PDF text layer"
 tags: ["document", "talking-points"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 social_media: ["[[Facebook]]"]
 ---
@@ -33,6 +34,11 @@ social_media: ["[[Facebook]]"]
 
 ## Countries
 [[Guatemala|🟢 Guatemala]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (1)
 
 ## Topics
 [[Content Moderation|🟣 Content Moderation]], [[Migration & Human Smuggling|🟣 Migration & Human Smuggling]], [[Platform Engagement|🟣 Platform Engagement]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]]

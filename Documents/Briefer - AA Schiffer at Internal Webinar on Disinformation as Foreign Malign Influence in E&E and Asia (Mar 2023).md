@@ -14,6 +14,7 @@ pages: 16
 text_extraction: "PDF text layer"
 tags: ["document", "briefer", "batch-2"]
 batch: 2
+countries_mentioned: ["[[Burma]]", "[[India]]", "[[Indonesia]]", "[[Kyrgyzstan]]", "[[Solomon Islands]]", "[[Thailand]]", "[[Turkmenistan]]", "[[Ukraine]]", "[[United States]]"]
 compiled: "2026-12-03"
 social_media: ["[[Facebook]]", "[[WhatsApp]]", "[[Advancing Media Literacy for New Digital Arrivals]]", "[[Social Media Use Index]]"]
 ---
@@ -40,6 +41,11 @@ social_media: ["[[Facebook]]", "[[WhatsApp]]", "[[Advancing Media Literacy for N
 
 ## Countries
 [[Moldova|🟢 Moldova]], [[Kazakhstan|🟢 Kazakhstan]], [[Tajikistan|🟢 Tajikistan]], [[Uzbekistan|🟢 Uzbekistan]], [[Russia|🟢 Russia]], [[China|🟢 China]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Burma|🟢 Burma]] (1), [[India|🟢 India]] (1), [[Indonesia|🟢 Indonesia]] (5), [[Kyrgyzstan|🟢 Kyrgyzstan]] (5), [[Solomon Islands|🟢 Solomon Islands]] (1), [[Thailand|🟢 Thailand]] (1), [[Turkmenistan|🟢 Turkmenistan]] (1), [[Ukraine|🟢 Ukraine]] (3), [[United States|🟢 United States]] (3)
 
 ## Topics
 [[Foreign Malign Influence|🟣 Foreign Malign Influence]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[Media & Digital Literacy|🟣 Media & Digital Literacy]], [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]]

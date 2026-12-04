@@ -19,6 +19,7 @@ pages: 76
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/fs-2026"]
 line_items: ["[[Line Item - Israel loan guarantees (up to USD 9.23 billion in notes) - Israel]]", "[[Line Item - Ukraine Extraordinary Revenue Acceleration (ERA) loan guarantee (USD 20 billion loan) - Ukraine]]", "[[Line Item - USAID budgetary resources and undelivered orders, FY 2026 (USD 20.45 billion) - Global]]", "[[Line Item - FY 2026 financial statement audit- unsupported balances (USD 1.8 billion) - Global]]", "[[Line Item - USAID liabilities and contingent losses, FY 2026 (USD 21.9 million) - Global]]", "[[Line Item - FY 2026 financial statements (tables) (Net cost of operations USD 7,513,473 thousand) - Global]]"]
+countries_mentioned: ["[[Ethiopia]]", "[[Israel]]", "[[Ukraine]]", "[[United States]]"]
 compiled: "2026-11-29"
 ---
 
@@ -61,6 +62,11 @@ Each linked note is tagged `#oig/fs-2026` and lists this report in its OIG repor
 
 ## Passing mentions (not tagged)
 - Williams, Adley & Company-DC LLP (audit firm; no vault note)
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Ethiopia|🟢 Ethiopia]] (1), [[Israel|🟢 Israel]] (8), [[Ukraine|🟢 Ukraine]] (14), [[United States|🟢 United States]] (76)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

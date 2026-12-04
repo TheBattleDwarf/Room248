@@ -12,6 +12,7 @@ source_file: "gdi-usaid-concept-note-august-2022-293a61098fd0.pdf"
 pages: 4
 text_extraction: "PDF text layer"
 tags: ["document", "concept-note"]
+countries_mentioned: ["[[Armenia]]", "[[Azerbaijan]]", "[[Moldova]]", "[[Russia]]", "[[Zambia]]"]
 compiled: "2026-11-27"
 media: ["[[Reporters Without Borders]]", "[[Wired]]"]
 ---
@@ -33,6 +34,11 @@ media: ["[[Reporters Without Borders]]", "[[Wired]]"]
 
 ## Countries
 [[Brazil|🟢 Brazil]], [[Nigeria|🟢 Nigeria]], [[Germany|🟢 Germany]], [[Malaysia|🟢 Malaysia]], [[Ukraine|🟢 Ukraine]], [[Indonesia|🟢 Indonesia]], [[Vietnam|🟢 Vietnam]], [[Turkey|🟢 Turkey]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Armenia|🟢 Armenia]] (4), [[Azerbaijan|🟢 Azerbaijan]] (1), [[Moldova|🟢 Moldova]] (3), [[Russia|🟢 Russia]] (3), [[Zambia|🟢 Zambia]] (6)
 
 ## Topics
 [[Advertising & Demonetization|🟣 Advertising & Demonetization]], [[Research & Monitoring|🟣 Research & Monitoring]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]]

@@ -12,6 +12,7 @@ source_file: "faq-on-communications-with-social-media-companies-9a21916d6f11.pdf
 pages: 9
 text_extraction: "PDF text layer"
 tags: ["document", "legal-guidance"]
+countries_mentioned: ["[[China]]", "[[Russia]]"]
 compiled: "2026-11-27"
 states: ["[[Missouri]]", "[[Washington, D.C.]]"]
 social_media: ["[[Social Media Use Index]]"]
@@ -34,6 +35,11 @@ social_media: ["[[Social Media Use Index]]"]
 
 ## Countries
 [[United States|🟢 United States]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[China|🟢 China]] (2), [[Russia|🟢 Russia]] (1)
 
 ## Topics
 [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]], [[Content Moderation|🟣 Content Moderation]], [[Platform Engagement|🟣 Platform Engagement]]

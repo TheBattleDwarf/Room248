@@ -12,6 +12,7 @@ source_file: "soc-for-27-june-information-integrity-and-resilience-ipc-2d5b2c4d2
 pages: 10
 text_extraction: "PDF text layer + OCR (4 pages)"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 ---
 
@@ -32,6 +33,11 @@ compiled: "2026-11-27"
 
 ## Organizations
 [[National Security Council|🔵 National Security Council]], [[USAID DDI-DRG|🔵 USAID DDI/DRG]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (8)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Interagency Coordination|🟣 Interagency Coordination]]

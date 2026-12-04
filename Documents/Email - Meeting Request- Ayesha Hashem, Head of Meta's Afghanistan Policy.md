@@ -12,6 +12,7 @@ source_file: "re-meeting-request-ayesha-hashem-head-of-meta-s-afghanistan-policy
 pages: 7
 text_extraction: "PDF text layer + OCR (5 pages)"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[Nepal]]"]
 compiled: "2026-11-27"
 states: ["[[Washington, D.C.]]"]
 financial_institutions: ["[[Asian Development Bank]]", "[[World Bank]]"]
@@ -37,6 +38,11 @@ financial_institutions: ["[[Asian Development Bank]]", "[[World Bank]]"]
 
 ## Countries
 [[Afghanistan|🟢 Afghanistan]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Nepal|🟢 Nepal]] (2)
 
 ## Topics
 [[Content Moderation|🟣 Content Moderation]], [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]], [[Human Rights Defenders & Civic Space|🟣 Human Rights Defenders & Civic Space]], [[Platform Engagement|🟣 Platform Engagement]]

@@ -17,6 +17,7 @@ source_file: "_Sources/OIG Reports/INVESTIGATIVE SUMMARY_ Findings of Sexual Mis
 source_url: "https://oig.usaid.gov/node/8028"
 text_extraction: "Saved web page (MHTML), article text"
 tags: ["oig-reports", "oig/inv-psc-misconduct"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-29"
 ---
 
@@ -46,6 +47,11 @@ Each linked note is tagged `#oig/inv-psc-misconduct` and lists this report in it
 **Organizations:** [[State Department|🔵 State Department]]  
 **Countries:** [[Hungary|🟢 Hungary]]  
 **Related OIG reports:** [[Investigative Summary - Sexual Exploitation and Abuse by a USAID Grantee Employee in Southern Africa, Feb 2024|🔍 Investigative Summary - Sexual Exploitation and Abuse by a USAID Grantee Employee in Southern Africa, Feb 2024]]  
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (2)
 
 ## Original document
 A saved web page (MHTML). Obsidian can't display it; open the file in a browser, or see the source page: https://oig.usaid.gov/node/8028.

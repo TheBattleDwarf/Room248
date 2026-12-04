@@ -19,6 +19,7 @@ pages: 3
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/interest-payments"]
 line_items: ["[[Line Item - Late-payment interest paid to vendors, 2025 (more than USD 8.9 million) - Global]]"]
+countries_mentioned: ["[[El Salvador]]", "[[United States]]"]
 compiled: "2026-11-29"
 ---
 
@@ -56,6 +57,11 @@ Each linked note is tagged `#oig/interest-payments` and lists this report in its
 
 **Organizations:** [[State Department|🔵 State Department]], [[Chemonics|🔵 Chemonics]]  
 **Related OIG reports:** [[0-000-26-001-P - Travel Card Program, FY 2024|🔍 0-000-26-001-P - Travel Card Program, FY 2024]], [[4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards|🔍 4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards]]  
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[El Salvador|🟢 El Salvador]] (1), [[United States|🟢 United States]] (4)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

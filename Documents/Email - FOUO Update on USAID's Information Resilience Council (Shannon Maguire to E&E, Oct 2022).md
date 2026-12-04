@@ -14,6 +14,7 @@ pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread", "batch-2"]
 batch: 2
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 ---
@@ -40,6 +41,11 @@ states: ["[[Washington, D.C.]]"]
 
 ## Countries
 [[Moldova|🟢 Moldova]], [[Ukraine|🟢 Ukraine]], [[Belarus|🟢 Belarus]], [[Armenia|🟢 Armenia]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (1)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Platform Engagement|🟣 Platform Engagement]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]]

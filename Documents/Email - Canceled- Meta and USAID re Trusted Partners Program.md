@@ -12,6 +12,7 @@ source_file: "re-canceled-meta-usaid-re-trusted-partners-program-redacted-c914bf
 pages: 1
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 social_media: ["[[Meta Trusted Partner Program]]"]
 ---
@@ -36,6 +37,11 @@ social_media: ["[[Meta Trusted Partner Program]]"]
 
 ## Countries
 [[Ukraine|🟢 Ukraine]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (1)
 
 ## Topics
 [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]], [[Platform Engagement|🟣 Platform Engagement]]

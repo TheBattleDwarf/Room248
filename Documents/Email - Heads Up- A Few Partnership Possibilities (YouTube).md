@@ -12,6 +12,7 @@ source_file: "re-heads-up-a-few-partnership-possibilities-0781bdbbcad7.pdf"
 pages: 1
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[Indonesia]]", "[[Japan]]", "[[South Korea]]"]
 compiled: "2026-11-27"
 social_media: ["[[YouTube]]"]
 ---
@@ -36,6 +37,11 @@ social_media: ["[[YouTube]]"]
 
 ## Countries
 [[Moldova|🟢 Moldova]], [[Ukraine|🟢 Ukraine]], [[Thailand|🟢 Thailand]], [[Russia|🟢 Russia]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Indonesia|🟢 Indonesia]] (1), [[Japan|🟢 Japan]] (1), [[South Korea|🟢 South Korea]] (1)
 
 ## Topics
 [[Independent Media|🟣 Independent Media]], [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]], [[Platform Engagement|🟣 Platform Engagement]]

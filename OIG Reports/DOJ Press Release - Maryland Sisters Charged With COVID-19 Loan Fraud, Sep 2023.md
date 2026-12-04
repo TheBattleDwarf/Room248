@@ -19,6 +19,7 @@ source_url: "https://www.justice.gov/usao-md/pr/sisters-facing-federal-charges-f
 text_extraction: "Saved web page (MHTML), article text"
 tags: ["oig-reports", "oig/doj-maryland-ppp"]
 line_items: ["[[Line Item - U.S. COVID-19 relief spending (more than USD 2 trillion) - United States]]"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-29"
 ---
 
@@ -55,6 +56,11 @@ Each linked note is tagged `#oig/doj-maryland-ppp` and lists this report in its 
 
 ## Passing mentions (not tagged)
 - Pandemic Response Accountability Committee, SBA, TIGTA, IRS-CI (no vault notes)
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (10)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

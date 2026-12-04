@@ -12,6 +12,7 @@ source_file: "chatlog-vzakem-jowalsh-20220712-e595433faa4e.pdf"
 pages: 3
 text_extraction: "PDF text layer + OCR (1 page)"
 tags: ["document", "chat-log"]
+countries_mentioned: ["[[Indonesia]]"]
 compiled: "2026-11-27"
 social_media: ["[[TikTok]]", "[[YouTube]]", "[[YouTube Creator Cohorts]]"]
 ---
@@ -36,6 +37,11 @@ social_media: ["[[TikTok]]", "[[YouTube]]", "[[YouTube Creator Cohorts]]"]
 
 ## Countries
 [[Ukraine|🟢 Ukraine]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Indonesia|🟢 Indonesia]] (1)
 
 ## Topics
 [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]], [[Platform Engagement|🟣 Platform Engagement]], [[Independent Media|🟣 Independent Media]]

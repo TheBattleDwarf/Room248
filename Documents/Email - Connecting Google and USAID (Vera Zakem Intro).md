@@ -12,6 +12,7 @@ source_file: "re-connecting-google-usaid-594ae9e71e5f.pdf"
 pages: 1
 text_extraction: "OCR"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 social_media: ["[[Twitter]]", "[[YouTube]]"]
 ---
@@ -33,6 +34,11 @@ social_media: ["[[Twitter]]", "[[YouTube]]"]
 
 ## Organizations
 [[Google|🔵 Google]], [[YouTube|📱 YouTube]], [[Twitter|📱 Twitter]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (1)
 
 ## Topics
 [[Platform Engagement|🟣 Platform Engagement]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]]

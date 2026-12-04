@@ -15,6 +15,7 @@ text_extraction: "PDF text layer"
 tags: ["document", "email-thread", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - IRC request- global public opinion polling (USD 3 million) - Global]]", "[[Line Item - IRC request- MDM monitoring pilot subcontract (USD 450,000) - Global]]", "[[Line Item - IRC request- reputation management and crisis communications staffing (USD 4 million) - Global]]", "[[Line Item - IRC request- TDY travel for senior engagement (USD 90,000) - Global]]"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-12-03"
 ---
 
@@ -37,6 +38,11 @@ compiled: "2026-12-03"
 
 ## Organizations
 [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]], [[USAID Bureau for Legislative and Public Affairs|🔵 USAID Bureau for Legislative and Public Affairs]], [[USAID Office of the General Counsel|🔵 USAID Office of the General Counsel]], [[USAID Office of the Chief Information Officer|🔵 USAID Office of the Chief Information Officer]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (1)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Research & Monitoring|🟣 Research & Monitoring]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]], [[Cybersecurity|🟣 Cybersecurity]]

@@ -5,7 +5,7 @@ title: "Line Item - Partner vetting exemption thresholds (USD 1,000) - West Bank
 amount: "$1,000 (individuals); $2,500 (organizations); $5,000 (micro-enterprise or household); $25,000 (non-U.S. contractors in 12 months)"
 status: "Regulatory threshold"
 kind: "Cost or price reference"
-where: ["West Bank and Gaza"]
+where: ["[[West Bank and Gaza]]"]
 sources: ["[[8-294-26-003-P - West Bank and Gaza Partner Vetting]]"]
 source_count: 1
 tags: ["line-item", "line-item/cost-or-price-reference"]
@@ -21,7 +21,7 @@ compiled: "2026-12-04"
 | Amount | \$1,000 (individuals); \$2,500 (organizations); \$5,000 (micro-enterprise or household); \$25,000 (non-U.S. contractors in 12 months) |
 | Status | Regulatory threshold |
 | Kind | Cost or price reference |
-| Where | West Bank and Gaza |
+| Where | [[West Bank and Gaza\|🟢 West Bank and Gaza]] |
 | Mentioned in | 1 note |
 
 ## Source

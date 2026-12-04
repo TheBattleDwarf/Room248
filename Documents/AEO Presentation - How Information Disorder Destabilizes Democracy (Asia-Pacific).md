@@ -12,6 +12,7 @@ source_file: "aeo-information-disorder-complete-presentation-updated-for-nov-9-a
 pages: 36
 text_extraction: "OCR"
 tags: ["document", "presentation"]
+countries_mentioned: ["[[China]]", "[[India]]", "[[Russia]]", "[[United States]]"]
 compiled: "2026-11-27"
 media: ["[[Agence France-Presse]]", "[[Nepal Fact Check]]", "[[South Asia Fact Check]]"]
 social_media: ["[[Facebook]]", "[[Telegram]]", "[[Twitter]]", "[[WhatsApp]]"]
@@ -37,6 +38,11 @@ social_media: ["[[Facebook]]", "[[Telegram]]", "[[Twitter]]", "[[WhatsApp]]"]
 
 ## Countries
 [[Kyrgyzstan|🟢 Kyrgyzstan]], [[Nepal|🟢 Nepal]], [[Papua New Guinea|🟢 Papua New Guinea]], [[Thailand|🟢 Thailand]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[China|🟢 China]] (4), [[India|🟢 India]] (1), [[Russia|🟢 Russia]] (2), [[United States|🟢 United States]] (4)
 
 ## Topics
 [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[Research & Monitoring|🟣 Research & Monitoring]], [[Democratic Backsliding & Authoritarianism|🟣 Democratic Backsliding & Authoritarianism]]

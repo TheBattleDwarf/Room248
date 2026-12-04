@@ -12,6 +12,7 @@ source_file: "fwd-from-the-wwu-b4a797cca9c9.pdf"
 pages: 3
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 social_media: ["[[Facebook]]", "[[Social Media Use Index]]"]
 ---
@@ -36,6 +37,11 @@ social_media: ["[[Facebook]]", "[[Social Media Use Index]]"]
 
 ## Countries
 [[Guatemala|🟢 Guatemala]], [[Moldova|🟢 Moldova]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (2)
 
 ## Topics
 [[Content Moderation|🟣 Content Moderation]], [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]], [[Fact-Checking|🟣 Fact-Checking]], [[Platform Engagement|🟣 Platform Engagement]]

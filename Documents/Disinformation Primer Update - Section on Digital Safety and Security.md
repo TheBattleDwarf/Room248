@@ -14,6 +14,7 @@ pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "policy-draft", "batch-2"]
 batch: 2
+countries_mentioned: ["[[India]]"]
 compiled: "2026-12-03"
 universities: ["[[Columbia University]]"]
 media: ["[[Al Jazeera]]", "[[International Center for Journalists]]", "[[Rana Ayyub]]"]
@@ -36,6 +37,11 @@ social_media: ["[[Twitter]]", "[[Social Media Use Index]]"]
 
 ## Organizations
 [[UNESCO|🔵 UNESCO]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[India|🟢 India]] (1)
 
 ## Topics
 [[Disinformation Primer|🟣 Disinformation Primer]], [[Cybersecurity|🟣 Cybersecurity]], [[Human Rights Defenders & Civic Space|🟣 Human Rights Defenders & Civic Space]], [[Artificial Intelligence|🟣 Artificial Intelligence]], [[Staff & Partner Security|🟣 Staff & Partner Security]]

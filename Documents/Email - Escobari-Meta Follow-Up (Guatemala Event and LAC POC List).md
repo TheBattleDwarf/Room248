@@ -12,6 +12,7 @@ source_file: "re-escobari-meta-follow-up-41383ff5eb97.pdf"
 pages: 7
 text_extraction: "PDF text layer + OCR (6 pages)"
 tags: ["document", "contact-list"]
+countries_mentioned: ["[[Argentina]]", "[[Colombia]]", "[[Honduras]]", "[[Nicaragua]]", "[[United States]]"]
 compiled: "2026-11-27"
 states: ["[[Washington, D.C.]]"]
 social_media: ["[[Facebook]]", "[[Instagram]]", "[[WhatsApp]]"]
@@ -37,6 +38,11 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[WhatsApp]]"]
 
 ## Countries
 [[Ecuador|🟢 Ecuador]], [[Brazil|🟢 Brazil]], [[Venezuela|🟢 Venezuela]], [[Paraguay|🟢 Paraguay]], [[Bolivia|🟢 Bolivia]], [[Mexico|🟢 Mexico]], [[El Salvador|🟢 El Salvador]], [[Guatemala|🟢 Guatemala]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Argentina|🟢 Argentina]] (1), [[Colombia|🟢 Colombia]] (2), [[Honduras|🟢 Honduras]] (1), [[Nicaragua|🟢 Nicaragua]] (1), [[United States|🟢 United States]] (1)
 
 ## Topics
 [[Platform Engagement|🟣 Platform Engagement]]

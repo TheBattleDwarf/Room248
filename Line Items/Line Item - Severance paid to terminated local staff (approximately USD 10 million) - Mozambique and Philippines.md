@@ -5,7 +5,7 @@ title: "Line Item - Severance paid to terminated local staff (approximately USD 
 amount: "approximately $10 million; $17.8 million (148 staff, Mozambique); $7.4 million documented; $10.4 million gap"
 status: "Paid (records incomplete)"
 kind: "Oversight finding"
-where: ["Mozambique", "[[Philippines]]"]
+where: ["[[Mozambique]]", "[[Philippines]]"]
 who: ["[[State Department]]"]
 period: "2025 – 2026"
 sources: ["[[1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff]]"]
@@ -23,7 +23,7 @@ compiled: "2026-12-04"
 | Amount | approximately \$10 million; \$17.8 million (148 staff, Mozambique); \$7.4 million documented; \$10.4 million gap |
 | Status | Paid (records incomplete) |
 | Kind | Oversight finding |
-| Where | Mozambique, [[Philippines\|🟢 Philippines]] |
+| Where | [[Mozambique\|🟢 Mozambique]], [[Philippines\|🟢 Philippines]] |
 | Who | [[State Department\|🔵 State Department]] |
 | When | 2025 – 2026 |
 | Mentioned in | 1 note |

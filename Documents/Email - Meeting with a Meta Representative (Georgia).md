@@ -12,6 +12,7 @@ source_file: "re-meeting-with-a-meta-facebook-representative-2ce2281c5a3b.pdf"
 pages: 2
 text_extraction: "OCR"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 social_media: ["[[Facebook]]"]
 ---
@@ -36,6 +37,11 @@ social_media: ["[[Facebook]]"]
 
 ## Countries
 [[Georgia|🟢 Georgia]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (1)
 
 ## Topics
 [[Election Integrity|🟣 Election Integrity]], [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Platform Engagement|🟣 Platform Engagement]]

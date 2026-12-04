@@ -14,6 +14,7 @@ pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "policy-draft", "batch-2"]
 batch: 2
+countries_mentioned: ["[[China]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 ---
@@ -34,6 +35,11 @@ states: ["[[Washington, D.C.]]"]
 
 ## Organizations
 [[National Security Council|🔵 National Security Council]], [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]], [[Department of Homeland Security|🔵 Department of Homeland Security]], [[USAID DDI-DRG|🔵 USAID DDI/DRG]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[China|🟢 China]] (1)
 
 ## Topics
 [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Disinformation Primer|🟣 Disinformation Primer]], [[Interagency Coordination|🟣 Interagency Coordination]]

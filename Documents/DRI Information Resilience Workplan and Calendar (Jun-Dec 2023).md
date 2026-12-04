@@ -14,6 +14,7 @@ pages: 3
 text_extraction: "PDF text layer"
 tags: ["document", "policy-draft", "batch-2"]
 batch: 2
+countries_mentioned: ["[[China]]", "[[Libya]]", "[[Nicaragua]]", "[[Serbia]]", "[[Tanzania]]", "[[Ukraine]]"]
 compiled: "2026-12-03"
 media: ["[[BBC]]"]
 ---
@@ -40,6 +41,11 @@ media: ["[[BBC]]"]
 
 ## Countries
 [[Georgia|🟢 Georgia]], [[Mali|🟢 Mali]], [[Moldova|🟢 Moldova]], [[Indonesia|🟢 Indonesia]], [[Senegal|🟢 Senegal]], [[Uganda|🟢 Uganda]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[China|🟢 China]] (1), [[Libya|🟢 Libya]] (1), [[Nicaragua|🟢 Nicaragua]] (1), [[Serbia|🟢 Serbia]] (1), [[Tanzania|🟢 Tanzania]] (1), [[Ukraine|🟢 Ukraine]] (1)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Research & Monitoring|🟣 Research & Monitoring]], [[Disinformation Primer|🟣 Disinformation Primer]]

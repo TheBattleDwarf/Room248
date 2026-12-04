@@ -12,6 +12,7 @@ source_file: "yt-meeting-follow-up-14dbe8c68043.pdf"
 pages: 2
 text_extraction: "PDF text layer + OCR (1 page)"
 tags: ["document", "talking-points"]
+countries_mentioned: ["[[Russia]]"]
 compiled: "2026-11-27"
 social_media: ["[[YouTube]]", "[[YouTube Partner Program]]"]
 ---
@@ -33,6 +34,11 @@ social_media: ["[[YouTube]]", "[[YouTube Partner Program]]"]
 
 ## Countries
 [[Belarus|🟢 Belarus]], [[Moldova|🟢 Moldova]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Russia|🟢 Russia]] (13)
 
 ## Topics
 [[Independent Media|🟣 Independent Media]], [[Platform Engagement|🟣 Platform Engagement]], [[Advertising & Demonetization|🟣 Advertising & Demonetization]]

@@ -12,6 +12,7 @@ source_file: "re-mdm-leaders-in-usg-external-flagged-a5a1e1181c47.pdf"
 pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-27"
 universities: ["[[Johns Hopkins University]]"]
 ---
@@ -33,6 +34,11 @@ universities: ["[[Johns Hopkins University]]"]
 
 ## Organizations
 [[ACVFA|🔵 ACVFA]], [[National Security Council|🔵 National Security Council]], [[IREX|🔵 IREX]], [[SNF Agora Institute|🔵 SNF Agora Institute]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (1)
 
 ## Topics
 [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]]

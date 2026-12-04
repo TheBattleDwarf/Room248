@@ -12,6 +12,7 @@ source_file: "re-usaid-youtube-call-on-creative-cohorts-concept-cc7c58234026.pdf
 pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[Moldova]]", "[[Ukraine]]"]
 compiled: "2026-11-27"
 social_media: ["[[YouTube]]", "[[YouTube Creator Cohorts]]"]
 ---
@@ -33,6 +34,11 @@ social_media: ["[[YouTube]]", "[[YouTube Creator Cohorts]]"]
 
 ## Organizations
 [[YouTube|📱 YouTube]], [[Google|🔵 Google]], [[USAID OTI|🔵 USAID OTI]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Moldova|🟢 Moldova]] (1), [[Ukraine|🟢 Ukraine]] (1)
 
 ## Topics
 [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]], [[Platform Engagement|🟣 Platform Engagement]]

@@ -15,6 +15,7 @@ text_extraction: "PDF text layer"
 tags: ["document", "presentation", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - Mission communications budgets ($25,000 or less) (USD 25,000 or less) - Global]]", "[[Line Item - Kenya ad pilot, digital ad buys (USD 20,000) - Kenya]]"]
+countries_mentioned: ["[[Kenya]]", "[[United States]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 media: ["[[Voice of America]]"]
@@ -40,6 +41,11 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[Twitter]]", "[[WhatsApp]]", "
 
 ## Countries
 [[Mali|🟢 Mali]], [[Russia|🟢 Russia]], [[Ukraine|🟢 Ukraine]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Kenya|🟢 Kenya]] (5), [[United States|🟢 United States]] (2)
 
 ## Topics
 [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]], [[Foreign Malign Influence|🟣 Foreign Malign Influence]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]]

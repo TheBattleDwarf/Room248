@@ -15,6 +15,7 @@ text_extraction: "PDF text layer"
 tags: ["document", "report", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - USAID-Jordan economic growth campaign ads (USD 2,000) - Jordan]]", "[[Line Item - Jordan cash transfer (USD 845.1 million) - Jordan]]"]
+countries_mentioned: ["[[Iraq]]", "[[Japan]]", "[[Morocco]]", "[[Russia]]", "[[Saudi Arabia]]", "[[Seychelles]]", "[[Syria]]", "[[Ukraine]]", "[[United States]]", "[[Yemen]]"]
 compiled: "2026-12-03"
 universities: ["[[University of Cambridge]]"]
 states: ["[[Washington, D.C.]]"]
@@ -44,6 +45,11 @@ social_media: ["[[Facebook]]", "[[Twitter]]", "[[El Kul]]", "[[Social Media Use 
 
 ## Countries
 [[Belgium|🟢 Belgium]], [[Libya|🟢 Libya]], [[Tunisia|🟢 Tunisia]], [[Jordan|🟢 Jordan]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Iraq|🟢 Iraq]] (1), [[Japan|🟢 Japan]] (1), [[Morocco|🟢 Morocco]] (1), [[Russia|🟢 Russia]] (1), [[Saudi Arabia|🟢 Saudi Arabia]] (1), [[Seychelles|🟢 Seychelles]] (1), [[Syria|🟢 Syria]] (27), [[Ukraine|🟢 Ukraine]] (2), [[United States|🟢 United States]] (10), [[Yemen|🟢 Yemen]] (1)
 
 ## Topics
 [[Digital Democracy|🟣 Digital Democracy]], [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Democratic Backsliding & Authoritarianism|🟣 Democratic Backsliding & Authoritarianism]], [[Interagency Coordination|🟣 Interagency Coordination]]

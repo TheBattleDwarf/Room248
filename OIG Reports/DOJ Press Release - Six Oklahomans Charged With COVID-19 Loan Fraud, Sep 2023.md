@@ -19,6 +19,7 @@ source_url: "https://www.justice.gov/usao-wdok/pr/six-oklahomans-charged-cares-a
 text_extraction: "Saved web page (MHTML), article text"
 tags: ["oig-reports", "oig/doj-oklahoma-ppp"]
 line_items: ["[[Line Item - Oklahoma Paycheck Protection Program fraud (nearly USD 1 million) - United States]]", "[[Line Item - U.S. COVID-19 relief spending (more than USD 2 trillion) - United States]]"]
+countries_mentioned: ["[[United States]]"]
 compiled: "2026-11-29"
 ---
 
@@ -55,6 +56,11 @@ Each linked note is tagged `#oig/doj-oklahoma-ppp` and lists this report in its 
 ## Passing mentions (not tagged)
 - Pandemic Response Accountability Committee, SBA, HUD (no vault notes)
 - Missouri (Mid-States Organized Crime Information Center)
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[United States|🟢 United States]] (9)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

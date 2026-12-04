@@ -13,6 +13,7 @@ pages: 26
 text_extraction: "PDF text layer"
 tags: ["document", "report"]
 line_items: ["[[Line Item - Social listening tool prices (USD 9,000–USD 9,600-year) - Global]]"]
+countries_mentioned: ["[[Greece]]", "[[India]]", "[[Kenya]]", "[[United States]]"]
 compiled: "2026-11-27"
 universities: ["[[University of Oxford]]", "[[University of Sussex]]", "[[Yale University]]"]
 states: ["[[Washington, D.C.]]"]
@@ -34,6 +35,11 @@ social_media: ["[[CrowdTangle]]", "[[Facebook]]", "[[Instagram]]", "[[Reddit]]",
 
 ## Organizations
 [[CrowdTangle|📱 CrowdTangle]], [[Meta|🔵 Meta]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Greece|🟢 Greece]] (1), [[India|🟢 India]] (3), [[Kenya|🟢 Kenya]] (1), [[United States|🟢 United States]] (1)
 
 ## Topics
 [[Hate Speech & Harmful Speech|🟣 Hate Speech & Harmful Speech]], [[Research & Monitoring|🟣 Research & Monitoring]], [[Inauthentic Behavior|🟣 Inauthentic Behavior]], [[Human Rights Defenders & Civic Space|🟣 Human Rights Defenders & Civic Space]]

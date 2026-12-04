@@ -13,6 +13,7 @@ pages: 92
 text_extraction: "PDF text layer + OCR (1 page)"
 tags: ["document", "report", "map/black-rock", "map/solarwinds"]
 line_items: ["[[Line Item - Costs of internet shutdowns (USD 2.4 billion) - Global]]", "[[Line Item - Global economic cost of disinformation (Prevency) (USD 78 billion per year) - Global]]", "[[Line Item - Newspaper advertising revenue losses (about USD 23.8 billion) - Global]]"]
+countries_mentioned: ["[[Argentina]]", "[[Brazil]]", "[[Bulgaria]]", "[[Burma]]", "[[Cameroon]]", "[[Chile]]", "[[China]]", "[[Finland]]", "[[Georgia]]", "[[Germany]]", "[[Ghana]]", "[[Greece]]", "[[India]]", "[[Indonesia]]", "[[Iran]]", "[[Jordan]]", "[[Kenya]]", "[[Lebanon]]", "[[Lithuania]]", "[[Malaysia]]", "[[Mexico]]", "[[Moldova]]", "[[Nicaragua]]", "[[Nigeria]]", "[[North Macedonia]]", "[[Pakistan]]", "[[Philippines]]", "[[Poland]]", "[[Russia]]", "[[Rwanda]]", "[[Serbia]]", "[[Singapore]]", "[[Slovakia]]", "[[Somalia]]", "[[South Africa]]", "[[South Sudan]]", "[[Spain]]", "[[Sri Lanka]]", "[[Sweden]]", "[[Syria]]", "[[Taiwan]]", "[[Tunisia]]", "[[Turkey]]", "[[Ukraine]]", "[[United Kingdom]]", "[[United States]]", "[[Venezuela]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[Black Rock]]", "[[Solar Winds]]"]
 universities: ["[[Central European University]]", "[[Columbia University]]", "[[Duke University]]", "[[Harvard University]]", "[[Lagos State University]]", "[[Massachusetts Institute of Technology]]", "[[Stanford University]]", "[[University of Cape Town]]", "[[University of Chicago]]", "[[University of Ghana]]", "[[University of Maryland]]", "[[University of North Carolina]]", "[[University of Notre Dame]]", "[[University of Oregon]]", "[[University of Oxford]]", "[[University of Virginia]]", "[[University of Washington]]", "[[University of the Witwatersrand]]", "[[Yale University]]"]
@@ -37,6 +38,11 @@ social_media: ["[[Discord]]", "[[Facebook]]", "[[Facebook Messenger]]", "[[Insta
 
 ## Organizations
 [[NORC at the University of Chicago|🔵 NORC at the University of Chicago]], [[State Department Global Engagement Center|🔵 State Department Global Engagement Center]], [[USAID DDI-DRG|🔵 USAID DDI/DRG]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Argentina|🟢 Argentina]] (1), [[Brazil|🟢 Brazil]] (7), [[Bulgaria|🟢 Bulgaria]] (1), [[Burma|🟢 Burma]] (14), [[Cameroon|🟢 Cameroon]] (2), [[Chile|🟢 Chile]] (1), [[China|🟢 China]] (28), [[Finland|🟢 Finland]] (10), [[Georgia|🟢 Georgia]] (5), [[Germany|🟢 Germany]] (3), [[Ghana|🟢 Ghana]] (1), [[Greece|🟢 Greece]] (1), [[India|🟢 India]] (9), [[Indonesia|🟢 Indonesia]] (6), [[Iran|🟢 Iran]] (2), [[Jordan|🟢 Jordan]] (2), [[Kenya|🟢 Kenya]] (2), [[Lebanon|🟢 Lebanon]] (1), [[Lithuania|🟢 Lithuania]] (4), [[Malaysia|🟢 Malaysia]] (1), [[Mexico|🟢 Mexico]] (2), [[Moldova|🟢 Moldova]] (3), [[Nicaragua|🟢 Nicaragua]] (3), [[Nigeria|🟢 Nigeria]] (5), [[North Macedonia|🟢 North Macedonia]] (2), [[Pakistan|🟢 Pakistan]] (1), [[Philippines|🟢 Philippines]] (12), [[Poland|🟢 Poland]] (1), [[Russia|🟢 Russia]] (41), [[Rwanda|🟢 Rwanda]] (1), [[Serbia|🟢 Serbia]] (3), [[Singapore|🟢 Singapore]] (2), [[Slovakia|🟢 Slovakia]] (2), [[Somalia|🟢 Somalia]] (1), [[South Africa|🟢 South Africa]] (5), [[South Sudan|🟢 South Sudan]] (1), [[Spain|🟢 Spain]] (1), [[Sri Lanka|🟢 Sri Lanka]] (3), [[Sweden|🟢 Sweden]] (5), [[Syria|🟢 Syria]] (4), [[Taiwan|🟢 Taiwan]] (7), [[Tunisia|🟢 Tunisia]] (1), [[Turkey|🟢 Turkey]] (1), [[Ukraine|🟢 Ukraine]] (10), [[United Kingdom|🟢 United Kingdom]] (1), [[United States|🟢 United States]] (36), [[Venezuela|🟢 Venezuela]] (3)
 
 ## Topics
 [[Disinformation Primer|🟣 Disinformation Primer]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[Media & Digital Literacy|🟣 Media & Digital Literacy]], [[Fact-Checking|🟣 Fact-Checking]]

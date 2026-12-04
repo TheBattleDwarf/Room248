@@ -14,13 +14,25 @@ compiled: "2026-11-27"
 - `Documents/`: one note per source file, with frontmatter (date, type, people, organizations, countries, topics), a summary, links to entity notes, the embedded original PDF, and the full extracted text. Obsidian search covers the full text.
 - `People/`: one note per named person, with role (where the documents state it), a chronological document list, and the people, organizations and topics that appear with them.
 - `Organizations/`: companies, USAID offices, US government bodies, NGOs and implementers.
-- `Countries/`: countries named in the documents, grouped by region on [[Home]].
+- `Countries/`: every country named anywhere in the collection, grouped by region on [[Home]]. Each note splits its sources into "Subject of" and "Mentioned in" (see Countries group below).
 - `Topics/`: thematic notes with chronological document lists.
 - [[Timeline]]: every document in date order.
 
 ## Color key
 - 🟠 Documents · 🔴 People · 🔵 Organizations · 🟢 Countries · 🟣 Topics · ⚪ Maps · 🎓 Universities · 📑 Reports · 🔍 OIG reports · 💲 Line items · 📰 Media · 🗽 U.S. states · 🏦 Financial institutions · 📱 Social media
 - The `type-colors` CSS snippet (enabled in `.obsidian/appearance.json`) colors headings and file-explorer entries. Graph color groups are set by folder.
+
+## Countries group
+- Criterion: presence of the name. On 4 Dec 2026 the text of every Documents, OIG Reports, Reports and Maps note (524 notes: summaries, findings, extracted text and map outlines, not the generated link sections) was searched for every country's name and common aliases (Myanmar for Burma, Czechia for the Czech Republic, Türkiye for Turkey, U.S. for the United States, Britain and UK for the United Kingdom, and so on). 80 countries that were named but had no note got one (they have an `added` property), for 173 in all.
+- Each country note has two sections:
+    - **Subject of**: notes that are about the country. These are the notes tagged with it when they were compiled (`countries` on documents, OIG reports and reports; `tied_notes` on mind maps) and the notes whose title names it (this catches notes about countries that had no note to tag at the time, such as the OIG audits of West Bank and Gaza). They replace the old Documents, Mind maps, Reports and OIG reports sections on country notes.
+    - **Mentioned in**: notes that name the country in their text but aren't tagged with it. Each entry gives the number of mentions and quotes the first one, with the name in bold.
+- Country notes have `subject_count`, `mention_count` and `mentioned_in` properties. `document_count` still counts only the documents the country is the subject of. Source notes have a `countries_mentioned` property and a "Countries mentioned" section next to their tags.
+- Only the country's name counts, not adjectives ("Finnish", "Irish") or cities. A mention can be incidental (a citation, a list of NATO members, a publication's name such as the South China Morning Post); the quote shows which.
+- Ambiguous names: Georgia skips clear U.S.-state contexts (see [[Georgia (U.S. state)]]); "Northern Ireland" doesn't count for Ireland, "New Mexico" for Mexico, "South Sudan" for Sudan or "Niger Delta" for Niger. A bare "Korea" counts as South Korea and a bare "Congo" as the Democratic Republic of the Congo. Matches of names that are also people's names or other places were checked by hand, and false ones are excluded in the script: Rep. Jim Jordan and other people named Jordan, the author Nick Monaco, Antigua (Guatemala), U.S.-state lists that include Georgia. "Lake Chad" counts for Chad.
+- West Bank and Gaza (also matched as Palestine, Gaza and West Bank), Kosovo, Taiwan and Vatican City have notes; territories and cities (Hong Kong, Puerto Rico, Greenland) don't.
+- The "Passing mentions (not tagged)" lists on OIG report, report and map notes were written before the new country notes existed; the "Countries mentioned" section on those notes supersedes them for countries.
+- `_Sources/Scripts/add_countries.py` builds all of this and is safe to re-run. Run it after the other `add_*.py` scripts (add_oig.py and add_reports.py re-add their own sections to country notes) and before add_line_items.py. `--report` prints every match of the ambiguous names for checking.
 
 ## Maps group
 - `Mind Maps/` holds the original SimpleMind `.smmx` files. They are zip archives of XML (not OPML), and Obsidian cannot open them directly; clicking one opens it in SimpleMind.
@@ -86,7 +98,7 @@ compiled: "2026-11-27"
 - One line item per item, not per mention: where several documents give the same program or budget, they are listed under "Also mentioned in". Repeated amounts that are different items (two separate \$6 million programs, say) get separate line items. Where sources disagree on a figure (a program given as \$6.5 million in one memo and \$7.5 million in another), both are quoted.
 - Large tables (financial statements, asset inventories, award lists by country) are catalogued as one "Table of figures" line item each, because text extraction lost most of their row and column labels. Use the original PDF for those.
 - Statuses and descriptions were written by Claude from the source passages and can contain mistakes; check the quoted passage and the original before relying on one.
-- 139 source notes and 208 people, organization, country, topic, media, platform and institution notes have a `line_items` property and a "Line items" section. On source notes the section sits above the original document.
+- 139 source notes and 218 people, organization, country, topic, media, platform and institution notes have a `line_items` property and a "Line items" section. On source notes the section sits above the original document.
 - `_Sources/Scripts/add_line_items.py` builds all of this from the catalogue in `_Sources/Scripts/line_items/*.txt` and is safe to re-run. It checks that every quoted passage is still in its source. Run it after the other `add_*.py` scripts, which rewrite notes it adds sections to.
 
 ## Media group

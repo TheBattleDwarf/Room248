@@ -13,6 +13,7 @@ pages: 5
 text_extraction: "PDF text layer"
 tags: ["document", "memo"]
 line_items: ["[[Line Item - Disinformation fund for the Presidential Initiative for Democratic Renewal (~USD 8 to 10M annually) - Global]]", "[[Line Item - E&E investment in media, civil society and MDM work (2021) (approximately USD 358 million) - Europe and Eurasia]]"]
+countries_mentioned: ["[[Ethiopia]]", "[[Georgia]]", "[[Kenya]]", "[[United States]]"]
 compiled: "2026-11-27"
 social_media: ["[[Facebook]]", "[[Twitter]]", "[[WhatsApp]]", "[[YouTube]]", "[[Social Media Use Index]]"]
 ---
@@ -34,6 +35,11 @@ social_media: ["[[Facebook]]", "[[Twitter]]", "[[WhatsApp]]", "[[YouTube]]", "[[
 
 ## Organizations
 [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]], [[National Security Council|🔵 National Security Council]], [[State Department|🔵 State Department]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Ethiopia|🟢 Ethiopia]] (1), [[Georgia|🟢 Georgia]] (1), [[Kenya|🟢 Kenya]] (2), [[United States|🟢 United States]] (1)
 
 ## Topics
 [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[Interagency Coordination|🟣 Interagency Coordination]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]]

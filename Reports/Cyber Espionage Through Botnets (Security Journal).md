@@ -18,6 +18,7 @@ pages: 21
 text_extraction: "PDF text layer"
 tags: ["reports", "reports/botnets"]
 line_items: ["[[Line Item - Cybercrime service prices (USD 0.50–USD 2.000) - Global]]"]
+countries_mentioned: ["[[China]]", "[[Czech Republic]]", "[[Hungary]]", "[[Poland]]"]
 compiled: "2026-11-28"
 states: ["[[Illinois]]", "[[Maryland]]", "[[Washington, D.C.]]"]
 ---
@@ -76,6 +77,11 @@ Each linked note is tagged `#reports/botnets` and lists this report in its Repor
 
 ## U.S. states
 [[Illinois|🗽 Illinois]], [[Maryland|🗽 Maryland]], [[Washington, D.C.|🗽 Washington, D.C.]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[China|🟢 China]] (2), [[Czech Republic|🟢 Czech Republic]] (1), [[Hungary|🟢 Hungary]] (3), [[Poland|🟢 Poland]] (1)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

@@ -12,6 +12,7 @@ source_file: "big-tech-engagement-plan-f26fa170437f.pdf"
 pages: 7
 text_extraction: "PDF text layer"
 tags: ["document", "policy-draft"]
+countries_mentioned: ["[[Ukraine]]", "[[United States]]"]
 compiled: "2026-11-27"
 media: ["[[Dmitry Muratov]]"]
 social_media: ["[[Facebook]]", "[[Instagram]]", "[[YouTube]]"]
@@ -34,6 +35,11 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[YouTube]]"]
 
 ## Countries
 [[Russia|🟢 Russia]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Ukraine|🟢 Ukraine]] (1), [[United States|🟢 United States]] (3)
 
 ## Topics
 [[Tech Sanctions & Access|🟣 Tech Sanctions & Access]], [[Independent Media|🟣 Independent Media]], [[Platform Engagement|🟣 Platform Engagement]], [[Interagency Coordination|🟣 Interagency Coordination]]

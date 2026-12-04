@@ -15,6 +15,7 @@ text_extraction: "PDF text layer"
 tags: ["document", "talking-points", "batch-2"]
 batch: 2
 line_items: ["[[Line Item - Cleared staffing for monitoring hubs (USD 500,000) - Global]]", "[[Line Item - IIR OKR- crisis communications funding mechanism (USD 20 Million ceiling) - Global]]", "[[Line Item - Regional monitoring hub cost (USD 1 million per year) - Global]]"]
+countries_mentioned: ["[[Canada]]", "[[El Salvador]]", "[[Georgia]]", "[[Kenya]]", "[[Nepal]]", "[[Netherlands]]", "[[Serbia]]", "[[Solomon Islands]]", "[[United Kingdom]]", "[[United States]]"]
 compiled: "2026-12-03"
 universities: ["[[University of Chicago]]"]
 states: ["[[Washington, D.C.]]"]
@@ -40,6 +41,11 @@ social_media: ["[[Facebook]]", "[[Social Media Use Index]]"]
 
 ## Organizations
 [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]], [[USAID DRG Bureau|🔵 USAID DRG Bureau]], [[US Congress|🔵 US Congress]], [[White House|🔵 White House]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Canada|🟢 Canada]] (1), [[El Salvador|🟢 El Salvador]] (1), [[Georgia|🟢 Georgia]] (1), [[Kenya|🟢 Kenya]] (2), [[Nepal|🟢 Nepal]] (1), [[Netherlands|🟢 Netherlands]] (1), [[Serbia|🟢 Serbia]] (1), [[Solomon Islands|🟢 Solomon Islands]] (1), [[United Kingdom|🟢 United Kingdom]] (2), [[United States|🟢 United States]] (4)
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]], [[Artificial Intelligence|🟣 Artificial Intelligence]], [[Interagency Coordination|🟣 Interagency Coordination]]

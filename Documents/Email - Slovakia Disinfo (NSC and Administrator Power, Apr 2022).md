@@ -12,6 +12,7 @@ source_file: "re-slovakia-disinfo-8ceaf087c12f.pdf"
 pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[Moldova]]", "[[Ukraine]]"]
 compiled: "2026-11-27"
 social_media: ["[[Facebook]]"]
 ---
@@ -36,6 +37,11 @@ social_media: ["[[Facebook]]"]
 
 ## Countries
 [[Slovakia|🟢 Slovakia]], [[Russia|🟢 Russia]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Moldova|🟢 Moldova]] (1), [[Ukraine|🟢 Ukraine]] (1)
 
 ## Topics
 [[Platform Regulation|🟣 Platform Regulation]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[Platform Engagement|🟣 Platform Engagement]], [[Foreign Malign Influence|🟣 Foreign Malign Influence]]

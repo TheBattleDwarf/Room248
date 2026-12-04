@@ -5,7 +5,7 @@ title: "Line Item - Mauritius per capita income (USD 23,000) - Mauritius"
 amount: "US$23,000"
 status: "Reported"
 kind: "Context figure"
-where: ["Mauritius"]
+where: ["[[Mauritius]]"]
 topics: ["[[Democratic Openings & Bright Spots]]"]
 sources: ["[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]"]
 source_count: 1
@@ -22,7 +22,7 @@ compiled: "2026-12-04"
 | Amount | US\$23,000 |
 | Status | Reported |
 | Kind | Context figure |
-| Where | Mauritius |
+| Where | [[Mauritius\|🟢 Mauritius]] |
 | Topics | [[Democratic Openings & Bright Spots\|🟣 Democratic Openings & Bright Spots]] |
 | Mentioned in | 1 note |
 

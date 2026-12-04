@@ -13,6 +13,7 @@ pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "talking-points"]
 line_items: ["[[Line Item - Google for Startups Ukraine Support Fund (USD 5 million) - Ukraine]]"]
+countries_mentioned: ["[[Belarus]]", "[[Moldova]]", "[[United States]]"]
 compiled: "2026-11-27"
 social_media: ["[[YouTube]]"]
 ---
@@ -34,6 +35,11 @@ social_media: ["[[YouTube]]"]
 
 ## Countries
 [[Ukraine|🟢 Ukraine]], [[Russia|🟢 Russia]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Belarus|🟢 Belarus]] (1), [[Moldova|🟢 Moldova]] (1), [[United States|🟢 United States]] (2)
 
 ## Topics
 [[Content Moderation|🟣 Content Moderation]], [[Platform Engagement|🟣 Platform Engagement]], [[Inauthentic Behavior|🟣 Inauthentic Behavior]], [[Interagency Coordination|🟣 Interagency Coordination]]

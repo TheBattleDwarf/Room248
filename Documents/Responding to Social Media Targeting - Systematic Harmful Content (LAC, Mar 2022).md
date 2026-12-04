@@ -12,6 +12,7 @@ source_file: "responding-to-social-media-targeting-2022-03-30-82a8e807d1eb.pdf"
 pages: 5
 text_extraction: "PDF text layer"
 tags: ["document", "briefer"]
+countries_mentioned: ["[[Georgia]]", "[[Panama]]", "[[Peru]]", "[[United States]]"]
 compiled: "2026-11-27"
 media: ["[[International Fact-Checking Network]]"]
 social_media: ["[[Facebook]]", "[[Instagram]]", "[[TikTok]]", "[[Twitter]]", "[[YouTube]]", "[[Georgia Information Integrity Project]]", "[[Social Media Use Index]]"]
@@ -34,6 +35,11 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[TikTok]]", "[[Twitter]]", "[[
 
 ## Countries
 [[Cuba|🟢 Cuba]], [[Nicaragua|🟢 Nicaragua]], [[Venezuela|🟢 Venezuela]], [[Guatemala|🟢 Guatemala]], [[Honduras|🟢 Honduras]], [[Haiti|🟢 Haiti]], [[El Salvador|🟢 El Salvador]], [[Brazil|🟢 Brazil]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Georgia|🟢 Georgia]] (1), [[Panama|🟢 Panama]] (1), [[Peru|🟢 Peru]] (1), [[United States|🟢 United States]] (7)
 
 ## Topics
 [[Content Moderation|🟣 Content Moderation]], [[Inauthentic Behavior|🟣 Inauthentic Behavior]], [[Hate Speech & Harmful Speech|🟣 Hate Speech & Harmful Speech]], [[Staff & Partner Security|🟣 Staff & Partner Security]]

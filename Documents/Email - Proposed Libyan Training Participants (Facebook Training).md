@@ -12,6 +12,7 @@ source_file: "proposed-libyan-training-participants-51d168c3d6ca.pdf"
 pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[Iraq]]", "[[Sudan]]"]
 compiled: "2026-11-27"
 media: ["[[Radio Do FM]]"]
 social_media: ["[[Facebook]]"]
@@ -37,6 +38,11 @@ social_media: ["[[Facebook]]"]
 
 ## Countries
 [[Libya|🟢 Libya]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Iraq|🟢 Iraq]] (2), [[Sudan|🟢 Sudan]] (2)
 
 ## Topics
 [[Platform Engagement|🟣 Platform Engagement]], [[Independent Media|🟣 Independent Media]]

@@ -17,6 +17,7 @@ pages: 34
 text_extraction: "PDF text layer"
 tags: ["reports", "reports/silver-lake"]
 line_items: ["[[Line Item - China Entrepreneur Club members' market value (over USD 1.4 trillion) - China]]", "[[Line Item - Company valuations and funds of China Entrepreneur Club members (USD 2.59 billion) - China]]", "[[Line Item - Donation to the Université de Montréal and the Trudeau Foundation (USD 1 million) - Canada and China]]", "[[Line Item - Equity value created by a China Entrepreneur Club board member (more than USD 2 billion) - United States]]", "[[Line Item - Fosun Pharma deal with BioNTech (USD 85 million upfront) - China and Germany]]", "[[Line Item - Mengniu Dairy investment (USD 26m) - China]]", "[[Line Item - Orlando Bravo and Thoma Bravo (more than USD 79 billion) - United States]]", "[[Line Item - Silver Lake assets under management (USD 75 billion) - United States]]", "[[Line Item - SunGard deals (Silver Lake) (USD 11.3 billion) - United States]]"]
+countries_mentioned: ["[[Argentina]]", "[[Australia]]", "[[Brazil]]", "[[Canada]]", "[[Chile]]", "[[France]]", "[[India]]", "[[Italy]]", "[[Japan]]", "[[Luxembourg]]", "[[Malaysia]]", "[[North Korea]]", "[[Panama]]", "[[Peru]]", "[[Portugal]]", "[[Singapore]]", "[[South Korea]]", "[[Switzerland]]", "[[United Kingdom]]", "[[United States]]"]
 compiled: "2026-11-28"
 states: ["[[California]]", "[[Connecticut]]", "[[Illinois]]", "[[Massachusetts]]", "[[New Jersey]]", "[[New York]]", "[[Rhode Island]]", "[[Texas]]", "[[Washington (state)]]", "[[Washington, D.C.]]"]
 media: ["[[American Thinker]]", "[[BBC]]", "[[Bloomberg News]]", "[[CGTN]]", "[[Chicago Sun-Times]]", "[[China Daily]]", "[[China.org.cn]]", "[[Daily Sabah]]", "[[Deutsche Welle]]", "[[En-Volve]]", "[[Fairfax Media]]", "[[Financial Times]]", "[[Forbes]]", "[[Fortune]]", "[[Infowars]]", "[[Liu Donghua]]", "[[Maggie Cheng]]", "[[MarketWatch]]", "[[National File]]", "[[Political Knocks]]", "[[Principia Scientific International]]", "[[Reuters]]", "[[SINA]]", "[[The Asian Venture Capital Journal]]", "[[The New American]]", "[[The New York Times]]", "[[The Sydney Morning Herald]]", "[[The Wall Street Journal]]", "[[The Washington Post]]", "[[Vision Times]]", "[[Xinhua]]", "[[Yahoo News]]"]
@@ -79,6 +80,11 @@ Each linked note is tagged `#reports/silver-lake` and lists this report in its R
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[Instagram|📱 Instagram]], [[LinkedIn|📱 LinkedIn]], [[Momo|📱 Momo]], [[Twitter|📱 Twitter]], [[WeChat|📱 WeChat]], [[Weibo|📱 Weibo]], [[WhatsApp|📱 WhatsApp]], [[YouTube|📱 YouTube]]
 **Programs, accounts and uses:** [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Argentina|🟢 Argentina]] (1), [[Australia|🟢 Australia]] (1), [[Brazil|🟢 Brazil]] (2), [[Canada|🟢 Canada]] (5), [[Chile|🟢 Chile]] (1), [[France|🟢 France]] (7), [[India|🟢 India]] (2), [[Italy|🟢 Italy]] (1), [[Japan|🟢 Japan]] (2), [[Luxembourg|🟢 Luxembourg]] (5), [[Malaysia|🟢 Malaysia]] (1), [[North Korea|🟢 North Korea]] (1), [[Panama|🟢 Panama]] (1), [[Peru|🟢 Peru]] (3), [[Portugal|🟢 Portugal]] (2), [[Singapore|🟢 Singapore]] (1), [[South Korea|🟢 South Korea]] (1), [[Switzerland|🟢 Switzerland]] (3), [[United Kingdom|🟢 United Kingdom]] (4), [[United States|🟢 United States]] (8)
 
 ## Line items
 Amounts of money in this note, each catalogued as a line item.

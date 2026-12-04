@@ -12,6 +12,7 @@ source_file: "re-follow-up-on-meta-tpp-internews-report-d196b7a2384b.pdf"
 pages: 7
 text_extraction: "PDF text layer + OCR (2 pages)"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[Mexico]]", "[[United States]]"]
 compiled: "2026-11-27"
 states: ["[[Washington, D.C.]]"]
 social_media: ["[[Meta Trusted Partner Program]]"]
@@ -34,6 +35,11 @@ social_media: ["[[Meta Trusted Partner Program]]"]
 
 ## Organizations
 [[Meta|🔵 Meta]], [[Internews|🔵 Internews]], [[USAID Office of the General Counsel|🔵 USAID Office of the General Counsel]], [[USAID DRG Bureau|🔵 USAID DRG Bureau]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Mexico|🟢 Mexico]] (1), [[United States|🟢 United States]] (5)
 
 ## Topics
 [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]], [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]], [[Platform Engagement|🟣 Platform Engagement]]

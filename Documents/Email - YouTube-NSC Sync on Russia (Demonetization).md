@@ -12,6 +12,7 @@ source_file: "fwd-external-fwd-follow-up-youtube-nsc-sync-on-russia-f4c548af1b30
 pages: 6
 text_extraction: "PDF text layer + OCR (2 pages)"
 tags: ["document", "email-thread"]
+countries_mentioned: ["[[Canada]]"]
 compiled: "2026-11-27"
 media: ["[[European Journalism Centre]]", "[[Meduza]]", "[[TV Rain]]"]
 social_media: ["[[YouTube]]"]
@@ -37,6 +38,11 @@ social_media: ["[[YouTube]]"]
 
 ## Countries
 [[Russia|🟢 Russia]], [[Ukraine|🟢 Ukraine]]
+
+## Countries mentioned
+Named in the text but not a subject of this note (number of mentions in brackets).
+
+[[Canada|🟢 Canada]] (1)
 
 ## Topics
 [[Tech Sanctions & Access|🟣 Tech Sanctions & Access]], [[Independent Media|🟣 Independent Media]], [[Platform Engagement|🟣 Platform Engagement]], [[Advertising & Demonetization|🟣 Advertising & Demonetization]]
