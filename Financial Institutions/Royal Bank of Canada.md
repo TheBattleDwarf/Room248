@@ -22,7 +22,7 @@ compiled: "2026-11-29"
 | Field | Value |
 |---|---|
 | Kind | Commercial bank |
-| Country | Canada |
+| Country | [[Canada|🟢 Canada]] |
 | Headquarters | Toronto |
 | Documents | 0 |
 | Mind maps | 2 |

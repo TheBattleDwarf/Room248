@@ -6,10 +6,10 @@ state_name: "California"
 postal_code: "CA"
 region: "West"
 country: "[[United States]]"
-document_count: 3
+document_count: 5
 map_count: 6
 report_count: 2
-documents: ["[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[GDI Presentation by Daniel Rogers to USAID]]", "[[Chat - Vera Zakem and Susan Abbott on MDM Assessment and M&E (Dec 2022)]]"]
+documents: ["[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[GDI Presentation by Daniel Rogers to USAID]]", "[[Email - Google Docs Comment on DA-AID IRC Kick-Off Meeting Objectives (Aug 2022)]]", "[[Chat - Vera Zakem and Susan Abbott on MDM Assessment and M&E (Dec 2022)]]", "[[Email - Fwd- MisinfoCon Newsletter (OSoMe Speakers and Disinformation Playbook, Sep 2023)]]"]
 mind_maps: ["[[Appen Company HQ NSW AU]]", "[[China Entrepreneur Club AKA China Inc]]", "[[Dominion Software Systems 7]]", "[[ERIC]]", "[[GA VOTE FRAUD Update]]", "[[Solar Winds]]"]
 reports: ["[[China Entrepreneur Club Member Brochure]]", "[[SILVER LAKE Outline (Solar Winds Map Export)]]"]
 universities: ["[[California State University, Fresno]]", "[[Claremont McKenna College]]", "[[Stanford University]]", "[[University of California (other campuses)]]", "[[University of California, Berkeley]]", "[[University of Southern California]]"]
@@ -21,7 +21,7 @@ compiled: "2026-11-28"
 
 # 🗽 California
 
-> U.S. state (West). Referenced in 3 documents, 6 mind maps and 2 reports.
+> U.S. state (West). Referenced in 5 documents, 6 mind maps and 2 reports.
 
 | Field | Value |
 |---|---|
@@ -29,7 +29,7 @@ compiled: "2026-11-28"
 | Kind | U.S. state |
 | Census region | West |
 | Postal code | CA |
-| Documents | 3 |
+| Documents | 5 |
 | Mind maps | 6 |
 | Reports | 2 |
 
@@ -45,8 +45,12 @@ Each entry shows the number of matches and the first matching passage. Matches i
     - *…t a voting machine virus spread to other machines.80 Tests conducted by researchers on DRE machine systems in California and Ohio 74 The Carter Center, Observing Electronic Voting, 2012, 6-7. 75 Vladimir Pran and Patrick Merloe, M…*
 - 5 Jan 2022 · [[GDI Presentation by Daniel Rogers to USAID|🟠 GDI Presentation by Daniel Rogers to USAID]] — 1 match
     - *…group of five other migrants. by BOB PRICE 29 Sep 2021, $38 AM psr 176 Smuggled Homicide Suspect Arrested in California near Border El Centro Sector Border Patrol agents interdicted a human smuggling attempt and discovered a fugi…*
+- 16 Aug 2022 · [[Email - Google Docs Comment on DA-AID IRC Kick-Off Meeting Objectives (Aug 2022)|🟠 Email - Google Docs Comment on DA-AID IRC Kick-Off Meeting Objectives (Aug 2022)]] — 1 match
+    - *…gned to you Open View files with action items assigned to you Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA You have received this email because you are mentioned in this thread. Change what Google sends yo…*
 - 13 Dec 2022 · [[Chat - Vera Zakem and Susan Abbott on MDM Assessment and M&E (Dec 2022)|🟠 Chat - Vera Zakem and Susan Abbott on MDM Assessment and M&E (Dec 2022)]] — 1 match
     - *…t Google Chat: An intelligent messaging app, built for teams. Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA You have received this email because you have been mentioned in this conversation by a Google Chat…*
+- 20 Sep 2023 · [[Email - Fwd- MisinfoCon Newsletter (OSoMe Speakers and Disinformation Playbook, Sep 2023)|🟠 Email - Fwd- MisinfoCon Newsletter (OSoMe Speakers and Disinformation Playbook, Sep 2023)]] — 2 matches
+    - *…who subscribed for updates. — Page 4 — Our mailing address is: Hacks and Hackers 613 Connecticut St. San Francisco, CA 94107 Add us to your address book Want to change how you receive these emails? You can update your preference…*
 
 ### Mind maps
 

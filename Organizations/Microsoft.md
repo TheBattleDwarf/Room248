@@ -2,9 +2,9 @@
 cssclasses: ["type-org"]
 type: "organization"
 category: "Tech company"
-document_count: 3
+document_count: 4
 first_seen: "2021-12-15"
-last_seen: "2022-04-29"
+last_seen: "2024"
 tags: ["organization", "tech-company", "reports/botnets"]
 reports: ["[[Cyber Espionage Through Botnets (Security Journal)]]"]
 compiled: "2026-11-27"
@@ -17,13 +17,14 @@ compiled: "2026-11-27"
 | Field | Value |
 |---|---|
 | Category | Tech company |
-| Documents | 3 |
-| Date range | 15 Dec 2021 – 29 Apr 2022 |
+| Documents | 4 |
+| Date range | 15 Dec 2021 – 2024 |
 
 ## Documents
 - 15 Dec 2021 · [[Email - For Drafting- A-AID Meeting with Microsoft President|🟠 Email - For Drafting: A-AID Meeting with Microsoft President]] — *Email thread*
 - 16 Dec 2021 · [[Press Readout - Administrator Power Meets Microsoft President Brad Smith|🟠 Press Readout - Administrator Power Meets Microsoft President Brad Smith]] — *Press material*
 - 29 Apr 2022 · [[Email - USAID Presentation at April Tech Breakfast (Colombia)|🟠 Email - USAID Presentation at April Tech Breakfast (Colombia)]] — *Email thread*
+- 2024 · [[Primer - AI, Information Integrity, and Threats to Global Development|🟠 Primer - AI, Information Integrity, and Threats to Global Development]] — *Report*
 
 ## People in the same documents
 - [[Katherine Morgan|🔴 Katherine Morgan]] (2)
@@ -49,14 +50,25 @@ compiled: "2026-11-27"
 - [[Google|🔵 Google]] (1)
 - [[Twitter|📱 Twitter]] (1)
 - [[US Embassy Bogota|🔵 US Embassy Bogota]] (1)
+- [[Internews|🔵 Internews]] (1)
+- [[Global Disinformation Index|🔵 Global Disinformation Index]] (1)
 
 ## Countries
 - [[Colombia|🟢 Colombia]] (1)
+- [[India|🟢 India]] (1)
+- [[Mexico|🟢 Mexico]] (1)
+- [[Philippines|🟢 Philippines]] (1)
+- [[Ukraine|🟢 Ukraine]] (1)
 
 ## Topics
 - [[Platform Engagement|🟣 Platform Engagement]] (3)
 - [[Summit for Democracy|🟣 Summit for Democracy]] (1)
 - [[Internet Freedom|🟣 Internet Freedom]] (1)
+- [[Artificial Intelligence|🟣 Artificial Intelligence]] (1)
+- [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (1)
+- [[Election Integrity|🟣 Election Integrity]] (1)
+- [[Fact-Checking|🟣 Fact-Checking]] (1)
+- [[Media & Digital Literacy|🟣 Media & Digital Literacy]] (1)
 
 ## Reports
 

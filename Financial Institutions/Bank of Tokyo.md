@@ -22,7 +22,7 @@ compiled: "2026-11-29"
 | Field | Value |
 |---|---|
 | Kind | Commercial bank |
-| Country | Japan |
+| Country | [[Japan|🟢 Japan]] |
 | Headquarters | Tokyo |
 | Documents | 0 |
 | Mind maps | 0 |

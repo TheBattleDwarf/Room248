@@ -2,7 +2,7 @@
 cssclasses: ["type-country"]
 type: "country"
 region: "Latin America & Caribbean"
-document_count: 17
+document_count: 18
 tags: ["country", "latin-america-caribbean", "oig/nfa-g2g"]
 oig_reports: ["[[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]]"]
 compiled: "2026-11-27"
@@ -10,7 +10,7 @@ compiled: "2026-11-27"
 
 # 🟢 Honduras
 
-> Latin America & Caribbean. Named in 17 documents.
+> Latin America & Caribbean. Named in 18 documents.
 
 ## Documents
 - 2 May 2013 · [[Email - FW- Facebook Communication (OTI Country Engagement, 2013)|🟠 Email - FW: Facebook Communication (OTI Country Engagement, 2013)]] — *Email thread*
@@ -27,6 +27,7 @@ compiled: "2026-11-27"
 - 12 Sep 2022 · [[Email - Re- Tomorrow's Meeting (NSC Tech Huddle Update)|🟠 Email - Re: Tomorrow's Meeting (NSC Tech Huddle Update)]] — *Email thread*
 - 23 Sep 2022 · [[Email - META-FB Points of Contact and Trainings (Nicaragua)|🟠 Email - META-FB Points of Contact and Trainings (Nicaragua)]] — *Email thread*
 - 21 Oct 2022 · [[Email - Questions for Voices Panel on Closing Civic Space (Honduras, Oct 2022)|🟠 Email - Questions for Voices Panel on Closing Civic Space (Honduras, Oct 2022)]] — *Email thread*
+- 9 Jun 2023 · [[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)|🟠 Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]] — *Briefer*
 - 19 Oct 2023 · [[Email - META Speech and Integrity Session (Honduras)|🟠 Email - META Speech and Integrity Session (Honduras)]] — *Email thread*
 - 9 Apr 2024 · [[Briefer - DAA Guilarte Meeting with Meta (Central America)|🟠 Briefer - DAA Guilarte Meeting with Meta (Central America)]] — *Briefer*
 - 9 Apr 2024 · [[Readout - DAA Guilarte Meeting with Meta (Apr 2024)|🟠 Readout - DAA Guilarte Meeting with Meta (Apr 2024)]] — *Meeting notes*
@@ -38,11 +39,11 @@ compiled: "2026-11-27"
 - [[Partnership for Central America|🔵 Partnership for Central America]] (3)
 - [[Twitter|📱 Twitter]] (3)
 - [[USAID OTI|🔵 USAID OTI]] (2)
+- [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (2)
 - [[USAID Northern Triangle Task Force|🔵 USAID Northern Triangle Task Force]] (2)
-- [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (1)
+- [[USAID Office of the Administrator|🔵 USAID Office of the Administrator]] (2)
 - [[USAID Africa Bureau|🔵 USAID Africa Bureau]] (1)
 - [[USAID Guatemala|🔵 USAID Guatemala]] (1)
-- [[USAID Office of the Administrator|🔵 USAID Office of the Administrator]] (1)
 - [[Meta Oversight Board|🔵 Meta Oversight Board]] (1)
 
 ## People
@@ -52,12 +53,12 @@ compiled: "2026-11-27"
 - [[Cara Thanassi|🔴 Cara Thanassi]] (4)
 - [[Brian Rice|🔴 Brian Rice]] (3)
 - [[Emma Buckhout|🔴 Emma Buckhout]] (3)
+- [[Samantha Power|🔴 Samantha Power]] (3)
+- [[Vera Zakem|🔴 Vera Zakem]] (3)
 - [[Nealin Parker|🔴 Nealin Parker]] (2)
 - [[Joseph McSpedon|🔴 Joseph McSpedon]] (2)
 - [[Andrew Sweet|🔴 Andrew Sweet]] (2)
 - [[Deborah Galindo|🔴 Deborah Galindo]] (2)
-- [[Marcela Escobari|🔴 Marcela Escobari]] (2)
-- [[Samantha Power|🔴 Samantha Power]] (2)
 
 ## Topics
 - [[Platform Engagement|🟣 Platform Engagement]] (14)
@@ -65,11 +66,11 @@ compiled: "2026-11-27"
 - [[Content Moderation|🟣 Content Moderation]] (6)
 - [[Human Rights Defenders & Civic Space|🟣 Human Rights Defenders & Civic Space]] (5)
 - [[Election Integrity|🟣 Election Integrity]] (4)
+- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (4)
 - [[Hate Speech & Harmful Speech|🟣 Hate Speech & Harmful Speech]] (3)
-- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (3)
+- [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (2)
 - [[Staff & Partner Security|🟣 Staff & Partner Security]] (2)
 - [[Independent Media|🟣 Independent Media]] (2)
-- [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (1)
 
 ## OIG reports
 

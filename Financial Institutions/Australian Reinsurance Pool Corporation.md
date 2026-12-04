@@ -22,7 +22,7 @@ compiled: "2026-11-29"
 | Field | Value |
 |---|---|
 | Kind | Insurer |
-| Country | Australia |
+| Country | [[Australia|🟢 Australia]] |
 | Headquarters | Sydney |
 | Documents | 0 |
 | Mind maps | 2 |

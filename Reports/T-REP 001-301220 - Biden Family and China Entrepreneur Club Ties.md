@@ -20,8 +20,8 @@ text_extraction: "PDF text layer; page 3 (email screenshot) transcribed by hand"
 tags: ["reports", "reports/biden-cec"]
 compiled: "2026-11-28"
 states: ["[[New York]]"]
-financial_institutions: ["[[China Merchants Bank]]", "[[GL Capital]]", "[[Silver Lake]]"]
 media: ["[[En-Volve]]", "[[Maggie Cheng]]", "[[The New American]]"]
+financial_institutions: ["[[China Merchants Bank]]", "[[GL Capital]]", "[[Silver Lake]]"]
 ---
 
 # 📑 T-REP 001-301220 - Biden Family and China Entrepreneur Club Ties
@@ -86,11 +86,11 @@ Each linked note is tagged `#reports/biden-cec` and lists this report in its Rep
 ## U.S. states
 [[New York|🗽 New York]]
 
-## Financial institutions
-[[China Merchants Bank|🏦 China Merchants Bank]], [[GL Capital|🏦 GL Capital]], [[Silver Lake|🏦 Silver Lake]]
-
 ## Media
 [[En-Volve|📰 En-Volve]], [[Maggie Cheng|📰 Maggie Cheng]], [[The New American|📰 The New American]]
+
+## Financial institutions
+[[China Merchants Bank|🏦 China Merchants Bank]], [[GL Capital|🏦 GL Capital]], [[Silver Lake|🏦 Silver Lake]]
 
 ## Original document
 ![[Reports/001-301220 - T-REP - BIDEN FAMILY - CHINA ENTREPRENEUR CLUB TIES.pdf#height=700]]

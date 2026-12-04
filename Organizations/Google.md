@@ -2,7 +2,7 @@
 cssclasses: ["type-org"]
 type: "organization"
 category: "Tech company"
-document_count: 33
+document_count: 34
 first_seen: "2022-01-05"
 last_seen: "2024-01-21"
 tags: ["organization", "tech-company", "map/appen", "map/eric", "map/ga-vote-fraud"]
@@ -17,7 +17,7 @@ mind_maps: ["[[Appen Company HQ NSW AU]]", "[[ERIC]]", "[[GA VOTE FRAUD Update]]
 | Field | Value |
 |---|---|
 | Category | Tech company |
-| Documents | 33 |
+| Documents | 34 |
 | Date range | 5 Jan 2022 – 21 Jan 2024 |
 
 ## Documents
@@ -36,6 +36,7 @@ mind_maps: ["[[Appen Company HQ NSW AU]]", "[[ERIC]]", "[[GA VOTE FRAUD Update]]
 - 1 Aug 2022 · [[Email - Follow Up Qs (YouTube Creative Cohorts, Aug 2022)|🟠 Email - Follow Up Qs (YouTube Creative Cohorts, Aug 2022)]] — *Email thread*
 - 2 Aug 2022 · [[Email - USAID-YouTube Call on 'Creative Cohorts' Concept|🟠 Email - USAID-YouTube Call on 'Creative Cohorts' Concept]] — *Email thread*
 - 9 Aug 2022 · [[Email - Heads Up- A Few Partnership Possibilities (YouTube)|🟠 Email - Heads Up: A Few Partnership Possibilities (YouTube)]] — *Email thread*
+- 16 Aug 2022 · [[Email - Google Docs Comment on DA-AID IRC Kick-Off Meeting Objectives (Aug 2022)|🟠 Email - Google Docs Comment on DA-AID IRC Kick-Off Meeting Objectives (Aug 2022)]] — *Email thread*
 - 2 Sep 2022 · [[Email - Call on Jigsaw's Anti-Disinformation Pilot Project|🟠 Email - Call on Jigsaw's Anti-Disinformation Pilot Project]] — *Email thread*
 - 19 Sep 2022 · [[Email - Communications Training with YouTube (LAC)|🟠 Email - Communications Training with YouTube (LAC)]] — *Email thread*
 - 3 Oct 2022 · [[Email - USAID-YouTube Call to Discuss Creator List|🟠 Email - USAID-YouTube Call to Discuss Creator List]] — *Email thread*
@@ -56,7 +57,7 @@ mind_maps: ["[[Appen Company HQ NSW AU]]", "[[ERIC]]", "[[GA VOTE FRAUD Update]]
 - 21 Jan 2024 · [[Readout - A-AID Meeting with YouTube CEO Neal Mohan (Davos 2024)|🟠 Readout - A-AID Meeting with YouTube CEO Neal Mohan (Davos 2024)]] — *Meeting notes*
 
 ## People in the same documents
-- [[Vera Zakem|🔴 Vera Zakem]] (20)
+- [[Vera Zakem|🔴 Vera Zakem]] (21)
 - [[Josh Blumenfeld|🔴 Josh Blumenfeld]] (16)
 - [[Ria Strasser-Galvis|🔴 Ria Strasser-Galvis]] (7)
 - [[Amy Malessa|🔴 Amy Malessa]] (7)

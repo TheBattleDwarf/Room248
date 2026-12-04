@@ -37,7 +37,7 @@ compiled: "2026-11-27"
 - [[Department of Homeland Security|🔵 Department of Homeland Security]] (1)
 - [[CISA|🔵 CISA]] (1)
 - [[National Science Foundation|🔵 National Science Foundation]] (1)
-- [[University of Washington|🔵 University of Washington]] (1)
+- [[University of Washington|🎓 University of Washington]] (1)
 
 ## Countries
 - [[United States|🟢 United States]] (1)

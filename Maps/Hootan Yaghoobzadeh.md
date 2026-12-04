@@ -12,8 +12,8 @@ tags: ["map", "map/hootan-yaghoobzadeh"]
 compiled: "2026-11-27"
 universities: ["[[Cornell University]]", "[[Emory University]]", "[[Harvard University]]", "[[Hebrew University of Jerusalem]]", "[[Stanford University]]", "[[Tufts University]]", "[[University of Oxford]]", "[[Yale University]]"]
 states: ["[[Georgia (U.S. state)]]"]
-financial_institutions: ["[[Cerberus Capital Management]]", "[[Deutsche Bundesbank]]", "[[Donaldson, Lufkin & Jenrette]]", "[[HSBC]]", "[[Lehman Brothers]]", "[[Staple Street Capital]]", "[[The Carlyle Group]]"]
 media: ["[[Bloomberg News]]", "[[John B. Wells]]", "[[Law.com]]", "[[Paul Craig Roberts]]", "[[Political Moonshine]]", "[[Spokesman-Review]]"]
+financial_institutions: ["[[Cerberus Capital Management]]", "[[Deutsche Bundesbank]]", "[[Donaldson, Lufkin & Jenrette]]", "[[HSBC]]", "[[Lehman Brothers]]", "[[Staple Street Capital]]", "[[The Carlyle Group]]"]
 ---
 
 # ⚪ Hootan Yaghoobzadeh
@@ -47,11 +47,11 @@ Entities that appear in this map, searched at every level of the map: node title
 ## U.S. states
 [[Georgia (U.S. state)|🗽 Georgia (U.S. state)]]
 
-## Financial institutions
-[[Cerberus Capital Management|🏦 Cerberus Capital Management]], [[Deutsche Bundesbank|🏦 Deutsche Bundesbank]], [[Donaldson, Lufkin & Jenrette|🏦 Donaldson, Lufkin & Jenrette]], [[HSBC|🏦 HSBC]], [[Lehman Brothers|🏦 Lehman Brothers]], [[Staple Street Capital|🏦 Staple Street Capital]], [[The Carlyle Group|🏦 The Carlyle Group]]
-
 ## Media
 [[Bloomberg News|📰 Bloomberg News]], [[John B. Wells|📰 John B. Wells]], [[Law.com|📰 Law.com]], [[Paul Craig Roberts|📰 Paul Craig Roberts]], [[Political Moonshine|📰 Political Moonshine]], [[Spokesman-Review|📰 Spokesman-Review]]
+
+## Financial institutions
+[[Cerberus Capital Management|🏦 Cerberus Capital Management]], [[Deutsche Bundesbank|🏦 Deutsche Bundesbank]], [[Donaldson, Lufkin & Jenrette|🏦 Donaldson, Lufkin & Jenrette]], [[HSBC|🏦 HSBC]], [[Lehman Brothers|🏦 Lehman Brothers]], [[Staple Street Capital|🏦 Staple Street Capital]], [[The Carlyle Group|🏦 The Carlyle Group]]
 
 ## Map outline
 Every node in the map, with its attached note shown beneath it. Personal contact details (phone numbers, email addresses, street addresses) are redacted here; they remain in the original file.

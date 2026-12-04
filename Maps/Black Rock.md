@@ -11,8 +11,8 @@ tied_notes: ["[[China]]", "[[Ukraine]]", "[[Joe Biden]]", "[[Kamala Harris]]", "
 tags: ["map", "map/black-rock"]
 compiled: "2026-11-27"
 states: ["[[Arizona]]", "[[North Dakota]]", "[[Washington, D.C.]]"]
-financial_institutions: ["[[Bank of China]]", "[[BlackRock]]", "[[China International Capital Corporation]]", "[[Goldman Sachs]]", "[[JPMorgan Chase]]", "[[Merrill Lynch]]", "[[Thrift Savings Plan]]"]
 media: ["[[Asia Times Financial]]", "[[Interfax-Ukraine]]", "[[The Wall Street Journal]]", "[[Yahoo News]]"]
+financial_institutions: ["[[Bank of China]]", "[[BlackRock]]", "[[China International Capital Corporation]]", "[[Goldman Sachs]]", "[[JPMorgan Chase]]", "[[Merrill Lynch]]", "[[Thrift Savings Plan]]"]
 ---
 
 # ⚪ Black Rock
@@ -50,11 +50,11 @@ Documents whose text shares a specific name or subject with this map. Each docum
 ## U.S. states
 [[Arizona|🗽 Arizona]], [[North Dakota|🗽 North Dakota]], [[Washington, D.C.|🗽 Washington, D.C.]]
 
-## Financial institutions
-[[Bank of China|🏦 Bank of China]], [[BlackRock|🏦 BlackRock]], [[China International Capital Corporation|🏦 China International Capital Corporation]], [[Goldman Sachs|🏦 Goldman Sachs]], [[JPMorgan Chase|🏦 JPMorgan Chase]], [[Merrill Lynch|🏦 Merrill Lynch]], [[Thrift Savings Plan|🏦 Thrift Savings Plan]]
-
 ## Media
 [[Asia Times Financial|📰 Asia Times Financial]], [[Interfax-Ukraine|📰 Interfax-Ukraine]], [[The Wall Street Journal|📰 The Wall Street Journal]], [[Yahoo News|📰 Yahoo News]]
+
+## Financial institutions
+[[Bank of China|🏦 Bank of China]], [[BlackRock|🏦 BlackRock]], [[China International Capital Corporation|🏦 China International Capital Corporation]], [[Goldman Sachs|🏦 Goldman Sachs]], [[JPMorgan Chase|🏦 JPMorgan Chase]], [[Merrill Lynch|🏦 Merrill Lynch]], [[Thrift Savings Plan|🏦 Thrift Savings Plan]]
 
 ## Map outline
 Every node in the map, with its attached note shown beneath it. Personal contact details (phone numbers, email addresses, street addresses) are redacted here; they remain in the original file.

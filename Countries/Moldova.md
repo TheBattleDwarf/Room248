@@ -2,66 +2,81 @@
 cssclasses: ["type-country"]
 type: "country"
 region: "Europe & Eurasia"
-document_count: 10
+document_count: 25
 tags: ["country", "europe-eurasia"]
 compiled: "2026-11-27"
 ---
 
 # 🟢 Moldova
 
-> Europe & Eurasia. Named in 10 documents.
+> Europe & Eurasia. Named in 25 documents.
 
 ## Documents
 - Mar 2022 · [[Talking Points and Asks for Google and YouTube (Ukraine Crisis, 2022)|🟠 Talking Points and Asks for Google and YouTube (Ukraine Crisis, 2022)]] — *Talking points*
 - 1 Aug 2022 · [[Email - Follow Up Qs (YouTube Creative Cohorts, Aug 2022)|🟠 Email - Follow Up Qs (YouTube Creative Cohorts, Aug 2022)]] — *Email thread*
 - 9 Aug 2022 · [[Email - Heads Up- A Few Partnership Possibilities (YouTube)|🟠 Email - Heads Up: A Few Partnership Possibilities (YouTube)]] — *Email thread*
 - 12 Aug 2022 · [[Chat - Vera Zakem and Johnny Walsh (Aug 2022)|🟠 Chat - Vera Zakem and Johnny Walsh (Aug 2022)]] — *Chat log*
+- 19 Sep 2022 · [[Email - Fwd- TDY to E&E Region for Senior Advisor Vera Zakem (Sep 2022)|🟠 Email - Fwd: TDY to E&E Region for Senior Advisor Vera Zakem (Sep 2022)]] — *Email thread*
+- 4 Oct 2022 · [[Email - FOUO Update on USAID's Information Resilience Council (Shannon Maguire to E&E, Oct 2022)|🟠 Email - FOUO Update on USAID's Information Resilience Council (Shannon Maguire to E&E, Oct 2022)]] — *Email thread*
+- 4 Oct 2022 · [[Email - Re- FOUO Update on USAID's Information Resilience Council (E&E, Oct 2022)|🟠 Email - Re: FOUO Update on USAID's Information Resilience Council (E&E, Oct 2022)]] — *Email thread*
+- 28 Oct 2022 · [[Notes - IRC External Engagement Subgroup Meeting (Oct 2022)|🟠 Notes - IRC External Engagement Subgroup Meeting (Oct 2022)]] — *Meeting notes*
 - 1 Nov 2022 · [[Email - Meta Eastern Europe Contact (Jakub Turowski)|🟠 Email - Meta Eastern Europe Contact (Jakub Turowski)]] — *Email thread*
+- 5 Dec 2022 · [[Briefer - DA Coleman's Meeting with the Information Resilience Council (Dec 2022)|🟠 Briefer - DA Coleman's Meeting with the Information Resilience Council (Dec 2022)]] — *Briefer*
 - 8 Dec 2022 · [[Email - From the WWU (LAC Meta Engagement)|🟠 Email - From the WWU (LAC Meta Engagement)]] — *Email thread*
 - 17 Dec 2022 · [[Email - Call with Meta on Monday (Dec 2022)|🟠 Email - Call with Meta on Monday (Dec 2022)]] — *Email thread*
+- Mar 2023 · [[Presentation - Information Resilience Mission Consultations Findings, Recommendations and Next Steps|🟠 Presentation - Information Resilience Mission Consultations Findings, Recommendations and Next Steps]] — *Presentation*
+- Mar 2023 · [[Presentation - Mission Consultation PPT (Information Resilience Findings)|🟠 Presentation - Mission Consultation PPT (Information Resilience Findings)]] — *Presentation*
+- 27 Mar 2023 · [[Briefer - AA Schiffer at Internal Webinar on Disinformation as Foreign Malign Influence in E&E and Asia (Mar 2023)|🟠 Briefer - AA Schiffer at Internal Webinar on Disinformation as Foreign Malign Influence in E&E and Asia (Mar 2023)]] — *Briefer*
+- May 2023 · [[Memo - Information Resilience Mission Consultations Read-Out (Final, 2023)|🟠 Memo - Information Resilience Mission Consultations Read-Out (Final, 2023)]] — *Report*
+- Jun 2023 · [[DRI Information Resilience Workplan and Calendar (Jun-Dec 2023)|🟠 DRI Information Resilience Workplan and Calendar (Jun-Dec 2023)]] — *Policy draft*
+- 9 Jun 2023 · [[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)|🟠 Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]] — *Briefer*
 - 14 Nov 2023 · [[Email - Follow-Up Info (Internews Moldova, UK FCDO)|🟠 Email - Follow-Up Info (Internews Moldova, UK FCDO)]] — *Email thread*
+- 2024 · [[IIR Primer Section - Regional Best Practices|🟠 IIR Primer Section - Regional Best Practices]] — *Policy draft*
+- 2024 · [[Justification Language - OTI Information Integrity and Resilience Funding Request|🟠 Justification Language - OTI Information Integrity and Resilience Funding Request]] — *Concept note*
 - Jan 2024 · [[YouTube Meeting Follow-Up - Belarusian Language Support|🟠 YouTube Meeting Follow-Up - Belarusian Language Support]] — *Talking points*
+- 12 Jan 2024 · [[Readout - Briefing for House Judiciary Staff on Information Resilience (Jan 2024)|🟠 Readout - Briefing for House Judiciary Staff on Information Resilience (Jan 2024)]] — *Meeting notes*
+- 23 Jul 2024 · [[Talking Points - Administrator Power Drop-By at IRC Senior-Level Meeting (Jul 2024)|🟠 Talking Points - Administrator Power Drop-By at IRC Senior-Level Meeting (Jul 2024)]] — *Talking points*
 - Undated · [[Fact Sheet - Anti-Viral Media Squad (Moldova)|🟠 Fact Sheet - Anti-Viral Media Squad (Moldova)]] — *Fact sheet*
 
 ## Organizations
+- [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]] (11)
+- [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (7)
+- [[YouTube|📱 YouTube]] (5)
+- [[USAID Europe & Eurasia Bureau|🔵 USAID Europe & Eurasia Bureau]] (5)
+- [[Meta|🔵 Meta]] (5)
 - [[Google|🔵 Google]] (4)
-- [[YouTube|📱 YouTube]] (4)
-- [[Meta|🔵 Meta]] (4)
+- [[Internews|🔵 Internews]] (3)
+- [[National Security Council|🔵 National Security Council]] (3)
+- [[USAID Moldova|🔵 USAID Moldova]] (3)
 - [[USAID RDMA|🔵 USAID RDMA]] (2)
 - [[USAID LAC Bureau|🔵 USAID LAC Bureau]] (2)
-- [[Internews|🔵 Internews]] (2)
-- [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (2)
-- [[Google News Initiative|🔵 Google News Initiative]] (1)
-- [[International Rescue Committee|🔵 International Rescue Committee]] (1)
-- [[Facebook|📱 Facebook]] (1)
-- [[National Security Council|🔵 National Security Council]] (1)
-- [[European Commission|🔵 European Commission]] (1)
+- [[State Department|🔵 State Department]] (2)
 
 ## People
-- [[Vera Zakem|🔴 Vera Zakem]] (6)
+- [[Vera Zakem|🔴 Vera Zakem]] (14)
+- [[Shannon Maguire|🔴 Shannon Maguire]] (6)
+- [[Samantha Power|🔴 Samantha Power]] (5)
+- [[Christopher Runyan|🔴 Christopher Runyan]] (5)
+- [[Meral Karan|🔴 Meral Karan]] (5)
+- [[Amy Malessa|🔴 Amy Malessa]] (4)
+- [[Roman Purici|🔴 Roman Purici]] (4)
+- [[Susan Abbott|🔴 Susan Abbott]] (4)
+- [[Kristoffer Svingen|🔴 Kristoffer Svingen]] (4)
 - [[Josh Blumenfeld|🔴 Josh Blumenfeld]] (3)
 - [[Joshua Machleder|🔴 Joshua Machleder]] (3)
 - [[Johnny Walsh|🔴 Johnny Walsh]] (3)
-- [[Samantha Power|🔴 Samantha Power]] (3)
-- [[Amy Malessa|🔴 Amy Malessa]] (2)
-- [[Ria Strasser-Galvis|🔴 Ria Strasser-Galvis]] (1)
-- [[Clement Wolf|🔴 Clement Wolf]] (1)
-- [[Alexandria Walden|🔴 Alexandria Walden]] (1)
-- [[Kenneth Zoeller|🔴 Kenneth Zoeller]] (1)
-- [[Adam Siegel|🔴 Adam Siegel]] (1)
-- [[Susan Wojcicki|🔴 Susan Wojcicki]] (1)
 
 ## Topics
-- [[Platform Engagement|🟣 Platform Engagement]] (8)
-- [[Independent Media|🟣 Independent Media]] (6)
+- [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (15)
+- [[Platform Engagement|🟣 Platform Engagement]] (12)
+- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (9)
+- [[Independent Media|🟣 Independent Media]] (7)
+- [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (5)
+- [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]] (4)
+- [[Research & Monitoring|🟣 Research & Monitoring]] (4)
+- [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (4)
+- [[Media & Digital Literacy|🟣 Media & Digital Literacy]] (4)
 - [[Content Moderation|🟣 Content Moderation]] (3)
-- [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]] (3)
-- [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]] (2)
-- [[Election Integrity|🟣 Election Integrity]] (2)
-- [[Summit for Democracy|🟣 Summit for Democracy]] (1)
-- [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (1)
-- [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (1)
-- [[Internet Freedom|🟣 Internet Freedom]] (1)
 
 ## Social media
 - **Programs, accounts and influencers here:** [[Anti-Viral Media Squad|📱 Anti-Viral Media Squad]]

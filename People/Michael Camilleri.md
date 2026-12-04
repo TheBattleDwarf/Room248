@@ -3,9 +3,9 @@ cssclasses: ["type-person"]
 type: "person"
 affiliation: "USAID"
 role: "Senior Advisor to the Administrator and Executive Director, Northern Triangle Task Force."
-document_count: 7
+document_count: 8
 first_seen: "2021-09-29"
-last_seen: "2022-10-21"
+last_seen: "2024-06-11"
 tags: ["person", "usaid"]
 compiled: "2026-11-27"
 ---
@@ -17,9 +17,9 @@ compiled: "2026-11-27"
 | Field | Value |
 |---|---|
 | Affiliation | USAID |
-| Documents | 7 |
+| Documents | 8 |
 | First appearance | 29 Sep 2021 |
-| Last appearance | 21 Oct 2022 |
+| Last appearance | 11 Jun 2024 |
 
 ## Documents
 - 29 Sep 2021 · [[Email - Follow-up on Central America (VP Harris Call to Action)|🟠 Email - Follow-up on Central America (VP Harris Call to Action)]] — *Email thread*
@@ -29,6 +29,7 @@ compiled: "2026-11-27"
 - 22 Jul 2022 · [[Email - Follow Up (Meta and LAC AA Escobari on Misinformation Partnership)|🟠 Email - Follow Up (Meta and LAC AA Escobari on Misinformation Partnership)]] — *Email thread*
 - 26 Jul 2022 · [[Email - Connecting with Twitter on the Voices Initiative (Central America)|🟠 Email - Connecting with Twitter on the Voices Initiative (Central America)]] — *Email thread*
 - 21 Oct 2022 · [[Email - Questions for Voices Panel on Closing Civic Space (Honduras, Oct 2022)|🟠 Email - Questions for Voices Panel on Closing Civic Space (Honduras, Oct 2022)]] — *Email thread*
+- 11 Jun 2024 · [[Email - MD Call to Roll Out the IIR Guidance (Jun 2024)|🟠 Email - MD Call to Roll Out the IIR Guidance (Jun 2024)]] — *Email thread*
 
 ## Appears most often with
 - [[Brian Rice|🔴 Brian Rice]] (3)
@@ -38,11 +39,11 @@ compiled: "2026-11-27"
 - [[Shaarik Zafar|🔴 Shaarik Zafar]] (2)
 - [[Sandra Luff|🔴 Sandra Luff]] (2)
 - [[Samantha Power|🔴 Samantha Power]] (2)
+- [[Vera Zakem|🔴 Vera Zakem]] (2)
 - [[Kamala Harris|🔴 Kamala Harris]] (1)
 - [[Glenda Michel|🔴 Glenda Michel]] (1)
 - [[Marcela Escobari|🔴 Marcela Escobari]] (1)
 - [[Alexander Brockwehl|🔴 Alexander Brockwehl]] (1)
-- [[Neema Guliani|🔴 Neema Guliani]] (1)
 
 ## Organizations in the same documents
 - [[Meta|🔵 Meta]] (5)
@@ -54,12 +55,15 @@ compiled: "2026-11-27"
 - [[DAI|🔵 DAI]] (1)
 - [[Twitter|📱 Twitter]] (1)
 - [[Central America Donors Forum|🔵 Central America Donors Forum]] (1)
+- [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]] (1)
 
 ## Topics
-- [[Platform Engagement|🟣 Platform Engagement]] (7)
+- [[Platform Engagement|🟣 Platform Engagement]] (8)
 - [[Migration & Human Smuggling|🟣 Migration & Human Smuggling]] (3)
 - [[Human Rights Defenders & Civic Space|🟣 Human Rights Defenders & Civic Space]] (3)
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
 - [[Election Integrity|🟣 Election Integrity]] (1)
 - [[Content Moderation|🟣 Content Moderation]] (1)
 - [[Independent Media|🟣 Independent Media]] (1)
+- [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (1)
+- [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]] (1)

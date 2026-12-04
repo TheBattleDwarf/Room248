@@ -2,9 +2,9 @@
 cssclasses: ["type-org"]
 type: "organization"
 category: "USAID unit"
-document_count: 19
+document_count: 27
 first_seen: "2013-04-25"
-last_seen: "2023-09-08"
+last_seen: "2024-03"
 tags: ["organization", "usaid-unit"]
 compiled: "2026-11-27"
 ---
@@ -16,8 +16,8 @@ compiled: "2026-11-27"
 | Field | Value |
 |---|---|
 | Category | USAID unit |
-| Documents | 19 |
-| Date range | 25 Apr 2013 – 8 Sep 2023 |
+| Documents | 27 |
+| Date range | 25 Apr 2013 – Mar 2024 |
 
 ## Documents
 - 25 Apr 2013 · [[Email - Brief on Use of Social Media for Hate Speech (Sri Lanka, 2013)|🟠 Email - Brief on Use of Social Media for Hate Speech (Sri Lanka, 2013)]] — *Email thread*
@@ -34,61 +34,69 @@ compiled: "2026-11-27"
 - 16 Aug 2022 · [[Email - Sudan Facebook Post-Removal Request|🟠 Email - Sudan Facebook Post-Removal Request]] — *Email thread*
 - 19 Aug 2022 · [[Email - Looking for a POC (Sudan Facebook Post Threat)|🟠 Email - Looking for a POC (Sudan Facebook Post Threat)]] — *Email thread*
 - 2 Sep 2022 · [[Email - Call on Jigsaw's Anti-Disinformation Pilot Project|🟠 Email - Call on Jigsaw's Anti-Disinformation Pilot Project]] — *Email thread*
+- 20 Sep 2022 · [[Chat - Johnny Walsh and Vera Zakem (IRC Working Group Leadership, Sep 2022)|🟠 Chat - Johnny Walsh and Vera Zakem (IRC Working Group Leadership, Sep 2022)]] — *Chat log*
 - 3 Oct 2022 · [[Email - USAID-YouTube Call to Discuss Creator List|🟠 Email - USAID-YouTube Call to Discuss Creator List]] — *Email thread*
 - 6 Oct 2022 · [[Email - Proposed Libyan Training Participants (Facebook Training)|🟠 Email - Proposed Libyan Training Participants (Facebook Training)]] — *Email thread*
 - 19 Oct 2022 · [[Email - Proposed Sudan Training Participants (Meta Misinfo Training)|🟠 Email - Proposed Sudan Training Participants (Meta Misinfo Training)]] — *Email thread*
+- 16 Nov 2022 · [[Email - IRC Programming Committee and Conference (Nov 2022)|🟠 Email - IRC Programming Committee and Conference (Nov 2022)]] — *Email thread*
+- 4 Jan 2023 · [[Notes - IRC Programming Committee Meeting (Jan 2023)|🟠 Notes - IRC Programming Committee Meeting (Jan 2023)]] — *Meeting notes*
+- 27 Mar 2023 · [[Talking Points - Vera Zakem for MDM Webinar (Mar 2023)|🟠 Talking Points - Vera Zakem for MDM Webinar (Mar 2023)]] — *Talking points*
+- May 2023 · [[Memo - Information Resilience Mission Findings Read-Out (Backup Draft, May 2023)|🟠 Memo - Information Resilience Mission Findings Read-Out (Backup Draft, May 2023)]] — *Report*
 - 8 May 2023 · [[Email - Meta Follow-Up on Belarus (Thank You and Next Steps)|🟠 Email - Meta Follow-Up on Belarus (Thank You and Next Steps)]] — *Email thread*
 - 8 Sep 2023 · [[Briefer - ATA Round Table on Belarusian Media and US Tech Platforms|🟠 Briefer - ATA Round Table on Belarusian Media and US Tech Platforms]] — *Briefer*
+- 2024 · [[Justification Language - OTI Information Integrity and Resilience Funding Request|🟠 Justification Language - OTI Information Integrity and Resilience Funding Request]] — *Concept note*
+- Mar 2024 · [[Presentation - IRC Briefing on Information Integrity in the Sahel (Mar 2024)|🟠 Presentation - IRC Briefing on Information Integrity in the Sahel (Mar 2024)]] — *Presentation*
+- Mar 2024 · [[Presentation - IRC Briefing on Information Integrity in the Sahel (Mar 2024, Google Slides Export)|🟠 Presentation - IRC Briefing on Information Integrity in the Sahel (Mar 2024, Google Slides Export)]] — *Presentation*
 
 ## People in the same documents
-- [[Amy Malessa|🔴 Amy Malessa]] (10)
-- [[Vera Zakem|🔴 Vera Zakem]] (7)
-- [[Adam Kaplan|🔴 Adam Kaplan]] (5)
+- [[Amy Malessa|🔴 Amy Malessa]] (14)
+- [[Vera Zakem|🔴 Vera Zakem]] (10)
+- [[Adam Kaplan|🔴 Adam Kaplan]] (7)
+- [[Shannon Maguire|🔴 Shannon Maguire]] (5)
+- [[Meral Karan|🔴 Meral Karan]] (5)
 - [[Joseph McSpedon|🔴 Joseph McSpedon]] (4)
+- [[Joshua Machleder|🔴 Joshua Machleder]] (4)
 - [[Josh Blumenfeld|🔴 Josh Blumenfeld]] (4)
-- [[Joshua Machleder|🔴 Joshua Machleder]] (3)
+- [[Susan Abbott|🔴 Susan Abbott]] (4)
+- [[Christopher Runyan|🔴 Christopher Runyan]] (3)
 - [[Nathaniel Myers|🔴 Nathaniel Myers]] (2)
 - [[Nealin Parker|🔴 Nealin Parker]] (2)
 - [[Andrew Sweet|🔴 Andrew Sweet]] (2)
-- [[Shannon Maguire|🔴 Shannon Maguire]] (2)
 - [[Shadrach Ludeman|🔴 Shadrach Ludeman]] (2)
-- [[Sara Skahill|🔴 Sara Skahill]] (2)
-- [[Khaled Koubaa|🔴 Khaled Koubaa]] (2)
-- [[Shane Perkinson|🔴 Shane Perkinson]] (1)
-- [[Jud Hoffman|🔴 Jud Hoffman]] (1)
+- [[Johnny Walsh|🔴 Johnny Walsh]] (2)
 
 ## Related organizations
 - [[Facebook|📱 Facebook]] (7)
+- [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]] (7)
+- [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (5)
 - [[Google|🔵 Google]] (5)
 - [[Meta|🔵 Meta]] (4)
-- [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (3)
 - [[YouTube|📱 YouTube]] (3)
+- [[State Department Global Engagement Center|🔵 State Department Global Engagement Center]] (3)
 - [[Chemonics|🔵 Chemonics]] (2)
+- [[USAID Africa Bureau|🔵 USAID Africa Bureau]] (2)
 - [[Bodu Bala Sena|🔵 Bodu Bala Sena]] (1)
-- [[ePramova|🔵 ePramova]] (1)
-- [[Twitter|📱 Twitter]] (1)
-- [[USAID Bureau for Conflict Prevention and Stabilization|🔵 USAID Bureau for Conflict Prevention and Stabilization]] (1)
 
 ## Countries
-- [[Sri Lanka|🟢 Sri Lanka]] (4)
+- [[Sri Lanka|🟢 Sri Lanka]] (5)
+- [[Niger|🟢 Niger]] (4)
 - [[Belarus|🟢 Belarus]] (4)
+- [[Mali|🟢 Mali]] (3)
 - [[Sudan|🟢 Sudan]] (3)
+- [[Russia|🟢 Russia]] (3)
 - [[Honduras|🟢 Honduras]] (2)
 - [[Kenya|🟢 Kenya]] (2)
 - [[Tunisia|🟢 Tunisia]] (2)
-- [[Poland|🟢 Poland]] (2)
-- [[Libya|🟢 Libya]] (2)
-- [[Burma|🟢 Burma]] (1)
-- [[Bosnia and Herzegovina|🟢 Bosnia and Herzegovina]] (1)
+- [[Afghanistan|🟢 Afghanistan]] (2)
 
 ## Topics
-- [[Platform Engagement|🟣 Platform Engagement]] (15)
+- [[Platform Engagement|🟣 Platform Engagement]] (17)
+- [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (8)
 - [[Content Moderation|🟣 Content Moderation]] (7)
-- [[Hate Speech & Harmful Speech|🟣 Hate Speech & Harmful Speech]] (5)
+- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (7)
+- [[Hate Speech & Harmful Speech|🟣 Hate Speech & Harmful Speech]] (6)
 - [[Independent Media|🟣 Independent Media]] (5)
-- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (4)
-- [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (2)
-- [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]] (2)
-- [[Staff & Partner Security|🟣 Staff & Partner Security]] (2)
-- [[Platform Accountability|🟣 Platform Accountability]] (1)
-- [[Research & Monitoring|🟣 Research & Monitoring]] (1)
+- [[Staff & Partner Security|🟣 Staff & Partner Security]] (5)
+- [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (4)
+- [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (3)
+- [[Research & Monitoring|🟣 Research & Monitoring]] (3)

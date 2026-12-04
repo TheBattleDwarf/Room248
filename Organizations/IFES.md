@@ -2,9 +2,9 @@
 cssclasses: ["type-org"]
 type: "organization"
 category: "NGO / implementer"
-document_count: 5
+document_count: 8
 first_seen: "2019-08"
-last_seen: "2021-11-12"
+last_seen: "2024-01-04"
 tags: ["organization", "ngo-implementer"]
 compiled: "2026-11-27"
 ---
@@ -16,8 +16,8 @@ compiled: "2026-11-27"
 | Field | Value |
 |---|---|
 | Category | NGO / implementer |
-| Documents | 5 |
-| Date range | Aug 2019 – 12 Nov 2021 |
+| Documents | 8 |
+| Date range | Aug 2019 – 4 Jan 2024 |
 
 ## Documents
 - Aug 2019 · [[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)|🟠 IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]] — *Report*
@@ -25,22 +25,29 @@ compiled: "2026-11-27"
 - 25 Feb 2020 · [[IFES Presentation - Countering Disinformation, Hate Speech and Incitement During Elections (Asia, Feb 2020)|🟠 IFES Presentation - Countering Disinformation, Hate Speech and Incitement During Elections (Asia, Feb 2020)]] — *Presentation*
 - 22 Oct 2021 · [[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)|🟠 IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]] — *Report*
 - 12 Nov 2021 · [[Email - USAID Comments on Electoral Cybersecurity Paper|🟠 Email - USAID Comments on Electoral Cybersecurity Paper]] — *Email thread*
+- 2024 · [[IIR Primer Draft - Information Integrity and Resilience in Electoral Processes|🟠 IIR Primer Draft - Information Integrity and Resilience in Electoral Processes]] — *Policy draft*
+- 2024 · [[IIR Primer Section - Gender Equity and Inclusion (Gendered Disinformation)|🟠 IIR Primer Section - Gender Equity and Inclusion (Gendered Disinformation)]] — *Policy draft*
+- 4 Jan 2024 · [[Email - Invitation to IFES Participatory Learning Event on the Chain of Harm (Jan 2024)|🟠 Email - Invitation to IFES Participatory Learning Event on the Chain of Harm (Jan 2024)]] — *Email thread*
 
 ## People in the same documents
+- [[Lisa Reppell|🔴 Lisa Reppell]] (2)
 - [[Michael McNulty|🔴 Michael McNulty]] (2)
 - [[Beata Martin-Rozumiłowicz|🔴 Beata Martin-Rozumiłowicz]] (1)
 - [[Rasťo Kužel|🔴 Rasťo Kužel]] (1)
-- [[Lisa Reppell|🔴 Lisa Reppell]] (1)
 - [[Claire Wardle|🔴 Claire Wardle]] (1)
 - [[Elisa Choi|🔴 Elisa Choi]] (1)
 - [[Caroline Sahley|🔴 Caroline Sahley]] (1)
 - [[Ambar Zobairi|🔴 Ambar Zobairi]] (1)
+- [[Vera Zakem|🔴 Vera Zakem]] (1)
+- [[Brittany Hamzy|🔴 Brittany Hamzy]] (1)
 
 ## Related organizations
 - [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (3)
+- [[NDI|🔵 NDI]] (2)
 - [[Oxford Internet Institute|🔵 Oxford Internet Institute]] (1)
 - [[Facebook|📱 Facebook]] (1)
 - [[USAID Asia Bureau|🔵 USAID Asia Bureau]] (1)
+- [[UNDP|🔵 UNDP]] (1)
 
 ## Countries
 - [[Russia|🟢 Russia]] (1)
@@ -48,10 +55,13 @@ compiled: "2026-11-27"
 - [[Indonesia|🟢 Indonesia]] (1)
 
 ## Topics
-- [[Election Integrity|🟣 Election Integrity]] (4)
+- [[Election Integrity|🟣 Election Integrity]] (6)
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (3)
+- [[Disinformation Primer|🟣 Disinformation Primer]] (3)
 - [[Cybersecurity|🟣 Cybersecurity]] (2)
+- [[Artificial Intelligence|🟣 Artificial Intelligence]] (2)
+- [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (2)
 - [[Platform Regulation|🟣 Platform Regulation]] (1)
-- [[Disinformation Primer|🟣 Disinformation Primer]] (1)
 - [[Hate Speech & Harmful Speech|🟣 Hate Speech & Harmful Speech]] (1)
 - [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]] (1)
+- [[Gendered Disinformation|🟣 Gendered Disinformation]] (1)

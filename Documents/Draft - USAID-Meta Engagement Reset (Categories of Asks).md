@@ -13,8 +13,8 @@ pages: 15
 text_extraction: "PDF text layer"
 tags: ["document", "policy-draft"]
 compiled: "2026-11-27"
-financial_institutions: ["[[Development Bank of Latin America (CAF)]]", "[[Inter-American Development Bank]]"]
 media: ["[[BBC]]", "[[International Fact-Checking Network]]"]
+financial_institutions: ["[[Development Bank of Latin America (CAF)]]", "[[Inter-American Development Bank]]"]
 social_media: ["[[Facebook]]", "[[Instagram]]", "[[WhatsApp]]", "[[El Kul]]", "[[Meta Cross Check Program]]", "[[Meta Third-Party Fact-Checking Program]]", "[[Meta Trusted Partner Program]]", "[[Social Media Use Index]]"]
 ---
 
@@ -39,11 +39,11 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[WhatsApp]]", "[[El Kul]]", "[
 ## Topics
 [[Platform Engagement|🟣 Platform Engagement]], [[Gendered Disinformation|🟣 Gendered Disinformation]], [[Migration & Human Smuggling|🟣 Migration & Human Smuggling]], [[Media & Digital Literacy|🟣 Media & Digital Literacy]], [[Staff & Partner Security|🟣 Staff & Partner Security]]
 
-## Financial institutions
-[[Development Bank of Latin America (CAF)|🏦 Development Bank of Latin America (CAF)]], [[Inter-American Development Bank|🏦 Inter-American Development Bank]]
-
 ## Media
 [[BBC|📰 BBC]], [[International Fact-Checking Network|📰 International Fact-Checking Network]]
+
+## Financial institutions
+[[Development Bank of Latin America (CAF)|🏦 Development Bank of Latin America (CAF)]], [[Inter-American Development Bank|🏦 Inter-American Development Bank]]
 
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[Instagram|📱 Instagram]], [[WhatsApp|📱 WhatsApp]]

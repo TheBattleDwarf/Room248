@@ -1,7 +1,7 @@
 ---
 cssclasses: ["type-topic"]
 type: "topic"
-document_count: 18
+document_count: 57
 tags: ["topic"]
 compiled: "2026-11-27"
 ---
@@ -10,7 +10,7 @@ compiled: "2026-11-27"
 
 > Research, monitoring, evaluation and learning on the information environment and on USAID's programs.
 
-**18 documents**, 30 Apr 2013 – 14 Aug 2023
+**57 documents**, 30 Apr 2013 – 30 Sep 2024
 
 ## Documents (chronological)
 - 30 Apr 2013 · [[Spreadsheet - Facebook Hate Page Tracking, Sri Lanka (Apr 2013)|🟠 Spreadsheet - Facebook Hate Page Tracking, Sri Lanka (Apr 2013)]] — *Spreadsheet*
@@ -18,68 +18,107 @@ compiled: "2026-11-27"
 - 6 Aug 2021 · [[ASOG-PARTICIPATE and Facebook Exploratory Meeting Notes|🟠 ASOG-PARTICIPATE and Facebook Exploratory Meeting Notes]] — *Meeting notes*
 - 15 Nov 2021 · [[AEO Presentation - How Information Disorder Destabilizes Democracy (Asia-Pacific)|🟠 AEO Presentation - How Information Disorder Destabilizes Democracy (Asia-Pacific)]] — *Presentation*
 - 18 Nov 2021 · [[Email - Information Ecosystem Theme Team Update (DRG Learning Agenda)|🟠 Email - Information Ecosystem Theme Team Update (DRG Learning Agenda)]] — *Email thread*
+- 17 Dec 2021 · [[Draft - Information Integrity R&D Public Input and Outreach Sub-Working Group Implementation Plan (Dec 2021)|🟠 Draft - Information Integrity R&D Public Input and Outreach Sub-Working Group Implementation Plan (Dec 2021)]] — *Policy draft*
 - 2022 · [[Harmful Speech Monitoring and Tracking Methodology (GIF Pilot)|🟠 Harmful Speech Monitoring and Tracking Methodology (GIF Pilot)]] — *Report*
 - 11 May 2022 · [[USAID Disinformation Research Partners in Ukraine and the Region (May 2022)|🟠 USAID Disinformation Research Partners in Ukraine and the Region (May 2022)]] — *Briefer*
 - 14 Jul 2022 · [[Email - Great Talking to You (GDI and USAID, July 2022)|🟠 Email - Great Talking to You (GDI and USAID, July 2022)]] — *Email thread*
 - Aug 2022 · [[GDI Concept Note for USAID (Aug 2022)|🟠 GDI Concept Note for USAID (Aug 2022)]] — *Concept note*
 - 7 Oct 2022 · [[Email - You May Be Interested (OSTP on Negative Attention to MDM Research)|🟠 Email - You May Be Interested (OSTP on Negative Attention to MDM Research)]] — *Email thread*
+- 21 Oct 2022 · [[Presentation - IR Council Communications Working Group Goal Brainstorm (Oct 2022)|🟠 Presentation - IR Council Communications Working Group Goal Brainstorm (Oct 2022)]] — *Presentation*
+- 26 Oct 2022 · [[Presentation - IR Council Programming Working Group Goal Brainstorm (Oct 2022-Jan 2023)|🟠 Presentation - IR Council Programming Working Group Goal Brainstorm (Oct 2022-Jan 2023)]] — *Presentation*
+- 1 Nov 2022 · [[Email - Re- Information Resilience Council (Keith Mincey Joins, Nov 2022)|🟠 Email - Re: Information Resilience Council (Keith Mincey Joins, Nov 2022)]] — *Email thread*
+- 16 Nov 2022 · [[Email - IRC Programming Committee and Conference (Nov 2022)|🟠 Email - IRC Programming Committee and Conference (Nov 2022)]] — *Email thread*
 - 22 Nov 2022 · [[Chat - Shannon Maguire and Susan Abbott (Nov 2022)|🟠 Chat - Shannon Maguire and Susan Abbott (Nov 2022)]] — *Chat log*
+- Dec 2022 · [[IRC OE and Program Funding Request (Preliminary Discussion Document)|🟠 IRC OE and Program Funding Request (Preliminary Discussion Document)]] — *Policy draft*
+- Dec 2022 · [[IRC OE and Program Funding Request (Preliminary Discussion Document, Word Version)|🟠 IRC OE and Program Funding Request (Preliminary Discussion Document, Word Version)]] — *Policy draft*
+- Dec 2022 · [[Spreadsheet - IRC Initial Resource Asks (OSINT Analytics)|🟠 Spreadsheet - IRC Initial Resource Asks (OSINT Analytics)]] — *Spreadsheet*
+- 12 Dec 2022 · [[Email - Fwd- NASEM Infodemic Workshop Planning Call (Dec 2022)|🟠 Email - Fwd: NASEM Infodemic Workshop Planning Call (Dec 2022)]] — *Email thread*
 - 12 Dec 2022 · [[Email - Update on MDM-Related DRI Efforts (Dec 2022)|🟠 Email - Update on MDM-Related DRI Efforts (Dec 2022)]] — *Email thread*
 - 13 Dec 2022 · [[Chat - Vera Zakem and Susan Abbott on MDM Assessment and M&E (Dec 2022)|🟠 Chat - Vera Zakem and Susan Abbott on MDM Assessment and M&E (Dec 2022)]] — *Chat log*
+- 2023 · [[DRI Information Resilience Overview (Handover Notes)|🟠 DRI Information Resilience Overview (Handover Notes)]] — *Meeting notes*
 - 2023 · [[GDI Call for Country Partners - Media Market Risk Assessments|🟠 GDI Call for Country Partners - Media Market Risk Assessments]] — *Concept note*
+- 2023 · [[IRC MDM Monitoring Tool - Comparison Matrix|🟠 IRC MDM Monitoring Tool - Comparison Matrix]] — *Spreadsheet*
+- 2023 · [[Spreadsheet - IRC Work Plan (2023)|🟠 Spreadsheet - IRC Work Plan (2023)]] — *Spreadsheet*
+- 5 Jan 2023 · [[Email - IRC Program Committee Recap of 4 January Meeting (Jan 2023)|🟠 Email - IRC Program Committee Recap of 4 January Meeting (Jan 2023)]] — *Email thread*
 - 10 Jan 2023 · [[Democratic Openings FY23 Country List (SEGA Work Order 3)|🟠 Democratic Openings FY23 Country List (SEGA Work Order 3)]] — *Report*
+- 13 Jan 2023 · [[Email - Fwd- IRC LPA Budget Request (BRM OE Funding, Jan 2023)|🟠 Email - Fwd: IRC LPA Budget Request (BRM OE Funding, Jan 2023)]] — *Email thread*
+- 1 Feb 2023 · [[Presentation - IRC Kenya Food Security Digital Ad Pilot Debrief (Interagency Version, Feb 2023)|🟠 Presentation - IRC Kenya Food Security Digital Ad Pilot Debrief (Interagency Version, Feb 2023)]] — *Presentation*
 - 22 Feb 2023 · [[Email - MDM Learning Retreat Follow-Up (Jan 2023, Open GovHub)|🟠 Email - MDM Learning Retreat Follow-Up (Jan 2023, Open GovHub)]] — *Email thread*
+- Mar 2023 · [[Presentation - Information Resilience Mission Consultations Findings, Recommendations and Next Steps|🟠 Presentation - Information Resilience Mission Consultations Findings, Recommendations and Next Steps]] — *Presentation*
+- Mar 2023 · [[Presentation - Mission Consultation PPT (Information Resilience Findings)|🟠 Presentation - Mission Consultation PPT (Information Resilience Findings)]] — *Presentation*
+- 15 Mar 2023 · [[Email - PPT for 21 March IRC Programming Meeting (Mission Consultations, Mar 2023)|🟠 Email - PPT for 21 March IRC Programming Meeting (Mission Consultations, Mar 2023)]] — *Email thread*
+- 15 Mar 2023 · [[Email - Re- 15 March Recap of IRC Programming Committee Meeting (Mar 2023)|🟠 Email - Re: 15 March Recap of IRC Programming Committee Meeting (Mar 2023)]] — *Email thread*
+- 12 Apr 2023 · [[Email - Recap of IRC Programming Committee Meeting (Apr 2023)|🟠 Email - Recap of IRC Programming Committee Meeting (Apr 2023)]] — *Email thread*
+- May 2023 · [[Memo - Information Resilience Mission Consultations Read-Out (Final, 2023)|🟠 Memo - Information Resilience Mission Consultations Read-Out (Final, 2023)]] — *Report*
+- May 2023 · [[Memo - Information Resilience Mission Findings Read-Out (Backup Draft, May 2023)|🟠 Memo - Information Resilience Mission Findings Read-Out (Backup Draft, May 2023)]] — *Report*
+- Jun 2023 · [[DRI Information Resilience Workplan and Calendar (Jun-Dec 2023)|🟠 DRI Information Resilience Workplan and Calendar (Jun-Dec 2023)]] — *Policy draft*
+- 16 Jun 2023 · [[Draft Typology for USAID Counter-MDM Programs (NORC, Jun 2023)|🟠 Draft Typology for USAID Counter-MDM Programs (NORC, Jun 2023)]] — *Report*
+- 20 Jun 2023 · [[Email - Reminder and Agenda for IRC Programming Committee Meeting (NORC Update, Jun 2023)|🟠 Email - Reminder and Agenda for IRC Programming Committee Meeting (NORC Update, Jun 2023)]] — *Email thread*
 - 7 Jul 2023 · [[NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)|🟠 NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)]] — *Report*
+- 2 Aug 2023 · [[Transcript - IRC Programming Committee, NORC Presentation of IIR Program Review (Aug 2023)|🟠 Transcript - IRC Programming Committee, NORC Presentation of IIR Program Review (Aug 2023)]] — *Meeting notes*
+- 11 Aug 2023 · [[Email - Re- DRG LER II IIR Program Review Final Draft (Renaming 'Platform Accountability', Aug 2023)|🟠 Email - Re: DRG LER II IIR Program Review Final Draft (Renaming 'Platform Accountability', Aug 2023)]] — *Email thread*
 - 14 Aug 2023 · [[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)|🟠 NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]] — *Report*
+- 30 Aug 2023 · [[Transcript - IRC Programming Committee, Information Ecosystems Infographic (TAI, Aug 2023)|🟠 Transcript - IRC Programming Committee, Information Ecosystems Infographic (TAI, Aug 2023)]] — *Meeting notes*
+- 6 Sep 2023 · [[Talking Points - NORC Program Review Findings for Vera Zakem at OGP Conference (Sep 2023)|🟠 Talking Points - NORC Program Review Findings for Vera Zakem at OGP Conference (Sep 2023)]] — *Talking points*
+- 13 Sep 2023 · [[Email - Reminder, Alasdair Stuart from BBC Media Action at IRC Programming Committee (Sep 2023)|🟠 Email - Reminder, Alasdair Stuart from BBC Media Action at IRC Programming Committee (Sep 2023)]] — *Email thread*
+- 19 Sep 2023 · [[Info Memo - Reporting on Information Manipulation Research (Sep 2023)|🟠 Info Memo - Reporting on Information Manipulation Research (Sep 2023)]] — *Memo*
+- 20 Sep 2023 · [[Email - Fwd- MisinfoCon Newsletter (OSoMe Speakers and Disinformation Playbook, Sep 2023)|🟠 Email - Fwd: MisinfoCon Newsletter (OSoMe Speakers and Disinformation Playbook, Sep 2023)]] — *Email thread*
+- 6 Oct 2023 · [[Email - Comments Requested, DRG LER II IIR Program Review Final Draft (NORC, Oct 2023)|🟠 Email - Comments Requested, DRG LER II IIR Program Review Final Draft (NORC, Oct 2023)]] — *Email thread*
+- Nov 2023 · [[Planning and Run of Show - DRI Tuesday Group Talk on IIR Stocktaking Review (Nov 2023)|🟠 Planning and Run of Show - DRI Tuesday Group Talk on IIR Stocktaking Review (Nov 2023)]] — *Briefer*
+- 28 Nov 2023 · [[Presentation - Lessons from a Stocktaking of USAID-Funded IIR Programs (Tuesday Group, Nov 2023)|🟠 Presentation - Lessons from a Stocktaking of USAID-Funded IIR Programs (Tuesday Group, Nov 2023)]] — *Presentation*
+- 8 May 2024 · [[Paper - The Economics of Dis- and Misinformation (Michael Wyzan, May 2024)|🟠 Paper - The Economics of Dis- and Misinformation (Michael Wyzan, May 2024)]] — *Report*
+- 16 May 2024 · [[Email - IIR Tools and Resource Examples Request (May 2024)|🟠 Email - IIR Tools and Resource Examples Request (May 2024)]] — *Email thread*
+- 21 Jun 2024 · [[Email - Re- Carnegie Fellow Gavin Wilde Briefing on Information Manipulation and Russia (Jun 2024)|🟠 Email - Re: Carnegie Fellow Gavin Wilde Briefing on Information Manipulation and Russia (Jun 2024)]] — *Email thread*
+- 30 Sep 2024 · [[Email - Belarus Social Media Monitoring Disinformation Report (Jul-Aug 2024)|🟠 Email - Belarus Social Media Monitoring Disinformation Report (Jul-Aug 2024)]] — *Email thread*
 
 ## Organizations
-- [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (9)
+- [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]] (27)
+- [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (20)
+- [[NORC at the University of Chicago|🔵 NORC at the University of Chicago]] (15)
+- [[USAID DRG Bureau|🔵 USAID DRG Bureau]] (8)
+- [[USAID Bureau for Legislative and Public Affairs|🔵 USAID Bureau for Legislative and Public Affairs]] (5)
+- [[Internews|🔵 Internews]] (4)
+- [[USAID OTI|🔵 USAID OTI]] (3)
 - [[Global Disinformation Index|🔵 Global Disinformation Index]] (3)
-- [[NORC at the University of Chicago|🔵 NORC at the University of Chicago]] (3)
+- [[State Department Global Engagement Center|🔵 State Department Global Engagement Center]] (3)
 - [[Facebook|📱 Facebook]] (2)
-- [[Internews|🔵 Internews]] (2)
-- [[Bodu Bala Sena|🔵 Bodu Bala Sena]] (1)
-- [[USAID OTI|🔵 USAID OTI]] (1)
-- [[Ateneo School of Government|🔵 Ateneo School of Government]] (1)
-- [[USAID Philippines|🔵 USAID Philippines]] (1)
-- [[COMELEC|🔵 COMELEC]] (1)
-- [[Integra Government Services International|🔵 Integra Government Services International]] (1)
-- [[USAID Asia Bureau|🔵 USAID Asia Bureau]] (1)
+- [[White House Office of Science and Technology Policy|🔵 White House Office of Science and Technology Policy]] (2)
+- [[UK FCDO|🔵 UK FCDO]] (2)
 
 ## People
-- [[Meral Karan|🔴 Meral Karan]] (6)
-- [[Vera Zakem|🔴 Vera Zakem]] (5)
-- [[Susan Abbott|🔴 Susan Abbott]] (5)
-- [[Matthew Baker|🔴 Matthew Baker]] (4)
-- [[Joshua Machleder|🔴 Joshua Machleder]] (3)
-- [[Shannon Maguire|🔴 Shannon Maguire]] (3)
-- [[Diana Parzik|🔴 Diana Parzik]] (3)
-- [[Amy Malessa|🔴 Amy Malessa]] (2)
-- [[Adam Kaplan|🔴 Adam Kaplan]] (2)
-- [[Johnny Walsh|🔴 Johnny Walsh]] (2)
-- [[Christopher Runyan|🔴 Christopher Runyan]] (2)
-- [[Kristoffer Svingen|🔴 Kristoffer Svingen]] (2)
+- [[Susan Abbott|🔴 Susan Abbott]] (30)
+- [[Meral Karan|🔴 Meral Karan]] (18)
+- [[Vera Zakem|🔴 Vera Zakem]] (16)
+- [[Kristoffer Svingen|🔴 Kristoffer Svingen]] (15)
+- [[Bea Reaud|🔴 Bea Reaud]] (13)
+- [[Shannon Maguire|🔴 Shannon Maguire]] (11)
+- [[Christopher Runyan|🔴 Christopher Runyan]] (11)
+- [[Joshua Machleder|🔴 Joshua Machleder]] (10)
+- [[Matthew Baker|🔴 Matthew Baker]] (10)
+- [[Amy Malessa|🔴 Amy Malessa]] (9)
+- [[Adam Kaplan|🔴 Adam Kaplan]] (8)
+- [[Keith Mincey|🔴 Keith Mincey]] (6)
 
 ## Countries
-- [[Ukraine|🟢 Ukraine]] (5)
-- [[Philippines|🟢 Philippines]] (3)
-- [[Afghanistan|🟢 Afghanistan]] (2)
-- [[Kyrgyzstan|🟢 Kyrgyzstan]] (2)
-- [[Indonesia|🟢 Indonesia]] (2)
-- [[Georgia|🟢 Georgia]] (2)
-- [[Sri Lanka|🟢 Sri Lanka]] (1)
-- [[Iraq|🟢 Iraq]] (1)
-- [[Tunisia|🟢 Tunisia]] (1)
-- [[North Macedonia|🟢 North Macedonia]] (1)
-- [[Mali|🟢 Mali]] (1)
-- [[Cambodia|🟢 Cambodia]] (1)
+- [[Ukraine|🟢 Ukraine]] (10)
+- [[Georgia|🟢 Georgia]] (8)
+- [[Indonesia|🟢 Indonesia]] (7)
+- [[Philippines|🟢 Philippines]] (6)
+- [[Libya|🟢 Libya]] (6)
+- [[Mali|🟢 Mali]] (5)
+- [[Uganda|🟢 Uganda]] (5)
+- [[Serbia|🟢 Serbia]] (5)
+- [[Afghanistan|🟢 Afghanistan]] (4)
+- [[Iraq|🟢 Iraq]] (4)
+- [[Russia|🟢 Russia]] (4)
+- [[Bangladesh|🟢 Bangladesh]] (4)
 
 ## Related topics
-- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (11)
-- [[Advertising & Demonetization|🟣 Advertising & Demonetization]] (3)
-- [[Hate Speech & Harmful Speech|🟣 Hate Speech & Harmful Speech]] (2)
-- [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (2)
-- [[Election Integrity|🟣 Election Integrity]] (2)
-- [[Democratic Backsliding & Authoritarianism|🟣 Democratic Backsliding & Authoritarianism]] (2)
-- [[Fact-Checking|🟣 Fact-Checking]] (2)
-- [[Democratic Openings & Bright Spots|🟣 Democratic Openings & Bright Spots]] (2)
+- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (29)
+- [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (25)
+- [[Independent Media|🟣 Independent Media]] (9)
+- [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (7)
+- [[Advertising & Demonetization|🟣 Advertising & Demonetization]] (5)
+- [[Staff & Partner Security|🟣 Staff & Partner Security]] (5)
+- [[Fact-Checking|🟣 Fact-Checking]] (4)
+- [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (4)

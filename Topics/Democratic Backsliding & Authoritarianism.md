@@ -1,7 +1,7 @@
 ---
 cssclasses: ["type-topic"]
 type: "topic"
-document_count: 12
+document_count: 16
 tags: ["topic"]
 compiled: "2026-11-27"
 ---
@@ -10,7 +10,7 @@ compiled: "2026-11-27"
 
 > Democratic decline, digital authoritarianism and closing space.
 
-**12 documents**, 2020 – 10 Jan 2023
+**16 documents**, 2020 – 29 May 2024
 
 ## Documents (chronological)
 - 2020 · [[Presentation - Digital Threats to Civic Space|🟠 Presentation - Digital Threats to Civic Space]] — *Presentation*
@@ -25,9 +25,15 @@ compiled: "2026-11-27"
 - 25 Oct 2022 · [[Session Design - Democracy and Anticorruption- Backsliding and Opportunities (MD Conference)|🟠 Session Design - Democracy and Anticorruption: Backsliding and Opportunities (MD Conference)]] — *Briefer*
 - Dec 2022 · [[Authoritarianism Reading List (Dec 2022)|🟠 Authoritarianism Reading List (Dec 2022)]] — *Reading list*
 - 10 Jan 2023 · [[Democratic Openings FY23 Country List (SEGA Work Order 3)|🟠 Democratic Openings FY23 Country List (SEGA Work Order 3)]] — *Report*
+- 27 Mar 2023 · [[Talking Points - Vera Zakem for MDM Webinar (Mar 2023)|🟠 Talking Points - Vera Zakem for MDM Webinar (Mar 2023)]] — *Talking points*
+- May 2023 · [[Trip Report - Counselor White to Brussels and the Middle East (May 2023)|🟠 Trip Report - Counselor White to Brussels and the Middle East (May 2023)]] — *Report*
+- 1 Feb 2024 · [[IIR Workshop Presentation - Why Narratives Matter (Values-Based Narratives, Feb 2024)|🟠 IIR Workshop Presentation - Why Narratives Matter (Values-Based Narratives, Feb 2024)]] — *Presentation*
+- 29 May 2024 · [[Email - IIR Work in the Context of Closing Civic Space (IRC Programming Committee, Jun 2024)|🟠 Email - IIR Work in the Context of Closing Civic Space (IRC Programming Committee, Jun 2024)]] — *Email thread*
 
 ## Organizations
 - [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (9)
+- [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]] (3)
+- [[European Union|🔵 European Union]] (2)
 - [[Carnegie Endowment for International Peace|🔵 Carnegie Endowment for International Peace]] (1)
 - [[Oxford Internet Institute|🔵 Oxford Internet Institute]] (1)
 - [[Freedom House|🔵 Freedom House]] (1)
@@ -35,23 +41,22 @@ compiled: "2026-11-27"
 - [[Integra Government Services International|🔵 Integra Government Services International]] (1)
 - [[USAID Asia Bureau|🔵 USAID Asia Bureau]] (1)
 - [[Meta|🔵 Meta]] (1)
-- [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]] (1)
 - [[DevTech Systems|🔵 DevTech Systems]] (1)
 - [[V-Dem|🔵 V-Dem]] (1)
 
 ## People
 - [[Samantha Power|🔴 Samantha Power]] (3)
 - [[Meral Karan|🔴 Meral Karan]] (3)
+- [[Vera Zakem|🔴 Vera Zakem]] (3)
 - [[Donald Chisholm|🔴 Donald Chisholm]] (2)
 - [[Johnny Walsh|🔴 Johnny Walsh]] (2)
 - [[Peter Wiebler|🔴 Peter Wiebler]] (2)
 - [[Abigail Bellows|🔴 Abigail Bellows]] (2)
+- [[Susan Abbott|🔴 Susan Abbott]] (2)
+- [[Kristoffer Svingen|🔴 Kristoffer Svingen]] (2)
 - [[Steven Feldstein|🔴 Steven Feldstein]] (1)
 - [[Samantha Bradshaw|🔴 Samantha Bradshaw]] (1)
 - [[Philip N. Howard|🔴 Philip N. Howard]] (1)
-- [[Sharon Carter|🔴 Sharon Carter]] (1)
-- [[Mariam Afrasiabi|🔴 Mariam Afrasiabi]] (1)
-- [[David Black|🔴 David Black]] (1)
 
 ## Countries
 - [[China|🟢 China]] (3)
@@ -68,11 +73,11 @@ compiled: "2026-11-27"
 - [[Iran|🟢 Iran]] (1)
 
 ## Related topics
-- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (8)
+- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (9)
 - [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (4)
+- [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (4)
+- [[Human Rights Defenders & Civic Space|🟣 Human Rights Defenders & Civic Space]] (2)
 - [[Internet Freedom|🟣 Internet Freedom]] (2)
+- [[Digital Democracy|🟣 Digital Democracy]] (2)
 - [[Research & Monitoring|🟣 Research & Monitoring]] (2)
-- [[Human Rights Defenders & Civic Space|🟣 Human Rights Defenders & Civic Space]] (1)
-- [[Digital Democracy|🟣 Digital Democracy]] (1)
 - [[Platform Engagement|🟣 Platform Engagement]] (1)
-- [[Summit for Democracy|🟣 Summit for Democracy]] (1)

@@ -2,9 +2,9 @@
 cssclasses: ["type-org"]
 type: "organization"
 category: "Tech company"
-document_count: 72
+document_count: 76
 first_seen: "2021"
-last_seen: "2024-08-16"
+last_seen: "2024-10-23"
 tags: ["organization", "tech-company"]
 compiled: "2026-11-27"
 ---
@@ -16,8 +16,8 @@ compiled: "2026-11-27"
 | Field | Value |
 |---|---|
 | Category | Tech company |
-| Documents | 72 |
-| Date range | 2021 – 16 Aug 2024 |
+| Documents | 76 |
+| Date range | 2021 – 23 Oct 2024 |
 
 ## Documents
 - 2021 · [[Meta Northern Triangle Deep Dive Follow-Up|🟠 Meta Northern Triangle Deep Dive Follow-Up]] — *Briefer*
@@ -62,6 +62,7 @@ compiled: "2026-11-27"
 - 21 Oct 2022 · [[Email - Questions for Voices Panel on Closing Civic Space (Honduras, Oct 2022)|🟠 Email - Questions for Voices Panel on Closing Civic Space (Honduras, Oct 2022)]] — *Email thread*
 - 24 Oct 2022 · [[Letter - Meta to US Ambassador in Guatemala (Digital Skills Event)|🟠 Letter - Meta to US Ambassador in Guatemala (Digital Skills Event)]] — *Letter*
 - 25 Oct 2022 · [[Email - Escobari-Meta Follow-Up (Guatemala Event and LAC POC List)|🟠 Email - Escobari-Meta Follow-Up (Guatemala Event and LAC POC List)]] — *Contact list*
+- 28 Oct 2022 · [[Notes - IRC External Engagement Subgroup Meeting (Oct 2022)|🟠 Notes - IRC External Engagement Subgroup Meeting (Oct 2022)]] — *Meeting notes*
 - 1 Nov 2022 · [[Email - Meta Eastern Europe Contact (Jakub Turowski)|🟠 Email - Meta Eastern Europe Contact (Jakub Turowski)]] — *Email thread*
 - 10 Nov 2022 · [[Email - Introduction re Industry Support to Fact-Checking (Meta's David Agranovich)|🟠 Email - Introduction re Industry Support to Fact-Checking (Meta's David Agranovich)]] — *Email thread*
 - 7 Dec 2022 · [[Email - Short Fuse- FCT Facebook Page Inciting Threats (Guatemala)|🟠 Email - Short Fuse: FCT Facebook Page Inciting Threats (Guatemala)]] — *Email thread*
@@ -72,6 +73,7 @@ compiled: "2026-11-27"
 - 2023 · [[Big Tech Engagement Action Plan (Russia)|🟠 Big Tech Engagement Action Plan (Russia)]] — *Policy draft*
 - 2023 · [[Draft - USAID-Meta Engagement Reset (Categories of Asks)|🟠 Draft - USAID-Meta Engagement Reset (Categories of Asks)]] — *Policy draft*
 - 31 Jan 2023 · [[Email - Meeting to Discuss Digital Democracy and the Summit for Democracy (Meta)|🟠 Email - Meeting to Discuss Digital Democracy and the Summit for Democracy (Meta)]] — *Email thread*
+- 1 Feb 2023 · [[Presentation - IRC Kenya Food Security Digital Ad Pilot Debrief (Feb 2023)|🟠 Presentation - IRC Kenya Food Security Digital Ad Pilot Debrief (Feb 2023)]] — *Presentation*
 - 15 Feb 2023 · [[Email - Meeting at Meta HQ (Menlo Park, Feb 2023)|🟠 Email - Meeting at Meta HQ (Menlo Park, Feb 2023)]] — *Email thread*
 - 24 Feb 2023 · [[Email - Elections Coordination, Meta and USAID Guatemala (Feb 2023)|🟠 Email - Elections Coordination, Meta and USAID Guatemala (Feb 2023)]] — *Email thread*
 - 13 Apr 2023 · [[Draft Agenda - Roundtable with Meta on Burma and Bangladesh (Atrocity Prevention Pilot)|🟠 Draft Agenda - Roundtable with Meta on Burma and Bangladesh (Atrocity Prevention Pilot)]] — *Talking points*
@@ -81,6 +83,7 @@ compiled: "2026-11-27"
 - 23 Aug 2023 · [[Email - Follow Up on Trusted Partners Program (Aug 2023)|🟠 Email - Follow Up on Trusted Partners Program (Aug 2023)]] — *Email thread*
 - 8 Sep 2023 · [[Briefer - ATA Round Table on Belarusian Media and US Tech Platforms|🟠 Briefer - ATA Round Table on Belarusian Media and US Tech Platforms]] — *Briefer*
 - 19 Oct 2023 · [[Email - META Speech and Integrity Session (Honduras)|🟠 Email - META Speech and Integrity Session (Honduras)]] — *Email thread*
+- 21 Oct 2023 · [[Email - Re- GC Guidance on Communications with Social Media Companies (Oct 2023)|🟠 Email - Re: GC Guidance on Communications with Social Media Companies (Oct 2023)]] — *Email thread*
 - 12 Nov 2023 · [[Email - In DC (Angelina Hermon and Mike Bradow)|🟠 Email - In DC (Angelina Hermon and Mike Bradow)]] — *Email thread*
 - 14 Nov 2023 · [[Email - Follow-Up Info (Internews Moldova, UK FCDO)|🟠 Email - Follow-Up Info (Internews Moldova, UK FCDO)]] — *Email thread*
 - Jan 2024 · [[Belarusian Independent Media and BigTech - Briefing Paper (Jan 2024)|🟠 Belarusian Independent Media and BigTech - Briefing Paper (Jan 2024)]] — *Report*
@@ -91,22 +94,23 @@ compiled: "2026-11-27"
 - 3 May 2024 · [[Email - Re- TPP Response (No Further Meta Engagement, May 2024)|🟠 Email - Re: TPP Response (No Further Meta Engagement, May 2024)]] — *Email thread*
 - 14 Jun 2024 · [[Email - A-AID Meeting Readout, Meta President of Global Affairs (No Readout)|🟠 Email - A-AID Meeting Readout, Meta President of Global Affairs (No Readout)]] — *Email thread*
 - 16 Aug 2024 · [[Email - Meta Contacts (USAID Georgia, Aug 2024)|🟠 Email - Meta Contacts (USAID Georgia, Aug 2024)]] — *Email thread*
+- 23 Oct 2024 · [[DWWU - Launch of the Agency Guidance on Information Integrity and Resilience (Oct 2024)|🟠 DWWU - Launch of the Agency Guidance on Information Integrity and Resilience (Oct 2024)]] — *Notice*
 - Undated · [[Asks for Meta from USAID-Guatemala DGO and MO|🟠 Asks for Meta from USAID-Guatemala DGO and MO]] — *Talking points*
 
 ## People in the same documents
 - [[Brian Rice|🔴 Brian Rice]] (18)
+- [[Vera Zakem|🔴 Vera Zakem]] (17)
 - [[Sandra Luff|🔴 Sandra Luff]] (14)
-- [[Vera Zakem|🔴 Vera Zakem]] (14)
 - [[Johnny Walsh|🔴 Johnny Walsh]] (11)
+- [[Cara Thanassi|🔴 Cara Thanassi]] (9)
 - [[Íñigo Fernández|🔴 Íñigo Fernández]] (8)
 - [[Samantha Power|🔴 Samantha Power]] (8)
 - [[Marcela Escobari|🔴 Marcela Escobari]] (8)
-- [[Cara Thanassi|🔴 Cara Thanassi]] (8)
 - [[Shaarik Zafar|🔴 Shaarik Zafar]] (6)
+- [[Lorri Anne Meils|🔴 Lorri Anne Meils]] (6)
+- [[Joshua Machleder|🔴 Joshua Machleder]] (6)
 - [[Deborah Galindo|🔴 Deborah Galindo]] (5)
 - [[Michael Camilleri|🔴 Michael Camilleri]] (5)
-- [[Lorri Anne Meils|🔴 Lorri Anne Meils]] (5)
-- [[Joshua Machleder|🔴 Joshua Machleder]] (5)
 - [[Sabeen Dhanani|🔴 Sabeen Dhanani]] (5)
 - [[Luis Azurduy|🔴 Luis Azurduy]] (5)
 
@@ -114,34 +118,34 @@ compiled: "2026-11-27"
 - [[Facebook|📱 Facebook]] (17)
 - [[USAID LAC Bureau|🔵 USAID LAC Bureau]] (16)
 - [[Internews|🔵 Internews]] (8)
+- [[USAID Office of the General Counsel|🔵 USAID Office of the General Counsel]] (7)
+- [[National Security Council|🔵 National Security Council]] (6)
 - [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (6)
 - [[Partnership for Central America|🔵 Partnership for Central America]] (5)
 - [[USAID Guatemala|🔵 USAID Guatemala]] (5)
-- [[USAID Office of the General Counsel|🔵 USAID Office of the General Counsel]] (5)
-- [[National Security Council|🔵 National Security Council]] (4)
+- [[USAID Indonesia|🔵 USAID Indonesia]] (4)
 - [[USAID DDI-ITR Technology Division|🔵 USAID DDI/ITR Technology Division]] (4)
-- [[USAID OTI|🔵 USAID OTI]] (4)
 
 ## Countries
 - [[Guatemala|🟢 Guatemala]] (19)
 - [[El Salvador|🟢 El Salvador]] (10)
 - [[Honduras|🟢 Honduras]] (10)
 - [[Ukraine|🟢 Ukraine]] (7)
-- [[United States|🟢 United States]] (5)
+- [[United States|🟢 United States]] (6)
+- [[Moldova|🟢 Moldova]] (5)
+- [[Indonesia|🟢 Indonesia]] (4)
 - [[Philippines|🟢 Philippines]] (4)
 - [[Russia|🟢 Russia]] (4)
-- [[Moldova|🟢 Moldova]] (4)
-- [[Indonesia|🟢 Indonesia]] (3)
 - [[Poland|🟢 Poland]] (3)
 
 ## Topics
-- [[Platform Engagement|🟣 Platform Engagement]] (64)
-- [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]] (13)
-- [[Content Moderation|🟣 Content Moderation]] (12)
+- [[Platform Engagement|🟣 Platform Engagement]] (67)
+- [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]] (14)
+- [[Content Moderation|🟣 Content Moderation]] (13)
 - [[Independent Media|🟣 Independent Media]] (10)
 - [[Election Integrity|🟣 Election Integrity]] (9)
 - [[Human Rights Defenders & Civic Space|🟣 Human Rights Defenders & Civic Space]] (8)
+- [[Media & Digital Literacy|🟣 Media & Digital Literacy]] (8)
 - [[Migration & Human Smuggling|🟣 Migration & Human Smuggling]] (7)
-- [[Media & Digital Literacy|🟣 Media & Digital Literacy]] (7)
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (7)
-- [[Hate Speech & Harmful Speech|🟣 Hate Speech & Harmful Speech]] (5)
+- [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]] (7)

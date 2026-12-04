@@ -2,9 +2,9 @@
 cssclasses: ["type-org"]
 type: "organization"
 category: "NGO / implementer"
-document_count: 19
+document_count: 20
 first_seen: "2021-10-27"
-last_seen: "2023-01-17"
+last_seen: "2024"
 tags: ["organization", "ngo-implementer"]
 compiled: "2026-11-27"
 ---
@@ -16,8 +16,8 @@ compiled: "2026-11-27"
 | Field | Value |
 |---|---|
 | Category | NGO / implementer |
-| Documents | 19 |
-| Date range | 27 Oct 2021 – 17 Jan 2023 |
+| Documents | 20 |
+| Date range | 27 Oct 2021 – 2024 |
 
 ## Documents
 - 27 Oct 2021 · [[Email - ACAN Bankrolling Bigotry in Germany (GDI-ISD)|🟠 Email - ACAN Bankrolling Bigotry in Germany (GDI-ISD)]] — *Email thread*
@@ -39,6 +39,7 @@ compiled: "2026-11-27"
 - 13 Sep 2022 · [[Email - Meeting with Daniel Rogers, Disinfo Index|🟠 Email - Meeting with Daniel Rogers, Disinfo Index]] — *Email thread*
 - 2023 · [[GDI Call for Country Partners - Media Market Risk Assessments|🟠 GDI Call for Country Partners - Media Market Risk Assessments]] — *Concept note*
 - 17 Jan 2023 · [[Email - Re- GDI (Deputy CISO and DRG MDM Team)|🟠 Email - Re: GDI (Deputy CISO and DRG MDM Team)]] — *Email thread*
+- 2024 · [[Primer - AI, Information Integrity, and Threats to Global Development|🟠 Primer - AI, Information Integrity, and Threats to Global Development]] — *Report*
 
 ## People in the same documents
 - [[Daniel Rogers|🔴 Daniel Rogers]] (15)
@@ -71,13 +72,13 @@ compiled: "2026-11-27"
 
 ## Countries
 - [[Germany|🟢 Germany]] (2)
+- [[Ukraine|🟢 Ukraine]] (2)
 - [[United States|🟢 United States]] (1)
 - [[United Kingdom|🟢 United Kingdom]] (1)
 - [[Russia|🟢 Russia]] (1)
 - [[Brazil|🟢 Brazil]] (1)
 - [[Nigeria|🟢 Nigeria]] (1)
 - [[Malaysia|🟢 Malaysia]] (1)
-- [[Ukraine|🟢 Ukraine]] (1)
 - [[Indonesia|🟢 Indonesia]] (1)
 - [[Vietnam|🟢 Vietnam]] (1)
 

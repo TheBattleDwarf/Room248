@@ -1,7 +1,7 @@
 ---
 cssclasses: ["type-topic"]
 type: "topic"
-document_count: 146
+document_count: 163
 tags: ["topic"]
 compiled: "2026-11-27"
 ---
@@ -10,7 +10,7 @@ compiled: "2026-11-27"
 
 > USAID's direct contact with tech companies (Meta/Facebook, Google/YouTube, Twitter, Microsoft and others): meetings, points of contact, partnership proposals, trainings and asks.
 
-**146 documents**, 30 Apr 2013 – 16 Aug 2024
+**163 documents**, 30 Apr 2013 – 23 Oct 2024
 
 ## Documents (chronological)
 - 30 Apr 2013 · [[Email - Following Up, Sri Lanka Hate Pages (2013)|🟠 Email - Following Up, Sri Lanka Hate Pages (2013)]] — *Email thread*
@@ -77,6 +77,7 @@ compiled: "2026-11-27"
 - 11 May 2022 · [[Follow-Up Questions for Google (May 2022)|🟠 Follow-Up Questions for Google (May 2022)]] — *Talking points*
 - 11 May 2022 · [[Follow-Up Questions for Google - with Google's Answers (May 2022)|🟠 Follow-Up Questions for Google - with Google's Answers (May 2022)]] — *Talking points*
 - 20 May 2022 · [[Email - USAID Delegation (Summit of the Americas)|🟠 Email - USAID Delegation (Summit of the Americas)]] — *Email thread*
+- 6 Jun 2022 · [[Chat - Vera Zakem and Johnny Walsh (Naming and Announcing the Council, Jun 2022)|🟠 Chat - Vera Zakem and Johnny Walsh (Naming and Announcing the Council, Jun 2022)]] — *Chat log*
 - 7 Jun 2022 · [[Email - Re- Summit of Americas (Meta Meeting Request)|🟠 Email - Re: Summit of Americas (Meta Meeting Request)]] — *Email thread*
 - 14 Jun 2022 · [[Email - USAID-Google Meeting Follow-Up (Ukraine Crisis)|🟠 Email - USAID-Google Meeting Follow-Up (Ukraine Crisis)]] — *Email thread*
 - 16 Jun 2022 · [[Letter - Meta University Challenge 'We Think Digital' Indonesia (Love Frankie)|🟠 Letter - Meta University Challenge 'We Think Digital' Indonesia (Love Frankie)]] — *Letter*
@@ -108,12 +109,15 @@ compiled: "2026-11-27"
 - 23 Sep 2022 · [[Email - Potential Synergies with YouTube (Internews Budget Questions, Sept 23)|🟠 Email - Potential Synergies with YouTube (Internews Budget Questions, Sept 23)]] — *Email thread*
 - 29 Sep 2022 · [[Email - Meeting Request- Ayesha Hashem, Head of Meta's Afghanistan Policy|🟠 Email - Meeting Request: Ayesha Hashem, Head of Meta's Afghanistan Policy]] — *Email thread*
 - 3 Oct 2022 · [[Email - USAID-YouTube Call to Discuss Creator List|🟠 Email - USAID-YouTube Call to Discuss Creator List]] — *Email thread*
+- 4 Oct 2022 · [[Email - FOUO Update on USAID's Information Resilience Council (Shannon Maguire to E&E, Oct 2022)|🟠 Email - FOUO Update on USAID's Information Resilience Council (Shannon Maguire to E&E, Oct 2022)]] — *Email thread*
+- 4 Oct 2022 · [[Email - Re- FOUO Update on USAID's Information Resilience Council (E&E, Oct 2022)|🟠 Email - Re: FOUO Update on USAID's Information Resilience Council (E&E, Oct 2022)]] — *Email thread*
 - 6 Oct 2022 · [[Email - Proposed Libyan Training Participants (Facebook Training)|🟠 Email - Proposed Libyan Training Participants (Facebook Training)]] — *Email thread*
 - 17 Oct 2022 · [[Email - Connecting on Meta HRIA|🟠 Email - Connecting on Meta HRIA]] — *Email thread*
 - 19 Oct 2022 · [[Email - Proposed Sudan Training Participants (Meta Misinfo Training)|🟠 Email - Proposed Sudan Training Participants (Meta Misinfo Training)]] — *Email thread*
 - 21 Oct 2022 · [[Email - Questions for Voices Panel on Closing Civic Space (Honduras, Oct 2022)|🟠 Email - Questions for Voices Panel on Closing Civic Space (Honduras, Oct 2022)]] — *Email thread*
 - 24 Oct 2022 · [[Letter - Meta to US Ambassador in Guatemala (Digital Skills Event)|🟠 Letter - Meta to US Ambassador in Guatemala (Digital Skills Event)]] — *Letter*
 - 25 Oct 2022 · [[Email - Escobari-Meta Follow-Up (Guatemala Event and LAC POC List)|🟠 Email - Escobari-Meta Follow-Up (Guatemala Event and LAC POC List)]] — *Contact list*
+- 28 Oct 2022 · [[Notes - IRC External Engagement Subgroup Meeting (Oct 2022)|🟠 Notes - IRC External Engagement Subgroup Meeting (Oct 2022)]] — *Meeting notes*
 - 1 Nov 2022 · [[Email - Meta Eastern Europe Contact (Jakub Turowski)|🟠 Email - Meta Eastern Europe Contact (Jakub Turowski)]] — *Email thread*
 - 10 Nov 2022 · [[Email - Introduction re Industry Support to Fact-Checking (Meta's David Agranovich)|🟠 Email - Introduction re Industry Support to Fact-Checking (Meta's David Agranovich)]] — *Email thread*
 - 18 Nov 2022 · [[Email - Request for Meeting on Misinfo and Promoting Authoritative Content (YouTube, Section 230)|🟠 Email - Request for Meeting on Misinfo and Promoting Authoritative Content (YouTube, Section 230)]] — *Email thread*
@@ -143,71 +147,84 @@ compiled: "2026-11-27"
 - 8 Sep 2023 · [[Briefer - ATA Round Table on Belarusian Media and US Tech Platforms|🟠 Briefer - ATA Round Table on Belarusian Media and US Tech Platforms]] — *Briefer*
 - Oct 2023 · [[GC FAQ on Communications with Social Media Companies (Missouri v. Biden)|🟠 GC FAQ on Communications with Social Media Companies (Missouri v. Biden)]] — *Legal guidance*
 - 19 Oct 2023 · [[Email - META Speech and Integrity Session (Honduras)|🟠 Email - META Speech and Integrity Session (Honduras)]] — *Email thread*
+- 21 Oct 2023 · [[Email - Re- GC Guidance on Communications with Social Media Companies (Oct 2023)|🟠 Email - Re: GC Guidance on Communications with Social Media Companies (Oct 2023)]] — *Email thread*
 - 12 Nov 2023 · [[Email - In DC (Angelina Hermon and Mike Bradow)|🟠 Email - In DC (Angelina Hermon and Mike Bradow)]] — *Email thread*
+- 2024 · [[Draft - IIR Mission Guidance, Trust & Safety Section|🟠 Draft - IIR Mission Guidance, Trust & Safety Section]] — *Policy draft*
 - Jan 2024 · [[Belarusian Independent Media and BigTech - Briefing Paper (Jan 2024)|🟠 Belarusian Independent Media and BigTech - Briefing Paper (Jan 2024)]] — *Report*
 - Jan 2024 · [[YouTube Meeting Follow-Up - Belarusian Language Support|🟠 YouTube Meeting Follow-Up - Belarusian Language Support]] — *Talking points*
 - 11 Jan 2024 · [[Email - Meeting Request- Administrator Power and YouTube CEO Neal Mohan at Davos|🟠 Email - Meeting Request: Administrator Power and YouTube CEO Neal Mohan at Davos]] — *Email thread*
+- 12 Jan 2024 · [[Email - Re- A-AID Meeting with YouTube CEO at Davos (Jan 2024)|🟠 Email - Re: A-AID Meeting with YouTube CEO at Davos (Jan 2024)]] — *Email thread*
 - 12 Jan 2024 · [[Input Request - A-AID Meeting with YouTube CEO at Davos 2024|🟠 Input Request - A-AID Meeting with YouTube CEO at Davos 2024]] — *Talking points*
+- 12 Jan 2024 · [[Readout - Briefing for House Judiciary Staff on Information Resilience (Jan 2024)|🟠 Readout - Briefing for House Judiciary Staff on Information Resilience (Jan 2024)]] — *Meeting notes*
 - 21 Jan 2024 · [[Readout - A-AID Meeting with YouTube CEO Neal Mohan (Davos 2024)|🟠 Readout - A-AID Meeting with YouTube CEO Neal Mohan (Davos 2024)]] — *Meeting notes*
+- 25 Jan 2024 · [[Email - Re- Tech Engagement Guidance (White House Guidance and House Judiciary Readout, Jan 2024)|🟠 Email - Re: Tech Engagement Guidance (White House Guidance and House Judiciary Readout, Jan 2024)]] — *Email thread*
+- Feb 2024 · [[Draft Outline - IIR Field Guidance (Pre-Decisional)|🟠 Draft Outline - IIR Field Guidance (Pre-Decisional)]] — *Policy draft*
+- 1 Feb 2024 · [[Email - Re- Huddle on Next Steps on Info Integrity Field Guidance (Feb 2024)|🟠 Email - Re: Huddle on Next Steps on Info Integrity Field Guidance (Feb 2024)]] — *Email thread*
 - 8 Feb 2024 · [[Email - Anthropic (Summit for Democracy Contacts)|🟠 Email - Anthropic (Summit for Democracy Contacts)]] — *Email thread*
 - 14 Feb 2024 · [[Email - Ads for Belarusian CSOs and Media and YouTube Issue|🟠 Email - Ads for Belarusian CSOs and Media and YouTube Issue]] — *Email thread*
+- Mar 2024 · [[Presentation - IRC Briefing on Information Integrity in the Sahel (Mar 2024)|🟠 Presentation - IRC Briefing on Information Integrity in the Sahel (Mar 2024)]] — *Presentation*
+- Mar 2024 · [[Presentation - IRC Briefing on Information Integrity in the Sahel (Mar 2024, Google Slides Export)|🟠 Presentation - IRC Briefing on Information Integrity in the Sahel (Mar 2024, Google Slides Export)]] — *Presentation*
 - 8 Apr 2024 · [[Email - OJO- Any Asks of Meta- (Guilarte Meeting, Apr 2024)|🟠 Email - OJO: Any Asks of Meta? (Guilarte Meeting, Apr 2024)]] — *Email thread*
 - 9 Apr 2024 · [[Briefer - DAA Guilarte Meeting with Meta (Central America)|🟠 Briefer - DAA Guilarte Meeting with Meta (Central America)]] — *Briefer*
 - 9 Apr 2024 · [[Readout - DAA Guilarte Meeting with Meta (Apr 2024)|🟠 Readout - DAA Guilarte Meeting with Meta (Apr 2024)]] — *Meeting notes*
+- 10 Apr 2024 · [[Action Memo - Agency Guidance on Information Integrity and Resilience (Approved, Apr 2024)|🟠 Action Memo - Agency Guidance on Information Integrity and Resilience (Approved, Apr 2024)]] — *Memo*
 - 30 Apr 2024 · [[Email - Follow-Up on Meta TPP Internews Report (GC Caution)|🟠 Email - Follow-Up on Meta TPP Internews Report (GC Caution)]] — *Email thread*
 - 3 May 2024 · [[Email - Re- TPP Response (No Further Meta Engagement, May 2024)|🟠 Email - Re: TPP Response (No Further Meta Engagement, May 2024)]] — *Email thread*
+- 14 May 2024 · [[Email - Fwd- Approved IIR Guidance (May 2024)|🟠 Email - Fwd: Approved IIR Guidance (May 2024)]] — *Email thread*
+- 11 Jun 2024 · [[Email - MD Call to Roll Out the IIR Guidance (Jun 2024)|🟠 Email - MD Call to Roll Out the IIR Guidance (Jun 2024)]] — *Email thread*
 - 14 Jun 2024 · [[Email - A-AID Meeting Readout, Meta President of Global Affairs (No Readout)|🟠 Email - A-AID Meeting Readout, Meta President of Global Affairs (No Readout)]] — *Email thread*
 - 16 Aug 2024 · [[Email - Meta Contacts (USAID Georgia, Aug 2024)|🟠 Email - Meta Contacts (USAID Georgia, Aug 2024)]] — *Email thread*
+- 23 Oct 2024 · [[DWWU - Launch of the Agency Guidance on Information Integrity and Resilience (Oct 2024)|🟠 DWWU - Launch of the Agency Guidance on Information Integrity and Resilience (Oct 2024)]] — *Notice*
 - Undated · [[Asks for Meta from USAID-Guatemala DGO and MO|🟠 Asks for Meta from USAID-Guatemala DGO and MO]] — *Talking points*
 
 ## Organizations
-- [[Meta|🔵 Meta]] (64)
+- [[Meta|🔵 Meta]] (67)
 - [[Facebook|📱 Facebook]] (46)
-- [[YouTube|📱 YouTube]] (37)
+- [[YouTube|📱 YouTube]] (39)
 - [[Google|🔵 Google]] (31)
 - [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (20)
 - [[USAID LAC Bureau|🔵 USAID LAC Bureau]] (20)
+- [[USAID OTI|🔵 USAID OTI]] (17)
 - [[Internews|🔵 Internews]] (17)
-- [[USAID OTI|🔵 USAID OTI]] (15)
-- [[National Security Council|🔵 National Security Council]] (12)
-- [[Twitter|📱 Twitter]] (8)
-- [[USAID RDMA|🔵 USAID RDMA]] (8)
-- [[WhatsApp|📱 WhatsApp]] (7)
+- [[National Security Council|🔵 National Security Council]] (17)
+- [[USAID Office of the General Counsel|🔵 USAID Office of the General Counsel]] (15)
+- [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]] (12)
+- [[State Department Global Engagement Center|🔵 State Department Global Engagement Center]] (9)
 
 ## People
-- [[Vera Zakem|🔴 Vera Zakem]] (46)
-- [[Johnny Walsh|🔴 Johnny Walsh]] (25)
-- [[Samantha Power|🔴 Samantha Power]] (24)
-- [[Joshua Machleder|🔴 Joshua Machleder]] (21)
+- [[Vera Zakem|🔴 Vera Zakem]] (57)
+- [[Samantha Power|🔴 Samantha Power]] (27)
+- [[Johnny Walsh|🔴 Johnny Walsh]] (26)
+- [[Joshua Machleder|🔴 Joshua Machleder]] (22)
 - [[Josh Blumenfeld|🔴 Josh Blumenfeld]] (19)
 - [[Brian Rice|🔴 Brian Rice]] (18)
-- [[Amy Malessa|🔴 Amy Malessa]] (16)
+- [[Amy Malessa|🔴 Amy Malessa]] (17)
 - [[Sandra Luff|🔴 Sandra Luff]] (13)
-- [[Shannon Maguire|🔴 Shannon Maguire]] (10)
+- [[Shannon Maguire|🔴 Shannon Maguire]] (13)
 - [[Marcela Escobari|🔴 Marcela Escobari]] (10)
+- [[Cara Thanassi|🔴 Cara Thanassi]] (10)
 - [[Mike Bradow|🔴 Mike Bradow]] (9)
-- [[Cara Thanassi|🔴 Cara Thanassi]] (9)
 
 ## Countries
 - [[Guatemala|🟢 Guatemala]] (20)
-- [[Ukraine|🟢 Ukraine]] (17)
+- [[Ukraine|🟢 Ukraine]] (19)
+- [[Russia|🟢 Russia]] (15)
 - [[Honduras|🟢 Honduras]] (14)
+- [[Belarus|🟢 Belarus]] (14)
 - [[El Salvador|🟢 El Salvador]] (12)
-- [[Russia|🟢 Russia]] (12)
-- [[Belarus|🟢 Belarus]] (11)
+- [[Moldova|🟢 Moldova]] (12)
+- [[United States|🟢 United States]] (10)
 - [[Philippines|🟢 Philippines]] (8)
 - [[Thailand|🟢 Thailand]] (8)
-- [[Moldova|🟢 Moldova]] (8)
-- [[United States|🟢 United States]] (8)
-- [[Burma|🟢 Burma]] (5)
-- [[Indonesia|🟢 Indonesia]] (5)
+- [[Indonesia|🟢 Indonesia]] (6)
+- [[Georgia|🟢 Georgia]] (6)
 
 ## Related topics
 - [[Independent Media|🟣 Independent Media]] (30)
-- [[Content Moderation|🟣 Content Moderation]] (23)
-- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (20)
-- [[Election Integrity|🟣 Election Integrity]] (18)
-- [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]] (15)
-- [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]] (14)
-- [[COVID-19 Information|🟣 COVID-19 Information]] (10)
-- [[Human Rights Defenders & Civic Space|🟣 Human Rights Defenders & Civic Space]] (10)
+- [[Content Moderation|🟣 Content Moderation]] (26)
+- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (22)
+- [[Election Integrity|🟣 Election Integrity]] (19)
+- [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]] (16)
+- [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (16)
+- [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]] (15)
+- [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]] (15)

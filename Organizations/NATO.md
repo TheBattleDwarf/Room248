@@ -2,9 +2,9 @@
 cssclasses: ["type-org"]
 type: "organization"
 category: "Other"
-document_count: 1
+document_count: 2
 first_seen: "2022-07-22"
-last_seen: "2022-07-22"
+last_seen: "2023-05"
 tags: ["organization", "other", "reports/botnets", "oig/oir-q2-2026", "oig/oar-q2-2026", "oig/oar-q3-2026"]
 reports: ["[[Cyber Espionage Through Botnets (Security Journal)]]"]
 oig_reports: ["[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
@@ -13,32 +13,50 @@ compiled: "2026-11-27"
 
 # 🔵 NATO
 
-> Named in 1 document in this collection.
+> Named in 2 documents in this collection.
 
 | Field | Value |
 |---|---|
 | Category | Other |
-| Documents | 1 |
-| Date range | 22 Jul 2022 – 22 Jul 2022 |
+| Documents | 2 |
+| Date range | 22 Jul 2022 – May 2023 |
 
 ## Documents
 - 22 Jul 2022 · [[USAID Response to NSC IIR IPC Summary of Conclusions (July 2022)|🟠 USAID Response to NSC IIR IPC Summary of Conclusions (July 2022)]] — *Memo*
+- May 2023 · [[Trip Report - Counselor White to Brussels and the Middle East (May 2023)|🟠 Trip Report - Counselor White to Brussels and the Middle East (May 2023)]] — *Report*
 
 ## People in the same documents
-- [[Vera Zakem|🔴 Vera Zakem]] (1)
+- [[Vera Zakem|🔴 Vera Zakem]] (2)
 - [[Johnny Walsh|🔴 Johnny Walsh]] (1)
+- [[Clinton White|🔴 Clinton White]] (1)
+- [[Andrew Plitt|🔴 Andrew Plitt]] (1)
+- [[Mia Levy|🔴 Mia Levy]] (1)
+- [[Baiba Braže|🔴 Baiba Braže]] (1)
+- [[Lutz Güllner|🔴 Lutz Güllner]] (1)
+- [[Joey Hood|🔴 Joey Hood]] (1)
+- [[Henry Wooster|🔴 Henry Wooster]] (1)
+- [[Leslie Ordeman|🔴 Leslie Ordeman]] (1)
 
 ## Related organizations
 - [[National Security Council|🔵 National Security Council]] (1)
 - [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (1)
+- [[European Union|🔵 European Union]] (1)
+- [[USAID Libya|🔵 USAID Libya]] (1)
+- [[USAID Jordan|🔵 USAID Jordan]] (1)
+- [[USAID Executive Secretariat|🔵 USAID Executive Secretariat]] (1)
 
 ## Countries
-- —
+- [[Belgium|🟢 Belgium]] (1)
+- [[Libya|🟢 Libya]] (1)
+- [[Tunisia|🟢 Tunisia]] (1)
+- [[Jordan|🟢 Jordan]] (1)
 
 ## Topics
-- [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (1)
-- [[Interagency Coordination|🟣 Interagency Coordination]] (1)
+- [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (2)
+- [[Interagency Coordination|🟣 Interagency Coordination]] (2)
 - [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (1)
+- [[Digital Democracy|🟣 Digital Democracy]] (1)
+- [[Democratic Backsliding & Authoritarianism|🟣 Democratic Backsliding & Authoritarianism]] (1)
 
 ## Reports
 

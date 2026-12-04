@@ -6,10 +6,10 @@ state_name: "Connecticut"
 postal_code: "CT"
 region: "Northeast"
 country: "[[United States]]"
-document_count: 0
+document_count: 1
 map_count: 4
 report_count: 1
-documents: []
+documents: ["[[Email - Fwd- MisinfoCon Newsletter (OSoMe Speakers and Disinformation Playbook, Sep 2023)]]"]
 mind_maps: ["[[Appen Company HQ NSW AU]]", "[[ERIC]]", "[[GA VOTE FRAUD Update]]", "[[Solar Winds]]"]
 reports: ["[[SILVER LAKE Outline (Solar Winds Map Export)]]"]
 universities: ["[[Wesleyan University]]", "[[Yale University]]"]
@@ -20,7 +20,7 @@ compiled: "2026-11-28"
 
 # 🗽 Connecticut
 
-> U.S. state (Northeast). Referenced in 4 mind maps and 1 report.
+> U.S. state (Northeast). Referenced in 1 document, 4 mind maps and 1 report.
 
 | Field | Value |
 |---|---|
@@ -28,7 +28,7 @@ compiled: "2026-11-28"
 | Kind | U.S. state |
 | Census region | Northeast |
 | Postal code | CT |
-| Documents | 0 |
+| Documents | 1 |
 | Mind maps | 4 |
 | Reports | 1 |
 
@@ -37,6 +37,11 @@ compiled: "2026-11-28"
 
 ## References in the collection
 Each entry shows the number of matches and the first matching passage. Matches include the state's postal code in addresses (e.g., "Arlington, VA").
+
+### Documents
+
+- 20 Sep 2023 · [[Email - Fwd- MisinfoCon Newsletter (OSoMe Speakers and Disinformation Playbook, Sep 2023)|🟠 Email - Fwd- MisinfoCon Newsletter (OSoMe Speakers and Disinformation Playbook, Sep 2023)]] — 2 matches
+    - *…n, as well as people who subscribed for updates. — Page 4 — Our mailing address is: Hacks and Hackers 613 Connecticut St. San Francisco, CA 94107 Add us to your address book Want to change how you receive these emails? You can…*
 
 ### Mind maps
 

@@ -1,7 +1,7 @@
 ---
 cssclasses: ["type-topic"]
 type: "topic"
-document_count: 15
+document_count: 20
 tags: ["topic"]
 compiled: "2026-11-27"
 ---
@@ -10,7 +10,7 @@ compiled: "2026-11-27"
 
 > 
 
-**15 documents**, 2020 – 8 May 2023
+**20 documents**, 2020 – 29 May 2024
 
 ## Documents (chronological)
 - 2020 · [[Presentation - Digital Threats to Civic Space|🟠 Presentation - Digital Threats to Civic Space]] — *Presentation*
@@ -26,7 +26,12 @@ compiled: "2026-11-27"
 - 17 Oct 2022 · [[Email - Connecting on Meta HRIA|🟠 Email - Connecting on Meta HRIA]] — *Email thread*
 - 21 Oct 2022 · [[Email - Questions for Voices Panel on Closing Civic Space (Honduras, Oct 2022)|🟠 Email - Questions for Voices Panel on Closing Civic Space (Honduras, Oct 2022)]] — *Email thread*
 - 7 Dec 2022 · [[Email - Short Fuse- FCT Facebook Page Inciting Threats (Guatemala)|🟠 Email - Short Fuse: FCT Facebook Page Inciting Threats (Guatemala)]] — *Email thread*
+- 12 Dec 2022 · [[Email - Re- Information Resilience Council and National Academies Paper (Dec 2022)|🟠 Email - Re: Information Resilience Council and National Academies Paper (Dec 2022)]] — *Email thread*
 - 8 May 2023 · [[Email - Meta Follow-Up on Belarus (Thank You and Next Steps)|🟠 Email - Meta Follow-Up on Belarus (Thank You and Next Steps)]] — *Email thread*
+- 2024 · [[Disinformation Primer Update - Section on Digital Safety and Security|🟠 Disinformation Primer Update - Section on Digital Safety and Security]] — *Policy draft*
+- 2024 · [[Draft - IIR Mission Guidance, Trust & Safety Section|🟠 Draft - IIR Mission Guidance, Trust & Safety Section]] — *Policy draft*
+- 2024 · [[IIR Primer Section - Gender Equity and Inclusion (Gendered Disinformation)|🟠 IIR Primer Section - Gender Equity and Inclusion (Gendered Disinformation)]] — *Policy draft*
+- 29 May 2024 · [[Email - IIR Work in the Context of Closing Civic Space (IRC Programming Committee, Jun 2024)|🟠 Email - IIR Work in the Context of Closing Civic Space (IRC Programming Committee, Jun 2024)]] — *Email thread*
 - Undated · [[Fact Sheet - Friend or Foe- Algorithms' Impact on Media and HRDs (Kenya)|🟠 Fact Sheet - Friend or Foe? Algorithms' Impact on Media and HRDs (Kenya)]] — *Fact sheet*
 
 ## Organizations
@@ -44,23 +49,24 @@ compiled: "2026-11-27"
 - [[Global Network Initiative|🔵 Global Network Initiative]] (2)
 
 ## People
-- [[Cara Thanassi|🔴 Cara Thanassi]] (4)
+- [[Cara Thanassi|🔴 Cara Thanassi]] (5)
 - [[Michael Camilleri|🔴 Michael Camilleri]] (3)
 - [[Emma Buckhout|🔴 Emma Buckhout]] (3)
+- [[Vera Zakem|🔴 Vera Zakem]] (3)
 - [[Luis Azurduy|🔴 Luis Azurduy]] (2)
 - [[Samantha Power|🔴 Samantha Power]] (2)
 - [[Sandra Luff|🔴 Sandra Luff]] (2)
-- [[Vera Zakem|🔴 Vera Zakem]] (2)
+- [[Amanda Fagerblom|🔴 Amanda Fagerblom]] (2)
+- [[Daniel Dedeyan|🔴 Daniel Dedeyan]] (2)
+- [[Carrie Mitchell|🔴 Carrie Mitchell]] (2)
 - [[Steven Feldstein|🔴 Steven Feldstein]] (1)
 - [[Samantha Bradshaw|🔴 Samantha Bradshaw]] (1)
-- [[Philip N. Howard|🔴 Philip N. Howard]] (1)
-- [[Kira Mitre|🔴 Kira Mitre]] (1)
-- [[Diana Prieto|🔴 Diana Prieto]] (1)
 
 ## Countries
 - [[Guatemala|🟢 Guatemala]] (5)
 - [[Honduras|🟢 Honduras]] (5)
 - [[El Salvador|🟢 El Salvador]] (4)
+- [[Nicaragua|🟢 Nicaragua]] (2)
 - [[China|🟢 China]] (1)
 - [[Russia|🟢 Russia]] (1)
 - [[Uganda|🟢 Uganda]] (1)
@@ -69,14 +75,13 @@ compiled: "2026-11-27"
 - [[Philippines|🟢 Philippines]] (1)
 - [[Indonesia|🟢 Indonesia]] (1)
 - [[Vietnam|🟢 Vietnam]] (1)
-- [[Malaysia|🟢 Malaysia]] (1)
 
 ## Related topics
-- [[Platform Engagement|🟣 Platform Engagement]] (10)
+- [[Platform Engagement|🟣 Platform Engagement]] (11)
+- [[Content Moderation|🟣 Content Moderation]] (6)
 - [[Independent Media|🟣 Independent Media]] (5)
-- [[Content Moderation|🟣 Content Moderation]] (5)
+- [[Staff & Partner Security|🟣 Staff & Partner Security]] (3)
+- [[Democratic Backsliding & Authoritarianism|🟣 Democratic Backsliding & Authoritarianism]] (2)
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (2)
 - [[Election Integrity|🟣 Election Integrity]] (2)
-- [[Staff & Partner Security|🟣 Staff & Partner Security]] (2)
-- [[Democratic Backsliding & Authoritarianism|🟣 Democratic Backsliding & Authoritarianism]] (1)
-- [[Internet Freedom|🟣 Internet Freedom]] (1)
+- [[Gendered Disinformation|🟣 Gendered Disinformation]] (2)

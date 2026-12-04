@@ -3,10 +3,10 @@ cssclasses: ["type-university"]
 type: "university"
 country: "United States"
 state: "[[Pennsylvania]]"
-document_count: 0
+document_count: 1
 map_count: 2
 report_count: 2
-documents: []
+documents: ["[[Planning and Run of Show - DRI Tuesday Group Talk on IIR Stocktaking Review (Nov 2023)]]"]
 mind_maps: ["[[China Entrepreneur Club AKA China Inc]]", "[[Solar Winds]]"]
 tags: ["university"]
 reports: ["[[China Entrepreneur Club Member Brochure]]", "[[SILVER LAKE Outline (Solar Winds Map Export)]]"]
@@ -15,15 +15,21 @@ compiled: "2026-11-27"
 
 # 🎓 University of Pennsylvania
 
-> United States. Referenced in 2 mind maps. Also referenced in 2 reports.
+> United States. Referenced in 1 document and 2 mind maps. Also referenced in 2 reports.
 
 | Field | Value |
 |---|---|
 | Country | [[United States|🟢 United States]] |
 | State | [[Pennsylvania|🗽 Pennsylvania]] |
-| Documents | 0 |
+| Documents | 1 |
 | Mind maps | 2 |
 | Reports | 2 |
+
+## Documents
+Each entry shows the first matching passage. 📚 marks a citation of the university's press rather than the university itself.
+
+- 2023-11 · [[Planning and Run of Show - DRI Tuesday Group Talk on IIR Stocktaking Review (Nov 2023)|🟠 Planning and Run of Show - DRI Tuesday Group Talk on IIR Stocktaking Review (Nov 2023)]] — 1 mention
+    - *…tive approaches to research and design. She has previously worked for the Annenberg School for Communication, University of Pennsylvania, Internews and IREX. Abbott is a frequent facilitator for conferences, workshops and learning events, includi…*
 
 ## Mind maps
 

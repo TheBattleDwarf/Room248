@@ -15,8 +15,8 @@ tags: ["document", "reading-list"]
 compiled: "2026-11-27"
 universities: ["[[College of William & Mary]]", "[[Columbia University]]", "[[Cornell University]]", "[[Harvard University]]", "[[Johns Hopkins University]]", "[[Stanford University]]", "[[Tufts University]]", "[[University of Cambridge]]", "[[University of Oxford]]", "[[University of Texas]]"]
 states: ["[[Colorado]]", "[[Montana]]", "[[Washington, D.C.]]"]
-financial_institutions: ["[[International Monetary Fund]]", "[[Sequoia Capital]]", "[[World Bank]]"]
 media: ["[[Anne Applebaum]]", "[[ChinaFile]]", "[[Global Times]]", "[[Issie Lapowsky]]", "[[NPR]]", "[[Politico]]", "[[Protocol]]", "[[RT]]", "[[The Atlantic]]", "[[The New York Times]]", "[[The Washington Post]]", "[[U.S. Agency for Global Media]]"]
+financial_institutions: ["[[International Monetary Fund]]", "[[Sequoia Capital]]", "[[World Bank]]"]
 social_media: ["[[Facebook]]", "[[Telegram]]", "[[TikTok]]", "[[Twitter]]", "[[YouTube]]"]
 ---
 
@@ -47,11 +47,11 @@ social_media: ["[[Facebook]]", "[[Telegram]]", "[[TikTok]]", "[[Twitter]]", "[[Y
 ## U.S. states
 [[Colorado|🗽 Colorado]], [[Montana|🗽 Montana]], [[Washington, D.C.|🗽 Washington, D.C.]]
 
-## Financial institutions
-[[International Monetary Fund|🏦 International Monetary Fund]], [[Sequoia Capital|🏦 Sequoia Capital]], [[World Bank|🏦 World Bank]]
-
 ## Media
 [[Anne Applebaum|📰 Anne Applebaum]], [[ChinaFile|📰 ChinaFile]], [[Global Times|📰 Global Times]], [[Issie Lapowsky|📰 Issie Lapowsky]], [[NPR|📰 NPR]], [[Politico|📰 Politico]], [[Protocol|📰 Protocol]], [[RT|📰 RT]], [[The Atlantic|📰 The Atlantic]], [[The New York Times|📰 The New York Times]], [[The Washington Post|📰 The Washington Post]], [[U.S. Agency for Global Media|📰 U.S. Agency for Global Media]]
+
+## Financial institutions
+[[International Monetary Fund|🏦 International Monetary Fund]], [[Sequoia Capital|🏦 Sequoia Capital]], [[World Bank|🏦 World Bank]]
 
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[Telegram|📱 Telegram]], [[TikTok|📱 TikTok]], [[Twitter|📱 Twitter]], [[YouTube|📱 YouTube]]

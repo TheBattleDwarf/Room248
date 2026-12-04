@@ -15,8 +15,8 @@ tags: ["document", "briefer"]
 compiled: "2026-11-27"
 universities: ["[[Belarusian State University]]"]
 states: ["[[Washington, D.C.]]"]
-financial_institutions: ["[[Alfa-Bank Belarus]]"]
 media: ["[[Aliaksandra Pushkina]]", "[[CityDog.by]]", "[[International Media Support]]", "[[Jahor Martynovich]]", "[[Nasha Niva]]", "[[Nastassia Rouda]]", "[[Natalia Belikova]]", "[[Press Club Belarus]]", "[[Rehiyanalnaja Hazeta]]", "[[Yasia Karalevich-Kartel]]", "[[Zerkalo]]"]
+financial_institutions: ["[[Alfa-Bank Belarus]]"]
 social_media: ["[[Facebook]]", "[[Instagram]]", "[[Twitter]]", "[[YouTube]]", "[[Meta Cross Check Program]]", "[[Meta Trusted Partner Program]]", "[[Social Media Use Index]]"]
 ---
 
@@ -50,11 +50,11 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[Twitter]]", "[[YouTube]]", "[
 ## U.S. states
 [[Washington, D.C.|🗽 Washington, D.C.]]
 
-## Financial institutions
-[[Alfa-Bank Belarus|🏦 Alfa-Bank Belarus]]
-
 ## Media
 [[Aliaksandra Pushkina|📰 Aliaksandra Pushkina]], [[CityDog.by|📰 CityDog.by]], [[International Media Support|📰 International Media Support]], [[Jahor Martynovich|📰 Jahor Martynovich]], [[Nasha Niva|📰 Nasha Niva]], [[Nastassia Rouda|📰 Nastassia Rouda]], [[Natalia Belikova|📰 Natalia Belikova]], [[Press Club Belarus|📰 Press Club Belarus]], [[Rehiyanalnaja Hazeta|📰 Rehiyanalnaja Hazeta]], [[Yasia Karalevich-Kartel|📰 Yasia Karalevich-Kartel]], [[Zerkalo|📰 Zerkalo]]
+
+## Financial institutions
+[[Alfa-Bank Belarus|🏦 Alfa-Bank Belarus]]
 
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[Instagram|📱 Instagram]], [[Twitter|📱 Twitter]], [[YouTube|📱 YouTube]]

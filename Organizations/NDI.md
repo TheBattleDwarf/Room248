@@ -2,9 +2,9 @@
 cssclasses: ["type-org"]
 type: "organization"
 category: "NGO / implementer"
-document_count: 2
+document_count: 6
 first_seen: "2022-07-20"
-last_seen: "2023-09-08"
+last_seen: "2024"
 tags: ["organization", "ngo-implementer"]
 compiled: "2026-11-27"
 ---
@@ -16,44 +16,61 @@ compiled: "2026-11-27"
 | Field | Value |
 |---|---|
 | Category | NGO / implementer |
-| Documents | 2 |
-| Date range | 20 Jul 2022 – 8 Sep 2023 |
+| Documents | 6 |
+| Date range | 20 Jul 2022 – 2024 |
 
 ## Documents
 - 20 Jul 2022 · [[Email - Urgent Request- Remove Posts Threatening NDI-Libya Partner on Facebook|🟠 Email - Urgent Request: Remove Posts Threatening NDI-Libya Partner on Facebook]] — *Email thread*
+- 4 Oct 2022 · [[Email - Re- Guidance for Field Missions on Disinformation Campaigns (Nepal Fake USAID Documents, Oct 2022)|🟠 Email - Re: Guidance for Field Missions on Disinformation Campaigns (Nepal Fake USAID Documents, Oct 2022)]] — *Email thread*
 - 8 Sep 2023 · [[Briefer - ATA Round Table on Belarusian Media and US Tech Platforms|🟠 Briefer - ATA Round Table on Belarusian Media and US Tech Platforms]] — *Briefer*
+- 20 Sep 2023 · [[Email - Fwd- MisinfoCon Newsletter (OSoMe Speakers and Disinformation Playbook, Sep 2023)|🟠 Email - Fwd: MisinfoCon Newsletter (OSoMe Speakers and Disinformation Playbook, Sep 2023)]] — *Email thread*
+- 2024 · [[IIR Primer Draft - Information Integrity and Resilience in Electoral Processes|🟠 IIR Primer Draft - Information Integrity and Resilience in Electoral Processes]] — *Policy draft*
+- 2024 · [[IIR Primer Section - Gender Equity and Inclusion (Gendered Disinformation)|🟠 IIR Primer Section - Gender Equity and Inclusion (Gendered Disinformation)]] — *Policy draft*
 
 ## People in the same documents
+- [[Vera Zakem|🔴 Vera Zakem]] (2)
 - [[Zabe Shafi|🔴 Zabe Shafi]] (1)
 - [[Teddy Wilhite|🔴 Teddy Wilhite]] (1)
 - [[Khaled Koubaa|🔴 Khaled Koubaa]] (1)
 - [[Brian Giacometti|🔴 Brian Giacometti]] (1)
 - [[Nathan Park|🔴 Nathan Park]] (1)
 - [[Brendan Wheeler|🔴 Brendan Wheeler]] (1)
-- [[Shannon Green|🔴 Shannon Green]] (1)
-- [[Vera Zakem|🔴 Vera Zakem]] (1)
-- [[Amy Malessa|🔴 Amy Malessa]] (1)
+- [[Molly McSweyn|🔴 Molly McSweyn]] (1)
+- [[Sophia Lajaunie|🔴 Sophia Lajaunie]] (1)
+- [[Annette Aulton|🔴 Annette Aulton]] (1)
+- [[Jessica Benton Cooney|🔴 Jessica Benton Cooney]] (1)
+- [[Joseph Taggart|🔴 Joseph Taggart]] (1)
+- [[Lauren Shaw|🔴 Lauren Shaw]] (1)
+- [[Diana Parzik|🔴 Diana Parzik]] (1)
+- [[Stacie Brown|🔴 Stacie Brown]] (1)
 
 ## Related organizations
 - [[Meta|🔵 Meta]] (2)
+- [[IFES|🔵 IFES]] (2)
 - [[Facebook|📱 Facebook]] (1)
 - [[USAID Libya|🔵 USAID Libya]] (1)
+- [[USAID Press Office|🔵 USAID Press Office]] (1)
+- [[USAID Anti-Corruption Task Force|🔵 USAID Anti-Corruption Task Force]] (1)
+- [[USAID Bureau for Legislative and Public Affairs|🔵 USAID Bureau for Legislative and Public Affairs]] (1)
+- [[Twitter|📱 Twitter]] (1)
+- [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]] (1)
 - [[Internews|🔵 Internews]] (1)
-- [[Press Club Belarus|📰 Press Club Belarus]] (1)
-- [[Zerkalo|📰 Zerkalo]] (1)
-- [[Nasha Niva|📰 Nasha Niva]] (1)
-- [[Google|🔵 Google]] (1)
-- [[USAID OTI|🔵 USAID OTI]] (1)
 
 ## Countries
 - [[Libya|🟢 Libya]] (1)
+- [[Nepal|🟢 Nepal]] (1)
 - [[Belarus|🟢 Belarus]] (1)
 - [[Lithuania|🟢 Lithuania]] (1)
+- [[Russia|🟢 Russia]] (1)
 
 ## Topics
-- [[Content Moderation|🟣 Content Moderation]] (1)
-- [[Staff & Partner Security|🟣 Staff & Partner Security]] (1)
+- [[Content Moderation|🟣 Content Moderation]] (2)
+- [[Staff & Partner Security|🟣 Staff & Partner Security]] (2)
+- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (2)
+- [[Disinformation Primer|🟣 Disinformation Primer]] (2)
+- [[Artificial Intelligence|🟣 Artificial Intelligence]] (2)
 - [[Hate Speech & Harmful Speech|🟣 Hate Speech & Harmful Speech]] (1)
+- [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]] (1)
 - [[Independent Media|🟣 Independent Media]] (1)
 - [[Platform Engagement|🟣 Platform Engagement]] (1)
 - [[Tech Sanctions & Access|🟣 Tech Sanctions & Access]] (1)

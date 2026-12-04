@@ -7,7 +7,7 @@ compiled: "2026-11-27"
 # README
 
 ## Source
-- Built from the `usaid-files` release: 242 PDFs, 3 spreadsheets and 3 videos.
+- Built from the `usaid-files` release: 242 PDFs, 3 spreadsheets and 3 videos. 211 more PDFs were added on 3 Dec 2026 (see "Batch 2" below), for 459 documents in all.
 - PDFs, spreadsheets and the three videos (about 900 MB) are copied into `_Sources/` (`PDFs/`, `Spreadsheets/`, `Videos/`), so each document note can embed or open its original. The video notes play their recording in Obsidian.
 
 ## Structure
@@ -140,6 +140,26 @@ compiled: "2026-11-27"
 - Nine platform notes moved here from `Organizations/` (Facebook, Instagram, WhatsApp, Twitter, TikTok, YouTube, Telegram, Signal and CrowdTangle), and Anatoly Shariy moved from `Media/`. They keep their original content plus a `moved_from` property, and links to them still resolve. Meta, Google, Alphabet and Jigsaw are companies, so they stay in `Organizations/`.
 - Document, map and report notes have a `social_media` property and a "Social media" section, which lists platforms first and then programs, accounts and uses. Country notes have a "Social media" list of platforms based there and of the programs, accounts and influencers active there.
 - `_Sources/Scripts/add_social.py` builds all of this and is safe to re-run. Its `--dry` option lists every entity's matches without writing anything. `add_media.py` now skips any entity that has moved to `Social Media/`. Run `add_social.py` after `add_media.py` and `add_financial.py`. Regenerating the vault would recreate the moved notes in `Organizations/`, so delete those and run the scripts again afterwards.
+
+## Batch 2 (added 3 Dec 2026)
+- 211 more PDFs were added to `_Sources/PDFs`, alongside the 242 from the `usaid-files` release. They are not part of that release. Most are records of USAID's Information Resilience Council (IRC), which was planned in mid-2022, launched in October 2022 and moved toward a Policy Advisory Council sub-committee in December 2024. The PDFs include:
+    - charters, terms of reference, action and information memos, briefers and talking points for the Administrator and Deputy Administrator
+    - IRC working-group notes and meeting transcripts, workplans, OKRs and the Mission consultation findings
+    - drafts of the Agency's information integrity and resilience (IIR) guidance and IIR Primer sections
+    - the Kenya, Nepal, Serbia and Solomon Islands strategic communications campaigns
+    - interagency material (NSC, State/GEC, the Quad, the House Judiciary briefing)
+    - email threads and eight Google Chat logs, mostly involving Vera Zakem
+- Dates run from June 2021 to January 2025: 64 documents from 2022, 79 from 2023, 65 from 2024, 2 from 2021 and 1 from 2025. Document types: 92 email threads, 25 policy drafts, 20 presentations, 16 briefers, 12 meeting notes, 10 reports, 9 memos, 8 talking points, 8 chat logs, 5 spreadsheets, 3 concept notes, 2 notices and 1 fact sheet.
+- The PDFs were renamed to the vault's `<slug>-<first 12 characters of the SHA-256>.pdf` convention. Each note keeps the name the file arrived with in `original_filename` and in its "File name as received" row. Two of the received names contained `#`, which breaks Obsidian links.
+- None of the 211 files repeats a document from the first release; the text overlap with every existing note is below 50%. Within the batch, 27 pairs share most of their text: drafts and finals, PDF and Word or Google exports of the same file, and memos with their attachments. Each such note has a "Related versions" section that links the other file and gives the overlap in both directions. They are kept as separate notes, as the first release kept its drafts.
+- Text: `pdftotext` for every page. The 41 pages without a text layer went through the same Windows OCR as before, and 8 documents contain OCR text. Most of those pages were blank or held only a page number.
+- Metadata: Claude read each document, wrote its title, date, type and summary, and chose its people, organizations, countries and topics. It used existing vault notes where they fit. 154 people, 13 organizations and 24 countries got new notes. Roles and affiliations on the new people notes come from the documents (signature blocks, participant lists). Where a role isn't stated, a person is marked USAID only if their usaid.gov address appears with their name. The summaries can contain mistakes; check the original before quoting.
+- Every batch-2 note has `batch: 2`, a `#batch-2` tag and `compiled: 2026-12-03`, so the batch can be filtered in search, Bases or Dataview (e.g. `tag:#batch-2`).
+- Existing notes were updated, not replaced. Document lists, counts, date ranges and co-occurrence lists on people, organization, country and topic notes were rebuilt from every document's frontmatter. The rebuild was first checked against the 248-document vault: it reproduced every note, except that four links to University of Washington now carry its 🎓 marker. [[Timeline]] and the Home sections (topics, organizations, key people, countries, document types, universities) were regenerated the same way.
+- University mentions in the batch were matched the way the first build did: each university note's name plus the units and centers it lists, such as "NORC at the University of Chicago" and "Oxford Internet Institute". Mind-map ties were reviewed by hand in the first build and were not redone for this batch.
+- The media, U.S. state, financial institution, social media, report and OIG sections come from re-running the `add_*.py` scripts over all 459 documents. Their curated name lists were not extended, so an outlet or bank that appears only in batch 2 and isn't on those lists has no note.
+- `add_reports.py` had stopped with "Missing notes: Twitter, Facebook" since `add_social.py` moved those notes to `Social Media/`. It now looks in `Media/` and `Social Media/` too.
+- `_Sources/Scripts/add_batch2.py` builds all of this from `_Sources/Scripts/batch2_data.json` (metadata, cached OCR text and new-note details) and is safe to re-run. Run it before the `add_*.py` scripts, in this order: `add_batch2`, `add_reports`, `add_states`, `add_media`, `add_financial`, `add_social`, `add_oig`.
 
 ## How the text was extracted
 - Text-layer PDFs: `pdftotext` (Poppler).

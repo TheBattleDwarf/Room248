@@ -20,8 +20,8 @@ text_extraction: "PDF text layer; page 3 (email screenshot) transcribed by hand"
 tags: ["reports", "reports/cec-report"]
 compiled: "2026-11-28"
 states: ["[[New York]]"]
-financial_institutions: ["[[China Merchants Bank]]", "[[Silver Lake]]"]
 media: ["[[En-Volve]]", "[[The New American]]"]
+financial_institutions: ["[[China Merchants Bank]]", "[[Silver Lake]]"]
 ---
 
 # 📑 Report 291220 - China Entrepreneur Club
@@ -82,11 +82,11 @@ Each linked note is tagged `#reports/cec-report` and lists this report in its Re
 ## U.S. states
 [[New York|🗽 New York]]
 
-## Financial institutions
-[[China Merchants Bank|🏦 China Merchants Bank]], [[Silver Lake|🏦 Silver Lake]]
-
 ## Media
 [[En-Volve|📰 En-Volve]], [[The New American|📰 The New American]]
+
+## Financial institutions
+[[China Merchants Bank|🏦 China Merchants Bank]], [[Silver Lake|🏦 Silver Lake]]
 
 ## Original document
 ![[Reports/291220 - REDACTED - CHINA ENTREPRENEUR CLUB.pdf#height=700]]

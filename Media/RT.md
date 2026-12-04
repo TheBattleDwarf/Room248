@@ -3,10 +3,10 @@ cssclasses: ["type-media"]
 type: "media"
 media_kind: "State-affiliated media"
 country: "Russia"
-document_count: 8
+document_count: 11
 map_count: 0
 report_count: 0
-documents: ["[[Draft Outline - Disinformation Primer ('Disinformation for Dummies')]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[GDI Presentation by Daniel Rogers to USAID]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Talking Points and Asks for Google and YouTube (Ukraine Crisis, 2022)]]", "[[Email - ACAN- Jonathan Pie on Londongrad]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]]"]
+documents: ["[[Draft Outline - Disinformation Primer ('Disinformation for Dummies')]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[GDI Presentation by Daniel Rogers to USAID]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Talking Points and Asks for Google and YouTube (Ukraine Crisis, 2022)]]", "[[Email - ACAN- Jonathan Pie on Londongrad]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Memo - Information Resilience Mission Consultations Read-Out (Final, 2023)]]", "[[Memo - Information Resilience Mission Findings Read-Out (Backup Draft, May 2023)]]", "[[Trip Report - Vera Zakem to Serbia and Kosovo (2024)]]", "[[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]]"]
 mind_maps: []
 reports: []
 domains: ["rt.com"]
@@ -19,14 +19,14 @@ last_seen: "2022-03-31"
 
 # 📰 RT
 
-> State-affiliated media, Russia. Referenced in 8 documents.
+> State-affiliated media, Russia. Referenced in 11 documents.
 
 | Field | Value |
 |---|---|
 | Kind | State-affiliated media |
 | Country | [[Russia|🟢 Russia]] |
 | Web domains matched | `rt.com` |
-| Documents | 8 |
+| Documents | 11 |
 | Mind maps | 0 |
 | Reports | 0 |
 
@@ -67,5 +67,11 @@ Each entry shows the number of matches and the first matching passage. Matches i
     - *…Anti-Corruption list (ACAN) exchange in which Nate Sibley notes that comedian 'Jonathan Pie' began as an RT show, criticizing the NYT for featuring him on 'Londongrad'. Danny Rogers of GDI replies. ## Extracted text…*
 - Dec 2022 · [[Authoritarianism Reading List (Dec 2022)|🟠 Authoritarianism Reading List (Dec 2022)]] — 4 matches
     - *…er its geopolitical interests. For example, when the Argentine government of President Macri wanted to cancel RT’s TV license Russia used its role as an important market of Argentine beef exports to force Macri to backdown…*
+- May 2023 · [[Memo - Information Resilience Mission Consultations Read-Out (Final, 2023)|🟠 Memo - Information Resilience Mission Consultations Read-Out (Final, 2023)]] — 2 matches
+    - *…e interviewees shared that the role of nationalism is reinforced by media messages and narratives coming from RT and Russian language media – many people watch, consume these sources, and the narratives and realities this…*
+- May 2023 · [[Memo - Information Resilience Mission Findings Read-Out (Backup Draft, May 2023)|🟠 Memo - Information Resilience Mission Findings Read-Out (Backup Draft, May 2023)]] — 2 matches
+    - *…nterviewees shared the role that nationalism plays as reinforced by media messages and narratives coming from RT and Russian language media – many people watch, consume and the narratives and realities this media portrays…*
+- May 2024 · [[Trip Report - Vera Zakem to Serbia and Kosovo (2024)|🟠 Trip Report - Vera Zakem to Serbia and Kosovo (2024)]] — 1 match
+    - *…ign is resonating deeply with diverse segments of the Serbian population and has even caught the attention of Russia Today. Perhaps the most memorable part of my time learning about the campaign, however, was having lunch with sever…*
 - 22 Nov 2024 · [[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID|🟠 FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]] — 1 match
     - *…influence tactics, as Russia considers Venezuela a key ally in Latin America. Russian state media, especially RT in Spanish, and Venezuelan state-run channels like Venezolana de Televisión (VTV), have increasingly amplifie…*

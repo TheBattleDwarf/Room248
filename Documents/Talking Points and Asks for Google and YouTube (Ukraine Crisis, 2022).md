@@ -13,8 +13,8 @@ pages: 9
 text_extraction: "PDF text layer"
 tags: ["document", "talking-points"]
 compiled: "2026-11-27"
-financial_institutions: ["[[International Monetary Fund]]", "[[World Bank]]"]
 media: ["[[Financial Times]]", "[[International Fact-Checking Network]]", "[[Poynter Institute]]", "[[RT]]", "[[Sputnik]]"]
+financial_institutions: ["[[International Monetary Fund]]", "[[World Bank]]"]
 social_media: ["[[YouTube]]", "[[Media Program in Ukraine (MPU)]]", "[[YouTube Trusted Flagger Program]]", "[[Social Media Use Index]]"]
 ---
 
@@ -42,11 +42,11 @@ social_media: ["[[YouTube]]", "[[Media Program in Ukraine (MPU)]]", "[[YouTube T
 ## Topics
 [[Content Moderation|🟣 Content Moderation]], [[Platform Engagement|🟣 Platform Engagement]], [[Independent Media|🟣 Independent Media]], [[Summit for Democracy|🟣 Summit for Democracy]]
 
-## Financial institutions
-[[International Monetary Fund|🏦 International Monetary Fund]], [[World Bank|🏦 World Bank]]
-
 ## Media
 [[Financial Times|📰 Financial Times]], [[International Fact-Checking Network|📰 International Fact-Checking Network]], [[Poynter Institute|📰 Poynter Institute]], [[RT|📰 RT]], [[Sputnik|📰 Sputnik]]
+
+## Financial institutions
+[[International Monetary Fund|🏦 International Monetary Fund]], [[World Bank|🏦 World Bank]]
 
 ## Social media
 **Platforms:** [[YouTube|📱 YouTube]]

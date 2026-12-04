@@ -2,7 +2,7 @@
 cssclasses: ["type-country"]
 type: "country"
 region: "Latin America & Caribbean"
-document_count: 16
+document_count: 21
 tags: ["country", "latin-america-caribbean", "oig/doj-ventilator-theft", "oig/doj-ms13-arrest"]
 oig_reports: ["[[DOJ Press Release - Miami Men Sentenced for Stealing USAID Ventilators Bound for El Salvador, Feb 2022]]", "[[DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023]]"]
 compiled: "2026-11-27"
@@ -10,7 +10,7 @@ compiled: "2026-11-27"
 
 # 🟢 El Salvador
 
-> Latin America & Caribbean. Named in 16 documents.
+> Latin America & Caribbean. Named in 21 documents.
 
 ## Documents
 - 2021 · [[Consolidated Q&A - Confirmation Hot Topics (DRG Input)|🟠 Consolidated Q&A - Confirmation Hot Topics (DRG Input)]] — *Talking points*
@@ -26,49 +26,54 @@ compiled: "2026-11-27"
 - 21 Oct 2022 · [[Email - Questions for Voices Panel on Closing Civic Space (Honduras, Oct 2022)|🟠 Email - Questions for Voices Panel on Closing Civic Space (Honduras, Oct 2022)]] — *Email thread*
 - 25 Oct 2022 · [[Email - Escobari-Meta Follow-Up (Guatemala Event and LAC POC List)|🟠 Email - Escobari-Meta Follow-Up (Guatemala Event and LAC POC List)]] — *Contact list*
 - 25 Oct 2022 · [[Presentation - Democracy and Anti-Corruption, Backsliding and Opportunity (MD Conference 2022)|🟠 Presentation - Democracy and Anti-Corruption, Backsliding and Opportunity (MD Conference 2022)]] — *Presentation*
+- Mar 2023 · [[Presentation - Information Resilience Mission Consultations Findings, Recommendations and Next Steps|🟠 Presentation - Information Resilience Mission Consultations Findings, Recommendations and Next Steps]] — *Presentation*
+- Mar 2023 · [[Presentation - Mission Consultation PPT (Information Resilience Findings)|🟠 Presentation - Mission Consultation PPT (Information Resilience Findings)]] — *Presentation*
+- May 2023 · [[Memo - Information Resilience Mission Consultations Read-Out (Final, 2023)|🟠 Memo - Information Resilience Mission Consultations Read-Out (Final, 2023)]] — *Report*
+- 9 Jun 2023 · [[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)|🟠 Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]] — *Briefer*
 - 23 Aug 2023 · [[Email - Follow Up on Trusted Partners Program (Aug 2023)|🟠 Email - Follow Up on Trusted Partners Program (Aug 2023)]] — *Email thread*
 - 9 Apr 2024 · [[Briefer - DAA Guilarte Meeting with Meta (Central America)|🟠 Briefer - DAA Guilarte Meeting with Meta (Central America)]] — *Briefer*
 - 9 Apr 2024 · [[Readout - DAA Guilarte Meeting with Meta (Apr 2024)|🟠 Readout - DAA Guilarte Meeting with Meta (Apr 2024)]] — *Meeting notes*
+- 8 May 2024 · [[Draft Tip Sheet - How Social and Behavior Change Approaches Support Information Integrity and Resilience (May 2024)|🟠 Draft Tip Sheet - How Social and Behavior Change Approaches Support Information Integrity and Resilience (May 2024)]] — *Policy draft*
 
 ## Organizations
 - [[USAID LAC Bureau|🔵 USAID LAC Bureau]] (10)
 - [[Meta|🔵 Meta]] (10)
+- [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (6)
+- [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]] (5)
 - [[Partnership for Central America|🔵 Partnership for Central America]] (4)
 - [[Facebook|📱 Facebook]] (3)
 - [[Twitter|📱 Twitter]] (3)
-- [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (2)
 - [[USAID Northern Triangle Task Force|🔵 USAID Northern Triangle Task Force]] (2)
+- [[USAID Office of the Administrator|🔵 USAID Office of the Administrator]] (2)
 - [[USAID Africa Bureau|🔵 USAID Africa Bureau]] (1)
 - [[USAID Guatemala|🔵 USAID Guatemala]] (1)
-- [[USAID Office of the Administrator|🔵 USAID Office of the Administrator]] (1)
 - [[Meta Oversight Board|🔵 Meta Oversight Board]] (1)
-- [[DAI|🔵 DAI]] (1)
 
 ## People
 - [[Sandra Luff|🔴 Sandra Luff]] (6)
 - [[Michael Camilleri|🔴 Michael Camilleri]] (6)
 - [[Íñigo Fernández|🔴 Íñigo Fernández]] (5)
 - [[Cara Thanassi|🔴 Cara Thanassi]] (4)
+- [[Vera Zakem|🔴 Vera Zakem]] (4)
+- [[Meral Karan|🔴 Meral Karan]] (4)
+- [[Bea Reaud|🔴 Bea Reaud]] (4)
 - [[Deborah Galindo|🔴 Deborah Galindo]] (3)
 - [[Brian Rice|🔴 Brian Rice]] (3)
 - [[Emma Buckhout|🔴 Emma Buckhout]] (3)
 - [[Marcela Escobari|🔴 Marcela Escobari]] (3)
-- [[Vera Zakem|🔴 Vera Zakem]] (3)
-- [[Luis Azurduy|🔴 Luis Azurduy]] (2)
-- [[Kira Mitre|🔴 Kira Mitre]] (2)
-- [[Shaarik Zafar|🔴 Shaarik Zafar]] (2)
+- [[Samantha Power|🔴 Samantha Power]] (3)
 
 ## Topics
 - [[Platform Engagement|🟣 Platform Engagement]] (12)
 - [[Migration & Human Smuggling|🟣 Migration & Human Smuggling]] (7)
+- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (7)
+- [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (5)
 - [[Election Integrity|🟣 Election Integrity]] (4)
 - [[Human Rights Defenders & Civic Space|🟣 Human Rights Defenders & Civic Space]] (4)
 - [[Content Moderation|🟣 Content Moderation]] (4)
-- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (3)
-- [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (1)
-- [[Inauthentic Behavior|🟣 Inauthentic Behavior]] (1)
-- [[Hate Speech & Harmful Speech|🟣 Hate Speech & Harmful Speech]] (1)
-- [[Staff & Partner Security|🟣 Staff & Partner Security]] (1)
+- [[Staff & Partner Security|🟣 Staff & Partner Security]] (3)
+- [[Research & Monitoring|🟣 Research & Monitoring]] (3)
+- [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (2)
 
 ## Social media
 - **Programs, accounts and influencers here:** [[Boost Your Cause|📱 Boost Your Cause]]

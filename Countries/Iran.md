@@ -2,7 +2,7 @@
 cssclasses: ["type-country"]
 type: "country"
 region: "Middle East & North Africa"
-document_count: 1
+document_count: 2
 tags: ["country", "middle-east-north-africa", "map/hootan-yaghoobzadeh", "oig/oes-q2-2026", "oig/oir-q2-2026", "oig/oes-q3-2026", "oig/oir-q3-2026"]
 oig_reports: ["[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026]]"]
 compiled: "2026-11-27"
@@ -11,13 +11,18 @@ mind_maps: ["[[Hootan Yaghoobzadeh]]"]
 
 # 🟢 Iran
 
-> Middle East & North Africa. Named in 1 document.
+> Middle East & North Africa. Named in 2 documents.
 
 ## Documents
 - Dec 2022 · [[Authoritarianism Reading List (Dec 2022)|🟠 Authoritarianism Reading List (Dec 2022)]] — *Reading list*
+- May 2024 · [[Read-Ahead - U.S. Government Approach to Countering Foreign Information Manipulation (Quad Working Group, May 2024)|🟠 Read-Ahead - U.S. Government Approach to Countering Foreign Information Manipulation (Quad Working Group, May 2024)]] — *Briefer*
 
 ## Organizations
 - [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (1)
+- [[State Department Global Engagement Center|🔵 State Department Global Engagement Center]] (1)
+- [[Office of the Director of National Intelligence|🔵 Office of the Director of National Intelligence]] (1)
+- [[Department of Homeland Security|🔵 Department of Homeland Security]] (1)
+- [[State Department|🔵 State Department]] (1)
 
 ## People
 - —
@@ -26,6 +31,9 @@ mind_maps: ["[[Hootan Yaghoobzadeh]]"]
 - [[Democratic Backsliding & Authoritarianism|🟣 Democratic Backsliding & Authoritarianism]] (1)
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
 - [[Internet Freedom|🟣 Internet Freedom]] (1)
+- [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (1)
+- [[Interagency Coordination|🟣 Interagency Coordination]] (1)
+- [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (1)
 
 ## Mind maps
 - [[Hootan Yaghoobzadeh|⚪ Hootan Yaghoobzadeh]]

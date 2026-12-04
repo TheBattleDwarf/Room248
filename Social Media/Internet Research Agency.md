@@ -3,10 +3,10 @@ cssclasses: ["type-social"]
 type: "social media"
 social_kind: "Influence operation"
 country: "Russia"
-document_count: 4
+document_count: 5
 map_count: 0
 report_count: 0
-documents: ["[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[Presentation - Digital Threats to Civic Space]]", "[[Alphabet Global Election Protection - Lessons Learned Brief (Dec 2022)]]", "[[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]]"]
+documents: ["[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[Presentation - Digital Threats to Civic Space]]", "[[Alphabet Global Election Protection - Lessons Learned Brief (Dec 2022)]]", "[[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]]", "[[Email - Fwd- MisinfoCon Newsletter (OSoMe Speakers and Disinformation Playbook, Sep 2023)]]"]
 mind_maps: []
 reports: []
 tags: ["social-media", "social-media/influence-operation"]
@@ -16,13 +16,13 @@ compiled: "2026-11-29"
 
 # 📱 Internet Research Agency
 
-> Influence operation, Russia. Referenced in 4 documents. Russia's "troll farm", which ran fake accounts on Twitter and other platforms.
+> Influence operation, Russia. Referenced in 5 documents. Russia's "troll farm", which ran fake accounts on Twitter and other platforms.
 
 | Field | Value |
 |---|---|
 | Kind | Influence operation |
 | Country | [[Russia|🟢 Russia]] |
-| Documents | 4 |
+| Documents | 5 |
 | Mind maps | 0 |
 | Reports | 0 |
 
@@ -39,3 +39,5 @@ Each entry shows the number of matches and the first matching passage.
     - *…-election drive of forensic review occurring among many platforms. A narrower set of actors (such as Russia’s Internet Research Agency – IRA) were the focus. • (SBU) Alphabet emphasized they saw fewer threats (focusing on foreign only) than exp…*
 - 14 Aug 2023 · [[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)|🟠 NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]] — 2 matches
     - *…Tom Paskhalis, Jan Zilinsky, Richard Bonneau, Jonathan Nagler, and Joshua A. Tucker, “Exposure to the Russian Internet Research Agency foreign influence campaign on Twitter in the 2016 US election and its relationship to attitudes and voting be…*
+- 20 Sep 2023 · [[Email - Fwd- MisinfoCon Newsletter (OSoMe Speakers and Disinformation Playbook, Sep 2023)|🟠 Email - Fwd- MisinfoCon Newsletter (OSoMe Speakers and Disinformation Playbook, Sep 2023)]] — 3 matches
+    - *…the IR Sub Programs group, highlighting Indiana University's OSoMe Awesome Speakers series (opening with the Internet Research Agency), the Code for All/NDI Disinformation and Civic Tech Playbook, and recent misinformation research. ## Extract…*

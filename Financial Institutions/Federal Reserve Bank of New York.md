@@ -4,10 +4,10 @@ type: "financial institution"
 finance_kind: "Central bank"
 country: "United States"
 headquarters: "New York"
-document_count: 0
+document_count: 1
 map_count: 3
 report_count: 1
-documents: []
+documents: ["[[Paper - The Economics of Dis- and Misinformation (Michael Wyzan, May 2024)]]"]
 mind_maps: ["[[Dominion Software Systems 7]]", "[[GA VOTE FRAUD Update]]", "[[Solar Winds]]"]
 reports: ["[[SILVER LAKE Outline (Solar Winds Map Export)]]"]
 tags: ["financial-institution", "finance/central-bank"]
@@ -17,19 +17,24 @@ compiled: "2026-11-29"
 
 # 🏦 Federal Reserve Bank of New York
 
-> Central bank, New York. Referenced in 3 mind maps and 1 report.
+> Central bank, New York. Referenced in 1 document, 3 mind maps and 1 report.
 
 | Field | Value |
 |---|---|
 | Kind | Central bank |
 | Country | [[United States|🟢 United States]] |
 | Headquarters | New York |
-| Documents | 0 |
+| Documents | 1 |
 | Mind maps | 3 |
 | Reports | 1 |
 
 ## References in the collection
 Each entry shows the number of matches and the first matching passage. Matches use the institution's names and aliases.
+
+### Documents
+
+- 8 May 2024 · [[Paper - The Economics of Dis- and Misinformation (Michael Wyzan, May 2024)|🟠 Paper - The Economics of Dis- and Misinformation (Michael Wyzan, May 2024)]] — 1 match
+    - *…ernas and Jorge Vásquez, “Misinformation in Social Media: The Role of Verification Incentives,” Staff Report, Federal Reserve Bank of New York, No, 1028, February 2023. Their argument applies directly to misinformation but seems equally applicable to d…*
 
 ### Mind maps
 

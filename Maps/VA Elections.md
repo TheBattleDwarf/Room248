@@ -11,8 +11,8 @@ tied_notes: ["[[China]]", "[[Department of Homeland Security]]", "[[National Sec
 tags: ["map", "map/va-elections"]
 compiled: "2026-11-27"
 states: ["[[Florida]]", "[[Illinois]]", "[[Louisiana]]", "[[Maryland]]", "[[Virginia]]"]
-financial_institutions: ["[[The Carlyle Group]]"]
 media: ["[[Capstone Report]]", "[[The American Independent]]", "[[Virginia Scope]]"]
+financial_institutions: ["[[The Carlyle Group]]"]
 ---
 
 # ⚪ VA Elections
@@ -56,11 +56,11 @@ These names appear only in incidental text, such as a biography or a list, so th
 ## U.S. states
 [[Florida|🗽 Florida]], [[Illinois|🗽 Illinois]], [[Louisiana|🗽 Louisiana]], [[Maryland|🗽 Maryland]], [[Virginia|🗽 Virginia]]
 
-## Financial institutions
-[[The Carlyle Group|🏦 The Carlyle Group]]
-
 ## Media
 [[Capstone Report|📰 Capstone Report]], [[The American Independent|📰 The American Independent]], [[Virginia Scope|📰 Virginia Scope]]
+
+## Financial institutions
+[[The Carlyle Group|🏦 The Carlyle Group]]
 
 ## Map outline
 Every node in the map, with its attached note shown beneath it. Personal contact details (phone numbers, email addresses, street addresses) are redacted here; they remain in the original file.

@@ -1,7 +1,7 @@
 ---
 cssclasses: ["type-topic"]
 type: "topic"
-document_count: 15
+document_count: 17
 tags: ["topic"]
 compiled: "2026-11-27"
 ---
@@ -10,7 +10,7 @@ compiled: "2026-11-27"
 
 > Hate speech, incitement and online harassment, and efforts to monitor and remove it.
 
-**15 documents**, 25 Apr 2013 – 5 Aug 2022
+**17 documents**, 25 Apr 2013 – 2024
 
 ## Documents (chronological)
 - 25 Apr 2013 · [[Email - Brief on Use of Social Media for Hate Speech (Sri Lanka, 2013)|🟠 Email - Brief on Use of Social Media for Hate Speech (Sri Lanka, 2013)]] — *Email thread*
@@ -28,10 +28,12 @@ compiled: "2026-11-27"
 - 30 Mar 2022 · [[Responding to Social Media Targeting - Systematic Harmful Content (LAC, Mar 2022)|🟠 Responding to Social Media Targeting - Systematic Harmful Content (LAC, Mar 2022)]] — *Briefer*
 - 20 Jul 2022 · [[Email - Urgent Request- Remove Posts Threatening NDI-Libya Partner on Facebook|🟠 Email - Urgent Request: Remove Posts Threatening NDI-Libya Partner on Facebook]] — *Email thread*
 - 5 Aug 2022 · [[Meta 2022 Philippines Election by the Numbers (Press Handout)|🟠 Meta 2022 Philippines Election by the Numbers (Press Handout)]] — *Press material*
+- 2 Aug 2023 · [[Transcript - IRC Programming Committee, NORC Presentation of IIR Program Review (Aug 2023)|🟠 Transcript - IRC Programming Committee, NORC Presentation of IIR Program Review (Aug 2023)]] — *Meeting notes*
+- 2024 · [[Justification Language - OTI Information Integrity and Resilience Funding Request|🟠 Justification Language - OTI Information Integrity and Resilience Funding Request]] — *Concept note*
 
 ## Organizations
 - [[Facebook|📱 Facebook]] (9)
-- [[USAID OTI|🔵 USAID OTI]] (5)
+- [[USAID OTI|🔵 USAID OTI]] (6)
 - [[Meta|🔵 Meta]] (5)
 - [[Bodu Bala Sena|🔵 Bodu Bala Sena]] (2)
 - [[USAID Libya|🔵 USAID Libya]] (2)
@@ -58,25 +60,25 @@ compiled: "2026-11-27"
 - [[Sandra Stajka|🔴 Sandra Stajka]] (1)
 
 ## Countries
-- [[Sri Lanka|🟢 Sri Lanka]] (5)
+- [[Sri Lanka|🟢 Sri Lanka]] (6)
 - [[Honduras|🟢 Honduras]] (3)
+- [[Libya|🟢 Libya]] (3)
 - [[Ethiopia|🟢 Ethiopia]] (3)
+- [[Ukraine|🟢 Ukraine]] (3)
 - [[Kenya|🟢 Kenya]] (2)
-- [[Libya|🟢 Libya]] (2)
 - [[Tunisia|🟢 Tunisia]] (1)
 - [[India|🟢 India]] (1)
 - [[Indonesia|🟢 Indonesia]] (1)
 - [[Germany|🟢 Germany]] (1)
 - [[Nepal|🟢 Nepal]] (1)
-- [[Ukraine|🟢 Ukraine]] (1)
 - [[Kazakhstan|🟢 Kazakhstan]] (1)
 
 ## Related topics
 - [[Content Moderation|🟣 Content Moderation]] (7)
 - [[Platform Engagement|🟣 Platform Engagement]] (6)
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (4)
+- [[Research & Monitoring|🟣 Research & Monitoring]] (3)
 - [[Election Integrity|🟣 Election Integrity]] (3)
 - [[Inauthentic Behavior|🟣 Inauthentic Behavior]] (3)
-- [[Research & Monitoring|🟣 Research & Monitoring]] (2)
 - [[Staff & Partner Security|🟣 Staff & Partner Security]] (2)
-- [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]] (1)
+- [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (2)

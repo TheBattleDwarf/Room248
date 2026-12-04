@@ -19,14 +19,15 @@ compiled: "2026-11-28"
 
 > Broadcaster, United States. Referenced in 6 documents, 1 mind map and 1 report.
 
-| Field | Value |
-|---|---|
-| Kind | Broadcaster |
-| Country | [[United States|🟢 United States]] |
-| Web domains matched | `cnn.com`, `edition.cnn.com` |
-| Documents | 6 |
-| Mind maps | 1 |
-| Reports | 1 |
+| Field               | Value                        |                    |
+| ------------------- | ---------------------------- | ------------------ |
+| Kind                | Broadcaster                  |                    |
+| Country             | [[United States              | 🟢 United States]] |
+| Web domains matched | `cnn.com`, `edition.cnn.com` |                    |
+| Documents           | 6                            |                    |
+| Mind maps           | 1                            |                    |
+| Reports             | 1                            |                    |
+|                     |                              |                    |
 
 ## References in the collection
 Each entry shows the number of matches and the first matching passage. Matches include web links to the outlet's site.

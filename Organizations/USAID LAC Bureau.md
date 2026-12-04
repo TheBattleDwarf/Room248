@@ -2,7 +2,7 @@
 cssclasses: ["type-org"]
 type: "organization"
 category: "USAID unit"
-document_count: 23
+document_count: 25
 first_seen: "2021"
 last_seen: "2024-05-03"
 tags: ["organization", "usaid-unit"]
@@ -16,7 +16,7 @@ compiled: "2026-11-27"
 | Field | Value |
 |---|---|
 | Category | USAID unit |
-| Documents | 23 |
+| Documents | 25 |
 | Date range | 2021 – 3 May 2024 |
 
 ## Documents
@@ -33,8 +33,10 @@ compiled: "2026-11-27"
 - 1 Aug 2022 · [[Email - Follow Up Qs (YouTube Creative Cohorts, Aug 2022)|🟠 Email - Follow Up Qs (YouTube Creative Cohorts, Aug 2022)]] — *Email thread*
 - 19 Sep 2022 · [[Email - Communications Training with YouTube (LAC)|🟠 Email - Communications Training with YouTube (LAC)]] — *Email thread*
 - 23 Sep 2022 · [[Email - META-FB Points of Contact and Trainings (Nicaragua)|🟠 Email - META-FB Points of Contact and Trainings (Nicaragua)]] — *Email thread*
+- 26 Sep 2022 · [[Email - Re- Information Resilience Council (LAC Representation, Sep 2022)|🟠 Email - Re: Information Resilience Council (LAC Representation, Sep 2022)]] — *Email thread*
 - 21 Oct 2022 · [[Email - Questions for Voices Panel on Closing Civic Space (Honduras, Oct 2022)|🟠 Email - Questions for Voices Panel on Closing Civic Space (Honduras, Oct 2022)]] — *Email thread*
 - 25 Oct 2022 · [[Email - Escobari-Meta Follow-Up (Guatemala Event and LAC POC List)|🟠 Email - Escobari-Meta Follow-Up (Guatemala Event and LAC POC List)]] — *Contact list*
+- 18 Nov 2022 · [[Email - Re- FYSA Defamatory Video on USAID in Colombia (Nov 2022)|🟠 Email - Re: FYSA Defamatory Video on USAID in Colombia (Nov 2022)]] — *Email thread*
 - 7 Dec 2022 · [[Email - Short Fuse- FCT Facebook Page Inciting Threats (Guatemala)|🟠 Email - Short Fuse: FCT Facebook Page Inciting Threats (Guatemala)]] — *Email thread*
 - 8 Dec 2022 · [[Email - From the WWU (LAC Meta Engagement)|🟠 Email - From the WWU (LAC Meta Engagement)]] — *Email thread*
 - 20 Dec 2022 · [[Email - Making a Connection- MIC and Meta (Caribbean)|🟠 Email - Making a Connection: MIC and Meta (Caribbean)]] — *Email thread*
@@ -45,21 +47,21 @@ compiled: "2026-11-27"
 - 3 May 2024 · [[Email - Re- TPP Response (No Further Meta Engagement, May 2024)|🟠 Email - Re: TPP Response (No Further Meta Engagement, May 2024)]] — *Email thread*
 
 ## People in the same documents
+- [[Vera Zakem|🔴 Vera Zakem]] (11)
 - [[Marcela Escobari|🔴 Marcela Escobari]] (10)
 - [[Sandra Luff|🔴 Sandra Luff]] (9)
-- [[Vera Zakem|🔴 Vera Zakem]] (9)
+- [[Luis Azurduy|🔴 Luis Azurduy]] (7)
 - [[Íñigo Fernández|🔴 Íñigo Fernández]] (6)
 - [[Cara Thanassi|🔴 Cara Thanassi]] (6)
-- [[Luis Azurduy|🔴 Luis Azurduy]] (5)
 - [[Brian Rice|🔴 Brian Rice]] (5)
+- [[Johnny Walsh|🔴 Johnny Walsh]] (5)
 - [[Alexander Brockwehl|🔴 Alexander Brockwehl]] (5)
 - [[Deborah Galindo|🔴 Deborah Galindo]] (4)
-- [[Johnny Walsh|🔴 Johnny Walsh]] (4)
 - [[Pedro Less|🔴 Pedro Less]] (4)
 - [[Samantha Power|🔴 Samantha Power]] (4)
+- [[Daniella Burgi-Palomino|🔴 Daniella Burgi-Palomino]] (4)
 - [[Josh Blumenfeld|🔴 Josh Blumenfeld]] (3)
 - [[Michael Camilleri|🔴 Michael Camilleri]] (3)
-- [[Carrie Mitchell|🔴 Carrie Mitchell]] (3)
 
 ## Related organizations
 - [[Meta|🔵 Meta]] (16)
@@ -70,8 +72,8 @@ compiled: "2026-11-27"
 - [[Google|🔵 Google]] (3)
 - [[Twitter|📱 Twitter]] (2)
 - [[USAID RDMA|🔵 USAID RDMA]] (2)
+- [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]] (2)
 - [[USAID Office of the General Counsel|🔵 USAID Office of the General Counsel]] (2)
-- [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (1)
 
 ## Countries
 - [[Guatemala|🟢 Guatemala]] (11)
@@ -92,7 +94,7 @@ compiled: "2026-11-27"
 - [[Independent Media|🟣 Independent Media]] (5)
 - [[Election Integrity|🟣 Election Integrity]] (4)
 - [[Migration & Human Smuggling|🟣 Migration & Human Smuggling]] (4)
+- [[Staff & Partner Security|🟣 Staff & Partner Security]] (4)
 - [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]] (4)
 - [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]] (4)
-- [[Staff & Partner Security|🟣 Staff & Partner Security]] (3)
-- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (2)
+- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (3)

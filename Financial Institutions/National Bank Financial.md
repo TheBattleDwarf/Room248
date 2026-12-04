@@ -22,7 +22,7 @@ compiled: "2026-11-29"
 | Field | Value |
 |---|---|
 | Kind | Investment bank or securities firm |
-| Country | Canada |
+| Country | [[Canada|🟢 Canada]] |
 | Headquarters | Montreal |
 | Documents | 0 |
 | Mind maps | 1 |

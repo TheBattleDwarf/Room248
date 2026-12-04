@@ -2,14 +2,14 @@
 cssclasses: ["type-country"]
 type: "country"
 region: "Asia"
-document_count: 8
+document_count: 18
 tags: ["country", "asia"]
 compiled: "2026-11-27"
 ---
 
 # 🟢 Indonesia
 
-> Asia. Named in 8 documents.
+> Asia. Named in 18 documents.
 
 ## Documents
 - 25 Feb 2020 · [[IFES Presentation - Countering Disinformation, Hate Speech and Incitement During Elections (Asia, Feb 2020)|🟠 IFES Presentation - Countering Disinformation, Hate Speech and Incitement During Elections (Asia, Feb 2020)]] — *Presentation*
@@ -20,46 +20,56 @@ compiled: "2026-11-27"
 - 16 Jun 2022 · [[Letter - Meta University Challenge 'We Think Digital' Indonesia (Love Frankie)|🟠 Letter - Meta University Challenge 'We Think Digital' Indonesia (Love Frankie)]] — *Letter*
 - 23 Jun 2022 · [[Email - MoU with USAID (Meta and Love Frankie, Indonesia)|🟠 Email - MoU with USAID (Meta and Love Frankie, Indonesia)]] — *Email thread*
 - Aug 2022 · [[GDI Concept Note for USAID (Aug 2022)|🟠 GDI Concept Note for USAID (Aug 2022)]] — *Concept note*
+- 2023 · [[Talking Points - Vera Zakem for Administrator's Mission Director Meeting (Digital Democracy, 2023)|🟠 Talking Points - Vera Zakem for Administrator's Mission Director Meeting (Digital Democracy, 2023)]] — *Talking points*
+- Mar 2023 · [[Presentation - Information Resilience Mission Consultations Findings, Recommendations and Next Steps|🟠 Presentation - Information Resilience Mission Consultations Findings, Recommendations and Next Steps]] — *Presentation*
+- Mar 2023 · [[Presentation - Mission Consultation PPT (Information Resilience Findings)|🟠 Presentation - Mission Consultation PPT (Information Resilience Findings)]] — *Presentation*
+- May 2023 · [[Memo - Information Resilience Mission Consultations Read-Out (Final, 2023)|🟠 Memo - Information Resilience Mission Consultations Read-Out (Final, 2023)]] — *Report*
+- Jun 2023 · [[DRI Information Resilience Workplan and Calendar (Jun-Dec 2023)|🟠 DRI Information Resilience Workplan and Calendar (Jun-Dec 2023)]] — *Policy draft*
+- 9 Jun 2023 · [[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)|🟠 Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]] — *Briefer*
+- 28 Nov 2023 · [[Presentation - Lessons from a Stocktaking of USAID-Funded IIR Programs (Tuesday Group, Nov 2023)|🟠 Presentation - Lessons from a Stocktaking of USAID-Funded IIR Programs (Tuesday Group, Nov 2023)]] — *Presentation*
+- 8 May 2024 · [[Draft Tip Sheet - How Social and Behavior Change Approaches Support Information Integrity and Resilience (May 2024)|🟠 Draft Tip Sheet - How Social and Behavior Change Approaches Support Information Integrity and Resilience (May 2024)]] — *Policy draft*
+- 23 Jul 2024 · [[Talking Points - Administrator Power Drop-By at IRC Senior-Level Meeting (Jul 2024)|🟠 Talking Points - Administrator Power Drop-By at IRC Senior-Level Meeting (Jul 2024)]] — *Talking points*
+- 23 Oct 2024 · [[DWWU - Launch of the Agency Guidance on Information Integrity and Resilience (Oct 2024)|🟠 DWWU - Launch of the Agency Guidance on Information Integrity and Resilience (Oct 2024)]] — *Notice*
 
 ## Organizations
-- [[Meta|🔵 Meta]] (3)
+- [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]] (8)
+- [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (7)
+- [[Meta|🔵 Meta]] (4)
+- [[USAID Indonesia|🔵 USAID Indonesia]] (4)
 - [[Love Frankie|🔵 Love Frankie]] (3)
-- [[USAID Indonesia|🔵 USAID Indonesia]] (3)
+- [[USAID DRG Bureau|🔵 USAID DRG Bureau]] (3)
 - [[Facebook|📱 Facebook]] (2)
 - [[USAID Asia Bureau|🔵 USAID Asia Bureau]] (2)
+- [[NORC at the University of Chicago|🔵 NORC at the University of Chicago]] (2)
+- [[USAID Office of the Administrator|🔵 USAID Office of the Administrator]] (2)
 - [[IFES|🔵 IFES]] (1)
-- [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (1)
 - [[USAID OTI|🔵 USAID OTI]] (1)
-- [[YouTube|📱 YouTube]] (1)
-- [[Internews|🔵 Internews]] (1)
-- [[USAID RDMA|🔵 USAID RDMA]] (1)
-- [[Global Disinformation Index|🔵 Global Disinformation Index]] (1)
 
 ## People
+- [[Meral Karan|🔴 Meral Karan]] (6)
+- [[Susan Abbott|🔴 Susan Abbott]] (5)
+- [[Bea Reaud|🔴 Bea Reaud]] (5)
+- [[Vera Zakem|🔴 Vera Zakem]] (4)
+- [[Kristoffer Svingen|🔴 Kristoffer Svingen]] (4)
+- [[Samantha Power|🔴 Samantha Power]] (3)
 - [[Matt Love|🔴 Matt Love]] (3)
+- [[Keith Mincey|🔴 Keith Mincey]] (3)
 - [[Joshua Machleder|🔴 Joshua Machleder]] (2)
-- [[Ahmad Qisa'i|🔴 Ahmad Qisa'i]] (2)
-- [[Shannon Maguire|🔴 Shannon Maguire]] (1)
-- [[Amy Malessa|🔴 Amy Malessa]] (1)
-- [[Adam Kaplan|🔴 Adam Kaplan]] (1)
-- [[Diana Parzik|🔴 Diana Parzik]] (1)
-- [[Meral Karan|🔴 Meral Karan]] (1)
-- [[Luis Azurduy|🔴 Luis Azurduy]] (1)
-- [[Mike Bradow|🔴 Mike Bradow]] (1)
-- [[Nicole Goodrich|🔴 Nicole Goodrich]] (1)
-- [[Samantha Power|🔴 Samantha Power]] (1)
+- [[Shannon Maguire|🔴 Shannon Maguire]] (2)
+- [[Amy Malessa|🔴 Amy Malessa]] (2)
+- [[Adam Kaplan|🔴 Adam Kaplan]] (2)
 
 ## Topics
-- [[Platform Engagement|🟣 Platform Engagement]] (5)
-- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (4)
-- [[Media & Digital Literacy|🟣 Media & Digital Literacy]] (3)
-- [[Research & Monitoring|🟣 Research & Monitoring]] (2)
-- [[Election Integrity|🟣 Election Integrity]] (1)
-- [[Hate Speech & Harmful Speech|🟣 Hate Speech & Harmful Speech]] (1)
-- [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]] (1)
-- [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (1)
-- [[Disinformation Primer|🟣 Disinformation Primer]] (1)
-- [[Independent Media|🟣 Independent Media]] (1)
+- [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (10)
+- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (8)
+- [[Research & Monitoring|🟣 Research & Monitoring]] (7)
+- [[Platform Engagement|🟣 Platform Engagement]] (6)
+- [[Media & Digital Literacy|🟣 Media & Digital Literacy]] (5)
+- [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (3)
+- [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]] (3)
+- [[Disinformation Primer|🟣 Disinformation Primer]] (2)
+- [[Independent Media|🟣 Independent Media]] (2)
+- [[Digital Democracy|🟣 Digital Democracy]] (2)
 
 ## Universities located here
 [[Telkom University|🎓 Telkom University]]

@@ -36,8 +36,8 @@ compiled: "2026-11-27"
 - [[Research & Monitoring|🟣 Research & Monitoring]] (1)
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
 
-## Financial institutions based here
-[[1Malaysia Development Berhad|🏦 1Malaysia Development Berhad]]
-
 ## Media based here
 [[Malay Mail|📰 Malay Mail]]
+
+## Financial institutions based here
+[[1Malaysia Development Berhad|🏦 1Malaysia Development Berhad]]

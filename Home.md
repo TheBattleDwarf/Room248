@@ -6,19 +6,19 @@ compiled: "2026-11-27"
 
 # USAID Disinformation & Tech Platform Files
 
-Entry point for the vault: 248 source files (PDFs, spreadsheets and videos) from `usaid-files`, dated 25 Apr 2013 to 22 Nov 2024. The files cover USAID's work on mis/dis/malinformation and its contacts with Meta/Facebook, Google/YouTube, Twitter, Microsoft and others. Read the [[README]] for how the vault was built and its limits.
+Entry point for the vault: 459 documents. 248 source files (PDFs, spreadsheets and videos) came from `usaid-files`; 211 more PDFs were added on 3 Dec 2026 (batch 2, mostly Information Resilience Council records). Documents are dated 25 Apr 2013 to 3 Jan 2025. The files cover USAID's work on mis/dis/malinformation and its contacts with Meta/Facebook, Google/YouTube, Twitter, Microsoft and others. Read the [[README]] for how the vault was built and its limits.
 
 ## Color key
-- 🟠 Documents (248)
-- 🔴 People (357)
-- 🔵 Organizations (130)
-- 🟢 Countries (69)
+- 🟠 Documents (459)
+- 🔴 People (511)
+- 🔵 Organizations (143)
+- 🟢 Countries (93)
 - 🟣 Topics (38) 
 - ⚪ Maps (10)
 - 🎓 Universities (128)
 - 📑 Reports (9)
 - 🔍 OIG reports (46)
-- 📰 Media (240)
+- 📰 Media (241)
 - 🗽 U.S. states (45, plus Washington, D.C.)
 - 🏦 Financial institutions (153)
 - 📱 Social media (63)
@@ -154,35 +154,35 @@ Nine PDFs added in `Reports/` (28 Nov 2026). They are not USAID records: six are
 ## U.S. states
 45 U.S. states and Washington, D.C. appear in the collection. 42 states are named in the documents, mind maps or reports (by name, postal code in an address, or a tag such as "R-FL"), and 3 are listed only because a referenced university is located there. Counts are the number of documents, maps and reports that name each one. Georgia and Washington count only where the text clearly means the U.S. state. Document, map and report notes have a `states` property and a U.S. states section.
 
-**Federal district:** [[Washington, D.C.|🗽 Washington, D.C.]] (69)
+**Federal district:** [[Washington, D.C.|🗽 Washington, D.C.]] (124)
 
-**Northeast (9):** [[New York|🗽 New York]] (10), [[Massachusetts|🗽 Massachusetts]] (7), [[Connecticut|🗽 Connecticut]] (5), [[New Jersey|🗽 New Jersey]] (3), [[Rhode Island|🗽 Rhode Island]] (3), [[Pennsylvania|🗽 Pennsylvania]] (2), [[Maine|🗽 Maine]] (1), [[Vermont|🗽 Vermont]] (1), [[New Hampshire|🗽 New Hampshire]] (universities only)
+**Northeast (9):** [[New York|🗽 New York]] (12), [[Massachusetts|🗽 Massachusetts]] (7), [[Connecticut|🗽 Connecticut]] (6), [[New Jersey|🗽 New Jersey]] (3), [[Rhode Island|🗽 Rhode Island]] (3), [[Pennsylvania|🗽 Pennsylvania]] (2), [[Maine|🗽 Maine]] (1), [[Vermont|🗽 Vermont]] (1), [[New Hampshire|🗽 New Hampshire]] (universities only)
 
-**Midwest (12):** [[Illinois|🗽 Illinois]] (5), [[Missouri|🗽 Missouri]] (5), [[Michigan|🗽 Michigan]] (4), [[Iowa|🗽 Iowa]] (3), [[Minnesota|🗽 Minnesota]] (2), [[Ohio|🗽 Ohio]] (2), [[Indiana|🗽 Indiana]] (1), [[Nebraska|🗽 Nebraska]] (1), [[North Dakota|🗽 North Dakota]] (1), [[South Dakota|🗽 South Dakota]] (1), [[Wisconsin|🗽 Wisconsin]] (1), [[Kansas|🗽 Kansas]] (universities only)
+**Midwest (12):** [[Missouri|🗽 Missouri]] (9), [[Illinois|🗽 Illinois]] (5), [[Michigan|🗽 Michigan]] (4), [[Iowa|🗽 Iowa]] (3), [[Minnesota|🗽 Minnesota]] (2), [[Ohio|🗽 Ohio]] (2), [[Indiana|🗽 Indiana]] (1), [[Nebraska|🗽 Nebraska]] (1), [[North Dakota|🗽 North Dakota]] (1), [[South Dakota|🗽 South Dakota]] (1), [[Wisconsin|🗽 Wisconsin]] (1), [[Kansas|🗽 Kansas]] (universities only)
 
-**South (14):** [[Texas|🗽 Texas]] (7), [[Georgia (U.S. state)|🗽 Georgia (U.S. state)]] (5), [[Florida|🗽 Florida]] (4), [[Maryland|🗽 Maryland]] (4), [[Virginia|🗽 Virginia]] (4), [[Louisiana|🗽 Louisiana]] (3), [[Alabama|🗽 Alabama]] (2), [[West Virginia|🗽 West Virginia]] (2), [[Delaware|🗽 Delaware]] (1), [[Kentucky|🗽 Kentucky]] (1), [[North Carolina|🗽 North Carolina]] (1), [[South Carolina|🗽 South Carolina]] (1), [[Tennessee|🗽 Tennessee]] (1), [[Oklahoma|🗽 Oklahoma]] (universities only)
+**South (14):** [[Texas|🗽 Texas]] (7), [[Georgia (U.S. state)|🗽 Georgia (U.S. state)]] (5), [[Louisiana|🗽 Louisiana]] (5), [[Virginia|🗽 Virginia]] (5), [[Florida|🗽 Florida]] (4), [[Maryland|🗽 Maryland]] (4), [[Alabama|🗽 Alabama]] (2), [[West Virginia|🗽 West Virginia]] (2), [[Delaware|🗽 Delaware]] (1), [[Kentucky|🗽 Kentucky]] (1), [[North Carolina|🗽 North Carolina]] (1), [[South Carolina|🗽 South Carolina]] (1), [[Tennessee|🗽 Tennessee]] (1), [[Oklahoma|🗽 Oklahoma]] (universities only)
 
-**West (10):** [[California|🗽 California]] (11), [[Colorado|🗽 Colorado]] (5), [[Washington (state)|🗽 Washington (state)]] (4), [[Arizona|🗽 Arizona]] (3), [[Nevada|🗽 Nevada]] (2), [[Alaska|🗽 Alaska]] (1), [[Montana|🗽 Montana]] (1), [[New Mexico|🗽 New Mexico]] (1), [[Oregon|🗽 Oregon]] (1), [[Utah|🗽 Utah]] (1)
+**West (10):** [[California|🗽 California]] (13), [[Colorado|🗽 Colorado]] (5), [[Washington (state)|🗽 Washington (state)]] (4), [[Arizona|🗽 Arizona]] (3), [[Nevada|🗽 Nevada]] (2), [[Alaska|🗽 Alaska]] (1), [[Montana|🗽 Montana]] (1), [[New Mexico|🗽 New Mexico]] (1), [[Oregon|🗽 Oregon]] (1), [[Utah|🗽 Utah]] (1)
 
 ## Universities
-128 universities and colleges are referenced in the collection: 44 in the documents (some also in mind maps or reports), 67 only in the mind maps (mostly executive biographies), and 17 only in the reports (mostly the CEC brochure's biographies). Each university note lists the passages that mention it.
+128 universities and colleges are referenced in the collection: 45 in the documents (some also in mind maps or reports), 66 only in the mind maps (mostly executive biographies), and 17 only in the reports (mostly the CEC brochure's biographies). Each university note lists the passages that mention it.
 
-**Referenced in documents:** [[Harvard University|🎓 Harvard University]] (13), [[Massachusetts Institute of Technology|🎓 Massachusetts Institute of Technology]] (9), [[New York University|🎓 New York University]] (8), [[University of Oxford|🎓 University of Oxford]] (8), [[University of Notre Dame|🎓 University of Notre Dame]] (6), [[University of Chicago|🎓 University of Chicago]] (5), [[Yale University|🎓 Yale University]] (5), [[Ateneo de Manila University|🎓 Ateneo de Manila University]] (5), [[Columbia University|🎓 Columbia University]] (4), [[Stanford University|🎓 Stanford University]] (4), [[Johns Hopkins University|🎓 Johns Hopkins University]] (4), [[Duke University|🎓 Duke University]] (3), [[University of Texas|🎓 University of Texas]] (3), [[University of Washington|🎓 University of Washington]] (3), [[University of Cambridge|🎓 University of Cambridge]] (2), [[Central European University|🎓 Central European University]] (2), [[Lagos State University|🎓 Lagos State University]] (2), [[National Defense University|🎓 National Defense University]] (2), [[University of Cape Town|🎓 University of Cape Town]] (2), [[University of Ghana|🎓 University of Ghana]] (2), [[University of Maryland|🎓 University of Maryland]] (2), [[University of North Carolina|🎓 University of North Carolina]] (2), [[University of Oregon|🎓 University of Oregon]] (2), [[University of Virginia|🎓 University of Virginia]] (2), [[University of the Witwatersrand|🎓 University of the Witwatersrand]] (2), [[Princeton University|🎓 Princeton University]] (1), [[Cornell University|🎓 Cornell University]] (1), [[London School of Economics|🎓 London School of Economics]] (1), [[University of California, Berkeley|🎓 University of California, Berkeley]] (1), [[Tufts University|🎓 Tufts University]] (1), [[University of Wisconsin|🎓 University of Wisconsin]] (1), [[Fordham University|🎓 Fordham University]] (1), [[Georgetown University|🎓 Georgetown University]] (1), [[University of Oklahoma|🎓 University of Oklahoma]] (1), [[Belarusian State University|🎓 Belarusian State University]] (1), [[Cardiff University|🎓 Cardiff University]] (1), [[College of William & Mary|🎓 College of William & Mary]] (1), [[Ibero-American University|🎓 Ibero-American University]] (1), [[Ohio State University|🎓 Ohio State University]] (1), [[Swedish Defence University|🎓 Swedish Defence University]] (1), [[Telkom University|🎓 Telkom University]] (1), [[University of Gothenburg|🎓 University of Gothenburg]] (1), [[University of Sussex|🎓 University of Sussex]] (1), [[University of Westminster|🎓 University of Westminster]] (1)
+**Referenced in documents:** [[Harvard University|🎓 Harvard University]] (14), [[University of Chicago|🎓 University of Chicago]] (11), [[University of Notre Dame|🎓 University of Notre Dame]] (10), [[Massachusetts Institute of Technology|🎓 Massachusetts Institute of Technology]] (9), [[University of Oxford|🎓 University of Oxford]] (9), [[New York University|🎓 New York University]] (8), [[University of Maryland|🎓 University of Maryland]] (7), [[Columbia University|🎓 Columbia University]] (6), [[University of Cambridge|🎓 University of Cambridge]] (6), [[Ateneo de Manila University|🎓 Ateneo de Manila University]] (5), [[Yale University|🎓 Yale University]] (5), [[Johns Hopkins University|🎓 Johns Hopkins University]] (4), [[Stanford University|🎓 Stanford University]] (4), [[Central European University|🎓 Central European University]] (3), [[Duke University|🎓 Duke University]] (3), [[University of Texas|🎓 University of Texas]] (3), [[University of Washington|🎓 University of Washington]] (3), [[Lagos State University|🎓 Lagos State University]] (2), [[London School of Economics|🎓 London School of Economics]] (2), [[National Defense University|🎓 National Defense University]] (2), [[University of Cape Town|🎓 University of Cape Town]] (2), [[University of Ghana|🎓 University of Ghana]] (2), [[University of North Carolina|🎓 University of North Carolina]] (2), [[University of Oregon|🎓 University of Oregon]] (2), [[University of the Witwatersrand|🎓 University of the Witwatersrand]] (2), [[University of Virginia|🎓 University of Virginia]] (2), [[University of Westminster|🎓 University of Westminster]] (2), [[Belarusian State University|🎓 Belarusian State University]] (1), [[Cardiff University|🎓 Cardiff University]] (1), [[College of William & Mary|🎓 College of William & Mary]] (1), [[Cornell University|🎓 Cornell University]] (1), [[Fordham University|🎓 Fordham University]] (1), [[Georgetown University|🎓 Georgetown University]] (1), [[Ibero-American University|🎓 Ibero-American University]] (1), [[Ohio State University|🎓 Ohio State University]] (1), [[Princeton University|🎓 Princeton University]] (1), [[Swedish Defence University|🎓 Swedish Defence University]] (1), [[Telkom University|🎓 Telkom University]] (1), [[Tufts University|🎓 Tufts University]] (1), [[University of California, Berkeley|🎓 University of California, Berkeley]] (1), [[University of Gothenburg|🎓 University of Gothenburg]] (1), [[University of Oklahoma|🎓 University of Oklahoma]] (1), [[University of Pennsylvania|🎓 University of Pennsylvania]] (1), [[University of Sussex|🎓 University of Sussex]] (1), [[University of Wisconsin|🎓 University of Wisconsin]] (1)
 
-**Mind maps only:** [[Amherst College|🎓 Amherst College]], [[Barnard College|🎓 Barnard College]], [[Baylor University|🎓 Baylor University]], [[Beihang University|🎓 Beihang University]], [[Beijing Foreign Studies University|🎓 Beijing Foreign Studies University]], [[Beijing University of Posts and Telecommunications|🎓 Beijing University of Posts and Telecommunications]], [[Brown University|🎓 Brown University]], [[California State University, Fresno|🎓 California State University, Fresno]], [[Capital University of Economics and Business|🎓 Capital University of Economics and Business]], [[Carnegie Mellon University|🎓 Carnegie Mellon University]], [[Cheung Kong Graduate School of Business|🎓 Cheung Kong Graduate School of Business]], [[China Europe International Business School (CEIBS)|🎓 China Europe International Business School (CEIBS)]], [[China Foreign Affairs University|🎓 China Foreign Affairs University]], [[China University of Political Science and Law|🎓 China University of Political Science and Law]], [[Claremont McKenna College|🎓 Claremont McKenna College]], [[Dartmouth College|🎓 Dartmouth College]], [[Emory University|🎓 Emory University]], [[Fudan University|🎓 Fudan University]], [[Graduate Institute Geneva|🎓 Graduate Institute Geneva]], [[Hebei University of Technology|🎓 Hebei University of Technology]], [[Hebrew University of Jerusalem|🎓 Hebrew University of Jerusalem]], [[Huazhong University of Science and Technology|🎓 Huazhong University of Science and Technology]], [[Illinois Institute of Technology|🎓 Illinois Institute of Technology]], [[Iona College|🎓 Iona College]], [[Iowa State University|🎓 Iowa State University]], [[Jiangxi University of Finance and Economics|🎓 Jiangxi University of Finance and Economics]], [[Jilin University|🎓 Jilin University]], [[Johannes Gutenberg University Mainz|🎓 Johannes Gutenberg University Mainz]], [[Kansas State University|🎓 Kansas State University]], [[Macquarie University|🎓 Macquarie University]], [[Madurai Kamaraj University|🎓 Madurai Kamaraj University]], [[National University of Singapore|🎓 National University of Singapore]], [[New College of Florida|🎓 New College of Florida]], [[Northwest University (Xi'an)|🎓 Northwest University (Xi'an)]], [[Northwestern University|🎓 Northwestern University]], [[Oklahoma State University|🎓 Oklahoma State University]], [[Osmania University|🎓 Osmania University]], [[Peking University|🎓 Peking University]], [[Purdue University|🎓 Purdue University]], [[Queen's University|🎓 Queen's University]], [[Renmin University of China|🎓 Renmin University of China]], [[Rosemont College|🎓 Rosemont College]], [[Rutgers University|🎓 Rutgers University]], [[SUNY Maritime College|🎓 SUNY Maritime College]], [[Southwestern University of Finance and Economics|🎓 Southwestern University of Finance and Economics]], [[Tsinghua University|🎓 Tsinghua University]], [[United Nations University|🎓 United Nations University]], [[University College London|🎓 University College London]], [[University of Alberta|🎓 University of Alberta]], [[University of Basel|🎓 University of Basel]], [[University of California (other campuses)|🎓 University of California (other campuses)]], [[University of Cologne|🎓 University of Cologne]], [[University of Konstanz|🎓 University of Konstanz]], [[University of Leeds|🎓 University of Leeds]], [[University of Manchester|🎓 University of Manchester]], [[University of New South Wales|🎓 University of New South Wales]], [[University of Pennsylvania|🎓 University of Pennsylvania]], [[University of Siegen|🎓 University of Siegen]], [[University of Southern California|🎓 University of Southern California]], [[University of Sydney|🎓 University of Sydney]], [[University of Zurich|🎓 University of Zurich]], [[University of the Punjab|🎓 University of the Punjab]], [[Villanova University|🎓 Villanova University]], [[Washington and Lee University|🎓 Washington and Lee University]], [[Wesleyan University|🎓 Wesleyan University]], [[Wuhan University|🎓 Wuhan University]], [[Zhengzhou University|🎓 Zhengzhou University]]
+**Mind maps only:** [[Amherst College|🎓 Amherst College]], [[Barnard College|🎓 Barnard College]], [[Baylor University|🎓 Baylor University]], [[Beihang University|🎓 Beihang University]], [[Beijing Foreign Studies University|🎓 Beijing Foreign Studies University]], [[Beijing University of Posts and Telecommunications|🎓 Beijing University of Posts and Telecommunications]], [[Brown University|🎓 Brown University]], [[California State University, Fresno|🎓 California State University, Fresno]], [[Capital University of Economics and Business|🎓 Capital University of Economics and Business]], [[Carnegie Mellon University|🎓 Carnegie Mellon University]], [[Cheung Kong Graduate School of Business|🎓 Cheung Kong Graduate School of Business]], [[China Europe International Business School (CEIBS)|🎓 China Europe International Business School (CEIBS)]], [[China Foreign Affairs University|🎓 China Foreign Affairs University]], [[China University of Political Science and Law|🎓 China University of Political Science and Law]], [[Claremont McKenna College|🎓 Claremont McKenna College]], [[Dartmouth College|🎓 Dartmouth College]], [[Emory University|🎓 Emory University]], [[Fudan University|🎓 Fudan University]], [[Graduate Institute Geneva|🎓 Graduate Institute Geneva]], [[Hebei University of Technology|🎓 Hebei University of Technology]], [[Hebrew University of Jerusalem|🎓 Hebrew University of Jerusalem]], [[Huazhong University of Science and Technology|🎓 Huazhong University of Science and Technology]], [[Illinois Institute of Technology|🎓 Illinois Institute of Technology]], [[Iona College|🎓 Iona College]], [[Iowa State University|🎓 Iowa State University]], [[Jiangxi University of Finance and Economics|🎓 Jiangxi University of Finance and Economics]], [[Jilin University|🎓 Jilin University]], [[Johannes Gutenberg University Mainz|🎓 Johannes Gutenberg University Mainz]], [[Kansas State University|🎓 Kansas State University]], [[Macquarie University|🎓 Macquarie University]], [[Madurai Kamaraj University|🎓 Madurai Kamaraj University]], [[National University of Singapore|🎓 National University of Singapore]], [[New College of Florida|🎓 New College of Florida]], [[Northwest University (Xi'an)|🎓 Northwest University (Xi'an)]], [[Northwestern University|🎓 Northwestern University]], [[Oklahoma State University|🎓 Oklahoma State University]], [[Osmania University|🎓 Osmania University]], [[Peking University|🎓 Peking University]], [[Purdue University|🎓 Purdue University]], [[Queen's University|🎓 Queen's University]], [[Renmin University of China|🎓 Renmin University of China]], [[Rosemont College|🎓 Rosemont College]], [[Rutgers University|🎓 Rutgers University]], [[Southwestern University of Finance and Economics|🎓 Southwestern University of Finance and Economics]], [[SUNY Maritime College|🎓 SUNY Maritime College]], [[Tsinghua University|🎓 Tsinghua University]], [[United Nations University|🎓 United Nations University]], [[University College London|🎓 University College London]], [[University of Alberta|🎓 University of Alberta]], [[University of Basel|🎓 University of Basel]], [[University of California (other campuses)|🎓 University of California (other campuses)]], [[University of Cologne|🎓 University of Cologne]], [[University of Konstanz|🎓 University of Konstanz]], [[University of Leeds|🎓 University of Leeds]], [[University of Manchester|🎓 University of Manchester]], [[University of New South Wales|🎓 University of New South Wales]], [[University of Siegen|🎓 University of Siegen]], [[University of Southern California|🎓 University of Southern California]], [[University of Sydney|🎓 University of Sydney]], [[University of the Punjab|🎓 University of the Punjab]], [[University of Zurich|🎓 University of Zurich]], [[Villanova University|🎓 Villanova University]], [[Washington and Lee University|🎓 Washington and Lee University]], [[Wesleyan University|🎓 Wesleyan University]], [[Wuhan University|🎓 Wuhan University]], [[Zhengzhou University|🎓 Zhengzhou University]]
 
 **Reports only:** [[Asia International Open University (Macau)|🎓 Asia International Open University (Macau)]], [[Beijing Geely University|🎓 Beijing Geely University]], [[China Agricultural University|🎓 China Agricultural University]], [[Concordia College|🎓 Concordia College]], [[Dalian Neusoft University of Information|🎓 Dalian Neusoft University of Information]], [[Hong Kong Baptist University|🎓 Hong Kong Baptist University]], [[Masaryk University|🎓 Masaryk University]], [[Nanjing University|🎓 Nanjing University]], [[Nankai University|🎓 Nankai University]], [[National University of Public Service|🎓 National University of Public Service]], [[Northeastern University (Shenyang)|🎓 Northeastern University (Shenyang)]], [[Norwegian Business School (BI)|🎓 Norwegian Business School (BI)]], [[Obuda University|🎓 Obuda University]], [[South China University of Technology|🎓 South China University of Technology]], [[University of Hong Kong|🎓 University of Hong Kong]], [[Yanshan University|🎓 Yanshan University]], [[Zhongnan University of Economics and Law|🎓 Zhongnan University of Economics and Law]]
 
 ## Social media
 63 notes: 27 platforms, 1 named influencer(s), 4 named accounts or channels, 27 named programs and campaigns that use social media, 3 influence operations, and an index of every explicit reference to using social media. Counts are the number of documents, maps and reports that name each one. Programs are included only where the text itself ties them to social media. Document, map and report notes have a `social_media` property and a Social media section.
 
-**Social network (6):** [[Facebook|📱 Facebook]] (102), [[Instagram|📱 Instagram]] (30), [[Snapchat|📱 Snapchat]] (4), [[Pinterest|📱 Pinterest]] (2), [[Momo|📱 Momo]] (1), [[VKontakte|📱 VKontakte]] (1)
+**Social network (6):** [[Facebook|📱 Facebook]] (149), [[Instagram|📱 Instagram]] (47), [[Snapchat|📱 Snapchat]] (5), [[Pinterest|📱 Pinterest]] (2), [[Momo|📱 Momo]] (1), [[VKontakte|📱 VKontakte]] (1)
 
-**Video platform (2):** [[YouTube|📱 YouTube]] (64), [[TikTok|📱 TikTok]] (11)
+**Video platform (2):** [[YouTube|📱 YouTube]] (85), [[TikTok|📱 TikTok]] (16)
 
-**Messaging app (10):** [[WhatsApp|📱 WhatsApp]] (25), [[Telegram|📱 Telegram]] (9), [[Signal|📱 Signal]] (6), [[WeChat|📱 WeChat]] (5), [[Facebook Messenger|📱 Facebook Messenger]] (2), [[Viber|📱 Viber]] (2), [[imo|📱 imo]] (1), [[KakaoTalk|📱 KakaoTalk]] (1), [[LINE|📱 LINE]] (1), [[Zalo|📱 Zalo]] (1)
+**Messaging app (10):** [[WhatsApp|📱 WhatsApp]] (40), [[Telegram|📱 Telegram]] (14), [[Signal|📱 Signal]] (9), [[WeChat|📱 WeChat]] (5), [[Facebook Messenger|📱 Facebook Messenger]] (2), [[Viber|📱 Viber]] (2), [[imo|📱 imo]] (1), [[KakaoTalk|📱 KakaoTalk]] (1), [[LINE|📱 LINE]] (1), [[Zalo|📱 Zalo]] (1)
 
-**Microblogging platform (2):** [[Twitter|📱 Twitter]] (49), [[Weibo|📱 Weibo]] (4)
+**Microblogging platform (2):** [[Twitter|📱 Twitter]] (68), [[Weibo|📱 Weibo]] (4)
 
 **Professional network (1):** [[LinkedIn|📱 LinkedIn]] (13)
 
@@ -192,26 +192,26 @@ Nine PDFs added in `Reports/` (28 Nov 2026). They are not USAID records: six are
 
 **Blogging platform (2):** [[Medium|📱 Medium]] (3), [[Tumblr|📱 Tumblr]] (1)
 
-**Social media analytics tool (1):** [[CrowdTangle|📱 CrowdTangle]] (3)
+**Social media analytics tool (1):** [[CrowdTangle|📱 CrowdTangle]] (5)
 
 **Influencer (1):** [[Anatoly Shariy|📱 Anatoly Shariy]] (1)
 
 **Social media account or channel (4):** [[BlueSky_Report|📱 BlueSky_Report]] (2), [[Mutya Bautista|📱 Mutya Bautista]] (2), [[Bitter Truth (Ачуу чындык)|📱 Bitter Truth (Ачуу чындык)]] (1), [[Media Unlocked|📱 Media Unlocked]] (1)
 
-**Platform program (14):** [[Meta Trusted Partner Program|📱 Meta Trusted Partner Program]] (16), [[YouTube Creator Cohorts|📱 YouTube Creator Cohorts]] (7), [[YouTube Trusted Flagger Program|📱 YouTube Trusted Flagger Program]] (7), [[Meta Third-Party Fact-Checking Program|📱 Meta Third-Party Fact-Checking Program]] (6), [[We Think Digital|📱 We Think Digital]] (5), [[Meta University Challenge (Saring Daring)|📱 Meta University Challenge (Saring Daring)]] (3), [[YouTube Partner Program|📱 YouTube Partner Program]] (3), [[Meta Cross Check Program|📱 Meta Cross Check Program]] (2), [[Twitter Birdwatch|📱 Twitter Birdwatch]] (2), [[Boost Your Cause|📱 Boost Your Cause]] (1), [[Facebook for Health Behavior Change|📱 Facebook for Health Behavior Change]] (1), [[Facebook Information Hubs|📱 Facebook Information Hubs]] (1), [[Meta ThreatExchange|📱 Meta ThreatExchange]] (1), [[MetaDay|📱 MetaDay]] (1)
+**Platform program (14):** [[Meta Trusted Partner Program|📱 Meta Trusted Partner Program]] (17), [[Meta University Challenge (Saring Daring)|📱 Meta University Challenge (Saring Daring)]] (8), [[YouTube Creator Cohorts|📱 YouTube Creator Cohorts]] (7), [[YouTube Trusted Flagger Program|📱 YouTube Trusted Flagger Program]] (7), [[Meta Third-Party Fact-Checking Program|📱 Meta Third-Party Fact-Checking Program]] (6), [[We Think Digital|📱 We Think Digital]] (5), [[YouTube Partner Program|📱 YouTube Partner Program]] (3), [[Meta Cross Check Program|📱 Meta Cross Check Program]] (2), [[Twitter Birdwatch|📱 Twitter Birdwatch]] (2), [[Boost Your Cause|📱 Boost Your Cause]] (1), [[Facebook for Health Behavior Change|📱 Facebook for Health Behavior Change]] (1), [[Facebook Information Hubs|📱 Facebook Information Hubs]] (1), [[Meta ThreatExchange|📱 Meta ThreatExchange]] (1), [[MetaDay|📱 MetaDay]] (1)
 
-**USAID or partner program or campaign (13):** [[Media Program in Ukraine (MPU)|📱 Media Program in Ukraine (MPU)]] (5), [[Georgia Information Integrity Project|📱 Georgia Information Integrity Project]] (4), [[Advancing Media Literacy for New Digital Arrivals|📱 Advancing Media Literacy for New Digital Arrivals]] (3), [[Media Initiatives and Partnerships Support (MIPS)|📱 Media Initiatives and Partnerships Support (MIPS)]] (3), [[El Kul|📱 El Kul]] (2), [[Flower Speech Campaign (Panzagar)|📱 Flower Speech Campaign (Panzagar)]] (2), [[Fruits of Heroism|📱 Fruits of Heroism]] (2), [[Second Summit for Democracy Social Media Influencer Campaign|📱 Second Summit for Democracy Social Media Influencer Campaign]] (2), [[Anti-Viral Media Squad|📱 Anti-Viral Media Squad]] (1), [[Media-Gorod|📱 Media-Gorod]] (1), [[Twitter Spaces Event with Administrator Power (May 2022)|📱 Twitter Spaces Event with Administrator Power (May 2022)]] (1), [[United Against Coronavirus|📱 United Against Coronavirus]] (1), [[Unscammed|📱 Unscammed]] (1)
+**USAID or partner program or campaign (13):** [[Georgia Information Integrity Project|📱 Georgia Information Integrity Project]] (16), [[Media Program in Ukraine (MPU)|📱 Media Program in Ukraine (MPU)]] (9), [[El Kul|📱 El Kul]] (8), [[Advancing Media Literacy for New Digital Arrivals|📱 Advancing Media Literacy for New Digital Arrivals]] (6), [[Media Initiatives and Partnerships Support (MIPS)|📱 Media Initiatives and Partnerships Support (MIPS)]] (4), [[Anti-Viral Media Squad|📱 Anti-Viral Media Squad]] (2), [[Flower Speech Campaign (Panzagar)|📱 Flower Speech Campaign (Panzagar)]] (2), [[Fruits of Heroism|📱 Fruits of Heroism]] (2), [[Second Summit for Democracy Social Media Influencer Campaign|📱 Second Summit for Democracy Social Media Influencer Campaign]] (2), [[Media-Gorod|📱 Media-Gorod]] (1), [[Twitter Spaces Event with Administrator Power (May 2022)|📱 Twitter Spaces Event with Administrator Power (May 2022)]] (1), [[United Against Coronavirus|📱 United Against Coronavirus]] (1), [[Unscammed|📱 Unscammed]] (1)
 
-**Influence operation (3):** [[Internet Research Agency|📱 Internet Research Agency]] (4), [[Myanmar Military Network|📱 Myanmar Military Network]] (2), [[Dragonbridge|📱 Dragonbridge]] (1)
+**Influence operation (3):** [[Internet Research Agency|📱 Internet Research Agency]] (5), [[Myanmar Military Network|📱 Myanmar Military Network]] (2), [[Dragonbridge|📱 Dragonbridge]] (1)
 
-**Index (1):** [[Social Media Use Index|📱 Social Media Use Index]] (56)
+**Index (1):** [[Social Media Use Index|📱 Social Media Use Index]] (107)
 
 ## Financial institutions
-153 banks and other financial institutions are named in the documents, mind maps or reports. 11 of them appear in the documents themselves; most of the rest come from the China Entrepreneur Club, Dominion, GA VOTE FRAUD and Solar Winds maps and the reports. Counts are the number of documents, maps and reports that name each one. Matching uses each institution's names and aliases, so a bare "bank" never counts. Document, map and report notes have a `financial_institutions` property and a Financial institutions section.
+153 banks and other financial institutions are named in the documents, mind maps or reports. 12 of them appear in the documents themselves; most of the rest come from the China Entrepreneur Club, Dominion, GA VOTE FRAUD and Solar Winds maps and the reports. Counts are the number of documents, maps and reports that name each one. Matching uses each institution's names and aliases, so a bare "bank" never counts. Document, map and report notes have a `financial_institutions` property and a Financial institutions section.
 
-**Central bank (4):** [[Federal Reserve Bank of New York|🏦 Federal Reserve Bank of New York]] (4), [[Deutsche Bundesbank|🏦 Deutsche Bundesbank]] (3), [[People's Bank of China|🏦 People's Bank of China]] (3), [[European Central Bank|🏦 European Central Bank]] (2)
+**Central bank (4):** [[Federal Reserve Bank of New York|🏦 Federal Reserve Bank of New York]] (5), [[Deutsche Bundesbank|🏦 Deutsche Bundesbank]] (3), [[People's Bank of China|🏦 People's Bank of China]] (3), [[European Central Bank|🏦 European Central Bank]] (2)
 
-**Multilateral or development finance institution (9):** [[World Bank|🏦 World Bank]] (11), [[International Monetary Fund|🏦 International Monetary Fund]] (6), [[International Finance Corporation|🏦 International Finance Corporation]] (3), [[Bank for International Settlements|🏦 Bank for International Settlements]] (2), [[African Development Bank|🏦 African Development Bank]] (1), [[Asian Development Bank|🏦 Asian Development Bank]] (1), [[Development Bank of Latin America (CAF)|🏦 Development Bank of Latin America (CAF)]] (1), [[Inter-American Development Bank|🏦 Inter-American Development Bank]] (1), [[U.S. International Development Finance Corporation|🏦 U.S. International Development Finance Corporation]] (1)
+**Multilateral or development finance institution (9):** [[World Bank|🏦 World Bank]] (11), [[International Monetary Fund|🏦 International Monetary Fund]] (7), [[International Finance Corporation|🏦 International Finance Corporation]] (3), [[Bank for International Settlements|🏦 Bank for International Settlements]] (2), [[African Development Bank|🏦 African Development Bank]] (1), [[Asian Development Bank|🏦 Asian Development Bank]] (1), [[Development Bank of Latin America (CAF)|🏦 Development Bank of Latin America (CAF)]] (1), [[Inter-American Development Bank|🏦 Inter-American Development Bank]] (1), [[U.S. International Development Finance Corporation|🏦 U.S. International Development Finance Corporation]] (1)
 
 **Commercial bank (19):** [[China Merchants Bank|🏦 China Merchants Bank]] (6), [[China Minsheng Bank|🏦 China Minsheng Bank]] (4), [[Citigroup|🏦 Citigroup]] (4), [[Shenzhen Development Bank|🏦 Shenzhen Development Bank]] (4), [[HSBC|🏦 HSBC]] (3), [[Wealth One Bank of Canada|🏦 Wealth One Bank of Canada]] (3), [[Banque Paribas|🏦 Banque Paribas]] (2), [[China Construction Bank|🏦 China Construction Bank]] (2), [[Crédit Agricole Indosuez|🏦 Crédit Agricole Indosuez]] (2), [[Industrial and Commercial Bank of China|🏦 Industrial and Commercial Bank of China]] (2), [[Royal Bank of Canada|🏦 Royal Bank of Canada]] (2), [[Alfa-Bank Belarus|🏦 Alfa-Bank Belarus]] (1), [[Bank of China|🏦 Bank of China]] (1), [[Bank of Tokyo|🏦 Bank of Tokyo]] (1), [[Barclays|🏦 Barclays]] (1), [[China Development Bank|🏦 China Development Bank]] (1), [[Shanghai Huarui Bank|🏦 Shanghai Huarui Bank]] (1), [[Wing Lung Bank|🏦 Wing Lung Bank]] (1), [[Zhejiang Mintai Commercial Bank|🏦 Zhejiang Mintai Commercial Bank]] (1)
 
@@ -240,134 +240,172 @@ Nine PDFs added in `Reports/` (28 Nov 2026). They are not USAID records: six are
 **Venture capital firm (7):** [[Sequoia Capital|🏦 Sequoia Capital]] (6), [[Northern Light Venture Capital|🏦 Northern Light Venture Capital]] (4), [[CenterPoint Ventures|🏦 CenterPoint Ventures]] (2), [[JetBlue Technology Ventures|🏦 JetBlue Technology Ventures]] (2), [[China Broadband Capital|🏦 China Broadband Capital]] (1), [[Integral Capital Partners|🏦 Integral Capital Partners]] (1), [[Legend Capital|🏦 Legend Capital]] (1)
 
 ## Topics
-- [[Platform Engagement|🟣 Platform Engagement]] (146)
-- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (84)
-- [[Independent Media|🟣 Independent Media]] (35)
-- [[Content Moderation|🟣 Content Moderation]] (34)
-- [[Election Integrity|🟣 Election Integrity]] (28)
-- [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (26)
-- [[Interagency Coordination|🟣 Interagency Coordination]] (21)
-- [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]] (19)
-- [[Research & Monitoring|🟣 Research & Monitoring]] (18)
-- [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]] (16)
-- [[Hate Speech & Harmful Speech|🟣 Hate Speech & Harmful Speech]] (15)
-- [[Human Rights Defenders & Civic Space|🟣 Human Rights Defenders & Civic Space]] (15)
-- [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (14)
-- [[Advertising & Demonetization|🟣 Advertising & Demonetization]] (14)
-- [[COVID-19 Information|🟣 COVID-19 Information]] (13)
-- [[Summit for Democracy|🟣 Summit for Democracy]] (13)
-- [[Democratic Backsliding & Authoritarianism|🟣 Democratic Backsliding & Authoritarianism]] (12)
-- [[Staff & Partner Security|🟣 Staff & Partner Security]] (12)
-- [[Media & Digital Literacy|🟣 Media & Digital Literacy]] (11)
-- [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (10)
-- [[Fact-Checking|🟣 Fact-Checking]] (9)
+- [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (170)
+- [[Platform Engagement|🟣 Platform Engagement]] (163)
+- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (133)
+- [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (90)
+- [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]] (60)
+- [[Research & Monitoring|🟣 Research & Monitoring]] (57)
+- [[Interagency Coordination|🟣 Interagency Coordination]] (51)
+- [[Independent Media|🟣 Independent Media]] (48)
+- [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (42)
+- [[Content Moderation|🟣 Content Moderation]] (38)
+- [[Election Integrity|🟣 Election Integrity]] (35)
+- [[Staff & Partner Security|🟣 Staff & Partner Security]] (30)
+- [[Advertising & Demonetization|🟣 Advertising & Demonetization]] (29)
+- [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]] (24)
+- [[Media & Digital Literacy|🟣 Media & Digital Literacy]] (22)
+- [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]] (22)
+- [[Summit for Democracy|🟣 Summit for Democracy]] (21)
+- [[Human Rights Defenders & Civic Space|🟣 Human Rights Defenders & Civic Space]] (20)
+- [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]] (20)
+- [[Disinformation Primer|🟣 Disinformation Primer]] (18)
+- [[Hate Speech & Harmful Speech|🟣 Hate Speech & Harmful Speech]] (17)
+- [[Democratic Backsliding & Authoritarianism|🟣 Democratic Backsliding & Authoritarianism]] (16)
+- [[Digital Democracy|🟣 Digital Democracy]] (16)
+- [[Fact-Checking|🟣 Fact-Checking]] (15)
+- [[Artificial Intelligence|🟣 Artificial Intelligence]] (15)
+- [[COVID-19 Information|🟣 COVID-19 Information]] (14)
 - [[Migration & Human Smuggling|🟣 Migration & Human Smuggling]] (9)
+- [[Gendered Disinformation|🟣 Gendered Disinformation]] (9)
 - [[Atrocity Prevention|🟣 Atrocity Prevention]] (8)
-- [[Digital Democracy|🟣 Digital Democracy]] (8)
-- [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]] (8)
+- [[Cybersecurity|🟣 Cybersecurity]] (8)
 - [[Platform Regulation|🟣 Platform Regulation]] (7)
+- [[Internet Freedom|🟣 Internet Freedom]] (7)
 - [[Inauthentic Behavior|🟣 Inauthentic Behavior]] (7)
+- [[Democratic Openings & Bright Spots|🟣 Democratic Openings & Bright Spots]] (7)
 - [[Tech Sanctions & Access|🟣 Tech Sanctions & Access]] (7)
-- [[Disinformation Primer|🟣 Disinformation Primer]] (6)
-- [[Internet Freedom|🟣 Internet Freedom]] (5)
-- [[Platform Accountability|🟣 Platform Accountability]] (5)
-- [[Democratic Openings & Bright Spots|🟣 Democratic Openings & Bright Spots]] (3)
-- [[Cybersecurity|🟣 Cybersecurity]] (2)
-- [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]] (2)
-- [[Gendered Disinformation|🟣 Gendered Disinformation]] (2)
-- [[Artificial Intelligence|🟣 Artificial Intelligence]] (2)
-- [[Health Information|🟣 Health Information]] (1)
-- [[Child Online Safety|🟣 Child Online Safety]] (1)
+- [[Health Information|🟣 Health Information]] (6)
+- [[Platform Accountability|🟣 Platform Accountability]] (6)
+- [[Child Online Safety|🟣 Child Online Safety]] (2)
 
 ## Organizations
 ### Tech company
-[[Meta|🔵 Meta]] (72), [[Facebook|📱 Facebook]] (58), [[YouTube|📱 YouTube]] (39), [[Google|🔵 Google]] (33), [[Twitter|📱 Twitter]] (10), [[WhatsApp|📱 WhatsApp]] (7), [[Alphabet|🔵 Alphabet]] (4), [[Microsoft|🔵 Microsoft]] (3), [[Jigsaw|🔵 Jigsaw]] (3), [[TikTok|📱 TikTok]] (2)
-*…and 1 more mentioned once (see the `Organizations` folder).*
+[[Meta|🔵 Meta]] (76), [[Facebook|📱 Facebook]] (58), [[YouTube|📱 YouTube]] (41), [[Google|🔵 Google]] (34), [[Twitter|📱 Twitter]] (11), [[WhatsApp|📱 WhatsApp]] (7), [[Microsoft|🔵 Microsoft]] (4), [[Alphabet|🔵 Alphabet]] (4), [[Jigsaw|🔵 Jigsaw]] (3), [[TikTok|📱 TikTok]] (2)
+*…and 3 more mentioned once (see the `Organizations` folder).*
 
 ### USAID unit
-[[USAID DDI-DRG|🔵 USAID DDI/DRG]] (75), [[USAID LAC Bureau|🔵 USAID LAC Bureau]] (23), [[USAID OTI|🔵 USAID OTI]] (19), [[USAID Office of Security|🔵 USAID Office of Security]] (12), [[USAID DDI-ITR Technology Division|🔵 USAID DDI/ITR Technology Division]] (8), [[USAID RDMA|🔵 USAID RDMA]] (8), [[USAID Philippines|🔵 USAID Philippines]] (7), [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]] (7), [[USAID Office of the General Counsel|🔵 USAID Office of the General Counsel]] (7), [[USAID Asia Bureau|🔵 USAID Asia Bureau]] (6), [[USAID Guatemala|🔵 USAID Guatemala]] (6), [[USAID Office of the Administrator|🔵 USAID Office of the Administrator]] (6), [[USAID COVID-19 Task Force|🔵 USAID COVID-19 Task Force]] (4), [[USAID Bureau for Legislative and Public Affairs|🔵 USAID Bureau for Legislative and Public Affairs]] (4), [[USAID India|🔵 USAID India]] (3), [[USAID Europe & Eurasia Bureau|🔵 USAID Europe & Eurasia Bureau]] (3), [[USAID Indonesia|🔵 USAID Indonesia]] (3), [[USAID DRG Bureau|🔵 USAID DRG Bureau]] (3), [[USAID Jordan|🔵 USAID Jordan]] (2), [[USAID Libya|🔵 USAID Libya]] (2), [[USAID Northern Triangle Task Force|🔵 USAID Northern Triangle Task Force]] (2), [[USAID Press Office|🔵 USAID Press Office]] (2), [[USAID Executive Secretariat|🔵 USAID Executive Secretariat]] (2), [[USAID Georgia|🔵 USAID Georgia]] (2)
-*…and 10 more mentioned once (see the `Organizations` folder).*
+[[USAID Information Resilience Council|🔵 USAID Information Resilience Council]] (168), [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (106), [[USAID Bureau for Legislative and Public Affairs|🔵 USAID Bureau for Legislative and Public Affairs]] (43), [[USAID DRG Bureau|🔵 USAID DRG Bureau]] (32), [[USAID OTI|🔵 USAID OTI]] (27), [[USAID LAC Bureau|🔵 USAID LAC Bureau]] (25), [[USAID Office of the Administrator|🔵 USAID Office of the Administrator]] (24), [[USAID Office of Security|🔵 USAID Office of Security]] (21), [[USAID Office of the General Counsel|🔵 USAID Office of the General Counsel]] (20), [[USAID Bureau for Policy, Planning and Learning|🔵 USAID Bureau for Policy, Planning and Learning]] (13), [[USAID Europe & Eurasia Bureau|🔵 USAID Europe & Eurasia Bureau]] (12), [[USAID Executive Secretariat|🔵 USAID Executive Secretariat]] (10), [[USAID Asia Bureau|🔵 USAID Asia Bureau]] (9), [[USAID DDI-ITR Technology Division|🔵 USAID DDI/ITR Technology Division]] (9), [[USAID Philippines|🔵 USAID Philippines]] (8), [[USAID RDMA|🔵 USAID RDMA]] (8), [[USAID Africa Bureau|🔵 USAID Africa Bureau]] (7), [[USAID Guatemala|🔵 USAID Guatemala]] (6), [[USAID Georgia|🔵 USAID Georgia]] (6), [[USAID COVID-19 Task Force|🔵 USAID COVID-19 Task Force]] (4), [[USAID Office of the Chief Information Officer|🔵 USAID Office of the Chief Information Officer]] (4), [[USAID Indonesia|🔵 USAID Indonesia]] (4), [[USAID Anti-Corruption Task Force|🔵 USAID Anti-Corruption Task Force]] (4), [[USAID India|🔵 USAID India]] (3), [[USAID Jordan|🔵 USAID Jordan]] (3), [[USAID Global Health Bureau|🔵 USAID Global Health Bureau]] (3), [[USAID Libya|🔵 USAID Libya]] (3), [[USAID Press Office|🔵 USAID Press Office]] (3), [[USAID Bureau for Conflict Prevention and Stabilization|🔵 USAID Bureau for Conflict Prevention and Stabilization]] (3), [[USAID Moldova|🔵 USAID Moldova]] (3), [[USAID Northern Triangle Task Force|🔵 USAID Northern Triangle Task Force]] (2), [[USAID Colombia|🔵 USAID Colombia]] (2)
+*…and 3 more mentioned once (see the `Organizations` folder).*
 
 ### US Government
-[[National Security Council|🔵 National Security Council]] (23), [[State Department Global Engagement Center|🔵 State Department Global Engagement Center]] (10), [[State Department|🔵 State Department]] (10), [[White House|🔵 White House]] (3), [[Department of Homeland Security|🔵 Department of Homeland Security]] (2)
-*…and 12 more mentioned once (see the `Organizations` folder).*
+[[National Security Council|🔵 National Security Council]] (47), [[State Department Global Engagement Center|🔵 State Department Global Engagement Center]] (30), [[State Department|🔵 State Department]] (29), [[US Congress|🔵 US Congress]] (12), [[White House|🔵 White House]] (9), [[Department of Homeland Security|🔵 Department of Homeland Security]] (7), [[White House Office of Science and Technology Policy|🔵 White House Office of Science and Technology Policy]] (4), [[Department of Defense|🔵 Department of Defense]] (4), [[Office of the Director of National Intelligence|🔵 Office of the Director of National Intelligence]] (4), [[Foreign Service Institute|🔵 Foreign Service Institute]] (2), [[CDC|🔵 CDC]] (2), [[National Science Foundation|🔵 National Science Foundation]] (2)
+*…and 6 more mentioned once (see the `Organizations` folder).*
 
 ### NGO / implementer
-[[Internews|🔵 Internews]] (22), [[Global Disinformation Index|🔵 Global Disinformation Index]] (19), [[Partnership for Central America|🔵 Partnership for Central America]] (6), [[IFES|🔵 IFES]] (5), [[NORC at the University of Chicago|🔵 NORC at the University of Chicago]] (4), [[DAI|🔵 DAI]] (2), [[NDI|🔵 NDI]] (2), [[Chemonics|🔵 Chemonics]] (2), [[Zinc Network|🔵 Zinc Network]] (2)
+[[Internews|🔵 Internews]] (29), [[Global Disinformation Index|🔵 Global Disinformation Index]] (20), [[NORC at the University of Chicago|🔵 NORC at the University of Chicago]] (17), [[IFES|🔵 IFES]] (8), [[Partnership for Central America|🔵 Partnership for Central America]] (6), [[NDI|🔵 NDI]] (6), [[Zinc Network|🔵 Zinc Network]] (4), [[DAI|🔵 DAI]] (2), [[Chemonics|🔵 Chemonics]] (2)
+*…and 5 more mentioned once (see the `Organizations` folder).*
 
 ### Other
-[[UNICEF|🔵 UNICEF]] (4), [[Ateneo School of Government|🔵 Ateneo School of Government]] (4), [[Global Network Initiative|🔵 Global Network Initiative]] (3), [[Love Frankie|🔵 Love Frankie]] (3), [[Bodu Bala Sena|🔵 Bodu Bala Sena]] (2), [[Oxford Internet Institute|🔵 Oxford Internet Institute]] (2), [[WHO|🔵 WHO]] (2), [[CrowdTangle|📱 CrowdTangle]] (2), [[Instagram|📱 Instagram]] (2), [[World Bank|🏦 World Bank]] (2), [[COMELEC|🔵 COMELEC]] (2), [[ACAN|🔵 ACAN]] (2), [[Oracle|🔵 Oracle]] (2), [[Signal|📱 Signal]] (2), [[Telegram|📱 Telegram]] (2), [[Meta Oversight Board|🔵 Meta Oversight Board]] (2), [[G7 Rapid Response Mechanism|🔵 G7 Rapid Response Mechanism]] (2), [[Telecom Infra Project|🔵 Telecom Infra Project]] (2), [[ACVFA|🔵 ACVFA]] (2), [[UK FCDO|🔵 UK FCDO]] (2), [[Google Threat Analysis Group|🔵 Google Threat Analysis Group]] (2), [[Apple|🔵 Apple]] (2)
-*…and 49 more mentioned once (see the `Organizations` folder).*
+[[European Union|🔵 European Union]] (6), [[OECD|🔵 OECD]] (5), [[UNICEF|🔵 UNICEF]] (4), [[Ateneo School of Government|🔵 Ateneo School of Government]] (4), [[UK FCDO|🔵 UK FCDO]] (4), [[Carnegie Endowment for International Peace|🔵 Carnegie Endowment for International Peace]] (3), [[WHO|🔵 WHO]] (3), [[Global Network Initiative|🔵 Global Network Initiative]] (3), [[Love Frankie|🔵 Love Frankie]] (3), [[Freedom Online Coalition|🔵 Freedom Online Coalition]] (3), [[Bodu Bala Sena|🔵 Bodu Bala Sena]] (2), [[Oxford Internet Institute|🔵 Oxford Internet Institute]] (2), [[CrowdTangle|📱 CrowdTangle]] (2), [[Instagram|📱 Instagram]] (2), [[World Bank|🏦 World Bank]] (2), [[COMELEC|🔵 COMELEC]] (2), [[ACAN|🔵 ACAN]] (2), [[Oracle|🔵 Oracle]] (2), [[Signal|📱 Signal]] (2), [[Telegram|📱 Telegram]] (2), [[Meta Oversight Board|🔵 Meta Oversight Board]] (2), [[G7 Rapid Response Mechanism|🔵 G7 Rapid Response Mechanism]] (2), [[Telecom Infra Project|🔵 Telecom Infra Project]] (2), [[NATO|🔵 NATO]] (2), [[ACVFA|🔵 ACVFA]] (2), [[Google Threat Analysis Group|🔵 Google Threat Analysis Group]] (2), [[National Academies of Sciences, Engineering, and Medicine|🔵 National Academies of Sciences, Engineering, and Medicine]] (2), [[Apple|🔵 Apple]] (2), [[BBC Media Action|🔵 BBC Media Action]] (2), [[Access Now|🔵 Access Now]] (2), [[UNESCO|🔵 UNESCO]] (2)
+*…and 44 more mentioned once (see the `Organizations` folder).*
 
 ## Key people (5+ documents)
-- [[Vera Zakem|🔴 Vera Zakem]] (67) — Senior Technology and Democracy Advisor, DDI/DRG (joined May 2022)
-- [[Johnny Walsh|🔴 Johnny Walsh]] (44) — Deputy Assistant Administrator for Democracy, Human Rights, and Governance (DDI/DRG)
-- [[Samantha Power|🔴 Samantha Power]] (36) — USAID Administrator (confirmed 2021)
-- [[Joshua Machleder|🔴 Joshua Machleder]] (29) — Senior Media and Internet Freedom Advisor, DRG Center
-- [[Diana Parzik|🔴 Diana Parzik]] (25) — DRG staff member described as USAID's Countering Disinformation Coordinator (2021-22)
+- [[Vera Zakem|🔴 Vera Zakem]] (192) — Senior Technology and Democracy Advisor, DDI/DRG (joined May 2022)
+- [[Johnny Walsh|🔴 Johnny Walsh]] (63) — Deputy Assistant Administrator for Democracy, Human Rights, and Governance (DDI/DRG)
+- [[Samantha Power|🔴 Samantha Power]] (56) — USAID Administrator (confirmed 2021)
+- [[Susan Abbott|🔴 Susan Abbott]] (56) — DRG MDM lead on field consultations and learning retreats
+- [[Meral Karan|🔴 Meral Karan]] (56) — Team Lead, Democratic Resilience and Innovation Team, DRG Center
+- [[Isobel Coleman|🔴 Isobel Coleman]] (52) — USAID Deputy Administrator
+- [[Joshua Machleder|🔴 Joshua Machleder]] (39) — Senior Media and Internet Freedom Advisor, DRG Center
+- [[Christopher Runyan|🔴 Christopher Runyan]] (39) — Africa Bureau front office
+- [[Shannon Maguire|🔴 Shannon Maguire]] (33) — Senior Media Advisor, Europe & Eurasia Bureau
+- [[Diana Parzik|🔴 Diana Parzik]] (33) — DRG staff member described as USAID's Countering Disinformation Coordinator (2021-22)
+- [[Amy Malessa|🔴 Amy Malessa]] (31) — Senior Digital Technology Advisor, Office of Transition Initiatives (OTI) Creative Digital Team, CPS Bureau
+- [[Bea Reaud|🔴 Bea Reaud]] (25) — Senior Advisor and Deputy Director, Office of Global Trends and Technology (GTT), DRG Bureau
+- [[Kristoffer Svingen|🔴 Kristoffer Svingen]] (24) — DRG MDM team member (formerly Treasury)
 - [[Brian Rice|🔴 Brian Rice]] (19) — Meta (Facebook) Public Policy Director / VP for US Policy
-- [[Amy Malessa|🔴 Amy Malessa]] (19) — Senior Digital Technology Advisor, Office of Transition Initiatives (OTI) Creative Digital Team, CPS Bureau
+- [[Adam Kaplan|🔴 Adam Kaplan]] (19) — Senior Media Advisor, Office of Transition Initiatives
 - [[Josh Blumenfeld|🔴 Josh Blumenfeld]] (19) — Manager, YouTube Government Affairs and Public Policy
-- [[Meral Karan|🔴 Meral Karan]] (18) — Team Lead, Democratic Resilience and Innovation Team, DRG Center
-- [[Shannon Maguire|🔴 Shannon Maguire]] (15) — Senior Media Advisor, Europe & Eurasia Bureau
+- [[Kayla Goodson|🔴 Kayla Goodson]] (19) — Digital Democracy Specialist / Special Advisor, DRG
+- [[Shannon Green|🔴 Shannon Green]] (18) — Assistant to the Administrator (DRG)
+- [[Lauren Shaw|🔴 Lauren Shaw]] (17) — Director of International Communications, Bureau for Legislative and Public Affairs (LPA)
+- [[Mark Billera|🔴 Mark Billera]] (16) — DRG Center leadership
 - [[Daniel Rogers|🔴 Daniel Rogers]] (15) — Co-founder and Executive Director of the Global Disinformation Index
 - [[Sandra Luff|🔴 Sandra Luff]] (14) — Meta Director of Executive Branch Public Policy ('Sandy')
+- [[Lorri Anne Meils|🔴 Lorri Anne Meils]] (14) — Human Rights, Technology and Authoritarianism Advisor (also Resurgent Authoritarianism Advisor), DRG Center
+- [[Ulvi Ismayil|🔴 Ulvi Ismayil]] (14) — Senior Media Advisor, DRG Bureau
 - [[Daniel Stolkowski|🔴 Daniel Stolkowski]] (13) — Office of Security (SEC) Strategic Initiatives Group
+- [[Colin Thomas-Jensen|🔴 Colin Thomas-Jensen]] (12) — National Security Director, Office of the USAID Administrator
+- [[Matthew Baker|🔴 Matthew Baker]] (12) — Senior Learning Advisor, DRG Evidence and Learning Team
 - [[Marcela Escobari|🔴 Marcela Escobari]] (12) — Assistant Administrator, Latin America & Caribbean Bureau
-- [[Adam Kaplan|🔴 Adam Kaplan]] (11) — Senior Media Advisor, Office of Transition Initiatives
-- [[Lorri Anne Meils|🔴 Lorri Anne Meils]] (10) — Human Rights, Technology and Authoritarianism Advisor (also Resurgent Authoritarianism Advisor), DRG Center
-- [[Susan Abbott|🔴 Susan Abbott]] (10) — DRG MDM lead on field consultations and learning retreats
+- [[Michelle Trueheart|🔴 Michelle Trueheart]] (12) — LPA communications staff
+- [[Andrea Sawka Fiegl|🔴 Andrea Sawka Fiegl]] (12) — Director, Office of Global Trends and Technology (GTT), Bureau for Democracy, Human Rights, and Governance
+- [[Cara Thanassi|🔴 Cara Thanassi]] (11) — Democracy Specialist, LAC Bureau Democracy and Human Rights Team
+- [[Luis Azurduy|🔴 Luis Azurduy]] (10) — Team Lead, Democracy, Human Rights and Governance, LAC Office of Regional Sustainable Development
+- [[Lisa Poggiali|🔴 Lisa Poggiali]] (10) — DRG Center / Africa Bureau digital democracy staff
+- [[Rosarie Tucci|🔴 Rosarie Tucci]] (10) — Director, Center for Democracy, Human Rights, and Governance
+- [[Adam Siegel|🔴 Adam Siegel]] (10) — Special Advisor to Administrator Power
+- [[Rob Berschinski|🔴 Rob Berschinski]] (10) — NSC Senior Director for Democracy and Human Rights
+- [[Emily Green|🔴 Emily Green]] (10)
 - [[Mike Bradow|🔴 Mike Bradow]] (9) — Meta Content & Product Policy Manager, Misinformation (fact-checking program policy lead)
-- [[Colin Thomas-Jensen|🔴 Colin Thomas-Jensen]] (9) — National Security Director, Office of the USAID Administrator
-- [[Cara Thanassi|🔴 Cara Thanassi]] (9) — Democracy Specialist, LAC Bureau Democracy and Human Rights Team
-- [[Luis Azurduy|🔴 Luis Azurduy]] (8) — Team Lead, Democracy, Human Rights and Governance, LAC Office of Regional Sustainable Development
+- [[Keith Mincey|🔴 Keith Mincey]] (9)
+- [[Chioma Ayogu|🔴 Chioma Ayogu]] (9) — Senior Counsel, Office of the General Counsel (GC/DDE), advising the DRG Bureau
 - [[Íñigo Fernández|🔴 Íñigo Fernández]] (8) — Meta Director of Public Policy for Mexico, Central America and the Caribbean
-- [[Lisa Poggiali|🔴 Lisa Poggiali]] (8) — DRG Center / Africa Bureau digital democracy staff
-- [[Isobel Coleman|🔴 Isobel Coleman]] (8) — USAID Deputy Administrator
-- [[Adam Siegel|🔴 Adam Siegel]] (8) — Special Advisor to Administrator Power
-- [[Michael Camilleri|🔴 Michael Camilleri]] (7) — Senior Advisor to the Administrator and Executive Director, Northern Triangle Task Force
-- [[Sabeen Dhanani|🔴 Sabeen Dhanani]] (7) — Deputy Director, Technology Division, DDI Innovation, Technology & Research Hub
+- [[Michael McNulty|🔴 Michael McNulty]] (8) — Senior Advisor, Democratic Elections and Political Processes, DRG Center
+- [[Michael Camilleri|🔴 Michael Camilleri]] (8) — Senior Advisor to the Administrator and Executive Director, Northern Triangle Task Force
+- [[Sabeen Dhanani|🔴 Sabeen Dhanani]] (8) — Deputy Director, Technology Division, DDI Innovation, Technology & Research Hub
+- [[Rebecca Chalif|🔴 Rebecca Chalif]] (8)
+- [[Erin McKee|🔴 Erin McKee]] (8)
+- [[Anton Schneider|🔴 Anton Schneider]] (7)
 - [[Ria Strasser-Galvis|🔴 Ria Strasser-Galvis]] (7) — Google International Government Affairs
+- [[Laura Pavlovic|🔴 Laura Pavlovic]] (7)
+- [[Michele Sumilas|🔴 Michele Sumilas]] (7)
+- [[Philip Czajkowski|🔴 Philip Czajkowski]] (7)
+- [[Caroline Hubbard|🔴 Caroline Hubbard]] (7) — DRG gender specialist
+- [[Jamie Rubin|🔴 Jamie Rubin]] (7) — Special Envoy and Coordinator, State Department Global Engagement Center (also spelled Jaime/James in the documents)
+- [[Neal Mohan|🔴 Neal Mohan]] (7) — YouTube CEO (from 2023)
+- [[David Black|🔴 David Black]] (6)
+- [[Kama Garrison|🔴 Kama Garrison]] (6)
 - [[Clare Amador|🔴 Clare Amador]] (6) — Country Head of Public Policy, Facebook (Meta) Philippines
+- [[Christopher Burns|🔴 Christopher Burns]] (6) — Director for Technology, DDI Innovation, Technology & Research Hub
 - [[Shaarik Zafar|🔴 Shaarik Zafar]] (6) — Meta US Public Policy / External Affairs
-- [[Rosarie Tucci|🔴 Rosarie Tucci]] (6) — Director, Center for Democracy, Human Rights, and Governance
-- [[Neal Mohan|🔴 Neal Mohan]] (6) — YouTube CEO (from 2023)
+- [[Laura McKechnie|🔴 Laura McKechnie]] (6)
+- [[Daniella Burgi-Palomino|🔴 Daniella Burgi-Palomino]] (6) — LAC Office of Regional Sustainable Development democracy staff
+- [[Clinton White|🔴 Clinton White]] (6) — USAID Counselor
 - [[Deborah Galindo|🔴 Deborah Galindo]] (5) — Meta Public Policy Manager for Central America and the Caribbean
 - [[Nils Mueller|🔴 Nils Mueller]] (5) — Director, General Development Office, Regional Development Mission for Asia (RDMA)
-- [[Michael McNulty|🔴 Michael McNulty]] (5) — Senior Advisor, Democratic Elections and Political Processes, DRG Center
 - [[Payton Iheme|🔴 Payton Iheme]] (5) — Facebook US Government outreach lead (left Meta in 2022)
 - [[Joey Mendoza|🔴 Joey Mendoza]] (5) — USAID/Philippines democracy and governance staff (youth, democracy and elections projects)
+- [[Maurice Kent|🔴 Maurice Kent]] (5)
+- [[Sophia Lalani|🔴 Sophia Lalani]] (5) — Senior National Security Advisor, Office of the Administrator
 - [[Nick Clegg|🔴 Nick Clegg]] (5) — Meta President of Global Affairs
 - [[Alexander Brockwehl|🔴 Alexander Brockwehl]] (5) — LAC Bureau front-office staff supporting AA Escobari
+- [[Lauren Kirby|🔴 Lauren Kirby]] (5)
+- [[Carrie Mitchell|🔴 Carrie Mitchell]] (5)
+- [[Roman Purici|🔴 Roman Purici]] (5)
+- [[Jessica Jennings|🔴 Jessica Jennings]] (5)
+- [[Stanley Byers|🔴 Stanley Byers]] (5) — Co-lead of the IRC risk committee
+- [[Stephen Vanech|🔴 Stephen Vanech]] (5) — PPL representative on the IRC
 
-All 357 people are in the `People` folder. Journalists and media figures are in the `Media` folder.
+All 511 people are in the `People` folder. Journalists and media figures are in the `Media` folder.
 
 ## Countries by region
-- **Latin America & Caribbean:** [[Guatemala|🟢 Guatemala]] (24), [[Honduras|🟢 Honduras]] (17), [[El Salvador|🟢 El Salvador]] (16), [[Brazil|🟢 Brazil]] (7), [[Mexico|🟢 Mexico]] (4), [[Nicaragua|🟢 Nicaragua]] (2), [[Venezuela|🟢 Venezuela]] (2), [[Ecuador|🟢 Ecuador]] (2), [[Cuba|🟢 Cuba]] (1), [[Haiti|🟢 Haiti]] (1), [[Colombia|🟢 Colombia]] (1), [[Paraguay|🟢 Paraguay]] (1), [[Bolivia|🟢 Bolivia]] (1), [[Trinidad and Tobago|🟢 Trinidad and Tobago]] (1), [[Costa Rica|🟢 Costa Rica]] (1), [[Panama|🟢 Panama]] (1), [[Dominican Republic|🟢 Dominican Republic]] (1)
-- **Europe & Eurasia:** [[Russia|🟢 Russia]] (23), [[Ukraine|🟢 Ukraine]] (23), [[Belarus|🟢 Belarus]] (11), [[Moldova|🟢 Moldova]] (10), [[Georgia|🟢 Georgia]] (5), [[Poland|🟢 Poland]] (5), [[Slovakia|🟢 Slovakia]] (3), [[Germany|🟢 Germany]] (2), [[United Kingdom|🟢 United Kingdom]] (2), [[Czech Republic|🟢 Czech Republic]] (2), [[Lithuania|🟢 Lithuania]] (2), [[Bosnia and Herzegovina|🟢 Bosnia and Herzegovina]] (1), [[North Macedonia|🟢 North Macedonia]] (1), [[Turkey|🟢 Turkey]] (1), [[Hungary|🟢 Hungary]] (1), [[Bulgaria|🟢 Bulgaria]] (1), [[Netherlands|🟢 Netherlands]] (1), [[Switzerland|🟢 Switzerland]] (1)
-- **Asia:** [[Philippines|🟢 Philippines]] (15), [[Thailand|🟢 Thailand]] (9), [[Indonesia|🟢 Indonesia]] (8), [[China|🟢 China]] (7), [[India|🟢 India]] (6), [[Sri Lanka|🟢 Sri Lanka]] (5), [[Burma|🟢 Burma]] (5), [[Bangladesh|🟢 Bangladesh]] (5), [[Afghanistan|🟢 Afghanistan]] (3), [[Kyrgyzstan|🟢 Kyrgyzstan]] (3), [[Cambodia|🟢 Cambodia]] (2), [[Nepal|🟢 Nepal]] (2), [[Vietnam|🟢 Vietnam]] (2), [[Malaysia|🟢 Malaysia]] (2), [[South Korea|🟢 South Korea]] (2), [[Papua New Guinea|🟢 Papua New Guinea]] (1), [[Kazakhstan|🟢 Kazakhstan]] (1), [[Pakistan|🟢 Pakistan]] (1)
-- **Middle East & North Africa:** [[Libya|🟢 Libya]] (5), [[Jordan|🟢 Jordan]] (3), [[Tunisia|🟢 Tunisia]] (2), [[Iraq|🟢 Iraq]] (1), [[Iran|🟢 Iran]] (1)
-- **Sub-Saharan Africa:** [[Kenya|🟢 Kenya]] (4), [[Ethiopia|🟢 Ethiopia]] (4), [[Zambia|🟢 Zambia]] (3), [[Sudan|🟢 Sudan]] (3), [[Nigeria|🟢 Nigeria]] (2), [[Uganda|🟢 Uganda]] (1), [[Mali|🟢 Mali]] (1), [[Niger|🟢 Niger]] (1), [[Chad|🟢 Chad]] (1), [[Malawi|🟢 Malawi]] (1)
-- **North America:** [[United States|🟢 United States]] (12)
+- **Latin America & Caribbean:** [[Guatemala|🟢 Guatemala]] (25), [[El Salvador|🟢 El Salvador]] (21), [[Honduras|🟢 Honduras]] (18), [[Brazil|🟢 Brazil]] (8), [[Peru|🟢 Peru]] (6), [[Mexico|🟢 Mexico]] (5), [[Nicaragua|🟢 Nicaragua]] (5), [[Colombia|🟢 Colombia]] (4), [[Ecuador|🟢 Ecuador]] (4), [[Venezuela|🟢 Venezuela]] (2), [[Paraguay|🟢 Paraguay]] (2), [[Costa Rica|🟢 Costa Rica]] (2), [[Dominican Republic|🟢 Dominican Republic]] (2), [[Cuba|🟢 Cuba]] (1), [[Haiti|🟢 Haiti]] (1), [[Bolivia|🟢 Bolivia]] (1), [[Trinidad and Tobago|🟢 Trinidad and Tobago]] (1), [[Panama|🟢 Panama]] (1)
+- **Europe & Eurasia:** [[Russia|🟢 Russia]] (44), [[Ukraine|🟢 Ukraine]] (39), [[Serbia|🟢 Serbia]] (32), [[Moldova|🟢 Moldova]] (25), [[Georgia|🟢 Georgia]] (20), [[Belarus|🟢 Belarus]] (15), [[North Macedonia|🟢 North Macedonia]] (5), [[Poland|🟢 Poland]] (5), [[Armenia|🟢 Armenia]] (5), [[Azerbaijan|🟢 Azerbaijan]] (5), [[Kosovo|🟢 Kosovo]] (4), [[Germany|🟢 Germany]] (3), [[United Kingdom|🟢 United Kingdom]] (3), [[Slovakia|🟢 Slovakia]] (3), [[Bosnia and Herzegovina|🟢 Bosnia and Herzegovina]] (2), [[Turkey|🟢 Turkey]] (2), [[Czech Republic|🟢 Czech Republic]] (2), [[Netherlands|🟢 Netherlands]] (2), [[Belgium|🟢 Belgium]] (2), [[Lithuania|🟢 Lithuania]] (2), [[France|🟢 France]] (2), [[Hungary|🟢 Hungary]] (1), [[Bulgaria|🟢 Bulgaria]] (1), [[Switzerland|🟢 Switzerland]] (1)
+- **Asia:** [[Philippines|🟢 Philippines]] (21), [[Nepal|🟢 Nepal]] (20), [[Indonesia|🟢 Indonesia]] (18), [[China|🟢 China]] (16), [[Solomon Islands|🟢 Solomon Islands]] (15), [[India|🟢 India]] (11), [[Thailand|🟢 Thailand]] (9), [[Bangladesh|🟢 Bangladesh]] (8), [[Sri Lanka|🟢 Sri Lanka]] (7), [[Burma|🟢 Burma]] (5), [[Afghanistan|🟢 Afghanistan]] (5), [[Kyrgyzstan|🟢 Kyrgyzstan]] (4), [[Kazakhstan|🟢 Kazakhstan]] (4), [[South Korea|🟢 South Korea]] (4), [[Tajikistan|🟢 Tajikistan]] (3), [[Uzbekistan|🟢 Uzbekistan]] (3), [[Cambodia|🟢 Cambodia]] (2), [[Papua New Guinea|🟢 Papua New Guinea]] (2), [[Vietnam|🟢 Vietnam]] (2), [[Malaysia|🟢 Malaysia]] (2), [[Japan|🟢 Japan]] (2), [[Australia|🟢 Australia]] (2), [[Pakistan|🟢 Pakistan]] (1), [[Vanuatu|🟢 Vanuatu]] (1)
+- **Middle East & North Africa:** [[Libya|🟢 Libya]] (12), [[Jordan|🟢 Jordan]] (5), [[Tunisia|🟢 Tunisia]] (4), [[Iraq|🟢 Iraq]] (4), [[Iran|🟢 Iran]] (2), [[Lebanon|🟢 Lebanon]] (2), [[Syria|🟢 Syria]] (2), [[Israel|🟢 Israel]] (2)
+- **Sub-Saharan Africa:** [[Kenya|🟢 Kenya]] (43), [[Mali|🟢 Mali]] (16), [[Uganda|🟢 Uganda]] (8), [[Zambia|🟢 Zambia]] (7), [[Niger|🟢 Niger]] (6), [[Senegal|🟢 Senegal]] (6), [[Nigeria|🟢 Nigeria]] (5), [[Burkina Faso|🟢 Burkina Faso]] (5), [[Ethiopia|🟢 Ethiopia]] (4), [[Chad|🟢 Chad]] (3), [[Sudan|🟢 Sudan]] (3), [[Côte d'Ivoire|🟢 Côte d'Ivoire]] (2), [[Malawi|🟢 Malawi]] (1), [[Gambia|🟢 Gambia]] (1), [[Democratic Republic of the Congo|🟢 Democratic Republic of the Congo]] (1), [[Tanzania|🟢 Tanzania]] (1), [[Ghana|🟢 Ghana]] (1)
+- **North America:** [[United States|🟢 United States]] (20), [[Canada|🟢 Canada]] (1)
 
 ## Document types
-- Email thread (151): tag `#email-thread`
-- Talking points (11): tag `#talking-points`
-- Chat log (10): tag `#chat-log`
-- Report (9): tag `#report`
-- Policy draft (9): tag `#policy-draft`
-- Concept note (8): tag `#concept-note`
-- Briefer (8): tag `#briefer`
-- Memo (8): tag `#memo`
-- Presentation (7): tag `#presentation`
-- Meeting notes (6): tag `#meeting-notes`
-- Spreadsheet (4): tag `#spreadsheet`
+- Email thread (243): tag `#email-thread`
+- Policy draft (34): tag `#policy-draft`
+- Presentation (27): tag `#presentation`
+- Briefer (24): tag `#briefer`
+- Report (19): tag `#report`
+- Talking points (19): tag `#talking-points`
+- Chat log (18): tag `#chat-log`
+- Meeting notes (18): tag `#meeting-notes`
+- Memo (17): tag `#memo`
+- Concept note (11): tag `#concept-note`
+- Spreadsheet (9): tag `#spreadsheet`
+- Notice (4): tag `#notice`
 - Video (3): tag `#video`
+- Fact sheet (3): tag `#fact-sheet`
 - Press material (2): tag `#press-material`
-- Notice (2): tag `#notice`
 - Calendar invite (2): tag `#calendar-invite`
 - Letter (2): tag `#letter`
-- Fact sheet (2): tag `#fact-sheet`
 - Agreement (1): tag `#agreement`
 - Contact list (1): tag `#contact-list`
 - Reading list (1): tag `#reading-list`

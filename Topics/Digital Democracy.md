@@ -1,7 +1,7 @@
 ---
 cssclasses: ["type-topic"]
 type: "topic"
-document_count: 8
+document_count: 16
 tags: ["topic"]
 compiled: "2026-11-27"
 ---
@@ -10,7 +10,7 @@ compiled: "2026-11-27"
 
 > USAID's digital democracy agenda, the Digital Strategy, and internet governance initiatives.
 
-**8 documents**, 19 Aug 2021 – 31 Jan 2023
+**16 documents**, 19 Aug 2021 – 9 Jun 2023
 
 ## Documents (chronological)
 - 19 Aug 2021 · [[Email - USAID International Digital Democracy Initiative (Facebook)|🟠 Email - USAID International Digital Democracy Initiative (Facebook)]] — *Email thread*
@@ -20,41 +20,64 @@ compiled: "2026-11-27"
 - 11 May 2022 · [[Email - New Senior Advisor for Technology and Democracy (Vera Zakem)|🟠 Email - New Senior Advisor for Technology and Democracy (Vera Zakem)]] — *Email thread*
 - 8 Jul 2022 · [[MOU - USAID and Telecom Infra Project (Asia Open RAN Academy)|🟠 MOU - USAID and Telecom Infra Project (Asia Open RAN Academy)]] — *Agreement*
 - 22 Jul 2022 · [[Email - TIP-USAID MOU Status and Next Steps|🟠 Email - TIP-USAID MOU Status and Next Steps]] — *Email thread*
+- 2023 · [[OKRs for Digital Democracy (FY23 Draft)|🟠 OKRs for Digital Democracy (FY23 Draft)]] — *Policy draft*
+- 2023 · [[Talking Points - Vera Zakem for Administrator's Mission Director Meeting (Digital Democracy, 2023)|🟠 Talking Points - Vera Zakem for Administrator's Mission Director Meeting (Digital Democracy, 2023)]] — *Talking points*
+- 20 Jan 2023 · [[Presentation - Digital Democracy and MDM Winter 2023 Portfolio Review (Jan 2023)|🟠 Presentation - Digital Democracy and MDM Winter 2023 Portfolio Review (Jan 2023)]] — *Presentation*
+- 24 Jan 2023 · [[Email - Re- Winter Portfolio Review, Digital Democracy and MDM (Jan 2023)|🟠 Email - Re: Winter Portfolio Review, Digital Democracy and MDM (Jan 2023)]] — *Email thread*
 - 31 Jan 2023 · [[Email - Meeting to Discuss Digital Democracy and the Summit for Democracy (Meta)|🟠 Email - Meeting to Discuss Digital Democracy and the Summit for Democracy (Meta)]] — *Email thread*
+- May 2023 · [[Trip Report - Counselor White to Brussels and the Middle East (May 2023)|🟠 Trip Report - Counselor White to Brussels and the Middle East (May 2023)]] — *Report*
+- 8 Jun 2023 · [[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)|🟠 Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]] — *Memo*
+- 8 Jun 2023 · [[Info Memo Draft - Digital Democracy Update (Jun 2023)|🟠 Info Memo Draft - Digital Democracy Update (Jun 2023)]] — *Memo*
+- 9 Jun 2023 · [[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)|🟠 Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]] — *Briefer*
 
 ## Organizations
+- [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (10)
+- [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]] (6)
 - [[USAID DDI-ITR Technology Division|🔵 USAID DDI/ITR Technology Division]] (4)
-- [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (3)
+- [[Freedom Online Coalition|🔵 Freedom Online Coalition]] (3)
+- [[USAID Anti-Corruption Task Force|🔵 USAID Anti-Corruption Task Force]] (3)
+- [[State Department|🔵 State Department]] (2)
 - [[Telecom Infra Project|🔵 Telecom Infra Project]] (2)
 - [[Meta|🔵 Meta]] (2)
 - [[Facebook|📱 Facebook]] (1)
 - [[National Security Commission on Artificial Intelligence|🔵 National Security Commission on Artificial Intelligence]] (1)
 - [[National Security Council|🔵 National Security Council]] (1)
-- [[State Department|🔵 State Department]] (1)
 - [[USAID OTI|🔵 USAID OTI]] (1)
-- [[USAID Bureau for Conflict Prevention and Stabilization|🔵 USAID Bureau for Conflict Prevention and Stabilization]] (1)
 
 ## People
+- [[Vera Zakem|🔴 Vera Zakem]] (9)
+- [[Lorri Anne Meils|🔴 Lorri Anne Meils]] (3)
+- [[Shannon Green|🔴 Shannon Green]] (3)
+- [[Samantha Power|🔴 Samantha Power]] (3)
 - [[Christopher Burns|🔴 Christopher Burns]] (2)
-- [[Vera Zakem|🔴 Vera Zakem]] (2)
-- [[Lorri Anne Meils|🔴 Lorri Anne Meils]] (1)
+- [[Adam Schumacher|🔴 Adam Schumacher]] (2)
+- [[Kristoffer Svingen|🔴 Kristoffer Svingen]] (2)
+- [[Susan Abbott|🔴 Susan Abbott]] (2)
+- [[Meral Karan|🔴 Meral Karan]] (2)
+- [[Clinton White|🔴 Clinton White]] (2)
 - [[Miranda Sissons|🔴 Miranda Sissons]] (1)
 - [[Flavia Alves|🔴 Flavia Alves]] (1)
-- [[Payton Iheme|🔴 Payton Iheme]] (1)
-- [[Amy Singh|🔴 Amy Singh]] (1)
-- [[Isobel Coleman|🔴 Isobel Coleman]] (1)
-- [[Julie Werbel|🔴 Julie Werbel]] (1)
-- [[Amy Malessa|🔴 Amy Malessa]] (1)
-- [[Mark Hannafin|🔴 Mark Hannafin]] (1)
-- [[Claire Russo|🔴 Claire Russo]] (1)
 
 ## Countries
-- [[Philippines|🟢 Philippines]] (2)
+- [[Serbia|🟢 Serbia]] (4)
+- [[Philippines|🟢 Philippines]] (3)
+- [[Zambia|🟢 Zambia]] (3)
+- [[Indonesia|🟢 Indonesia]] (2)
+- [[Gambia|🟢 Gambia]] (1)
+- [[North Macedonia|🟢 North Macedonia]] (1)
+- [[Colombia|🟢 Colombia]] (1)
+- [[Dominican Republic|🟢 Dominican Republic]] (1)
+- [[Kenya|🟢 Kenya]] (1)
+- [[Belgium|🟢 Belgium]] (1)
+- [[Libya|🟢 Libya]] (1)
+- [[Tunisia|🟢 Tunisia]] (1)
 
 ## Related topics
-- [[Summit for Democracy|🟣 Summit for Democracy]] (2)
+- [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (7)
+- [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (6)
+- [[Summit for Democracy|🟣 Summit for Democracy]] (5)
+- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (4)
 - [[Platform Engagement|🟣 Platform Engagement]] (2)
-- [[Democratic Backsliding & Authoritarianism|🟣 Democratic Backsliding & Authoritarianism]] (1)
-- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
-- [[Internet Freedom|🟣 Internet Freedom]] (1)
-- [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (1)
+- [[Democratic Backsliding & Authoritarianism|🟣 Democratic Backsliding & Authoritarianism]] (2)
+- [[Internet Freedom|🟣 Internet Freedom]] (2)
+- [[Interagency Coordination|🟣 Interagency Coordination]] (1)

@@ -3,7 +3,7 @@ cssclasses: ["type-person"]
 type: "person"
 affiliation: "USAID"
 role: "USAID Administrator (confirmed 2021)."
-document_count: 36
+document_count: 56
 first_seen: "2021-02"
 last_seen: "2024-11-22"
 tags: ["person", "usaid"]
@@ -17,7 +17,7 @@ compiled: "2026-11-27"
 | Field | Value |
 |---|---|
 | Affiliation | USAID |
-| Documents | 36 |
+| Documents | 56 |
 | First appearance | Feb 2021 |
 | Last appearance | 22 Nov 2024 |
 
@@ -38,6 +38,7 @@ compiled: "2026-11-27"
 - 28 Apr 2022 · [[Email - Twitter Spaces Event with Samantha Power (Ukrainian Journalists)|🟠 Email - Twitter Spaces Event with Samantha Power (Ukrainian Journalists)]] — *Email thread*
 - 20 May 2022 · [[Email - USAID Delegation (Summit of the Americas)|🟠 Email - USAID Delegation (Summit of the Americas)]] — *Email thread*
 - 2 Jun 2022 · [[Info Memo - USAID Initial Response to Address Mis-Dis-Mal-Information (June 2022 draft)|🟠 Info Memo - USAID Initial Response to Address Mis-Dis-Mal-Information (June 2022 draft)]] — *Memo*
+- 6 Jun 2022 · [[Chat - Vera Zakem and Johnny Walsh (Naming and Announcing the Council, Jun 2022)|🟠 Chat - Vera Zakem and Johnny Walsh (Naming and Announcing the Council, Jun 2022)]] — *Chat log*
 - 7 Jun 2022 · [[Email - Re- Summit of Americas (Meta Meeting Request)|🟠 Email - Re: Summit of Americas (Meta Meeting Request)]] — *Email thread*
 - 11 Jul 2022 · [[Info Memo - USAID Initial Response to Disinformation and Related Issues (July 2022)|🟠 Info Memo - USAID Initial Response to Disinformation and Related Issues (July 2022)]] — *Memo*
 - 12 Jul 2022 · [[Info Memo - USAID Initial Response to Disinformation (DDI-DRG, July 2022, scanned copy)|🟠 Info Memo - USAID Initial Response to Disinformation (DDI-DRG, July 2022, scanned copy)]] — *Memo*
@@ -46,53 +47,72 @@ compiled: "2026-11-27"
 - 26 Jul 2022 · [[Email - Connecting with Twitter on the Voices Initiative (Central America)|🟠 Email - Connecting with Twitter on the Voices Initiative (Central America)]] — *Email thread*
 - 1 Aug 2022 · [[Email - Follow Up Qs (YouTube Creative Cohorts, Aug 2022)|🟠 Email - Follow Up Qs (YouTube Creative Cohorts, Aug 2022)]] — *Email thread*
 - 12 Aug 2022 · [[Chat - Vera Zakem and Johnny Walsh (Aug 2022)|🟠 Chat - Vera Zakem and Johnny Walsh (Aug 2022)]] — *Chat log*
+- 15 Aug 2022 · [[Chat - Vera Zakem and Emily Green (Planning the IR Council Soft Launch, Aug 2022)|🟠 Chat - Vera Zakem and Emily Green (Planning the IR Council Soft Launch, Aug 2022)]] — *Chat log*
 - 18 Aug 2022 · [[Email - Upcoming Meeting with DA Coleman on Disinformation (Aug 2022)|🟠 Email - Upcoming Meeting with DA Coleman on Disinformation (Aug 2022)]] — *Email thread*
+- 26 Aug 2022 · [[Action Memo - Request to Establish the Information Resilience Council and Agency Coordinator (Aug 2022)|🟠 Action Memo - Request to Establish the Information Resilience Council and Agency Coordinator (Aug 2022)]] — *Memo*
 - 7 Nov 2022 · [[Response to Administrator's Questions on Disinformation IM (Nov 2022)|🟠 Response to Administrator's Questions on Disinformation IM (Nov 2022)]] — *Memo*
 - 17 Dec 2022 · [[Email - Call with Meta on Monday (Dec 2022)|🟠 Email - Call with Meta on Monday (Dec 2022)]] — *Email thread*
 - 22 Dec 2022 · [[Email - YouTube-NSC Sync on Russia (Demonetization)|🟠 Email - YouTube-NSC Sync on Russia (Demonetization)]] — *Email thread*
+- 2023 · [[Notes - MDM Strategy Retreat, Where to Take the IRC|🟠 Notes - MDM Strategy Retreat, Where to Take the IRC]] — *Meeting notes*
+- 24 Jan 2023 · [[Email - Re- Disinfo (Vera Zakem and Colin Thomas-Jensen on NSC, GEC and State, Jan 2023)|🟠 Email - Re: Disinfo (Vera Zakem and Colin Thomas-Jensen on NSC, GEC and State, Jan 2023)]] — *Email thread*
 - 23 Mar 2023 · [[Email - Invite for Administrator Power- Dinner with Neal Mohan (Mar 2023)|🟠 Email - Invite for Administrator Power: Dinner with Neal Mohan (Mar 2023)]] — *Email thread*
+- 8 May 2023 · [[Info Memo - Next Phase of Reputational Communications Campaigns (Nepal, Serbia, Solomon Islands, May 2023)|🟠 Info Memo - Next Phase of Reputational Communications Campaigns (Nepal, Serbia, Solomon Islands, May 2023)]] — *Memo*
+- 8 Jun 2023 · [[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)|🟠 Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]] — *Memo*
+- 8 Jun 2023 · [[Info Memo Draft - Digital Democracy Update (Jun 2023)|🟠 Info Memo Draft - Digital Democracy Update (Jun 2023)]] — *Memo*
+- 9 Jun 2023 · [[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)|🟠 Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]] — *Briefer*
 - 20 Jun 2023 · [[E&E Response on Tech Sanctions Affecting Russian Civil Society (June 2023)|🟠 E&E Response on Tech Sanctions Affecting Russian Civil Society (June 2023)]] — *Memo*
+- 13 Sep 2023 · [[BCL - Vera Zakem Meeting with GEC Special Envoy Jamie Rubin (Sep 2023)|🟠 BCL - Vera Zakem Meeting with GEC Special Envoy Jamie Rubin (Sep 2023)]] — *Briefer*
+- 19 Sep 2023 · [[Info Memo - Reporting on Information Manipulation Research (Sep 2023)|🟠 Info Memo - Reporting on Information Manipulation Research (Sep 2023)]] — *Memo*
+- 30 Oct 2023 · [[Email - Re- A-AID Feedback on IRC Comms Campaign Info Memo No. 2 (Oct 2023)|🟠 Email - Re: A-AID Feedback on IRC Comms Campaign Info Memo No. 2 (Oct 2023)]] — *Email thread*
 - 11 Jan 2024 · [[Email - Meeting Request- Administrator Power and YouTube CEO Neal Mohan at Davos|🟠 Email - Meeting Request: Administrator Power and YouTube CEO Neal Mohan at Davos]] — *Email thread*
+- 12 Jan 2024 · [[Email - Re- A-AID Meeting with YouTube CEO at Davos (Jan 2024)|🟠 Email - Re: A-AID Meeting with YouTube CEO at Davos (Jan 2024)]] — *Email thread*
 - 12 Jan 2024 · [[Input Request - A-AID Meeting with YouTube CEO at Davos 2024|🟠 Input Request - A-AID Meeting with YouTube CEO at Davos 2024]] — *Talking points*
 - 21 Jan 2024 · [[Readout - A-AID Meeting with YouTube CEO Neal Mohan (Davos 2024)|🟠 Readout - A-AID Meeting with YouTube CEO Neal Mohan (Davos 2024)]] — *Meeting notes*
 - 14 Feb 2024 · [[Email - Ads for Belarusian CSOs and Media and YouTube Issue|🟠 Email - Ads for Belarusian CSOs and Media and YouTube Issue]] — *Email thread*
+- 10 Apr 2024 · [[Action Memo - Agency Guidance on Information Integrity and Resilience (Approved, Apr 2024)|🟠 Action Memo - Agency Guidance on Information Integrity and Resilience (Approved, Apr 2024)]] — *Memo*
+- May 2024 · [[Trip Report - Vera Zakem to Serbia and Kosovo (2024)|🟠 Trip Report - Vera Zakem to Serbia and Kosovo (2024)]] — *Report*
 - 14 Jun 2024 · [[Email - A-AID Meeting Readout, Meta President of Global Affairs (No Readout)|🟠 Email - A-AID Meeting Readout, Meta President of Global Affairs (No Readout)]] — *Email thread*
+- 16 Jul 2024 · [[Email - Re- Invitation to July IRC Meeting Featuring the Administrator (Jul 2024)|🟠 Email - Re: Invitation to July IRC Meeting Featuring the Administrator (Jul 2024)]] — *Email thread*
+- 23 Jul 2024 · [[Briefer - Administrator Power Remarks at IRC Senior-Level Meeting (Final, Jul 2024)|🟠 Briefer - Administrator Power Remarks at IRC Senior-Level Meeting (Final, Jul 2024)]] — *Briefer*
+- 23 Jul 2024 · [[Briefer - Administrator Power at IRC Senior-Level Meeting and IIR Guidance Launch (Jul 2024)|🟠 Briefer - Administrator Power at IRC Senior-Level Meeting and IIR Guidance Launch (Jul 2024)]] — *Briefer*
+- 23 Jul 2024 · [[Email - Thank You and Reschedule of the IIR Guidance Webinar (Jul 2024)|🟠 Email - Thank You and Reschedule of the IIR Guidance Webinar (Jul 2024)]] — *Email thread*
+- 23 Jul 2024 · [[Talking Points - Administrator Power Drop-By at IRC Senior-Level Meeting (Jul 2024)|🟠 Talking Points - Administrator Power Drop-By at IRC Senior-Level Meeting (Jul 2024)]] — *Talking points*
 - 22 Nov 2024 · [[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID|🟠 FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]] — *Talking points*
 
 ## Appears most often with
-- [[Johnny Walsh|🔴 Johnny Walsh]] (15)
-- [[Vera Zakem|🔴 Vera Zakem]] (14)
+- [[Vera Zakem|🔴 Vera Zakem]] (33)
+- [[Johnny Walsh|🔴 Johnny Walsh]] (18)
+- [[Isobel Coleman|🔴 Isobel Coleman]] (12)
 - [[Adam Siegel|🔴 Adam Siegel]] (6)
-- [[Isobel Coleman|🔴 Isobel Coleman]] (5)
-- [[Neal Mohan|🔴 Neal Mohan]] (5)
+- [[Neal Mohan|🔴 Neal Mohan]] (6)
+- [[Shannon Green|🔴 Shannon Green]] (6)
+- [[Rebecca Chalif|🔴 Rebecca Chalif]] (5)
+- [[Meral Karan|🔴 Meral Karan]] (5)
+- [[Rob Berschinski|🔴 Rob Berschinski]] (5)
 - [[Susan Wojcicki|🔴 Susan Wojcicki]] (4)
+- [[Colin Thomas-Jensen|🔴 Colin Thomas-Jensen]] (4)
 - [[Amol Shalia|🔴 Amol Shalia]] (4)
-- [[Nick Clegg|🔴 Nick Clegg]] (4)
-- [[Brian Rice|🔴 Brian Rice]] (4)
-- [[Josh Blumenfeld|🔴 Josh Blumenfeld]] (4)
-- [[Rosarie Tucci|🔴 Rosarie Tucci]] (3)
-- [[Meral Karan|🔴 Meral Karan]] (3)
 
 ## Organizations in the same documents
-- [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (14)
-- [[YouTube|📱 YouTube]] (10)
+- [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]] (20)
+- [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (18)
+- [[National Security Council|🔵 National Security Council]] (11)
+- [[YouTube|📱 YouTube]] (11)
+- [[USAID Office of the Administrator|🔵 USAID Office of the Administrator]] (11)
 - [[Meta|🔵 Meta]] (8)
+- [[USAID Bureau for Legislative and Public Affairs|🔵 USAID Bureau for Legislative and Public Affairs]] (7)
 - [[Google|🔵 Google]] (7)
-- [[National Security Council|🔵 National Security Council]] (5)
+- [[State Department|🔵 State Department]] (5)
 - [[Facebook|📱 Facebook]] (4)
-- [[USAID LAC Bureau|🔵 USAID LAC Bureau]] (4)
-- [[Internews|🔵 Internews]] (3)
-- [[USAID Office of the Administrator|🔵 USAID Office of the Administrator]] (3)
-- [[Microsoft|🔵 Microsoft]] (2)
 
 ## Topics
-- [[Platform Engagement|🟣 Platform Engagement]] (24)
-- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (14)
-- [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (12)
-- [[Independent Media|🟣 Independent Media]] (11)
-- [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]] (4)
-- [[Tech Sanctions & Access|🟣 Tech Sanctions & Access]] (4)
-- [[Democratic Backsliding & Authoritarianism|🟣 Democratic Backsliding & Authoritarianism]] (3)
-- [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (3)
-- [[Election Integrity|🟣 Election Integrity]] (3)
-- [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (3)
+- [[Platform Engagement|🟣 Platform Engagement]] (27)
+- [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (23)
+- [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (18)
+- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (17)
+- [[Independent Media|🟣 Independent Media]] (12)
+- [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (10)
+- [[Interagency Coordination|🟣 Interagency Coordination]] (6)
+- [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]] (6)
+- [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]] (5)
+- [[Summit for Democracy|🟣 Summit for Democracy]] (4)

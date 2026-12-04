@@ -22,7 +22,7 @@ compiled: "2026-11-29"
 | Field | Value |
 |---|---|
 | Kind | Commercial bank |
-| Country | France |
+| Country | [[France|🟢 France]] |
 | Headquarters | Paris |
 | Documents | 0 |
 | Mind maps | 2 |

@@ -6,10 +6,10 @@ state_name: "Louisiana"
 postal_code: "LA"
 region: "South"
 country: "[[United States]]"
-document_count: 1
+document_count: 3
 map_count: 2
 report_count: 0
-documents: ["[[Talking Points - Injunction and Content Moderation (for Committee Staff)]]"]
+documents: ["[[Talking Points - Injunction and Content Moderation (for Committee Staff)]]", "[[Briefer - Administrator Power Remarks at IRC Senior-Level Meeting (Final, Jul 2024)]]", "[[Briefer - Administrator Power at IRC Senior-Level Meeting and IIR Guidance Launch (Jul 2024)]]"]
 mind_maps: ["[[ERIC]]", "[[VA Elections]]"]
 reports: []
 universities: []
@@ -20,7 +20,7 @@ compiled: "2026-11-28"
 
 # 🗽 Louisiana
 
-> U.S. state (South). Referenced in 1 document and 2 mind maps.
+> U.S. state (South). Referenced in 3 documents and 2 mind maps.
 
 | Field | Value |
 |---|---|
@@ -28,7 +28,7 @@ compiled: "2026-11-28"
 | Kind | U.S. state |
 | Census region | South |
 | Postal code | LA |
-| Documents | 1 |
+| Documents | 3 |
 | Mind maps | 2 |
 | Reports | 0 |
 
@@ -39,6 +39,10 @@ Each entry shows the number of matches and the first matching passage. Matches i
 
 - 2023 · [[Talking Points - Injunction and Content Moderation (for Committee Staff)|🟠 Talking Points - Injunction and Content Moderation (for Committee Staff)]] — 1 match
     - *…ng points for the committee folks CONTENT MODERATION Background: On July 4, 2024, a federal district court in Louisiana issued a preliminary injunction in Missouri v. Biden prohibiting the State Department, several other federal…*
+- 23 Jul 2024 · [[Briefer - Administrator Power Remarks at IRC Senior-Level Meeting (Final, Jul 2024)|🟠 Briefer - Administrator Power Remarks at IRC Senior-Level Meeting (Final, Jul 2024)]] — 1 match
+    - *…hich protects against governmental abridgment of free speech, in a case brought by the states of Missouri and Louisiana as well as five individuals. The New Orleans-based 5th U.S. Circuit Court of Appeals had issued an injunction…*
+- 23 Jul 2024 · [[Briefer - Administrator Power at IRC Senior-Level Meeting and IIR Guidance Launch (Jul 2024)|🟠 Briefer - Administrator Power at IRC Senior-Level Meeting and IIR Guidance Launch (Jul 2024)]] — 3 matches
+    - *…to remove content that officials said was misinformation. The court determined that the users and the states, Louisiana and Missouri, did not have the legal right to seek an injunction against the Biden administration over its co…*
 
 ### Mind maps
 

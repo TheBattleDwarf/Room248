@@ -1,7 +1,7 @@
 ---
 cssclasses: ["type-topic"]
 type: "topic"
-document_count: 16
+document_count: 22
 tags: ["topic"]
 compiled: "2026-11-27"
 ---
@@ -10,7 +10,7 @@ compiled: "2026-11-27"
 
 > YouTube 'Creative Cohorts', creator trainings, and Summit for Democracy influencer campaigns.
 
-**16 documents**, 7 Jun 2021 – 21 Jan 2024
+**22 documents**, 7 Jun 2021 – Oct 2024
 
 ## Documents (chronological)
 - 7 Jun 2021 · [[Email - Re- Tigray (Facebook Human Rights Team and The Weeknd Event)|🟠 Email - Re: Tigray (Facebook Human Rights Team and The Weeknd Event)]] — *Email thread*
@@ -25,59 +25,65 @@ compiled: "2026-11-27"
 - 19 Sep 2022 · [[Email - Communications Training with YouTube (LAC)|🟠 Email - Communications Training with YouTube (LAC)]] — *Email thread*
 - 21 Sep 2022 · [[Email - Potential Synergies with YouTube (Scoped-Down Concept, Sept 21)|🟠 Email - Potential Synergies with YouTube (Scoped-Down Concept, Sept 21)]] — *Email thread*
 - 3 Oct 2022 · [[Email - USAID-YouTube Call to Discuss Creator List|🟠 Email - USAID-YouTube Call to Discuss Creator List]] — *Email thread*
+- 1 Feb 2023 · [[Possible Q&A - Kenya Ad Pilot and Strategic Comms IRC Presentation (Feb 2023)|🟠 Possible Q&A - Kenya Ad Pilot and Strategic Comms IRC Presentation (Feb 2023)]] — *Talking points*
 - Mar 2023 · [[Cable - Second Summit for Democracy Social Media Influencer Campaign|🟠 Cable - Second Summit for Democracy Social Media Influencer Campaign]] — *Policy draft*
 - Mar 2023 · [[Second Summit for Democracy - Call to Action Influencer Message|🟠 Second Summit for Democracy - Call to Action Influencer Message]] — *Talking points*
+- 2024 · [[Presentation - IRC Strategic Communications Campaign Updates (Serbia, Pacific, Nepal)|🟠 Presentation - IRC Strategic Communications Campaign Updates (Serbia, Pacific, Nepal)]] — *Presentation*
+- 12 Jan 2024 · [[Email - Re- A-AID Meeting with YouTube CEO at Davos (Jan 2024)|🟠 Email - Re: A-AID Meeting with YouTube CEO at Davos (Jan 2024)]] — *Email thread*
 - 12 Jan 2024 · [[Input Request - A-AID Meeting with YouTube CEO at Davos 2024|🟠 Input Request - A-AID Meeting with YouTube CEO at Davos 2024]] — *Talking points*
 - 21 Jan 2024 · [[Readout - A-AID Meeting with YouTube CEO Neal Mohan (Davos 2024)|🟠 Readout - A-AID Meeting with YouTube CEO Neal Mohan (Davos 2024)]] — *Meeting notes*
+- 5 Jun 2024 · [[Email - My Trip Report to Serbia and Kosovo (Jun 2024)|🟠 Email - My Trip Report to Serbia and Kosovo (Jun 2024)]] — *Email thread*
+- 23 Jul 2024 · [[Presentation - IRC Strategic Communication Successes (Jul 2024)|🟠 Presentation - IRC Strategic Communication Successes (Jul 2024)]] — *Presentation*
+- Oct 2024 · [[Presentation - Strategic Communication Campaigns Report (IRC Senior Level Meeting, Oct 2024)|🟠 Presentation - Strategic Communication Campaigns Report (IRC Senior Level Meeting, Oct 2024)]] — *Presentation*
 
 ## Organizations
-- [[YouTube|📱 YouTube]] (13)
+- [[YouTube|📱 YouTube]] (14)
 - [[Google|🔵 Google]] (9)
 - [[Internews|🔵 Internews]] (5)
+- [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]] (5)
+- [[USAID Bureau for Legislative and Public Affairs|🔵 USAID Bureau for Legislative and Public Affairs]] (5)
 - [[USAID LAC Bureau|🔵 USAID LAC Bureau]] (4)
 - [[USAID RDMA|🔵 USAID RDMA]] (4)
+- [[USAID Office of the Administrator|🔵 USAID Office of the Administrator]] (2)
 - [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (2)
 - [[USAID OTI|🔵 USAID OTI]] (2)
-- [[USAID Bureau for Legislative and Public Affairs|🔵 USAID Bureau for Legislative and Public Affairs]] (2)
-- [[USAID Office of the Administrator|🔵 USAID Office of the Administrator]] (1)
 - [[Facebook|📱 Facebook]] (1)
 - [[Instagram|📱 Instagram]] (1)
-- [[State Department|🔵 State Department]] (1)
 
 ## People
-- [[Vera Zakem|🔴 Vera Zakem]] (11)
+- [[Vera Zakem|🔴 Vera Zakem]] (13)
 - [[Josh Blumenfeld|🔴 Josh Blumenfeld]] (7)
+- [[Samantha Power|🔴 Samantha Power]] (5)
 - [[Joshua Machleder|🔴 Joshua Machleder]] (5)
-- [[Samantha Power|🔴 Samantha Power]] (4)
 - [[Johnny Walsh|🔴 Johnny Walsh]] (4)
+- [[Neal Mohan|🔴 Neal Mohan]] (3)
 - [[Susan Wojcicki|🔴 Susan Wojcicki]] (2)
 - [[Marcela Escobari|🔴 Marcela Escobari]] (2)
 - [[Adam Siegel|🔴 Adam Siegel]] (2)
 - [[Amy Malessa|🔴 Amy Malessa]] (2)
-- [[Neal Mohan|🔴 Neal Mohan]] (2)
 - [[Colin Thomas-Jensen|🔴 Colin Thomas-Jensen]] (1)
 - [[Gabi Chojkier|🔴 Gabi Chojkier]] (1)
 
 ## Countries
 - [[Thailand|🟢 Thailand]] (4)
-- [[Russia|🟢 Russia]] (3)
+- [[Russia|🟢 Russia]] (4)
+- [[Serbia|🟢 Serbia]] (4)
+- [[Kenya|🟢 Kenya]] (3)
+- [[Solomon Islands|🟢 Solomon Islands]] (3)
+- [[Nepal|🟢 Nepal]] (3)
 - [[Ukraine|🟢 Ukraine]] (2)
 - [[Moldova|🟢 Moldova]] (2)
 - [[Belarus|🟢 Belarus]] (2)
 - [[Ethiopia|🟢 Ethiopia]] (1)
 - [[Ecuador|🟢 Ecuador]] (1)
 - [[Brazil|🟢 Brazil]] (1)
-- [[Costa Rica|🟢 Costa Rica]] (1)
-- [[Netherlands|🟢 Netherlands]] (1)
-- [[South Korea|🟢 South Korea]] (1)
-- [[Zambia|🟢 Zambia]] (1)
 
 ## Related topics
-- [[Platform Engagement|🟣 Platform Engagement]] (14)
-- [[Independent Media|🟣 Independent Media]] (7)
+- [[Platform Engagement|🟣 Platform Engagement]] (15)
+- [[Independent Media|🟣 Independent Media]] (8)
+- [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]] (5)
+- [[Advertising & Demonetization|🟣 Advertising & Demonetization]] (2)
 - [[Summit for Democracy|🟣 Summit for Democracy]] (2)
+- [[Election Integrity|🟣 Election Integrity]] (2)
 - [[Tech Sanctions & Access|🟣 Tech Sanctions & Access]] (2)
 - [[Atrocity Prevention|🟣 Atrocity Prevention]] (1)
-- [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]] (1)
-- [[Democratic Openings & Bright Spots|🟣 Democratic Openings & Bright Spots]] (1)
-- [[Election Integrity|🟣 Election Integrity]] (1)

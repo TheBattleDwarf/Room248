@@ -1,0 +1,102 @@
+---
+cssclasses: ["type-document"]
+type: "document"
+title: "Email - Re: Information Resilience Council Questions and Comments (Asia Bureau, Sep 2022)"
+date: "2022-09-02"
+doc_type: "Email thread"
+people: ["[[Michael Chelius]]", "[[Vera Zakem]]", "[[David Black]]", "[[Mark Billera]]", "[[Meral Karan]]", "[[Isobel Coleman]]"]
+organizations: ["[[USAID Information Resilience Council]]", "[[USAID Asia Bureau]]"]
+countries: []
+topics: ["[[Information Integrity & Resilience]]", "[[USAID Internal Strategy]]"]
+source_file: "re-information-resilience-council-questions-comments-be403f7f07b3.pdf"
+original_filename: "Re_ Information Resilience Council questions_comments.pdf"
+pages: 3
+text_extraction: "PDF text layer"
+tags: ["document", "email-thread", "batch-2"]
+batch: 2
+compiled: "2026-12-03"
+---
+
+# 🟠 Email - Re: Information Resilience Council Questions and Comments (Asia Bureau, Sep 2022)
+
+> Michael Chelius (Asia Bureau DGPS) questions the IR Council concept memo, saying execution will 'make or break it'. Vera Zakem replies that it came from DA Coleman's soft launch and she will lead it Agency-wide, pulling in bureaus and the field.
+
+| Field | Value |
+|---|---|
+| Date | 2 Sep 2022 |
+| Document type | Email thread |
+| Original file | [[_Sources/PDFs/re-information-resilience-council-questions-comments-be403f7f07b3.pdf\|re-information-resilience-council-questions-comments-be403f7f07b3.pdf]] |
+| File name as received | `Re_ Information Resilience Council questions_comments.pdf` |
+| Pages | 3 |
+| Text extraction | PDF text layer |
+| Added | Batch 2, 3 Dec 2026 |
+
+## People
+[[Michael Chelius|🔴 Michael Chelius]], [[Vera Zakem|🔴 Vera Zakem]], [[David Black|🔴 David Black]], [[Mark Billera|🔴 Mark Billera]], [[Meral Karan|🔴 Meral Karan]], [[Isobel Coleman|🔴 Isobel Coleman]]
+
+## Organizations
+[[USAID Information Resilience Council|🔵 USAID Information Resilience Council]], [[USAID Asia Bureau|🔵 USAID Asia Bureau]]
+
+## Topics
+[[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]]
+
+## Original document
+![[_Sources/PDFs/re-information-resilience-council-questions-comments-be403f7f07b3.pdf#height=700]]
+
+## Extracted text
+
+**— Page 1 —**
+
+Re: Information Resilience Council questions/comments
+
+mchelius@usaid.gov Michael Chelius
+
+Friday, September 2, 2022 at 10:33:56 AM Eastern Daylight Time
+
+To: vzakem@usaid.gov Vera Zakem
+
+Cc: dblack@usaid.gov David Black, mbillera@usaid.gov Mark Billera, mkaran@usaid.gov Meral Karan
+
+Thank you all for ther responses,
+
+Meral an/or others let’s find a time to chat next week.
+
+On Wed, Aug 31, 2022 at 5:01 PM Vera Zakem <vzakem@usaid.gov> wrote: Hi Michael,
+
+Pleased to meet you!
+
+Happy to chat with you about this. I think this is without a question an Agency priority, and the memo is a start, but I am happy to chat about how we are thinking about it. This came out of the meeting that DA Coleman co-hosted with me to "soft launch" this Council; however, in standing this up, I certainly plan to lead it from the agency-wide perspective and pull appropriate B/IOs and make sure the field is represented as well.
+
+In terms of resourcing - one of the things we will do at the beginning is to ID the core resources, etc. We didn't want to put that in the memo, in the off chance of getting the figure wrong, but there are a few critical criteria for resource considerations.
+
+Thanks so much, Vera
+
+On Wed, Aug 31, 2022 at 1:49 PM Meral Karan <mkaran@usaid.gov> wrote: Hi Michael - Great to hear from you! I'm also looping in Vera Zakem, our lead on the IR Council effort and Mark Billera, who is now back in the DRG Center and also working with us on this exciting new effort. I will let them chime in if they have specifics to each of your questions but overall this memo is really just the starting point to establish the IR Council. The points made are well noted, particularly around how to include/support the field and operationalizing this in a practical sense. We have ideas on this but I think the expectation is that the Council would help come to an agreement on these issues together. We want this to be a real collaboration across the Agency (DC and field) to make sure any decisions on operations, staffing, funding etc reflects Agency needs and has buy-in across bureaus and teams. So all that to say, once this is cleared I think we will be keen to move to discuss next steps on some of these important issues.
+
+We would love to have a chat with you to talk through all this if you have some time this or next week?
+
+Hope you're well, Meral
+
+Meral Karan
+Team Lead, Democratic Resilience and Innovation Team Center for Democracy, Human Rights, and Governance US Agency for International Development
+Office: Mobile: Desk location: 3.10.167
+
+On Wed, Aug 31, 2022 at 1:35 PM Michael Chelius <mchelius@usaid.gov> wrote: Hi Meral and David,
+Asia Bureau leadership cleared the information resilience council document but there were some question/comments.
+
+**— Page 2 —**
+
+Do you have any thoughts on the questions/comments below that I can share with Asia Bureau?
+1. I think we need something like this, so I'm glad that Johnny and his team have developed the concept, which I think is quite strong. I agree that it should be more informal as opposed to a formalized Council as per the ADS.
+2. The link between this council and the field is weak, and the document should further develop how it will involve and support the field.
+3. ...which leads me to my next thought: the council would be effective and an advisory council as well (the lines of effort are heavy on creating plans and approaches, but they are light on how to translate them at the field/activity level). It doesn't seem like that is the intent, but it is an effective way to connect with the field. As it is written, it's hard to understand what this means to Mission staff who are in the field trying to implement USAID activities.
+4. The resources and staff needed seem very small given the enormity of the challenge that we face w/r/t MDM. It's not clear what this council can do without significant human and financial resources. While we have to start somewhere, this should fit into a broader agency effort, if in fact this is a priority. If not, this will be just another bureaucratic group doing stuff. For example, USAID is up against non-state actors and propaganda machines like the PRC and Russia, so where does the establishment of this council lead to?
+5. I'm a little concerned about how this council will execute its duties. How well this council executes (and how it goes about doing so) will make or break it. The document doesn't really get into execution, so it's hard to evaluate how potentially successful this concept will be.
+-Michael Chelius Division Chief, Democracy/Governance and Peace/Security (DGPS) Division USAID Asia Bureau, Office of Technical Services mchelius@usaid.gov
+mobile: office:
+-Michael Chelius Division Chief, Democracy/Governance and Peace/Security (DGPS) Division USAID Asia Bureau, Office of Technical Services mchelius@usaid.gov
+mobile: office:
+
+**— Page 3 —**
+
+*(no text on this page)*

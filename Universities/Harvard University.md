@@ -3,10 +3,10 @@ cssclasses: ["type-university"]
 type: "university"
 country: "United States"
 state: "[[Massachusetts]]"
-document_count: 13
+document_count: 14
 map_count: 5
 report_count: 1
-documents: ["[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[Draft Outline - Disinformation Primer ('Disinformation for Dummies')]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[Email - Exploring Collaboration with FB (ASOG, July 27)]]", "[[Email - Exploring Collaboration with FB (ASOG, Aug 6)]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Email - Introduction from Facebook Philippines (New Mission Director)]]", "[[Email - Re- Thanks! (Meta LatAm and AA Escobari, Apr 2022)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)]]", "[[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]]"]
+documents: ["[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[Draft Outline - Disinformation Primer ('Disinformation for Dummies')]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[Email - Exploring Collaboration with FB (ASOG, July 27)]]", "[[Email - Exploring Collaboration with FB (ASOG, Aug 6)]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]]", "[[Email - Introduction from Facebook Philippines (New Mission Director)]]", "[[Email - Re- Thanks! (Meta LatAm and AA Escobari, Apr 2022)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)]]", "[[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]]"]
 mind_maps: ["[[China Entrepreneur Club AKA China Inc]]", "[[Dominion Software Systems 7]]", "[[GA VOTE FRAUD Update]]", "[[Hootan Yaghoobzadeh]]", "[[Solar Winds]]"]
 tags: ["university"]
 reports: ["[[SILVER LAKE Outline (Solar Winds Map Export)]]"]
@@ -15,13 +15,13 @@ compiled: "2026-11-27"
 
 # 🎓 Harvard University
 
-> United States. Referenced in 13 documents and 5 mind maps. Also referenced in 1 report.
+> United States. Referenced in 14 documents and 5 mind maps. Also referenced in 1 report.
 
 | Field | Value |
 |---|---|
 | Country | [[United States|🟢 United States]] |
 | State | [[Massachusetts|🗽 Massachusetts]] |
-| Documents | 13 |
+| Documents | 14 |
 | Mind maps | 5 |
 | Reports | 1 |
 | Units / centers referenced | Kennedy School, Belfer Center, Shorenstein Center, Ash Center, Harvard Misinformation Review, Harvard Business School, Harvard Law School, Harvard College |
@@ -45,6 +45,8 @@ Each entry shows the first matching passage. 📚 marks a citation of the univer
     - *…icials.53 CIS also released a “Cybersecurity Supply Chain Risks in Election Technology” guide in 2021."54 The Harvard Kennedy School’s Belfer Center developed a “State and Local Election Cyber- Security Playbook” for U.S. elect…*
 - 2022-02-22 · [[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)|🟠 Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]] — 28 mentions
     - *…irector and lead researcher of the Technology and Social Change Research project at the Shorenstein Center at Harvard Kennedy School, has said, "The lack of attention to civil society responses is a major gap in the research an…*
+- 2022-03-01 · [[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)|🟠 Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]] — 1 mention
+    - *…ese users’ ability to assess the credibility of online information, according to a forthcoming article in the Harvard Misinformation Review. ●​ Digital Literacy. Through USAID’s Digital Strategy, USAID has emphasized the importance of building digit…*
 - 2022-04-05 · [[Email - Introduction from Facebook Philippines (New Mission Director)|🟠 Email - Introduction from Facebook Philippines (New Mission Director)]] — 2 mentions
     - *…ecretary Butch Abad, wrote to Gloria and MD Dr. Susan Brems requesting for funding for Clare's scholarship in Harvard which USAID approved in 2017, OEDG did all the legwork for this but it was OEd's STRIDE that funded the schol…*
 - 2022-04-29 · [[Email - Re- Thanks! (Meta LatAm and AA Escobari, Apr 2022)|🟠 Email - Re: Thanks! (Meta LatAm and AA Escobari, Apr 2022)]] — 1 mention

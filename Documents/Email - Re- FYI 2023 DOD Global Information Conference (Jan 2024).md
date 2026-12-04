@@ -1,0 +1,133 @@
+---
+cssclasses: ["type-document"]
+type: "document"
+title: "Email - Re: FYI 2023 DOD Global Information Conference (Jan 2024)"
+date: "2024-01-18"
+doc_type: "Email thread"
+people: ["[[Ciara Knudsen]]", "[[Vera Zakem]]", "[[Shannon Green]]", "[[Mark Billera]]", "[[Clinton White]]", "[[Christine Pagen]]"]
+organizations: ["[[Department of Defense]]", "[[USAID Bureau for Conflict Prevention and Stabilization]]", "[[USAID Information Resilience Council]]"]
+countries: []
+topics: ["[[Interagency Coordination]]", "[[Information Integrity & Resilience]]"]
+source_file: "re-fyi-2023-dod-global-information-conference-90451c6157e9.pdf"
+original_filename: "Re_ FYI_ 2023 DOD Global Information Conference.pdf"
+pages: 2
+text_extraction: "PDF text layer"
+tags: ["document", "email-thread", "batch-2"]
+batch: 2
+compiled: "2026-12-03"
+states: ["[[Washington, D.C.]]"]
+---
+
+# 🟠 Email - Re: FYI 2023 DOD Global Information Conference (Jan 2024)
+
+> Christine Pagen (CPS civil-military, EUCOM coordinator for the IRC) flags DOD's Global Information Conference in Washington; Vera Zakem asks whether USAID should speak, and Ciara Knudsen supports participation via a technical or innovations panel or a senior speaking role.
+
+| Field | Value |
+|---|---|
+| Date | 18 Jan 2024 |
+| Document type | Email thread |
+| Original file | [[_Sources/PDFs/re-fyi-2023-dod-global-information-conference-90451c6157e9.pdf\|re-fyi-2023-dod-global-information-conference-90451c6157e9.pdf]] |
+| File name as received | `Re_ FYI_ 2023 DOD Global Information Conference.pdf` |
+| Pages | 2 |
+| Text extraction | PDF text layer |
+| Added | Batch 2, 3 Dec 2026 |
+
+## People
+[[Ciara Knudsen|🔴 Ciara Knudsen]], [[Vera Zakem|🔴 Vera Zakem]], [[Shannon Green|🔴 Shannon Green]], [[Mark Billera|🔴 Mark Billera]], [[Clinton White|🔴 Clinton White]], [[Christine Pagen|🔴 Christine Pagen]]
+
+## Organizations
+[[Department of Defense|🔵 Department of Defense]], [[USAID Bureau for Conflict Prevention and Stabilization|🔵 USAID Bureau for Conflict Prevention and Stabilization]], [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]]
+
+## Topics
+[[Interagency Coordination|🟣 Interagency Coordination]], [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]]
+
+## U.S. states
+[[Washington, D.C.|🗽 Washington, D.C.]]
+
+## Original document
+![[_Sources/PDFs/re-fyi-2023-dod-global-information-conference-90451c6157e9.pdf#height=700]]
+
+## Extracted text
+
+**— Page 1 —**
+
+Re: FYI: 2023 DOD Global Information Conference
+
+cknudsen@usaid.gov Ciara Knudsen
+
+Thursday, January 18, 2024 at 7:59:48 AM Eastern Standard Time
+
+To: vzakem@usaid.gov Vera Zakem
+
+Cc: shgreen@usaid.gov Shannon Green, mbillera@usaid.gov Mark Billera, cwhite@usaid.gov Clinton White
+
+Hi all - we support USAID participation - are trying to figure out if a technical panel or one that highlights USAID innovations makes the most sense or trying for a more senior speaking role. I dont believe we've participated in this previously - unless you remember differently, Vera.
+
+Ciara
+
+On Wed, Jan 17, 2024 at 4:49 PM Vera Zakem <vzakem@usaid.gov> wrote: Hi Colleagues,
+
+Sharing this if this is worth our time to speak as part of 3 D. Conference is in DC. I was planning on being in DC as it is the same week as the DMD Conference, but more than happy to delegate to someone else.
+
+cheers, v
+
+---------- Forwarded message --------From: Christine Pagen <cpagen@usaid.gov> Date: Wed, Jan 17, 2024 at 1:23 PM Subject: Re: FYI: 2023 DOD Global Information Conference To: Vera Zakem <vzakem@usaid.gov>, Beatrice Reaud <breaud@usaid.gov>, Susan Abbott <suabbott@usaid.gov>, Shannon Maguire <smaguire@usaid.gov>, Leah Werchick <lwerchick@usaid.gov> Cc: Ryan McCannell <rmccannell@usaid.gov>
+
+Hi all, If USAID wants to submit an abstract to speak, they are due 1/22.
+
+Thanks! Chris
+
+Christine Pagen, Ph. D.
+
+Coordinator - European Command (EUCOM), Information Resilience Council
+
+Office of Civilian-Military Cooperation (USAID/CPS/CMC)
+
+U.S. Agency for International Development
+
+1300 Pennsylvania Avenue NW | 7.06-142 | Washington, DC 20004
+
+e: cpagen@usaid.gov |
+
+|
+
+m:
+
+| t:
+
+* Learn more about USAID Leadership Coaching here *
+
+On Mon, Jan 8, 2024 at 3:04 PM Christine Pagen <cpagen@usaid.gov> wrote:
+
+The Office of Information Operations Policy Welcomes You to the 2024 DoD Global Information Conference
+The Department of Defense is sponsoring the 2024 DoD Global Information Conference. This annual event is for leaders and other professionals from within the Operations in the Information Environment (OIE) community, to provide a unique opportunity for experts to jointly address the successes, gaps, needs, and opportunities for OIE. The conference will assist the Principal Information Operations Advisor to the Secretary of Defense in the oversight of policy, strategy, planning, resource management, operational considerations, personnel, and technology development across all elements of the DoD’s OIE.
+The theme for this DoD Global Information Conference is “Forging the Future: From Strategy to Action”, where we will explore current efforts and future possibilities aligned to four lines of effort (People &
+
+**— Page 2 —**
+
+Organizations – Programs – Policies & Governance – Partnerships).
+We welcome attendance and participation from information professionals across DoD, the U.S.G., industry, academia, Allies, and partners. If you require an attendance justification please contact us.
+About OIOP
+The Office of Information Operations Policy (OIOP), under the authority of the Assistant Secretary of Defense for Special Operations and Low-Intensity Conflict, supports the Under Secretary of Defense for Policy, in their capacity as the Principal Staff Assistant and Principal Information Operations Advisor to the Secretary of Defense. In support of USD(P), and pursuant to 10 U.S.C. §397, OIOP provides oversight of policy, strategy, planning, resource management, operational considerations, personnel, and technology development across all the elements of OIE of the Department.
+
+Christine Pagen, Ph. D.
+
+Coordinator - European Command (EUCOM), Information Resilience Council
+
+Office of Civilian-Military Cooperation (USAID/CPS/CMC)
+
+U.S. Agency for International Development
+
+1300 Pennsylvania Avenue NW | 7.06-142 | Washington, DC 20004
+
+e: cpagen@usaid.gov |
+
+|
+
+m:
+
+| t:
+
+* Learn more about USAID Leadership Coaching here *
+
+-Vera Zakem Chief Digital Democracy and Rights Officer Bureau for Democracy, Human Rights, and Governance U.S. Agency for International Development (USAID)

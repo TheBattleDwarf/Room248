@@ -39,7 +39,7 @@ compiled: "2026-11-27"
 - [[CISA|🔵 CISA]] (1)
 - [[National Science Foundation|🔵 National Science Foundation]] (1)
 - [[Election Integrity Partnership|🔵 Election Integrity Partnership]] (1)
-- [[University of Washington|🔵 University of Washington]] (1)
+- [[University of Washington|🎓 University of Washington]] (1)
 
 ## Topics
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)

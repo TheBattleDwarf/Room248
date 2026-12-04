@@ -3,10 +3,10 @@ cssclasses: ["type-media"]
 type: "media"
 media_kind: "Fact-checker"
 country: "United States"
-document_count: 9
+document_count: 10
 map_count: 0
 report_count: 0
-documents: ["[[Draft - Partnership Language for USAID and Facebook]]", "[[Meta Northern Triangle Deep Dive Follow-Up]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Harmful Speech Monitoring and Tracking Methodology (GIF Pilot)]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Talking Points and Asks for Google and YouTube (Ukraine Crisis, 2022)]]", "[[Responding to Social Media Targeting - Systematic Harmful Content (LAC, Mar 2022)]]", "[[Draft - USAID-Meta Engagement Reset (Categories of Asks)]]", "[[Briefer - DAA Guilarte Meeting with Meta (Central America)]]"]
+documents: ["[[Draft - Partnership Language for USAID and Facebook]]", "[[Meta Northern Triangle Deep Dive Follow-Up]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Harmful Speech Monitoring and Tracking Methodology (GIF Pilot)]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Talking Points and Asks for Google and YouTube (Ukraine Crisis, 2022)]]", "[[Responding to Social Media Targeting - Systematic Harmful Content (LAC, Mar 2022)]]", "[[Draft - USAID-Meta Engagement Reset (Categories of Asks)]]", "[[Primer - AI, Information Integrity, and Threats to Global Development]]", "[[Briefer - DAA Guilarte Meeting with Meta (Central America)]]"]
 mind_maps: []
 reports: []
 domains: []
@@ -19,18 +19,19 @@ last_seen: "2021"
 
 # 📰 International Fact-Checking Network
 
-> Fact-checker, United States. Referenced in 9 documents.
+> Fact-checker, United States. Referenced in 10 documents.
 
 | Field | Value |
 |---|---|
 | Kind | Fact-checker |
 | Country | [[United States|🟢 United States]] |
-| Documents | 9 |
+| Documents | 10 |
 | Mind maps | 0 |
 | Reports | 0 |
 
 ## Documents
 - 2021 · [[Draft - Partnership Language for USAID and Facebook|🟠 Draft - Partnership Language for USAID and Facebook]] — *Policy draft*
+- 2024 · [[Primer - AI, Information Integrity, and Threats to Global Development|🟠 Primer - AI, Information Integrity, and Threats to Global Development]] — *Report*
 
 ## People in the same documents
 - —
@@ -39,15 +40,27 @@ last_seen: "2021"
 - [[Facebook|📱 Facebook]] (1)
 - [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (1)
 - [[CrowdTangle|📱 CrowdTangle]] (1)
+- [[Microsoft|🔵 Microsoft]] (1)
+- [[Internews|🔵 Internews]] (1)
+- [[Global Disinformation Index|🔵 Global Disinformation Index]] (1)
+- [[StopFake|📰 StopFake]] (1)
+- [[Vera Files|📰 Vera Files]] (1)
 
 ## Countries
-- —
+- [[India|🟢 India]] (1)
+- [[Mexico|🟢 Mexico]] (1)
+- [[Philippines|🟢 Philippines]] (1)
+- [[Ukraine|🟢 Ukraine]] (1)
 
 ## Topics
+- [[Fact-Checking|🟣 Fact-Checking]] (2)
 - [[Platform Engagement|🟣 Platform Engagement]] (1)
 - [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]] (1)
-- [[Fact-Checking|🟣 Fact-Checking]] (1)
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
+- [[Artificial Intelligence|🟣 Artificial Intelligence]] (1)
+- [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (1)
+- [[Election Integrity|🟣 Election Integrity]] (1)
+- [[Media & Digital Literacy|🟣 Media & Digital Literacy]] (1)
 
 ## References in the collection
 Each entry shows the number of matches and the first matching passage. Matches include web links to the outlet's site.
@@ -70,5 +83,7 @@ Each entry shows the number of matches and the first matching passage. Matches i
     - *…/Meta also works with trusted organizations such as the International Network of Fact-checking Organizations (IFCN),Graphika or the Atlantic Council’s digital forensics research lab to do the leg work and flag activities thr…*
 - 2023 · [[Draft - USAID-Meta Engagement Reset (Categories of Asks)|🟠 Draft - USAID-Meta Engagement Reset (Categories of Asks)]] — 1 match
     - *…ld like to reach out to them to crosscheck what their needs are. For example, Demagog Slovakia just got their IFCN certification. They will apply to Meta to become Meta's Third-Party Fact-Checking Program in September. We sh…*
+- 2024 · [[Primer - AI, Information Integrity, and Threats to Global Development|🟠 Primer - AI, Information Integrity, and Threats to Global Development]] — 1 match
+    - *…pe) ●​ New Naratif (Southeast Asia) ●​ Vera Files (Philippines) ●​ Meeden ●​ First Draft News ●​ Internews ●​ International Fact-Checking Network ●​ PesaCheck (Africa) ●​ Global Disinformation Index…*
 - 9 Apr 2024 · [[Briefer - DAA Guilarte Meeting with Meta (Central America)|🟠 Briefer - DAA Guilarte Meeting with Meta (Central America)]] — 2 matches
     - *…ement in 2023 entailed having Meta connect certain CSO partners with the International Fact Checking Network (IFCN) so that they can have access to opportunities and resources to become IFCN-certified fact checkers. Meta als…*

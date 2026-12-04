@@ -1,7 +1,7 @@
 ---
 cssclasses: ["type-topic"]
 type: "topic"
-document_count: 11
+document_count: 22
 tags: ["topic", "oig/oar-q3-2026"]
 oig_reports: ["[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
 compiled: "2026-11-27"
@@ -11,7 +11,7 @@ compiled: "2026-11-27"
 
 > Digital and media literacy training, including platform programs such as Meta's We Think Digital.
 
-**11 documents**, Feb 2021 – 9 Apr 2024
+**22 documents**, Feb 2021 – 23 Oct 2024
 
 ## Documents (chronological)
 - Feb 2021 · [[USAID Disinformation Primer (Feb 2021, Public)|🟠 USAID Disinformation Primer (Feb 2021, Public)]] — *Report*
@@ -21,62 +21,73 @@ compiled: "2026-11-27"
 - 23 Jun 2022 · [[Email - MoU with USAID (Meta and Love Frankie, Indonesia)|🟠 Email - MoU with USAID (Meta and Love Frankie, Indonesia)]] — *Email thread*
 - 27 Jul 2022 · [[Email - Re- YouTube (RDMA-Internews Add-On)|🟠 Email - Re: YouTube (RDMA-Internews Add-On)]] — *Email thread*
 - 2023 · [[Draft - USAID-Meta Engagement Reset (Categories of Asks)|🟠 Draft - USAID-Meta Engagement Reset (Categories of Asks)]] — *Policy draft*
+- 2023 · [[Fact Sheet Draft - Information Integrity and Resilience (DRG Global Trends and Technology Team)|🟠 Fact Sheet Draft - Information Integrity and Resilience (DRG Global Trends and Technology Team)]] — *Fact sheet*
+- 2023 · [[IRC Four Streams of Work (Talking Points on Countering Foreign Information Manipulation)|🟠 IRC Four Streams of Work (Talking Points on Countering Foreign Information Manipulation)]] — *Talking points*
 - 15 Feb 2023 · [[Email - Meeting at Meta HQ (Menlo Park, Feb 2023)|🟠 Email - Meeting at Meta HQ (Menlo Park, Feb 2023)]] — *Email thread*
+- 27 Mar 2023 · [[Briefer - AA Schiffer at Internal Webinar on Disinformation as Foreign Malign Influence in E&E and Asia (Mar 2023)|🟠 Briefer - AA Schiffer at Internal Webinar on Disinformation as Foreign Malign Influence in E&E and Asia (Mar 2023)]] — *Briefer*
+- 16 Jun 2023 · [[Draft Typology for USAID Counter-MDM Programs (NORC, Jun 2023)|🟠 Draft Typology for USAID Counter-MDM Programs (NORC, Jun 2023)]] — *Report*
+- 2 Aug 2023 · [[Transcript - IRC Programming Committee, NORC Presentation of IIR Program Review (Aug 2023)|🟠 Transcript - IRC Programming Committee, NORC Presentation of IIR Program Review (Aug 2023)]] — *Meeting notes*
 - 14 Aug 2023 · [[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)|🟠 NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]] — *Report*
 - 14 Nov 2023 · [[Email - Follow-Up Info (Internews Moldova, UK FCDO)|🟠 Email - Follow-Up Info (Internews Moldova, UK FCDO)]] — *Email thread*
+- 28 Nov 2023 · [[Presentation - Lessons from a Stocktaking of USAID-Funded IIR Programs (Tuesday Group, Nov 2023)|🟠 Presentation - Lessons from a Stocktaking of USAID-Funded IIR Programs (Tuesday Group, Nov 2023)]] — *Presentation*
+- 2024 · [[Draft Outline - Information Integrity and Resilience Technical Update (Disinformation Primer Update, 2024)|🟠 Draft Outline - Information Integrity and Resilience Technical Update (Disinformation Primer Update, 2024)]] — *Policy draft*
+- 2024 · [[IIR Primer Section - Regional Best Practices|🟠 IIR Primer Section - Regional Best Practices]] — *Policy draft*
+- 2024 · [[Justification Language - OTI Information Integrity and Resilience Funding Request|🟠 Justification Language - OTI Information Integrity and Resilience Funding Request]] — *Concept note*
+- 2024 · [[Primer - AI, Information Integrity, and Threats to Global Development|🟠 Primer - AI, Information Integrity, and Threats to Global Development]] — *Report*
 - 9 Apr 2024 · [[Readout - DAA Guilarte Meeting with Meta (Apr 2024)|🟠 Readout - DAA Guilarte Meeting with Meta (Apr 2024)]] — *Meeting notes*
+- 23 Oct 2024 · [[DWWU - Launch of the Agency Guidance on Information Integrity and Resilience (Oct 2024)|🟠 DWWU - Launch of the Agency Guidance on Information Integrity and Resilience (Oct 2024)]] — *Notice*
 
 ## Organizations
-- [[Meta|🔵 Meta]] (7)
-- [[Internews|🔵 Internews]] (3)
+- [[Meta|🔵 Meta]] (8)
+- [[Internews|🔵 Internews]] (6)
+- [[NORC at the University of Chicago|🔵 NORC at the University of Chicago]] (5)
+- [[USAID DRG Bureau|🔵 USAID DRG Bureau]] (5)
+- [[USAID Indonesia|🔵 USAID Indonesia]] (4)
+- [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]] (4)
 - [[Love Frankie|🔵 Love Frankie]] (3)
-- [[USAID Indonesia|🔵 USAID Indonesia]] (3)
-- [[NORC at the University of Chicago|🔵 NORC at the University of Chicago]] (2)
 - [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (2)
+- [[USAID Philippines|🔵 USAID Philippines]] (2)
+- [[USAID Europe & Eurasia Bureau|🔵 USAID Europe & Eurasia Bureau]] (2)
+- [[USAID Moldova|🔵 USAID Moldova]] (2)
 - [[State Department Global Engagement Center|🔵 State Department Global Engagement Center]] (1)
-- [[Facebook|📱 Facebook]] (1)
-- [[Ateneo School of Government|🔵 Ateneo School of Government]] (1)
-- [[COMELEC|🔵 COMELEC]] (1)
-- [[USAID Philippines|🔵 USAID Philippines]] (1)
-- [[YouTube|📱 YouTube]] (1)
 
 ## People
+- [[Susan Abbott|🔴 Susan Abbott]] (4)
+- [[Vera Zakem|🔴 Vera Zakem]] (4)
+- [[Shannon Maguire|🔴 Shannon Maguire]] (3)
 - [[Matt Love|🔴 Matt Love]] (3)
+- [[Roman Purici|🔴 Roman Purici]] (3)
 - [[Joshua Machleder|🔴 Joshua Machleder]] (2)
+- [[Dean Jackson|🔴 Dean Jackson]] (2)
+- [[Gerardo Porta|🔴 Gerardo Porta]] (2)
 - [[Ahmad Qisa'i|🔴 Ahmad Qisa'i]] (2)
-- [[Shannon Maguire|🔴 Shannon Maguire]] (1)
-- [[Susan Abbott|🔴 Susan Abbott]] (1)
+- [[Bea Reaud|🔴 Bea Reaud]] (2)
+- [[Kristoffer Svingen|🔴 Kristoffer Svingen]] (2)
 - [[Renée Hendley|🔴 Renée Hendley]] (1)
-- [[Luis Camacho|🔴 Luis Camacho]] (1)
-- [[Rafiq Copeland|🔴 Rafiq Copeland]] (1)
-- [[Dean Jackson|🔴 Dean Jackson]] (1)
-- [[Shanthi Kalathil|🔴 Shanthi Kalathil]] (1)
-- [[Clare Amador|🔴 Clare Amador]] (1)
-- [[Mercy Ria Orca|🔴 Mercy Ria Orca]] (1)
 
 ## Countries
-- [[Indonesia|🟢 Indonesia]] (3)
-- [[Ukraine|🟢 Ukraine]] (2)
+- [[Ukraine|🟢 Ukraine]] (7)
+- [[Indonesia|🟢 Indonesia]] (5)
+- [[Moldova|🟢 Moldova]] (4)
+- [[Georgia|🟢 Georgia]] (4)
+- [[Philippines|🟢 Philippines]] (3)
+- [[Libya|🟢 Libya]] (3)
+- [[Russia|🟢 Russia]] (3)
 - [[Guatemala|🟢 Guatemala]] (2)
-- [[Philippines|🟢 Philippines]] (1)
-- [[Thailand|🟢 Thailand]] (1)
-- [[Jordan|🟢 Jordan]] (1)
-- [[United States|🟢 United States]] (1)
-- [[Georgia|🟢 Georgia]] (1)
-- [[Moldova|🟢 Moldova]] (1)
-- [[Mexico|🟢 Mexico]] (1)
-- [[Honduras|🟢 Honduras]] (1)
-- [[El Salvador|🟢 El Salvador]] (1)
+- [[China|🟢 China]] (2)
+- [[Serbia|🟢 Serbia]] (2)
+- [[Nicaragua|🟢 Nicaragua]] (2)
+- [[Mexico|🟢 Mexico]] (2)
 
 ## Related topics
-- [[Platform Engagement|🟣 Platform Engagement]] (8)
-- [[Independent Media|🟣 Independent Media]] (3)
-- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (2)
-- [[Fact-Checking|🟣 Fact-Checking]] (2)
-- [[Election Integrity|🟣 Election Integrity]] (2)
-- [[Migration & Human Smuggling|🟣 Migration & Human Smuggling]] (2)
-- [[Disinformation Primer|🟣 Disinformation Primer]] (1)
-- [[Gendered Disinformation|🟣 Gendered Disinformation]] (1)
+- [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (10)
+- [[Platform Engagement|🟣 Platform Engagement]] (9)
+- [[Independent Media|🟣 Independent Media]] (8)
+- [[Fact-Checking|🟣 Fact-Checking]] (6)
+- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (4)
+- [[Research & Monitoring|🟣 Research & Monitoring]] (4)
+- [[Disinformation Primer|🟣 Disinformation Primer]] (3)
+- [[Election Integrity|🟣 Election Integrity]] (3)
 
 ## OIG reports
 

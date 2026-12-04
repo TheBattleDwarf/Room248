@@ -3,10 +3,10 @@ cssclasses: ["type-social"]
 type: "social media"
 social_kind: "Platform program"
 country: "United States"
-document_count: 16
+document_count: 17
 map_count: 0
 report_count: 0
-documents: ["[[IFES Presentation - Countering Disinformation, Hate Speech and Incitement During Elections (Asia, Feb 2020)]]", "[[Spreadsheet - Tech and Human Rights Defenders Mapping (Working Draft 1)]]", "[[Spreadsheet - Tech and Human Rights Defenders Mapping (Working Draft)]]", "[[Email - Canceled- Meta and USAID re Trusted Partners Program]]", "[[Email - Re- Trusted Partners (Meta One-Pager, Mar 2022)]]", "[[Invitation - USAID and Meta re Trusted Partners and Ukraine (Mar 2022)]]", "[[Email - Re- Thanks! (Meta LatAm and AA Escobari, Apr 2022)]]", "[[Email - Potential Synergies with YouTube (Internews RDMA Pitch)]]", "[[Email - META-FB Points of Contact and Trainings (Nicaragua)]]", "[[Draft - USAID-Meta Engagement Reset (Categories of Asks)]]", "[[Email - Follow Up on Trusted Partners Program (Aug 2023)]]", "[[Briefer - ATA Round Table on Belarusian Media and US Tech Platforms]]", "[[Email - Follow-Up Info (Internews Moldova, UK FCDO)]]", "[[Readout - DAA Guilarte Meeting with Meta (Apr 2024)]]", "[[Email - Follow-Up on Meta TPP Internews Report (GC Caution)]]", "[[Email - Re- TPP Response (No Further Meta Engagement, May 2024)]]"]
+documents: ["[[IFES Presentation - Countering Disinformation, Hate Speech and Incitement During Elections (Asia, Feb 2020)]]", "[[Spreadsheet - Tech and Human Rights Defenders Mapping (Working Draft 1)]]", "[[Spreadsheet - Tech and Human Rights Defenders Mapping (Working Draft)]]", "[[Email - Canceled- Meta and USAID re Trusted Partners Program]]", "[[Email - Re- Trusted Partners (Meta One-Pager, Mar 2022)]]", "[[Invitation - USAID and Meta re Trusted Partners and Ukraine (Mar 2022)]]", "[[Email - Re- Thanks! (Meta LatAm and AA Escobari, Apr 2022)]]", "[[Email - Potential Synergies with YouTube (Internews RDMA Pitch)]]", "[[Email - META-FB Points of Contact and Trainings (Nicaragua)]]", "[[Draft - USAID-Meta Engagement Reset (Categories of Asks)]]", "[[Email - Follow Up on Trusted Partners Program (Aug 2023)]]", "[[Briefer - ATA Round Table on Belarusian Media and US Tech Platforms]]", "[[Email - Follow-Up Info (Internews Moldova, UK FCDO)]]", "[[Draft - IIR Mission Guidance, Trust & Safety Section]]", "[[Readout - DAA Guilarte Meeting with Meta (Apr 2024)]]", "[[Email - Follow-Up on Meta TPP Internews Report (GC Caution)]]", "[[Email - Re- TPP Response (No Further Meta Engagement, May 2024)]]"]
 mind_maps: []
 reports: []
 tags: ["social-media", "social-media/program", "social-media/platform-program"]
@@ -16,13 +16,13 @@ compiled: "2026-11-29"
 
 # 📱 Meta Trusted Partner Program
 
-> Platform program, United States. Referenced in 16 documents. Meta's channel for vetted civil society groups to report harmful content and account problems. Also called the Trusted Partners Program and Trusted Partner Network.
+> Platform program, United States. Referenced in 17 documents. Meta's channel for vetted civil society groups to report harmful content and account problems. Also called the Trusted Partners Program and Trusted Partner Network.
 
 | Field | Value |
 |---|---|
 | Kind | Platform program |
 | Country | [[United States|🟢 United States]] |
-| Documents | 16 |
+| Documents | 17 |
 | Mind maps | 0 |
 | Reports | 0 |
 
@@ -57,6 +57,8 @@ Each entry shows the number of matches and the first matching passage.
     - *…ck to Meta for further review. Meanwhile, USAID/Belarus can work with the Press Council and Internews, one of Meta’s Trusted Partners, to get their “inclusion list” of independent media outlets (originally developed for “Ads for News”) admitte…*
 - 14 Nov 2023 · [[Email - Follow-Up Info (Internews Moldova, UK FCDO)|🟠 Email - Follow-Up Info (Internews Moldova, UK FCDO)]] — 3 matches
     - *…literacy infographic, media legislation recommendations, and Internews' report 'Safety at Stake: How to Save Meta's Trusted Partner Program'. ## Extracted text — Page 1 · OCR — RE: Follow-up info @fcdo.gov.uk Alina Terentii Tuesday, Nove…*
+- 2024 · [[Draft - IIR Mission Guidance, Trust & Safety Section|🟠 Draft - IIR Mission Guidance, Trust & Safety Section]] — 1 match
+    - *…roups have documented a significant increase in hate speech and information integrity issues on the platform. Meta’s Trusted Partners Program is another highprofile example of the challenges trust and safety efforts face. This program enables…*
 - 9 Apr 2024 · [[Readout - DAA Guilarte Meeting with Meta (Apr 2024)|🟠 Readout - DAA Guilarte Meeting with Meta (Apr 2024)]] — 1 match
     - *…everal months ago we received a briefing by Internews regarding their report on the challenges related to the Trusted Partners Program. Could you talk about those and how you are addressing them? ● Referenced challenges related to staffing in t…*
 - 30 Apr 2024 · [[Email - Follow-Up on Meta TPP Internews Report (GC Caution)|🟠 Email - Follow-Up on Meta TPP Internews Report (GC Caution)]] — 10 matches

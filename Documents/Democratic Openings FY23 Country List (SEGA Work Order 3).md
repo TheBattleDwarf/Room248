@@ -16,8 +16,8 @@ compiled: "2026-11-27"
 mind_maps: ["[[Black Rock]]"]
 universities: ["[[Massachusetts Institute of Technology]]", "[[Princeton University]]", "[[Stanford University]]", "[[University of Cambridge]]", "[[University of Gothenburg]]", "[[University of Oklahoma]]", "[[University of Oxford]]", "[[Yale University]]"]
 states: ["[[Texas]]", "[[Washington, D.C.]]"]
-financial_institutions: ["[[1Malaysia Development Berhad]]", "[[African Development Bank]]", "[[International Monetary Fund]]", "[[World Bank]]"]
 media: ["[[Reuters]]", "[[The Economist]]", "[[The Washington Post]]"]
+financial_institutions: ["[[1Malaysia Development Berhad]]", "[[African Development Bank]]", "[[International Monetary Fund]]", "[[World Bank]]"]
 ---
 
 # 🟠 Democratic Openings FY23 Country List (SEGA Work Order 3)
@@ -50,11 +50,11 @@ media: ["[[Reuters]]", "[[The Economist]]", "[[The Washington Post]]"]
 ## U.S. states
 [[Texas|🗽 Texas]], [[Washington, D.C.|🗽 Washington, D.C.]]
 
-## Financial institutions
-[[1Malaysia Development Berhad|🏦 1Malaysia Development Berhad]], [[African Development Bank|🏦 African Development Bank]], [[International Monetary Fund|🏦 International Monetary Fund]], [[World Bank|🏦 World Bank]]
-
 ## Media
 [[Reuters|📰 Reuters]], [[The Economist|📰 The Economist]], [[The Washington Post|📰 The Washington Post]]
+
+## Financial institutions
+[[1Malaysia Development Berhad|🏦 1Malaysia Development Berhad]], [[African Development Bank|🏦 African Development Bank]], [[International Monetary Fund|🏦 International Monetary Fund]], [[World Bank|🏦 World Bank]]
 
 ## Original document
 ![[_Sources/PDFs/wo-2-democratic-openings-fy-23-country-list-2023-01-10-b97d7fc59a9e.pdf#height=700]]

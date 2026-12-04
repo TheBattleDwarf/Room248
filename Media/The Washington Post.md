@@ -3,10 +3,10 @@ cssclasses: ["type-media"]
 type: "media"
 media_kind: "News outlet"
 country: "United States"
-document_count: 8
+document_count: 9
 map_count: 3
 report_count: 1
-documents: ["[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Email - Exploring Collaboration with FB (ASOG, July 27)]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Talking Points - Injunction and Content Moderation (for Committee Staff)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]]"]
+documents: ["[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Email - Exploring Collaboration with FB (ASOG, July 27)]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Talking Points - Injunction and Content Moderation (for Committee Staff)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Email - Re- GC Guidance on Communications with Social Media Companies (Oct 2023)]]", "[[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]]"]
 mind_maps: ["[[ERIC]]", "[[GA VOTE FRAUD Update]]", "[[Solar Winds]]"]
 reports: ["[[SILVER LAKE Outline (Solar Winds Map Export)]]"]
 domains: ["washingtonpost.com"]
@@ -17,14 +17,14 @@ compiled: "2026-11-28"
 
 # 📰 The Washington Post
 
-> News outlet, United States. Referenced in 8 documents, 3 mind maps and 1 report.
+> News outlet, United States. Referenced in 9 documents, 3 mind maps and 1 report.
 
 | Field | Value |
 |---|---|
 | Kind | News outlet |
 | Country | [[United States|🟢 United States]] |
 | Web domains matched | `washingtonpost.com` |
-| Documents | 8 |
+| Documents | 9 |
 | Mind maps | 3 |
 | Reports | 1 |
 
@@ -47,6 +47,8 @@ Each entry shows the number of matches and the first matching passage. Matches i
     - *…icating about content moderation after the Missouri v. Biden injunction: 'keep it factual, keep it out of the Washington Post', avoid buzzwords and DoD-style threat language in Congressional notifications, stay viewpoint-neutral under…*
 - 10 Jan 2023 · [[Democratic Openings FY23 Country List (SEGA Work Order 3)|🟠 Democratic Openings FY23 Country List (SEGA Work Order 3)]] — 1 match
     - *…/www.britannica.com/place/Benin/History. See also https://www.ajol.info/index.php/ijah/article/view/152314 58 https://www.washingtonpost.com/world/africa/an-african-country-reckons-with-its-history-of-sellingslaves/2018/01/29/5234f5aa-ff9a-11e7-86b9-…*
+- 21 Oct 2023 · [[Email - Re- GC Guidance on Communications with Social Media Companies (Oct 2023)|🟠 Email - Re- GC Guidance on Communications with Social Media Companies (Oct 2023)]] — 1 match
+    - *…communications regarding content moderation and disinformation. Chairman Jordan's letter was picked up by the Washington Post (9/23 article) and a few other news outlets. LPA is working with GC on a coordinated approach for addressing…*
 - 22 Nov 2024 · [[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID|🟠 FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]] — 1 match
     - *…ice Agency) ● Islamic Republic News Agency ● ABNA News Agency ● Yemen Press Agency National News Sites: ● The Washington Post ● ABC News Analysis of IM Spread: According to analysts findings, the disinformation campaign's primary tacti…*
 

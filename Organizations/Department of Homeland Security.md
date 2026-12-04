@@ -2,9 +2,9 @@
 cssclasses: ["type-org"]
 type: "organization"
 category: "US Government"
-document_count: 2
-first_seen: "2022-10-07"
-last_seen: "2022-12-07"
+document_count: 7
+first_seen: "2022-03-01"
+last_seen: "2024-05"
 tags: ["organization", "us-government", "map/va-elections", "oig/doj-ms13-arrest", "oig/oes-q2-2026"]
 oig_reports: ["[[DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]]"]
 compiled: "2026-11-27"
@@ -18,53 +18,69 @@ mind_maps: ["[[VA Elections]]"]
 | Field | Value |
 |---|---|
 | Category | US Government |
-| Documents | 2 |
-| Date range | 7 Oct 2022 – 7 Dec 2022 |
+| Documents | 7 |
+| Date range | 1 Mar 2022 – May 2024 |
 
 ## Documents
+- 1 Mar 2022 · [[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)|🟠 Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]] — *Briefer*
+- 6 Jun 2022 · [[Chat - Vera Zakem and Johnny Walsh (Naming and Announcing the Council, Jun 2022)|🟠 Chat - Vera Zakem and Johnny Walsh (Naming and Announcing the Council, Jun 2022)]] — *Chat log*
+- Aug 2022 · [[White Paper for the NSC - USAID's Efforts and Activities to Address Mis-Dis-Mal-Information (2022)|🟠 White Paper for the NSC - USAID's Efforts and Activities to Address Mis-Dis-Mal-Information (2022)]] — *Policy draft*
+- 12 Sep 2022 · [[Email - Isobel Chat (DA Coleman Backs Fast-Tracking the IR Council, Sep 2022)|🟠 Email - Isobel Chat (DA Coleman Backs Fast-Tracking the IR Council, Sep 2022)]] — *Email thread*
 - 7 Oct 2022 · [[Email - You May Be Interested (OSTP on Negative Attention to MDM Research)|🟠 Email - You May Be Interested (OSTP on Negative Attention to MDM Research)]] — *Email thread*
 - 7 Dec 2022 · [[Alphabet Global Election Protection - Lessons Learned Brief (Dec 2022)|🟠 Alphabet Global Election Protection - Lessons Learned Brief (Dec 2022)]] — *Meeting notes*
+- May 2024 · [[Read-Ahead - U.S. Government Approach to Countering Foreign Information Manipulation (Quad Working Group, May 2024)|🟠 Read-Ahead - U.S. Government Approach to Countering Foreign Information Manipulation (Quad Working Group, May 2024)]] — *Briefer*
 
 ## People in the same documents
-- [[Vera Zakem|🔴 Vera Zakem]] (2)
-- [[Meral Karan|🔴 Meral Karan]] (1)
+- [[Johnny Walsh|🔴 Johnny Walsh]] (4)
+- [[Vera Zakem|🔴 Vera Zakem]] (4)
+- [[Isobel Coleman|🔴 Isobel Coleman]] (2)
+- [[Meral Karan|🔴 Meral Karan]] (2)
+- [[Diana Parzik|🔴 Diana Parzik]] (2)
+- [[Jon Finer|🔴 Jon Finer]] (1)
+- [[Liz Sherwood-Randall|🔴 Liz Sherwood-Randall]] (1)
+- [[Maany Peyvan|🔴 Maany Peyvan]] (1)
+- [[Rob Berschinski|🔴 Rob Berschinski]] (1)
+- [[Samantha Power|🔴 Samantha Power]] (1)
+- [[David Black|🔴 David Black]] (1)
+- [[Michele Sumilas|🔴 Michele Sumilas]] (1)
+- [[Laura McKechnie|🔴 Laura McKechnie]] (1)
+- [[Lauren Kirby|🔴 Lauren Kirby]] (1)
 - [[Jennifer Roberts|🔴 Jennifer Roberts]] (1)
-- [[Christopher Runyan|🔴 Christopher Runyan]] (1)
-- [[Diana Parzik|🔴 Diana Parzik]] (1)
-- [[Johnny Walsh|🔴 Johnny Walsh]] (1)
-- [[Susan Abbott|🔴 Susan Abbott]] (1)
-- [[Kate Starbird|🔴 Kate Starbird]] (1)
-- [[Laurie Richardson|🔴 Laurie Richardson]] (1)
-- [[Shane Huntley|🔴 Shane Huntley]] (1)
-- [[Josh Blumenfeld|🔴 Josh Blumenfeld]] (1)
-- [[Connie LaRossa|🔴 Connie LaRossa]] (1)
-- [[David Lopez|🔴 David Lopez]] (1)
-- [[Ria Strasser-Galvis|🔴 Ria Strasser-Galvis]] (1)
-- [[Michael Maffei|🔴 Michael Maffei]] (1)
 
 ## Related organizations
+- [[National Security Council|🔵 National Security Council]] (3)
+- [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]] (3)
+- [[State Department Global Engagement Center|🔵 State Department Global Engagement Center]] (3)
+- [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (3)
+- [[State Department|🔵 State Department]] (2)
+- [[White House|🔵 White House]] (1)
+- [[USAID Bureau for Legislative and Public Affairs|🔵 USAID Bureau for Legislative and Public Affairs]] (1)
+- [[US Congress|🔵 US Congress]] (1)
 - [[White House Office of Science and Technology Policy|🔵 White House Office of Science and Technology Policy]] (1)
 - [[CISA|🔵 CISA]] (1)
-- [[National Science Foundation|🔵 National Science Foundation]] (1)
-- [[Election Integrity Partnership|🔵 Election Integrity Partnership]] (1)
-- [[University of Washington|🔵 University of Washington]] (1)
-- [[Alphabet|🔵 Alphabet]] (1)
-- [[Google|🔵 Google]] (1)
-- [[YouTube|📱 YouTube]] (1)
-- [[Google Threat Analysis Group|🔵 Google Threat Analysis Group]] (1)
-- [[State Department Global Engagement Center|🔵 State Department Global Engagement Center]] (1)
 
 ## Countries
-- [[United States|🟢 United States]] (2)
+- [[United States|🟢 United States]] (4)
+- [[Russia|🟢 Russia]] (2)
+- [[Ukraine|🟢 Ukraine]] (1)
+- [[Australia|🟢 Australia]] (1)
+- [[India|🟢 India]] (1)
+- [[Japan|🟢 Japan]] (1)
+- [[Mali|🟢 Mali]] (1)
+- [[China|🟢 China]] (1)
+- [[Iran|🟢 Iran]] (1)
 
 ## Topics
+- [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (5)
+- [[Interagency Coordination|🟣 Interagency Coordination]] (4)
+- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (4)
+- [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (3)
+- [[Platform Engagement|🟣 Platform Engagement]] (2)
+- [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (2)
 - [[Election Integrity|🟣 Election Integrity]] (2)
-- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
+- [[Content Moderation|🟣 Content Moderation]] (1)
+- [[Disinformation Primer|🟣 Disinformation Primer]] (1)
 - [[Research & Monitoring|🟣 Research & Monitoring]] (1)
-- [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]] (1)
-- [[Platform Engagement|🟣 Platform Engagement]] (1)
-- [[Interagency Coordination|🟣 Interagency Coordination]] (1)
-- [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (1)
 
 ## Mind maps
 - [[VA Elections|⚪ VA Elections]]

@@ -6,10 +6,10 @@ state_name: "Virginia"
 postal_code: "VA"
 region: "South"
 country: "[[United States]]"
-document_count: 1
+document_count: 2
 map_count: 2
 report_count: 1
-documents: ["[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]"]
+documents: ["[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[Email - Invitation to IFES Participatory Learning Event on the Chain of Harm (Jan 2024)]]"]
 mind_maps: ["[[ERIC]]", "[[VA Elections]]"]
 reports: ["[[Report 211220 - Possible CHICOM Intentions in the USA]]"]
 universities: ["[[College of William & Mary]]", "[[University of Virginia]]", "[[Washington and Lee University]]"]
@@ -20,7 +20,7 @@ compiled: "2026-11-28"
 
 # 🗽 Virginia
 
-> U.S. state (South). Referenced in 1 document, 2 mind maps and 1 report.
+> U.S. state (South). Referenced in 2 documents, 2 mind maps and 1 report.
 
 | Field | Value |
 |---|---|
@@ -28,7 +28,7 @@ compiled: "2026-11-28"
 | Kind | U.S. state |
 | Census region | South |
 | Postal code | VA |
-| Documents | 1 |
+| Documents | 2 |
 | Mind maps | 2 |
 | Reports | 1 |
 
@@ -42,6 +42,8 @@ Each entry shows the number of matches and the first matching passage. Matches i
 
 - 22 Oct 2021 · [[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)|🟠 IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]] — 1 match
     - *…: Developing a Holistic Exposure and Adaptation Testing (HEAT) Process for Election Management Bodies, IFES, (Arlington, VA: 2018) 33 United Nations General Assembly, Guidelines for the Regulation of Computerized Data Files, 14 Decem…*
+- 4 Jan 2024 · [[Email - Invitation to IFES Participatory Learning Event on the Chain of Harm (Jan 2024)|🟠 Email - Invitation to IFES Participatory Learning Event on the Chain of Harm (Jan 2024)]] — 1 match
+    - *…pecialist, Social Media and Disinformation International Foundation for Electoral Systems 2011 Crystal Drive, Arlington, VA, USA 22202 / / @IFES1987 Together we build resilient democracies that deliver for all. CONFIDENTIALITY NOTICE…*
 
 ### Mind maps
 

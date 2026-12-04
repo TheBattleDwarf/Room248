@@ -1,7 +1,7 @@
 ---
 cssclasses: ["type-topic"]
 type: "topic"
-document_count: 13
+document_count: 14
 tags: ["topic"]
 compiled: "2026-11-27"
 ---
@@ -10,13 +10,14 @@ compiled: "2026-11-27"
 
 > COVID-19 and vaccine information campaigns, often in partnership with Facebook/WhatsApp.
 
-**13 documents**, 2021 – 16 Nov 2021
+**14 documents**, 2021 – 16 Nov 2021
 
 ## Documents (chronological)
 - 2021 · [[Concept Note - COVID-19 Vaccine Information via Facebook and WhatsApp|🟠 Concept Note - COVID-19 Vaccine Information via Facebook and WhatsApp]] — *Concept note*
 - 26 Apr 2021 · [[Email - Connecting the Dots between FB US Policy Team and USAID (India COVID)|🟠 Email - Connecting the Dots between FB US Policy Team and USAID (India COVID)]] — *Email thread*
 - 26 Apr 2021 · [[Email - USAID and WhatsApp (Business API Partnership)|🟠 Email - USAID and WhatsApp (Business API Partnership)]] — *Email thread*
 - Jun 2021 · [[One-Pager - UNICEF India COVID-19 Risk Communication and Community Engagement|🟠 One-Pager - UNICEF India COVID-19 Risk Communication and Community Engagement]] — *Concept note*
+- 1 Jun 2021 · [[USAID Feedback for the Information Integrity & Resilience IPC (Jun 2021)|🟠 USAID Feedback for the Information Integrity & Resilience IPC (Jun 2021)]] — *Briefer*
 - 8 Jun 2021 · [[Email - Time to Chat with USAID re COVID Response|🟠 Email - Time to Chat with USAID re COVID Response]] — *Email thread*
 - 9 Jun 2021 · [[Email - FB-USAID COVID Response Discussion (India)|🟠 Email - FB-USAID COVID Response Discussion (India)]] — *Email thread*
 - 15 Jun 2021 · [[Email - Alliance for Advancing Health Online (Facebook, June 15)|🟠 Email - Alliance for Advancing Health Online (Facebook, June 15)]] — *Email thread*
@@ -34,12 +35,12 @@ compiled: "2026-11-27"
 - [[WhatsApp|📱 WhatsApp]] (3)
 - [[WHO|🔵 WHO]] (2)
 - [[White House|🔵 White House]] (2)
+- [[CDC|🔵 CDC]] (2)
 - [[USAID India|🔵 USAID India]] (2)
 - [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (2)
 - [[USAID Asia Bureau|🔵 USAID Asia Bureau]] (1)
-- [[CDC|🔵 CDC]] (1)
 - [[USAID Office of the Chief Information Officer|🔵 USAID Office of the Chief Information Officer]] (1)
-- [[Samhita Collective Good Foundation|🔵 Samhita Collective Good Foundation]] (1)
+- [[State Department|🔵 State Department]] (1)
 
 ## People
 - [[Joshua Machleder|🔴 Joshua Machleder]] (2)
@@ -63,3 +64,6 @@ compiled: "2026-11-27"
 ## Related topics
 - [[Platform Engagement|🟣 Platform Engagement]] (10)
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (4)
+- [[Fact-Checking|🟣 Fact-Checking]] (1)
+- [[Interagency Coordination|🟣 Interagency Coordination]] (1)
+- [[Health Information|🟣 Health Information]] (1)

@@ -1,7 +1,7 @@
 ---
 cssclasses: ["type-topic"]
 type: "topic"
-document_count: 35
+document_count: 48
 tags: ["topic"]
 compiled: "2026-11-27"
 ---
@@ -10,7 +10,7 @@ compiled: "2026-11-27"
 
 > Support for independent and exiled media (Belarus, Russia, Ukraine, Southeast Asia, Central America), including monetization and platform access.
 
-**35 documents**, 21 Jun 2021 – 14 Feb 2024
+**48 documents**, 21 Jun 2021 – 30 Sep 2024
 
 ## Documents (chronological)
 - 21 Jun 2021 · [[Email - Question about Belarus (ePramova Facebook Restriction)|🟠 Email - Question about Belarus (ePramova Facebook Restriction)]] — *Email thread*
@@ -31,72 +31,85 @@ compiled: "2026-11-27"
 - 23 Sep 2022 · [[Email - META-FB Points of Contact and Trainings (Nicaragua)|🟠 Email - META-FB Points of Contact and Trainings (Nicaragua)]] — *Email thread*
 - 23 Sep 2022 · [[Email - Potential Synergies with YouTube (Internews Budget Questions, Sept 23)|🟠 Email - Potential Synergies with YouTube (Internews Budget Questions, Sept 23)]] — *Email thread*
 - 6 Oct 2022 · [[Email - Proposed Libyan Training Participants (Facebook Training)|🟠 Email - Proposed Libyan Training Participants (Facebook Training)]] — *Email thread*
+- 16 Nov 2022 · [[Email - Re- ACTION- Strategic Comms for Bright Spots (Zambia, Nov 2022)|🟠 Email - Re: ACTION: Strategic Comms for Bright Spots (Zambia, Nov 2022)]] — *Email thread*
 - 20 Dec 2022 · [[Email - Making a Connection- MIC and Meta (Caribbean)|🟠 Email - Making a Connection: MIC and Meta (Caribbean)]] — *Email thread*
 - 22 Dec 2022 · [[Email - YouTube-NSC Sync on Russia (Demonetization)|🟠 Email - YouTube-NSC Sync on Russia (Demonetization)]] — *Email thread*
 - 2023 · [[Big Tech Engagement Action Plan (Russia)|🟠 Big Tech Engagement Action Plan (Russia)]] — *Policy draft*
+- 2023 · [[Fact Sheet Draft - Information Integrity and Resilience (DRG Global Trends and Technology Team)|🟠 Fact Sheet Draft - Information Integrity and Resilience (DRG Global Trends and Technology Team)]] — *Fact sheet*
 - 8 May 2023 · [[Email - Meta Follow-Up on Belarus (Thank You and Next Steps)|🟠 Email - Meta Follow-Up on Belarus (Thank You and Next Steps)]] — *Email thread*
+- 16 Jun 2023 · [[Draft Typology for USAID Counter-MDM Programs (NORC, Jun 2023)|🟠 Draft Typology for USAID Counter-MDM Programs (NORC, Jun 2023)]] — *Report*
 - 20 Jun 2023 · [[E&E Response on Tech Sanctions Affecting Russian Civil Society (June 2023)|🟠 E&E Response on Tech Sanctions Affecting Russian Civil Society (June 2023)]] — *Memo*
 - 7 Jul 2023 · [[NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)|🟠 NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)]] — *Report*
+- Aug 2023 · [[Presentation - Zinc Network's Approach to Information Integrity (Aug 2023)|🟠 Presentation - Zinc Network's Approach to Information Integrity (Aug 2023)]] — *Presentation*
+- 2 Aug 2023 · [[Transcript - IRC Programming Committee, NORC Presentation of IIR Program Review (Aug 2023)|🟠 Transcript - IRC Programming Committee, NORC Presentation of IIR Program Review (Aug 2023)]] — *Meeting notes*
 - 14 Aug 2023 · [[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)|🟠 NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]] — *Report*
+- 30 Aug 2023 · [[Transcript - IRC Programming Committee, Information Ecosystems Infographic (TAI, Aug 2023)|🟠 Transcript - IRC Programming Committee, Information Ecosystems Infographic (TAI, Aug 2023)]] — *Meeting notes*
+- 6 Sep 2023 · [[Talking Points - NORC Program Review Findings for Vera Zakem at OGP Conference (Sep 2023)|🟠 Talking Points - NORC Program Review Findings for Vera Zakem at OGP Conference (Sep 2023)]] — *Talking points*
 - 8 Sep 2023 · [[Briefer - ATA Round Table on Belarusian Media and US Tech Platforms|🟠 Briefer - ATA Round Table on Belarusian Media and US Tech Platforms]] — *Briefer*
+- 13 Sep 2023 · [[Email - Reminder, Alasdair Stuart from BBC Media Action at IRC Programming Committee (Sep 2023)|🟠 Email - Reminder, Alasdair Stuart from BBC Media Action at IRC Programming Committee (Sep 2023)]] — *Email thread*
 - 14 Nov 2023 · [[Email - Follow-Up Info (Internews Moldova, UK FCDO)|🟠 Email - Follow-Up Info (Internews Moldova, UK FCDO)]] — *Email thread*
+- 28 Nov 2023 · [[Presentation - Lessons from a Stocktaking of USAID-Funded IIR Programs (Tuesday Group, Nov 2023)|🟠 Presentation - Lessons from a Stocktaking of USAID-Funded IIR Programs (Tuesday Group, Nov 2023)]] — *Presentation*
+- 2024 · [[IIR Primer Section - Regional Best Practices|🟠 IIR Primer Section - Regional Best Practices]] — *Policy draft*
 - Jan 2024 · [[Belarusian Independent Media and BigTech - Briefing Paper (Jan 2024)|🟠 Belarusian Independent Media and BigTech - Briefing Paper (Jan 2024)]] — *Report*
 - Jan 2024 · [[YouTube Meeting Follow-Up - Belarusian Language Support|🟠 YouTube Meeting Follow-Up - Belarusian Language Support]] — *Talking points*
 - 11 Jan 2024 · [[Email - Meeting Request- Administrator Power and YouTube CEO Neal Mohan at Davos|🟠 Email - Meeting Request: Administrator Power and YouTube CEO Neal Mohan at Davos]] — *Email thread*
 - 12 Jan 2024 · [[Input Request - A-AID Meeting with YouTube CEO at Davos 2024|🟠 Input Request - A-AID Meeting with YouTube CEO at Davos 2024]] — *Talking points*
 - 21 Jan 2024 · [[Readout - A-AID Meeting with YouTube CEO Neal Mohan (Davos 2024)|🟠 Readout - A-AID Meeting with YouTube CEO Neal Mohan (Davos 2024)]] — *Meeting notes*
 - 14 Feb 2024 · [[Email - Ads for Belarusian CSOs and Media and YouTube Issue|🟠 Email - Ads for Belarusian CSOs and Media and YouTube Issue]] — *Email thread*
+- May 2024 · [[Trip Report - Vera Zakem to Serbia and Kosovo (2024)|🟠 Trip Report - Vera Zakem to Serbia and Kosovo (2024)]] — *Report*
+- 5 Jun 2024 · [[Email - My Trip Report to Serbia and Kosovo (Jun 2024)|🟠 Email - My Trip Report to Serbia and Kosovo (Jun 2024)]] — *Email thread*
+- 30 Sep 2024 · [[Email - Belarus Social Media Monitoring Disinformation Report (Jul-Aug 2024)|🟠 Email - Belarus Social Media Monitoring Disinformation Report (Jul-Aug 2024)]] — *Email thread*
 - Undated · [[Fact Sheet - Anti-Viral Media Squad (Moldova)|🟠 Fact Sheet - Anti-Viral Media Squad (Moldova)]] — *Fact sheet*
 - Undated · [[Fact Sheet - Friend or Foe- Algorithms' Impact on Media and HRDs (Kenya)|🟠 Fact Sheet - Friend or Foe? Algorithms' Impact on Media and HRDs (Kenya)]] — *Fact sheet*
 
 ## Organizations
 - [[YouTube|📱 YouTube]] (18)
+- [[Internews|🔵 Internews]] (16)
 - [[Google|🔵 Google]] (14)
-- [[Internews|🔵 Internews]] (13)
 - [[Meta|🔵 Meta]] (10)
 - [[USAID RDMA|🔵 USAID RDMA]] (7)
+- [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (6)
+- [[NORC at the University of Chicago|🔵 NORC at the University of Chicago]] (6)
 - [[USAID OTI|🔵 USAID OTI]] (5)
-- [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (5)
 - [[USAID LAC Bureau|🔵 USAID LAC Bureau]] (5)
 - [[Facebook|📱 Facebook]] (4)
-- [[Twitter|📱 Twitter]] (2)
-- [[National Security Council|🔵 National Security Council]] (2)
-- [[Apple|🔵 Apple]] (2)
+- [[USAID Europe & Eurasia Bureau|🔵 USAID Europe & Eurasia Bureau]] (4)
+- [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]] (4)
 
 ## People
-- [[Vera Zakem|🔴 Vera Zakem]] (15)
-- [[Samantha Power|🔴 Samantha Power]] (11)
-- [[Joshua Machleder|🔴 Joshua Machleder]] (7)
+- [[Vera Zakem|🔴 Vera Zakem]] (19)
+- [[Samantha Power|🔴 Samantha Power]] (12)
+- [[Joshua Machleder|🔴 Joshua Machleder]] (8)
 - [[Josh Blumenfeld|🔴 Josh Blumenfeld]] (7)
+- [[Amy Malessa|🔴 Amy Malessa]] (7)
 - [[Johnny Walsh|🔴 Johnny Walsh]] (6)
-- [[Amy Malessa|🔴 Amy Malessa]] (5)
+- [[Susan Abbott|🔴 Susan Abbott]] (6)
+- [[Shannon Maguire|🔴 Shannon Maguire]] (5)
 - [[Adam Siegel|🔴 Adam Siegel]] (4)
 - [[Nils Mueller|🔴 Nils Mueller]] (4)
-- [[Neal Mohan|🔴 Neal Mohan]] (4)
-- [[Susan Wojcicki|🔴 Susan Wojcicki]] (3)
-- [[Cara Thanassi|🔴 Cara Thanassi]] (3)
-- [[Greg Kehailia|🔴 Greg Kehailia]] (2)
+- [[Bea Reaud|🔴 Bea Reaud]] (4)
+- [[Ulvi Ismayil|🔴 Ulvi Ismayil]] (4)
 
 ## Countries
-- [[Belarus|🟢 Belarus]] (11)
-- [[Ukraine|🟢 Ukraine]] (10)
-- [[Russia|🟢 Russia]] (8)
+- [[Ukraine|🟢 Ukraine]] (13)
+- [[Belarus|🟢 Belarus]] (12)
+- [[Russia|🟢 Russia]] (12)
 - [[Thailand|🟢 Thailand]] (7)
-- [[Moldova|🟢 Moldova]] (6)
+- [[Moldova|🟢 Moldova]] (7)
+- [[Georgia|🟢 Georgia]] (4)
+- [[Serbia|🟢 Serbia]] (4)
+- [[Libya|🟢 Libya]] (3)
 - [[Philippines|🟢 Philippines]] (2)
+- [[Indonesia|🟢 Indonesia]] (2)
 - [[Honduras|🟢 Honduras]] (2)
 - [[Poland|🟢 Poland]] (2)
-- [[Lithuania|🟢 Lithuania]] (2)
-- [[Cambodia|🟢 Cambodia]] (1)
-- [[Indonesia|🟢 Indonesia]] (1)
-- [[Vietnam|🟢 Vietnam]] (1)
 
 ## Related topics
 - [[Platform Engagement|🟣 Platform Engagement]] (30)
-- [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]] (7)
+- [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (9)
+- [[Research & Monitoring|🟣 Research & Monitoring]] (9)
+- [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]] (8)
+- [[Media & Digital Literacy|🟣 Media & Digital Literacy]] (8)
 - [[Tech Sanctions & Access|🟣 Tech Sanctions & Access]] (7)
+- [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]] (5)
 - [[Human Rights Defenders & Civic Space|🟣 Human Rights Defenders & Civic Space]] (5)
-- [[Advertising & Demonetization|🟣 Advertising & Demonetization]] (5)
-- [[Election Integrity|🟣 Election Integrity]] (4)
-- [[Content Moderation|🟣 Content Moderation]] (3)
-- [[Media & Digital Literacy|🟣 Media & Digital Literacy]] (3)

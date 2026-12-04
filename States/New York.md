@@ -6,10 +6,10 @@ state_name: "New York"
 postal_code: "NY"
 region: "Northeast"
 country: "[[United States]]"
-document_count: 2
+document_count: 4
 map_count: 4
 report_count: 4
-documents: ["[[Email - Communications Training with YouTube (LAC)]]", "[[Session Design - Democracy and Anticorruption- Backsliding and Opportunities (MD Conference)]]"]
+documents: ["[[Email - Communications Training with YouTube (LAC)]]", "[[Session Design - Democracy and Anticorruption- Backsliding and Opportunities (MD Conference)]]", "[[BCL - Vera Zakem Meeting with GEC Special Envoy Jamie Rubin (Sep 2023)]]", "[[Briefer - Administrator Power at IRC Senior-Level Meeting and IIR Guidance Launch (Jul 2024)]]"]
 mind_maps: ["[[China Entrepreneur Club AKA China Inc]]", "[[Dominion Software Systems 7]]", "[[GA VOTE FRAUD Update]]", "[[Solar Winds]]"]
 reports: ["[[China Entrepreneur Club Member Brochure]]", "[[SILVER LAKE Outline (Solar Winds Map Export)]]", "[[Report 291220 - China Entrepreneur Club]]", "[[T-REP 001-301220 - Biden Family and China Entrepreneur Club Ties]]"]
 universities: ["[[Barnard College]]", "[[Columbia University]]", "[[Cornell University]]", "[[Fordham University]]", "[[Iona College]]", "[[New York University]]", "[[SUNY Maritime College]]"]
@@ -21,7 +21,7 @@ compiled: "2026-11-28"
 
 # 🗽 New York
 
-> U.S. state (Northeast). Referenced in 2 documents, 4 mind maps and 4 reports.
+> U.S. state (Northeast). Referenced in 4 documents, 4 mind maps and 4 reports.
 
 | Field | Value |
 |---|---|
@@ -29,7 +29,7 @@ compiled: "2026-11-28"
 | Kind | U.S. state |
 | Census region | Northeast |
 | Postal code | NY |
-| Documents | 2 |
+| Documents | 4 |
 | Mind maps | 4 |
 | Reports | 4 |
 
@@ -45,6 +45,10 @@ Each entry shows the number of matches and the first matching passage. Matches i
     - *…hey can better use the platform. We recently hosted all US Senate Press Secretaries for a similar training in New York. Looking forward to connecting. Many thanks, Josh On Thu, Jul 28, 2022 at 9:37 AM Chelsea Milko \<cmilko@usai…*
 - 25 Oct 2022 · [[Session Design - Democracy and Anticorruption- Backsliding and Opportunities (MD Conference)|🟠 Session Design - Democracy and Anticorruption- Backsliding and Opportunities (MD Conference)]] — 1 match
     - *…hief of the Cross-Sectoral Programs Division. Prior to joining USAID, Laura worked as a corporate attorney in New York and Washington, where she also worked extensively on human rights and political asylum issues. Session Resour…*
+- 13 Sep 2023 · [[BCL - Vera Zakem Meeting with GEC Special Envoy Jamie Rubin (Sep 2023)|🟠 BCL - Vera Zakem Meeting with GEC Special Envoy Jamie Rubin (Sep 2023)]] — 1 match
+    - *…ms Control Association (1985-1989). Mr. Rubin served as a Commissioner of the Port Authority and Counselor to New York Governor Andrew Cuomo, Adjunct Professor at Columbia University, and Co-Executive Editor for the launch of Bl…*
+- 23 Jul 2024 · [[Briefer - Administrator Power at IRC Senior-Level Meeting and IIR Guidance Launch (Jul 2024)|🟠 Briefer - Administrator Power at IRC Senior-Level Meeting and IIR Guidance Launch (Jul 2024)]] — 2 matches
+    - *…ns that will suppress speech. In the first case, the court unanimously ruled the NRA "plausibly alleged" that New York's top financial regulator violated the First Amendment by coercing regulated entities to end their business r…*
 
 ### Mind maps
 

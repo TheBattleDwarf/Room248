@@ -2,7 +2,7 @@
 cssclasses: ["type-country"]
 type: "country"
 region: "Latin America & Caribbean"
-document_count: 24
+document_count: 25
 tags: ["country", "latin-america-caribbean", "oig/doj-ms13-arrest"]
 oig_reports: ["[[DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023]]"]
 compiled: "2026-11-27"
@@ -10,7 +10,7 @@ compiled: "2026-11-27"
 
 # 🟢 Guatemala
 
-> Latin America & Caribbean. Named in 24 documents.
+> Latin America & Caribbean. Named in 25 documents.
 
 ## Documents
 - 2021 · [[Consolidated Q&A - Confirmation Hot Topics (DRG Input)|🟠 Consolidated Q&A - Confirmation Hot Topics (DRG Input)]] — *Talking points*
@@ -33,6 +33,7 @@ compiled: "2026-11-27"
 - 8 Dec 2022 · [[Email - From the WWU (LAC Meta Engagement)|🟠 Email - From the WWU (LAC Meta Engagement)]] — *Email thread*
 - 2023 · [[Draft - USAID-Meta Engagement Reset (Categories of Asks)|🟠 Draft - USAID-Meta Engagement Reset (Categories of Asks)]] — *Policy draft*
 - 24 Feb 2023 · [[Email - Elections Coordination, Meta and USAID Guatemala (Feb 2023)|🟠 Email - Elections Coordination, Meta and USAID Guatemala (Feb 2023)]] — *Email thread*
+- 9 Jun 2023 · [[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)|🟠 Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]] — *Briefer*
 - 8 Apr 2024 · [[Email - OJO- Any Asks of Meta- (Guilarte Meeting, Apr 2024)|🟠 Email - OJO: Any Asks of Meta? (Guilarte Meeting, Apr 2024)]] — *Email thread*
 - 9 Apr 2024 · [[Briefer - DAA Guilarte Meeting with Meta (Central America)|🟠 Briefer - DAA Guilarte Meeting with Meta (Central America)]] — *Briefer*
 - 9 Apr 2024 · [[Readout - DAA Guilarte Meeting with Meta (Apr 2024)|🟠 Readout - DAA Guilarte Meeting with Meta (Apr 2024)]] — *Meeting notes*
@@ -45,11 +46,11 @@ compiled: "2026-11-27"
 - [[Facebook|📱 Facebook]] (6)
 - [[USAID Guatemala|🔵 USAID Guatemala]] (6)
 - [[Twitter|📱 Twitter]] (3)
+- [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (2)
 - [[USAID Northern Triangle Task Force|🔵 USAID Northern Triangle Task Force]] (2)
+- [[USAID Office of the Administrator|🔵 USAID Office of the Administrator]] (2)
 - [[USAID DRG Bureau|🔵 USAID DRG Bureau]] (2)
-- [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (1)
 - [[USAID Africa Bureau|🔵 USAID Africa Bureau]] (1)
-- [[USAID Office of the Administrator|🔵 USAID Office of the Administrator]] (1)
 - [[Meta Oversight Board|🔵 Meta Oversight Board]] (1)
 
 ## People
@@ -59,10 +60,10 @@ compiled: "2026-11-27"
 - [[Sandra Luff|🔴 Sandra Luff]] (6)
 - [[Shaarik Zafar|🔴 Shaarik Zafar]] (5)
 - [[Marcela Escobari|🔴 Marcela Escobari]] (5)
+- [[Vera Zakem|🔴 Vera Zakem]] (5)
 - [[Luis Azurduy|🔴 Luis Azurduy]] (4)
 - [[Deborah Galindo|🔴 Deborah Galindo]] (4)
 - [[Cara Thanassi|🔴 Cara Thanassi]] (4)
-- [[Vera Zakem|🔴 Vera Zakem]] (4)
 - [[Emma Buckhout|🔴 Emma Buckhout]] (3)
 - [[Alexander Brockwehl|🔴 Alexander Brockwehl]] (3)
 
@@ -72,10 +73,10 @@ compiled: "2026-11-27"
 - [[Content Moderation|🟣 Content Moderation]] (7)
 - [[Election Integrity|🟣 Election Integrity]] (6)
 - [[Human Rights Defenders & Civic Space|🟣 Human Rights Defenders & Civic Space]] (5)
-- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (4)
+- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (5)
 - [[Staff & Partner Security|🟣 Staff & Partner Security]] (3)
+- [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (2)
 - [[Media & Digital Literacy|🟣 Media & Digital Literacy]] (2)
-- [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (1)
 - [[Inauthentic Behavior|🟣 Inauthentic Behavior]] (1)
 
 ## OIG reports

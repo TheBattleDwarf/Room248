@@ -661,7 +661,8 @@ def main():
         for name in r["people"] + r["orgs"] + r["countries"] + r["topics"] + r["maps"]:
             ties.setdefault(name, set()).add(k)
     seen = set()
-    for folder in ["People", "Organizations", "Countries", "Topics", "Maps"]:
+    # Media and Social Media hold notes that add_media.py / add_social.py moved out of People and Organizations
+    for folder in ["People", "Organizations", "Countries", "Topics", "Maps", "Media", "Social Media"]:
         for f in os.listdir(os.path.join(VAULT, folder)):
             name = f[:-3]
             p = os.path.join(VAULT, folder, f)

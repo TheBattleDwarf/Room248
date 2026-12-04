@@ -12,8 +12,8 @@ tags: ["map", "map/appen"]
 compiled: "2026-11-27"
 universities: ["[[Columbia University]]", "[[London School of Economics]]", "[[Macquarie University]]", "[[University of Cambridge]]", "[[University of New South Wales]]", "[[University of Sydney]]"]
 states: ["[[California]]", "[[Connecticut]]", "[[Michigan]]", "[[Texas]]", "[[Washington (state)]]"]
-financial_institutions: ["[[Australian Reinsurance Pool Corporation]]", "[[Australian Securities Exchange]]", "[[Nasdaq]]", "[[TPG]]"]
 media: ["[[Reuters]]"]
+financial_institutions: ["[[Australian Reinsurance Pool Corporation]]", "[[Australian Securities Exchange]]", "[[Nasdaq]]", "[[TPG]]"]
 ---
 
 # ⚪ Appen Company HQ NSW AU
@@ -51,11 +51,11 @@ These names appear only in incidental text, such as a biography or a list, so th
 ## U.S. states
 [[California|🗽 California]], [[Connecticut|🗽 Connecticut]], [[Michigan|🗽 Michigan]], [[Texas|🗽 Texas]], [[Washington (state)|🗽 Washington (state)]]
 
-## Financial institutions
-[[Australian Reinsurance Pool Corporation|🏦 Australian Reinsurance Pool Corporation]], [[Australian Securities Exchange|🏦 Australian Securities Exchange]], [[Nasdaq|🏦 Nasdaq]], [[TPG|🏦 TPG]]
-
 ## Media
 [[Reuters|📰 Reuters]]
+
+## Financial institutions
+[[Australian Reinsurance Pool Corporation|🏦 Australian Reinsurance Pool Corporation]], [[Australian Securities Exchange|🏦 Australian Securities Exchange]], [[Nasdaq|🏦 Nasdaq]], [[TPG|🏦 TPG]]
 
 ## Map outline
 Every node in the map, with its attached note shown beneath it. Personal contact details (phone numbers, email addresses, street addresses) are redacted here; they remain in the original file.

@@ -3,10 +3,10 @@ cssclasses: ["type-media"]
 type: "media"
 media_kind: "Broadcaster"
 country: "United States"
-document_count: 3
+document_count: 4
 map_count: 1
 report_count: 0
-documents: ["[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Email - Great Talking to You (GDI and USAID, July 2022)]]"]
+documents: ["[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Email - Great Talking to You (GDI and USAID, July 2022)]]", "[[BCL - Vera Zakem Meeting with GEC Special Envoy Jamie Rubin (Sep 2023)]]"]
 mind_maps: ["[[ERIC]]"]
 reports: []
 domains: ["pbs.org"]
@@ -17,14 +17,14 @@ compiled: "2026-11-28"
 
 # 📰 PBS
 
-> Broadcaster, United States. Referenced in 3 documents and 1 mind map.
+> Broadcaster, United States. Referenced in 4 documents and 1 mind map.
 
 | Field | Value |
 |---|---|
 | Kind | Broadcaster |
 | Country | [[United States|🟢 United States]] |
 | Web domains matched | `pbs.org` |
-| Documents | 3 |
+| Documents | 4 |
 | Mind maps | 1 |
 | Reports | 0 |
 
@@ -39,6 +39,8 @@ Each entry shows the number of matches and the first matching passage. Matches i
     - *…om/culture/culture-desk/how-to-conduct-an-open-source-investigationaccording-to-the-founder-of-bellingcat 144 PBS. (2019, January 31). How the decline of newspapers creates ‘news deserts’ around the country. Interview of St…*
 - 14 Jul 2022 · [[Email - Great Talking to You (GDI and USAID, July 2022)|🟠 Email - Great Talking to You (GDI and USAID, July 2022)]] — 3 matches
     - *…ree to write a concept note on 10 'democratic opening' countries USAID listed, and share background material (PBS, NYT on YouTube algorithms, Rogers' Time op-ed) and sample Media Market Reports. ## Extracted text — Page…*
+- 13 Sep 2023 · [[BCL - Vera Zakem Meeting with GEC Special Envoy Jamie Rubin (Sep 2023)|🟠 BCL - Vera Zakem Meeting with GEC Special Envoy Jamie Rubin (Sep 2023)]] — 1 match
+    - *…ndon School of Economics, a partner for the financial advisory firm the Brunswick Group, and co-anchor of the PBS series Wide Angle. In 1998, Mr. Rubin was the recipient of Columbia University’s John Jay Award for Distingui…*
 
 ### Mind maps
 

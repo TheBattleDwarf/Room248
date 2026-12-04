@@ -2,7 +2,7 @@
 cssclasses: ["type-org"]
 type: "organization"
 category: "USAID unit"
-document_count: 8
+document_count: 9
 first_seen: "2021-11"
 last_seen: "2023-02-15"
 tags: ["organization", "usaid-unit"]
@@ -16,7 +16,7 @@ compiled: "2026-11-27"
 | Field | Value |
 |---|---|
 | Category | USAID unit |
-| Documents | 8 |
+| Documents | 9 |
 | Date range | Nov 2021 – 15 Feb 2023 |
 
 ## Documents
@@ -26,16 +26,18 @@ compiled: "2026-11-27"
 - 2 May 2022 · [[Email - USAID-Meta Coordination (New POC after Payton Iheme)|🟠 Email - USAID-Meta Coordination (New POC after Payton Iheme)]] — *Email thread*
 - 8 Jul 2022 · [[MOU - USAID and Telecom Infra Project (Asia Open RAN Academy)|🟠 MOU - USAID and Telecom Infra Project (Asia Open RAN Academy)]] — *Agreement*
 - 22 Jul 2022 · [[Email - TIP-USAID MOU Status and Next Steps|🟠 Email - TIP-USAID MOU Status and Next Steps]] — *Email thread*
+- 12 Oct 2022 · [[Email - Re- Joining IR Council (ITR Gender Digital Divide, Oct 2022)|🟠 Email - Re: Joining IR Council (ITR Gender Digital Divide, Oct 2022)]] — *Email thread*
 - 27 Jan 2023 · [[Email - Sub-IPC on Tech, Atrocity Prevention and Key Events (Full Thread)|🟠 Email - Sub-IPC on Tech, Atrocity Prevention and Key Events (Full Thread)]] — *Email thread*
 - 15 Feb 2023 · [[Email - Meeting at Meta HQ (Menlo Park, Feb 2023)|🟠 Email - Meeting at Meta HQ (Menlo Park, Feb 2023)]] — *Email thread*
 
 ## People in the same documents
-- [[Christopher Burns|🔴 Christopher Burns]] (4)
+- [[Christopher Burns|🔴 Christopher Burns]] (5)
 - [[Sabeen Dhanani|🔴 Sabeen Dhanani]] (3)
 - [[John O'Bryan|🔴 John O'Bryan]] (3)
 - [[Johnny Walsh|🔴 Johnny Walsh]] (2)
 - [[Brian Rice|🔴 Brian Rice]] (2)
 - [[Catherine Eng|🔴 Catherine Eng]] (2)
+- [[Vera Zakem|🔴 Vera Zakem]] (2)
 - [[Isobel Coleman|🔴 Isobel Coleman]] (1)
 - [[Lorri Anne Meils|🔴 Lorri Anne Meils]] (1)
 - [[Lisa Poggiali|🔴 Lisa Poggiali]] (1)
@@ -44,12 +46,12 @@ compiled: "2026-11-27"
 - [[Payton Iheme|🔴 Payton Iheme]] (1)
 - [[Nick Clegg|🔴 Nick Clegg]] (1)
 - [[Kate Dimsdale|🔴 Kate Dimsdale]] (1)
-- [[Gillian Caldwell|🔴 Gillian Caldwell]] (1)
 
 ## Related organizations
 - [[Meta|🔵 Meta]] (4)
 - [[Telecom Infra Project|🔵 Telecom Infra Project]] (2)
 - [[Facebook|📱 Facebook]] (1)
+- [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]] (1)
 - [[National Security Council|🔵 National Security Council]] (1)
 - [[USAID Asia Bureau|🔵 USAID Asia Bureau]] (1)
 
@@ -64,6 +66,8 @@ compiled: "2026-11-27"
 - [[Platform Engagement|🟣 Platform Engagement]] (4)
 - [[Democratic Backsliding & Authoritarianism|🟣 Democratic Backsliding & Authoritarianism]] (1)
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
+- [[Gendered Disinformation|🟣 Gendered Disinformation]] (1)
+- [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (1)
 - [[Atrocity Prevention|🟣 Atrocity Prevention]] (1)
 - [[Interagency Coordination|🟣 Interagency Coordination]] (1)
 - [[Media & Digital Literacy|🟣 Media & Digital Literacy]] (1)

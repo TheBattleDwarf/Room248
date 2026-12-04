@@ -2,9 +2,9 @@
 cssclasses: ["type-org"]
 type: "organization"
 category: "USAID unit"
-document_count: 7
+document_count: 8
 first_seen: "2021-07-08"
-last_seen: "2022-08-07"
+last_seen: "2023"
 tags: ["organization", "usaid-unit", "oig/philippines-assets", "oig/severance"]
 oig_reports: ["[[5-000-26-001-P - Philippines Asset Disposition for Terminated Awards]]", "[[1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff]]"]
 compiled: "2026-11-27"
@@ -12,13 +12,13 @@ compiled: "2026-11-27"
 
 # 🔵 USAID Philippines
 
-> Named in 7 documents in this collection.
+> Named in 8 documents in this collection.
 
 | Field | Value |
 |---|---|
 | Category | USAID unit |
-| Documents | 7 |
-| Date range | 8 Jul 2021 – 7 Aug 2022 |
+| Documents | 8 |
+| Date range | 8 Jul 2021 – 2023 |
 
 ## Documents
 - 8 Jul 2021 · [[Email - Email Addresses (Facebook Philippines and USAID Elections)|🟠 Email - Email Addresses (Facebook Philippines and USAID Elections)]] — *Email thread*
@@ -28,6 +28,7 @@ compiled: "2026-11-27"
 - 5 Apr 2022 · [[Email - Introduction from Facebook Philippines (New Mission Director)|🟠 Email - Introduction from Facebook Philippines (New Mission Director)]] — *Email thread*
 - 26 Apr 2022 · [[Email - FB Response to Atty Vic (Marcos Spokesperson Account)|🟠 Email - FB Response to Atty Vic (Marcos Spokesperson Account)]] — *Email thread*
 - 7 Aug 2022 · [[Email - Meta Report Copy, Post-Elections 2022 (Philippines)|🟠 Email - Meta Report Copy, Post-Elections 2022 (Philippines)]] — *Email thread*
+- 2023 · [[IRC Four Streams of Work (Talking Points on Countering Foreign Information Manipulation)|🟠 IRC Four Streams of Work (Talking Points on Countering Foreign Information Manipulation)]] — *Talking points*
 
 ## People in the same documents
 - [[Clare Amador|🔴 Clare Amador]] (5)
@@ -48,24 +49,30 @@ compiled: "2026-11-27"
 
 ## Related organizations
 - [[Facebook|📱 Facebook]] (7)
-- [[Internews|🔵 Internews]] (3)
+- [[Internews|🔵 Internews]] (4)
 - [[Ateneo School of Government|🔵 Ateneo School of Government]] (3)
 - [[COMELEC|🔵 COMELEC]] (2)
 - [[Meta|🔵 Meta]] (2)
 - [[The Asia Foundation|🔵 The Asia Foundation]] (1)
 - [[Vera Files|📰 Vera Files]] (1)
 - [[US Embassy Manila|🔵 US Embassy Manila]] (1)
+- [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]] (1)
 
 ## Countries
-- [[Philippines|🟢 Philippines]] (7)
+- [[Philippines|🟢 Philippines]] (8)
+- [[China|🟢 China]] (1)
+- [[Lebanon|🟢 Lebanon]] (1)
+- [[Libya|🟢 Libya]] (1)
+- [[Kenya|🟢 Kenya]] (1)
+- [[Russia|🟢 Russia]] (1)
 
 ## Topics
 - [[Election Integrity|🟣 Election Integrity]] (6)
 - [[Platform Engagement|🟣 Platform Engagement]] (5)
-- [[Fact-Checking|🟣 Fact-Checking]] (3)
+- [[Fact-Checking|🟣 Fact-Checking]] (4)
+- [[Media & Digital Literacy|🟣 Media & Digital Literacy]] (2)
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (2)
 - [[Independent Media|🟣 Independent Media]] (1)
-- [[Media & Digital Literacy|🟣 Media & Digital Literacy]] (1)
 - [[Platform Accountability|🟣 Platform Accountability]] (1)
 - [[Research & Monitoring|🟣 Research & Monitoring]] (1)
 - [[Content Moderation|🟣 Content Moderation]] (1)

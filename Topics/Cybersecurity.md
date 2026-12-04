@@ -1,7 +1,7 @@
 ---
 cssclasses: ["type-topic"]
 type: "topic"
-document_count: 2
+document_count: 8
 tags: ["topic", "map/solarwinds", "reports/botnets", "reports/silver-lake", "reports/cec-report", "oig/alert-bec", "oig/inv-liberia-email", "oig/fisma-2025", "oig/oar-q2-2026", "oig/fisma-2026"]
 reports: ["[[Cyber Espionage Through Botnets (Security Journal)]]", "[[SILVER LAKE Outline (Solar Winds Map Export)]]", "[[Report 291220 - China Entrepreneur Club]]"]
 oig_reports: ["[[Fraud Alert - Business Email Compromise Schemes, Sep 2023]]", "[[Investigative Summary - Improper Use of Nonofficial Email by USAID Liberia, Jan 2024]]", "[[A-000-26-004-M - FISMA Evaluation of USAID Information Security, FY 2025]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[A-000-27-001-M - FISMA Evaluation of USAID Information Security, FY 2026]]"]
@@ -13,27 +13,58 @@ mind_maps: ["[[Solar Winds]]"]
 
 > Election and digital cybersecurity.
 
-**2 documents**, 22 Oct 2021 – 12 Nov 2021
+**8 documents**, 22 Oct 2021 – 16 Dec 2024
 
 ## Documents (chronological)
 - 22 Oct 2021 · [[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)|🟠 IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]] — *Report*
 - 12 Nov 2021 · [[Email - USAID Comments on Electoral Cybersecurity Paper|🟠 Email - USAID Comments on Electoral Cybersecurity Paper]] — *Email thread*
+- 13 Jan 2023 · [[Email - Fwd- IRC LPA Budget Request (BRM OE Funding, Jan 2023)|🟠 Email - Fwd: IRC LPA Budget Request (BRM OE Funding, Jan 2023)]] — *Email thread*
+- 6 Mar 2023 · [[Notes - IRC Technical Working Group Meeting (Hill Briefings, Mar 2023)|🟠 Notes - IRC Technical Working Group Meeting (Hill Briefings, Mar 2023)]] — *Meeting notes*
+- 2024 · [[Discussion Paper on the IRC - Institutionalization Options (v3 with DA Comments)|🟠 Discussion Paper on the IRC - Institutionalization Options (v3 with DA Comments)]] — *Policy draft*
+- 2024 · [[Discussion Paper on the IRC - Institutionalization Options (v3)|🟠 Discussion Paper on the IRC - Institutionalization Options (v3)]] — *Policy draft*
+- 2024 · [[Disinformation Primer Update - Section on Digital Safety and Security|🟠 Disinformation Primer Update - Section on Digital Safety and Security]] — *Policy draft*
+- 16 Dec 2024 · [[Email - Sub-PAC of the IRC (ODT Co-Chair Request, Dec 2024)|🟠 Email - Sub-PAC of the IRC (ODT Co-Chair Request, Dec 2024)]] — *Email thread*
 
 ## Organizations
+- [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]] (5)
 - [[IFES|🔵 IFES]] (2)
 - [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (2)
+- [[USAID Bureau for Legislative and Public Affairs|🔵 USAID Bureau for Legislative and Public Affairs]] (2)
+- [[State Department|🔵 State Department]] (2)
+- [[USAID DRG Bureau|🔵 USAID DRG Bureau]] (2)
+- [[USAID Office of the General Counsel|🔵 USAID Office of the General Counsel]] (1)
+- [[USAID Office of the Chief Information Officer|🔵 USAID Office of the Chief Information Officer]] (1)
+- [[US Congress|🔵 US Congress]] (1)
+- [[State Department Global Engagement Center|🔵 State Department Global Engagement Center]] (1)
+- [[Internews|🔵 Internews]] (1)
+- [[UNESCO|🔵 UNESCO]] (1)
 
 ## People
 - [[Michael McNulty|🔴 Michael McNulty]] (2)
+- [[Meral Karan|🔴 Meral Karan]] (2)
+- [[Christopher Runyan|🔴 Christopher Runyan]] (2)
+- [[Vera Zakem|🔴 Vera Zakem]] (2)
 - [[Elisa Choi|🔴 Elisa Choi]] (1)
 - [[Caroline Sahley|🔴 Caroline Sahley]] (1)
 - [[Ambar Zobairi|🔴 Ambar Zobairi]] (1)
+- [[Rosarie Tucci|🔴 Rosarie Tucci]] (1)
+- [[Laura Pavlovic|🔴 Laura Pavlovic]] (1)
+- [[Mark Billera|🔴 Mark Billera]] (1)
+- [[David Black|🔴 David Black]] (1)
+- [[Stanley Byers|🔴 Stanley Byers]] (1)
 
 ## Countries
-- —
+- [[Democratic Republic of the Congo|🟢 Democratic Republic of the Congo]] (1)
 
 ## Related topics
+- [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (5)
+- [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (4)
+- [[Artificial Intelligence|🟣 Artificial Intelligence]] (4)
 - [[Election Integrity|🟣 Election Integrity]] (2)
+- [[Research & Monitoring|🟣 Research & Monitoring]] (1)
+- [[Interagency Coordination|🟣 Interagency Coordination]] (1)
+- [[Summit for Democracy|🟣 Summit for Democracy]] (1)
+- [[Disinformation Primer|🟣 Disinformation Primer]] (1)
 
 ## Mind maps
 - [[Solar Winds|⚪ Solar Winds]]

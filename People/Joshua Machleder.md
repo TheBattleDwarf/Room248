@@ -3,9 +3,9 @@ cssclasses: ["type-person"]
 type: "person"
 affiliation: "USAID"
 role: "Senior Media and Internet Freedom Advisor, DRG Center; co-developer of the USAID Disinformation Primer."
-document_count: 29
+document_count: 39
 first_seen: "2021-01-24"
-last_seen: "2023-08-23"
+last_seen: "2023-10-21"
 tags: ["person", "usaid"]
 compiled: "2026-11-27"
 ---
@@ -17,9 +17,9 @@ compiled: "2026-11-27"
 | Field | Value |
 |---|---|
 | Affiliation | USAID |
-| Documents | 29 |
+| Documents | 39 |
 | First appearance | 24 Jan 2021 |
-| Last appearance | 23 Aug 2023 |
+| Last appearance | 21 Oct 2023 |
 
 ## Documents
 - 24 Jan 2021 · [[Chat - Joshua Machleder and Lorri Anne Meils (Jan 2021)|🟠 Chat - Joshua Machleder and Lorri Anne Meils (Jan 2021)]] — *Chat log*
@@ -48,44 +48,54 @@ compiled: "2026-11-27"
 - 17 Aug 2022 · [[Email - YouTube Trusted Flagger Program (Internews Position)|🟠 Email - YouTube Trusted Flagger Program (Internews Position)]] — *Email thread*
 - 21 Sep 2022 · [[Email - Potential Synergies with YouTube (Scoped-Down Concept, Sept 21)|🟠 Email - Potential Synergies with YouTube (Scoped-Down Concept, Sept 21)]] — *Email thread*
 - 23 Sep 2022 · [[Email - Potential Synergies with YouTube (Internews Budget Questions, Sept 23)|🟠 Email - Potential Synergies with YouTube (Internews Budget Questions, Sept 23)]] — *Email thread*
+- 16 Nov 2022 · [[Email - IRC Programming Committee and Conference (Nov 2022)|🟠 Email - IRC Programming Committee and Conference (Nov 2022)]] — *Email thread*
+- 16 Nov 2022 · [[Email - Re- ACTION- Strategic Comms for Bright Spots (Zambia, Nov 2022)|🟠 Email - Re: ACTION: Strategic Comms for Bright Spots (Zambia, Nov 2022)]] — *Email thread*
 - 12 Dec 2022 · [[Email - Update on MDM-Related DRI Efforts (Dec 2022)|🟠 Email - Update on MDM-Related DRI Efforts (Dec 2022)]] — *Email thread*
 - 17 Dec 2022 · [[Email - Call with Meta on Monday (Dec 2022)|🟠 Email - Call with Meta on Monday (Dec 2022)]] — *Email thread*
+- 2023 · [[DRI Information Resilience Overview (Handover Notes)|🟠 DRI Information Resilience Overview (Handover Notes)]] — *Meeting notes*
+- 20 Jan 2023 · [[Presentation - Digital Democracy and MDM Winter 2023 Portfolio Review (Jan 2023)|🟠 Presentation - Digital Democracy and MDM Winter 2023 Portfolio Review (Jan 2023)]] — *Presentation*
+- 15 Mar 2023 · [[Email - Re- 15 March Recap of IRC Programming Committee Meeting (Mar 2023)|🟠 Email - Re: 15 March Recap of IRC Programming Committee Meeting (Mar 2023)]] — *Email thread*
+- 20 Jun 2023 · [[Email - Reminder and Agenda for IRC Programming Committee Meeting (NORC Update, Jun 2023)|🟠 Email - Reminder and Agenda for IRC Programming Committee Meeting (NORC Update, Jun 2023)]] — *Email thread*
+- 11 Aug 2023 · [[Email - Re- DRG LER II IIR Program Review Final Draft (Renaming 'Platform Accountability', Aug 2023)|🟠 Email - Re: DRG LER II IIR Program Review Final Draft (Renaming 'Platform Accountability', Aug 2023)]] — *Email thread*
 - 23 Aug 2023 · [[Email - Follow Up on Trusted Partners Program (Aug 2023)|🟠 Email - Follow Up on Trusted Partners Program (Aug 2023)]] — *Email thread*
+- 20 Sep 2023 · [[Email - Fwd- MisinfoCon Newsletter (OSoMe Speakers and Disinformation Playbook, Sep 2023)|🟠 Email - Fwd: MisinfoCon Newsletter (OSoMe Speakers and Disinformation Playbook, Sep 2023)]] — *Email thread*
+- 6 Oct 2023 · [[Email - Comments Requested, DRG LER II IIR Program Review Final Draft (NORC, Oct 2023)|🟠 Email - Comments Requested, DRG LER II IIR Program Review Final Draft (NORC, Oct 2023)]] — *Email thread*
+- 21 Oct 2023 · [[Email - Re- GC Guidance on Communications with Social Media Companies (Oct 2023)|🟠 Email - Re: GC Guidance on Communications with Social Media Companies (Oct 2023)]] — *Email thread*
 
 ## Appears most often with
-- [[Shannon Maguire|🔴 Shannon Maguire]] (11)
-- [[Vera Zakem|🔴 Vera Zakem]] (11)
-- [[Amy Malessa|🔴 Amy Malessa]] (9)
-- [[Adam Kaplan|🔴 Adam Kaplan]] (8)
+- [[Shannon Maguire|🔴 Shannon Maguire]] (15)
+- [[Vera Zakem|🔴 Vera Zakem]] (14)
+- [[Amy Malessa|🔴 Amy Malessa]] (12)
+- [[Adam Kaplan|🔴 Adam Kaplan]] (11)
+- [[Susan Abbott|🔴 Susan Abbott]] (9)
 - [[Diana Parzik|🔴 Diana Parzik]] (8)
+- [[Matthew Baker|🔴 Matthew Baker]] (7)
 - [[Mike Bradow|🔴 Mike Bradow]] (6)
-- [[Johnny Walsh|🔴 Johnny Walsh]] (4)
-- [[Josh Blumenfeld|🔴 Josh Blumenfeld]] (4)
-- [[Nils Mueller|🔴 Nils Mueller]] (4)
-- [[Rafiq Copeland|🔴 Rafiq Copeland]] (3)
-- [[Lisa Poggiali|🔴 Lisa Poggiali]] (3)
-- [[Meral Karan|🔴 Meral Karan]] (3)
+- [[Bea Reaud|🔴 Bea Reaud]] (6)
+- [[Meral Karan|🔴 Meral Karan]] (5)
+- [[Lorri Anne Meils|🔴 Lorri Anne Meils]] (4)
+- [[Lisa Poggiali|🔴 Lisa Poggiali]] (4)
 
 ## Organizations in the same documents
-- [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (13)
+- [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (17)
 - [[YouTube|📱 YouTube]] (10)
 - [[Facebook|📱 Facebook]] (9)
-- [[Internews|🔵 Internews]] (8)
+- [[Internews|🔵 Internews]] (9)
+- [[Meta|🔵 Meta]] (6)
 - [[USAID RDMA|🔵 USAID RDMA]] (6)
-- [[Meta|🔵 Meta]] (5)
+- [[NORC at the University of Chicago|🔵 NORC at the University of Chicago]] (4)
+- [[State Department Global Engagement Center|🔵 State Department Global Engagement Center]] (4)
+- [[USAID OTI|🔵 USAID OTI]] (4)
 - [[Google|🔵 Google]] (4)
-- [[USAID OTI|🔵 USAID OTI]] (3)
-- [[State Department Global Engagement Center|🔵 State Department Global Engagement Center]] (2)
-- [[USAID LAC Bureau|🔵 USAID LAC Bureau]] (2)
 
 ## Topics
-- [[Platform Engagement|🟣 Platform Engagement]] (21)
-- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (8)
-- [[Content Moderation|🟣 Content Moderation]] (7)
+- [[Platform Engagement|🟣 Platform Engagement]] (22)
+- [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (14)
+- [[Research & Monitoring|🟣 Research & Monitoring]] (10)
+- [[Content Moderation|🟣 Content Moderation]] (8)
+- [[Independent Media|🟣 Independent Media]] (8)
 - [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]] (7)
-- [[Independent Media|🟣 Independent Media]] (7)
 - [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]] (5)
+- [[Platform Accountability|🟣 Platform Accountability]] (4)
 - [[Disinformation Primer|🟣 Disinformation Primer]] (4)
-- [[Platform Accountability|🟣 Platform Accountability]] (3)
-- [[Research & Monitoring|🟣 Research & Monitoring]] (3)
-- [[Media & Digital Literacy|🟣 Media & Digital Literacy]] (2)
+- [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (4)
