@@ -12,6 +12,7 @@ source_file: "ifes-working-paper-social-media-disinformation-and-electoral-integ
 pages: 39
 text_extraction: "PDF text layer"
 tags: ["document", "report"]
+line_items: ["[[Line Item - Hate speech fines and political ad disclosure threshold (EUR 50 million) - Germany and United States]]"]
 compiled: "2026-11-27"
 universities: ["[[Duke University]]", "[[Harvard University]]", "[[Massachusetts Institute of Technology]]", "[[New York University]]", "[[Ohio State University]]", "[[Swedish Defence University]]", "[[University of Oxford]]", "[[University of Washington]]", "[[University of Wisconsin]]", "[[Yale University]]"]
 media: ["[[CNN]]", "[[Committee to Protect Journalists]]", "[[First Draft]]", "[[Foreign Affairs]]", "[[Foreign Policy]]", "[[Poynter Institute]]", "[[Reuters]]", "[[The Atlantic]]", "[[The Guardian]]", "[[The Moscow Times]]", "[[The New York Times]]", "[[The Times of India]]", "[[The Washington Post]]", "[[Vice News]]"]
@@ -48,6 +49,11 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[Snapchat]]", "[[Twitter]]", "
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[Instagram|📱 Instagram]], [[Snapchat|📱 Snapchat]], [[Twitter|📱 Twitter]], [[WhatsApp|📱 WhatsApp]], [[YouTube|📱 YouTube]]
 **Programs, accounts and uses:** [[Internet Research Agency|📱 Internet Research Agency]], [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Hate speech fines and political ad disclosure threshold (EUR 50 million) - Germany and United States|💲 Hate speech fines and political ad disclosure threshold]]: €50 million; \$500 · Legal provision (proposed or enacted)
 
 ## Original document
 ![[_Sources/PDFs/ifes-working-paper-social-media-disinformation-and-electoral-integrity-august-2019-0-7835f4f09415.pdf#height=700]]

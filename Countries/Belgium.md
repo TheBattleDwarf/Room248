@@ -5,6 +5,7 @@ region: "Europe & Eurasia"
 document_count: 2
 tags: ["country", "europe-eurasia"]
 batch: 2
+line_items: ["[[Line Item - NATO contributions through PURL and JUMPSTART (USD 4.15B - USD 4.80B transferred) - Multiple countries]]", "[[Line Item - Family planning commodities stored in Belgium (USD 9.7 million) - Belgium]]"]
 compiled: "2026-12-03"
 ---
 
@@ -48,3 +49,9 @@ compiled: "2026-12-03"
 - [[Democratic Backsliding & Authoritarianism|🟣 Democratic Backsliding & Authoritarianism]] (1)
 - [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]] (1)
 - [[Summit for Democracy|🟣 Summit for Democracy]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - NATO contributions through PURL and JUMPSTART (USD 4.15B - USD 4.80B transferred) - Multiple countries|💲 NATO contributions through PURL and JUMPSTART]]: \$4.15B / \$4.80B transferred; \$6.3B pledged (PURL); \$2.8B (JUMPSTART) · Pledged and transferred
+- [[Line Item - Family planning commodities stored in Belgium (USD 9.7 million) - Belgium|💲 Family planning commodities stored in Belgium]]: \$9.7 million (\$8 million unusable; \$1.7 million nearly expired) · Stored, awaiting disposition (OIG finding)

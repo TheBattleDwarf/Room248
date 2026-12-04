@@ -17,6 +17,7 @@ source_file: "_Sources/OIG Reports/oir-dashboard-June-2019.pdf"
 pages: 13
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/dashboard-1906"]
+line_items: ["[[Line Item - USAID humanitarian response in Iraq, FY 2017 (more than USD 361 million) - Iraq]]", "[[Line Item - Iraq–Syria investigations- costs avoided (USD 180,211,689) - Iraq and Syria]]", "[[Line Item - Iraq–Syria award reductions and cancellations after OIG findings (USD 13.5 million) - Iraq and Syria]]", "[[Line Item - Iraq–Syria investigations- savings and recoveries (USD 20,185,161) - Iraq and Syria]]", "[[Line Item - Northwest Syria programs suspended and resumed (USD 87.9 million) - Syria]]", "[[Line Item - Program funds suspended among NGOs under investigation (USD 239 million) - Iraq and Syria]]", "[[Line Item - Syria food kit program suspended over diversion to HTS (USD 44.6 million) - Syria]]", "[[Line Item - Turkish vendor fraud ring- bill of collection (USD 610,782) - Turkey and Syria]]", "[[Line Item - UNDP Iraq stabilization pledge put on hold (USD 150 million) - Iraq]]"]
 compiled: "2026-11-29"
 ---
 
@@ -71,6 +72,19 @@ Each linked note is tagged `#oig/dashboard-1906` and lists this report in its OI
 - Germany, Egypt (OIG offices in Frankfurt and Cairo)
 - Jordan Health Aid Society, International Medical Corps (no vault notes)
 - World Bank (working-group attendee; not tied)
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - USAID humanitarian response in Iraq, FY 2017 (more than USD 361 million) - Iraq|💲 USAID humanitarian response in Iraq, FY 2017]]: more than \$361 million · Provided (FY 2017)
+- [[Line Item - Iraq–Syria investigations- costs avoided (USD 180,211,689) - Iraq and Syria|💲 Iraq–Syria investigations: costs avoided]]: \$180,211,689 (Jun 2018); \$184,533,479 (Sep and Dec 2018); \$272,473,205 (Mar and Jun 2019) · Costs avoided (cumulative since Jan 2018)
+- [[Line Item - Iraq–Syria award reductions and cancellations after OIG findings (USD 13.5 million) - Iraq and Syria|💲 Iraq–Syria award reductions and cancellations after OIG findings]]: \$13.5 million (FFP award delayed); \$8 million (cut from \$18 million to \$10 million); \$10.5 million (planned funding cut); \$968,319 (procurement cancelled); about \$106,000 (vendor fraud) · Delayed, reduced or cancelled
+- [[Line Item - Iraq–Syria investigations- savings and recoveries (USD 20,185,161) - Iraq and Syria|💲 Iraq–Syria investigations: savings and recoveries]]: \$20,185,161 (2018 – Mar 2019); \$20,562,187 (Jun 2019) · Saved or recovered (cumulative)
+- [[Line Item - Northwest Syria programs suspended and resumed (USD 87.9 million) - Syria|💲 Northwest Syria programs suspended and resumed]]: \$87.9 million (suspended, then resumed); \$4.3 million (one implementer suspended) · Suspended (2018 Q3); resumed after an OFAC license (2019)
+- [[Line Item - Program funds suspended among NGOs under investigation (USD 239 million) - Iraq and Syria|💲 Program funds suspended among NGOs under investigation]]: \$239 million · Suspended
+- [[Line Item - Syria food kit program suspended over diversion to HTS (USD 44.6 million) - Syria|💲 Syria food kit program suspended over diversion to HTS]]: \$44.6 million · Suspended (Feb 2018)
+- [[Line Item - Turkish vendor fraud ring- bill of collection (USD 610,782) - Turkey and Syria|💲 Turkish vendor fraud ring: bill of collection]]: \$610,782 · Billed (May 2018)
+- [[Line Item - UNDP Iraq stabilization pledge put on hold (USD 150 million) - Iraq|💲 UNDP Iraq stabilization pledge put on hold]]: \$150 million (nearly \$150 million put to better use) · Pledged (Jul 2017), then held over fraud allegations
 
 ## Original document
 ![[_Sources/OIG Reports/oir-dashboard-June-2019.pdf#height=700]]

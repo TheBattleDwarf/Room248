@@ -8,6 +8,7 @@ first_seen: "2022-08-19"
 last_seen: "2023-06-16"
 tags: ["person", "usaid"]
 batch: 2
+line_items: ["[[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya]]"]
 compiled: "2026-12-03"
 ---
 
@@ -57,3 +58,8 @@ compiled: "2026-12-03"
 - [[Staff & Partner Security|🟣 Staff & Partner Security]] (1)
 - [[Interagency Coordination|🟣 Interagency Coordination]] (1)
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya|💲 Kenya food security digital ad pilot, total budget]]: \$50,000 · Spent (total campaign budget, provided by Washington)

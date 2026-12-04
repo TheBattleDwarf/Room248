@@ -5,6 +5,7 @@ region: "Sub-Saharan Africa"
 document_count: 4
 tags: ["country", "sub-saharan-africa", "oig/key-lessons"]
 oig_reports: ["[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
+line_items: ["[[Line Item - Ethiopia humanitarian assistance without a monitoring plan (USD 1.5 billion) - Ethiopia]]", "[[Line Item - Active former USAID awards by country (table) (USD 785,779,425) - Multiple countries]]"]
 compiled: "2026-11-27"
 ---
 
@@ -53,3 +54,9 @@ compiled: "2026-11-27"
 ## OIG reports
 
 - 3 Nov 2026 · [[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards|🔍 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]] — Evaluation
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Ethiopia humanitarian assistance without a monitoring plan (USD 1.5 billion) - Ethiopia|💲 Ethiopia humanitarian assistance without a monitoring plan]]: \$1.5 billion · Delivered (OIG 2025 finding)
+- [[Line Item - Active former USAID awards by country (table) (USD 785,779,425) - Multiple countries|💲 Active former USAID awards by country (table)]]: \$785,779,425 (largest country) down to \$0 · Active (obligated)

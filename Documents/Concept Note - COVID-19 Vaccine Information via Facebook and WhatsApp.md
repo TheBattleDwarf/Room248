@@ -12,6 +12,7 @@ source_file: "covid-19-pse-concept-note-vaccine-information-community-engagement
 pages: 3
 text_extraction: "PDF text layer"
 tags: ["document", "concept-note"]
+line_items: ["[[Line Item - Facebook ad credits for COVID-19 vaccine information (more than USD 30 million) - Global]]"]
 compiled: "2026-11-27"
 social_media: ["[[Facebook]]", "[[WhatsApp]]"]
 ---
@@ -36,6 +37,11 @@ social_media: ["[[Facebook]]", "[[WhatsApp]]"]
 
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[WhatsApp|📱 WhatsApp]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Facebook ad credits for COVID-19 vaccine information (more than USD 30 million) - Global|💲 Facebook ad credits for COVID-19 vaccine information]]: more than \$30 million · Given (ad credits)
 
 ## Original document
 ![[_Sources/PDFs/covid-19-pse-concept-note-vaccine-information-community-engagement-through-facebook-whatsapp-943206f4b643.pdf#height=700]]

@@ -6,6 +6,7 @@ document_count: 3
 first_seen: "2021-07-26"
 last_seen: "2023-05"
 tags: ["organization", "usaid-unit"]
+line_items: ["[[Line Item - Libya Transition Initiative 3 (Approx. USD 631,350) - Libya]]"]
 compiled: "2026-11-27"
 ---
 
@@ -67,3 +68,8 @@ compiled: "2026-11-27"
 - [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (1)
 - [[Democratic Backsliding & Authoritarianism|🟣 Democratic Backsliding & Authoritarianism]] (1)
 - [[Interagency Coordination|🟣 Interagency Coordination]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Libya Transition Initiative 3 (Approx. USD 631,350) - Libya|💲 Libya Transition Initiative 3]]: Approx. \$631,350 for disinformation related activities · Estimated (disinformation share)

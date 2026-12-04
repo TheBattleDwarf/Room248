@@ -7,6 +7,7 @@ document_count: 14
 first_seen: "2021-01-24"
 last_seen: "2024-04-30"
 tags: ["person", "usaid"]
+line_items: ["[[Line Item - Facebook donations to partners (as recalled) (USD 250K) - Global]]", "[[Line Item - Facebook trusted partner program funding (as recalled) (USD 1M) - Global]]"]
 compiled: "2026-11-27"
 ---
 
@@ -74,3 +75,9 @@ compiled: "2026-11-27"
 - [[Summit for Democracy|🟣 Summit for Democracy]] (2)
 - [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (2)
 - [[Democratic Backsliding & Authoritarianism|🟣 Democratic Backsliding & Authoritarianism]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Facebook donations to partners (as recalled) (USD 250K) - Global|💲 Facebook donations to partners (as recalled)]]: \$250K · Reported (secondhand, in a chat)
+- [[Line Item - Facebook trusted partner program funding (as recalled) (USD 1M) - Global|💲 Facebook trusted partner program funding (as recalled)]]: \$1M · Reported (secondhand, in a chat)

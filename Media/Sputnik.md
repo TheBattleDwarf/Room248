@@ -12,6 +12,7 @@ reports: []
 domains: ["sputniknews.com"]
 tags: ["media", "media/state-affiliated-media"]
 generated_by: "add_media"
+line_items: ["[[Line Item - Russian state spending on RT, Rossiya Segodnya and Sputnik (USD 2.88 billion) - Russia]]"]
 compiled: "2026-11-28"
 ---
 
@@ -47,3 +48,8 @@ Each entry shows the number of matches and the first matching passage. Matches i
     - *…l as Russian propagandistic resources appear (see a screenshot below). The Belarusian daughter of the Russian Sputnik (third line in the screenshot) still opens despite being under the official EU sanctions. Belarusian channels…*
 - 22 Nov 2024 · [[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID|🟠 FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]] — 8 matches
     - *…se to Russia’s horrific aggression against Ukraine.” → Content examples: Russian Embassy in Kenya on Twitter; Sputnik Turkiye (SBU) The response: Please see here. As a result, Vera and LPA launched a proactive food security cam…*
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Russian state spending on RT, Rossiya Segodnya and Sputnik (USD 2.88 billion) - Russia|💲 Russian state spending on RT, Rossiya Segodnya and Sputnik]]: \$2.88 billion (2021–2025); about \$450 million for 2021 · Planned (Russian government)

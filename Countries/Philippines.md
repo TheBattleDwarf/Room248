@@ -5,6 +5,7 @@ region: "Asia"
 document_count: 21
 tags: ["country", "asia", "map/dominion-software-systems", "map/ga-vote-fraud", "map/hootan-yaghoobzadeh", "oig/philippines-assets", "oig/severance"]
 oig_reports: ["[[5-000-26-001-P - Philippines Asset Disposition for Terminated Awards]]", "[[1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff]]"]
+line_items: ["[[Line Item - Initiative for Media Freedom (Philippines) (USD 7 million) - Philippines]]", "[[Line Item - Philippines terminated-award assets (about USD 1.5 million) - Philippines]]", "[[Line Item - Severance paid to terminated local staff (approximately USD 10 million) - Mozambique and Philippines]]", "[[Line Item - USAID Philippines portfolio and terminations (about USD 600 million) - Philippines]]", "[[Line Item - Keyboard army pay and troll farm budget (USD 10 per day) - Philippines and Russia]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[Dominion Software Systems 7]]", "[[GA VOTE FRAUD Update]]", "[[Hootan Yaghoobzadeh]]"]
 ---
@@ -94,3 +95,12 @@ mind_maps: ["[[Dominion Software Systems 7]]", "[[GA VOTE FRAUD Update]]", "[[Ho
 
 - 9 Mar 2026 · [[5-000-26-001-P - Philippines Asset Disposition for Terminated Awards|🔍 5-000-26-001-P - Philippines Asset Disposition for Terminated Awards]] — Audit (performance)
 - 22 Sep 2026 · [[1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff|🔍 1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff]] — Management advisory
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Initiative for Media Freedom (Philippines) (USD 7 million) - Philippines|💲 Initiative for Media Freedom (Philippines)]]: \$7 million · Awarded (five-year activity)
+- [[Line Item - Philippines terminated-award assets (about USD 1.5 million) - Philippines|💲 Philippines terminated-award assets]]: about \$1.5 million (approved plans); \$1.3 million (297 assets reviewed, \$1,318,560); \$626,444 (32 assets with unclear guidance) · Approved for disposition (253 of 297 for donation)
+- [[Line Item - Severance paid to terminated local staff (approximately USD 10 million) - Mozambique and Philippines|💲 Severance paid to terminated local staff]]: approximately \$10 million; \$17.8 million (148 staff, Mozambique); \$7.4 million documented; \$10.4 million gap · Paid (records incomplete)
+- [[Line Item - USAID Philippines portfolio and terminations (about USD 600 million) - Philippines|💲 USAID Philippines portfolio and terminations]]: about \$600 million (33 awards); \$518 million (30 terminated) · Terminated (20 Jan – 25 Mar 2025)
+- [[Line Item - Keyboard army pay and troll farm budget (USD 10 per day) - Philippines and Russia|💲 Keyboard army pay and troll farm budget]]: \$10 per day (Philippines); \$400,000 monthly (Internet Research Agency) · Reported (Freedom on the Net 2017)

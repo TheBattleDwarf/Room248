@@ -5,6 +5,7 @@ region: "Asia"
 document_count: 5
 tags: ["country", "asia", "oig/oes-q2-2026", "oig/oes-q3-2026", "oig/nfa-questioned-costs", "oig/third-party-monitoring"]
 oig_reports: ["[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]]", "[[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]]", "[[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]]"]
+line_items: ["[[Line Item - Peace Support Initiative (PSI) (USD 464,368) - Afghanistan]]", "[[Line Item - Afghan education programs (USD 50 million) - Afghanistan and Oman]]", "[[Line Item - Afghan relocation wind-down funds and repatriation payments (USD 490 million - USD 462 million) - Afghanistan and Qatar]]", "[[Line Item - Operation Enduring Sentinel funding (more than USD 4.2 billion) - Afghanistan]]", "[[Line Item - USAGM Afghanistan budget (USD 25 million) - Afghanistan]]", "[[Line Item - Fund for the Afghan People (more than USD 4.1 billion) - Afghanistan and Switzerland]]", "[[Line Item - Questioned costs by region and country (USD 26.1 million) - Multiple countries]]", "[[Line Item - Afghanistan humanitarian aid shortfall (USD 1 billion) - Afghanistan]]", "[[Line Item - Rewards for kidnapped U.S. citizen Paul Overby (USD 1 million) - Afghanistan]]"]
 compiled: "2026-11-27"
 ---
 
@@ -63,3 +64,16 @@ compiled: "2026-11-27"
 - Apr–Jun 2026 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]] — Lead Inspector General quarterly report to Congress
 - 24 Aug 2026 · [[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs|🔍 8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]] — Information brief
 - 29 Oct 2026 · [[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future|🔍 E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]] — Information brief (lessons learned)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Peace Support Initiative (PSI) (USD 464,368) - Afghanistan|💲 Peace Support Initiative (PSI)]]: \$464,368 · Funded (award amount)
+- [[Line Item - Afghan education programs (USD 50 million) - Afghanistan and Oman|💲 Afghan education programs]]: \$50 million (Women's Scholarship Endowment); nearly \$20 million (Supporting Student Success in Afghanistan); \$3 million (one-time obligation, \$4.72 million short) · Funded (the two programs kept after the April 2025 freeze)
+- [[Line Item - Afghan relocation wind-down funds and repatriation payments (USD 490 million - USD 462 million) - Afghanistan and Qatar|💲 Afghan relocation wind-down funds and repatriation payments]]: \$490 million / \$462 million (unobligated balance); \$4,575 per main applicant; \$1,145 per extra household member; \$381 per member above nine · Unobligated balance; payments offered
+- [[Line Item - Operation Enduring Sentinel funding (more than USD 4.2 billion) - Afghanistan|💲 Operation Enduring Sentinel funding]]: more than \$4.2 billion (FY 2025 obligations as first reported); \$218.4 million (FY 2026 request); nearly \$5.4 billion (obligations reported as of Jul 2026) · Requested and obligated (DoW)
+- [[Line Item - USAGM Afghanistan budget (USD 25 million) - Afghanistan|💲 USAGM Afghanistan budget]]: \$25 million (FY 2026); \$3.71 million spent in the quarter; \$6 million spent by Mar 2026 · Budgeted and spent
+- [[Line Item - Fund for the Afghan People (more than USD 4.1 billion) - Afghanistan and Switzerland|💲 Fund for the Afghan People]]: more than \$4.1 billion (\$4.146 billion); \$3.5 billion (original central bank reserves) · Held (assets as of 31 Mar 2026)
+- [[Line Item - Questioned costs by region and country (USD 26.1 million) - Multiple countries|💲 Questioned costs by region and country]]: \$26.1 million (South and Central Asia); Pakistan \$14,817,898; Egypt \$13,156,227; Afghanistan \$11,205,816; Kenya \$3,882,875; West Bank and Gaza \$1,666,093; Haiti \$938,521 · Questioned
+- [[Line Item - Afghanistan humanitarian aid shortfall (USD 1 billion) - Afghanistan|💲 Afghanistan humanitarian aid shortfall]]: \$1 billion · Shortfall (as described by Ambassador Waltz)
+- [[Line Item - Rewards for kidnapped U.S. citizen Paul Overby (USD 1 million) - Afghanistan|💲 Rewards for kidnapped U.S. citizen Paul Overby]]: \$1 million (DOJ); \$5 million (Rewards for Justice) · Offered

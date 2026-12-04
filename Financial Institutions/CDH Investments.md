@@ -12,6 +12,7 @@ mind_maps: ["[[China Entrepreneur Club AKA China Inc]]", "[[Solar Winds]]"]
 reports: ["[[SILVER LAKE Outline (Solar Winds Map Export)]]"]
 tags: ["financial-institution", "finance/private-equity-firm"]
 generated_by: "add_financial"
+line_items: ["[[Line Item - Mengniu Dairy investment (USD 26m) - China]]"]
 compiled: "2026-11-29"
 ---
 
@@ -42,3 +43,8 @@ Each entry shows the number of matches and the first matching passage. Matches u
 
 - Dec 2020 · [[SILVER LAKE Outline (Solar Winds Map Export)|📑 SILVER LAKE Outline (Solar Winds Map Export)]] — 1 match
     - *…company in 1999, and the company's textbook growth has swept the country by storm. \In 2002, Morgan Stanley, CDH Investments and China Capital Partners signed agreement with Mengniu to invest US$26m for a total share of 32% in the com…*
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Mengniu Dairy investment (USD 26m) - China|💲 Mengniu Dairy investment]]: US\$26m (32% stake) · Reported (2002 investment)

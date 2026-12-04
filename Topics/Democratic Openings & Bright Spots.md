@@ -3,6 +3,7 @@ cssclasses: ["type-topic"]
 type: "topic"
 document_count: 7
 tags: ["topic"]
+line_items: ["[[Line Item - Benin economy (GDP per capita USD 1,428.40) - Benin]]", "[[Line Item - Gambia GDP per capita (USD 924.50) - Gambia]]", "[[Line Item - Malaysia economy and 1MDB (GDP per capita a bit above USD 26,200) - Malaysia]]", "[[Line Item - Mauritius per capita income (USD 23,000) - Mauritius]]", "[[Line Item - Nigeria poverty (less than USD 2 per day) - Nigeria]]", "[[Line Item - Sri Lanka GDP per capita (about USD 7,455) - Sri Lanka]]", "[[Line Item - Tanzania GDP per capita (USD 2,455) - Tanzania]]", "[[Line Item - Thailand royal investment fund (USD 40 billion) - Thailand]]", "[[Line Item - Togo economy (GDP per capita USD 992.00) - Togo]]", "[[Line Item - Ukraine GDP per capita before the war (just above USD 10,000) - Ukraine]]", "[[Line Item - Zambia economy and debt (GDP per capita USD 1,120.60) - Zambia and China]]"]
 compiled: "2026-11-27"
 ---
 
@@ -71,3 +72,18 @@ compiled: "2026-11-27"
 - [[Platform Engagement|🟣 Platform Engagement]] (1)
 - [[Democratic Backsliding & Authoritarianism|🟣 Democratic Backsliding & Authoritarianism]] (1)
 - [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Benin economy (GDP per capita USD 1,428.40) - Benin|💲 Benin economy]]: GDP per capita US\$1,428.40 (2021); poverty line US\$1.90 per day · Reported
+- [[Line Item - Gambia GDP per capita (USD 924.50) - Gambia|💲 Gambia GDP per capita]]: US\$924.50 (2008); US\$607.40 (2014); US\$835.60 (2021) · Reported
+- [[Line Item - Malaysia economy and 1MDB (GDP per capita a bit above USD 26,200) - Malaysia|💲 Malaysia economy and 1MDB]]: GDP per capita a bit above \$26,200; \$700 million (1MDB) · Reported
+- [[Line Item - Mauritius per capita income (USD 23,000) - Mauritius|💲 Mauritius per capita income]]: US\$23,000 · Reported
+- [[Line Item - Nigeria poverty (less than USD 2 per day) - Nigeria|💲 Nigeria poverty]]: less than \$2 per day · Reported (estimated 60% of Nigerians)
+- [[Line Item - Sri Lanka GDP per capita (about USD 7,455) - Sri Lanka|💲 Sri Lanka GDP per capita]]: about US\$7,455 · Reported (down about 32% in a year)
+- [[Line Item - Tanzania GDP per capita (USD 2,455) - Tanzania|💲 Tanzania GDP per capita]]: US\$2,455 · Reported
+- [[Line Item - Thailand royal investment fund (USD 40 billion) - Thailand|💲 Thailand royal investment fund]]: US\$40 billion · Reported
+- [[Line Item - Togo economy (GDP per capita USD 992.00) - Togo|💲 Togo economy]]: GDP per capita US\$992.00 (2021); about US\$20 million a month (inflation measures) · Reported
+- [[Line Item - Ukraine GDP per capita before the war (just above USD 10,000) - Ukraine|💲 Ukraine GDP per capita before the war]]: just above US\$10,000 · Reported
+- [[Line Item - Zambia economy and debt (GDP per capita USD 1,120.60) - Zambia and China|💲 Zambia economy and debt]]: GDP per capita US\$1,120.60 (peak US\$1,878.30); \$42.5 million (missed interest payment); \$1.19 billion (copper exports to China); \$1.5 billion (Mopani Copper Mines stake) · Reported

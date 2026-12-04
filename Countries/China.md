@@ -5,6 +5,7 @@ region: "Asia"
 document_count: 16
 tags: ["country", "asia", "map/black-rock", "map/china-entrepreneur-club", "map/dominion-software-systems", "map/ga-vote-fraud", "map/solarwinds", "map/va-elections", "reports/cec-brochure", "reports/silver-lake", "reports/chicom-intentions", "reports/power-grid", "reports/cec-report", "reports/biden-cec", "reports/indiana-governor"]
 reports: ["[[China Entrepreneur Club Member Brochure]]", "[[SILVER LAKE Outline (Solar Winds Map Export)]]", "[[Report 211220 - Possible CHICOM Intentions in the USA]]", "[[T-REP 001-221220 - Chinese Companies and US Power Grid Equipment]]", "[[Report 291220 - China Entrepreneur Club]]", "[[T-REP 001-301220 - Biden Family and China Entrepreneur Club Ties]]", "[[T-REP 001-010121 - Indiana Governor, CCP-Tied Donations and China Trip]]"]
+line_items: ["[[Line Item - Chinese lending worldwide, 1947–2017 (USD 1.5 trillion) - China]]", "[[Line Item - Chinese loans to Nigeria (USD 3.121 billion) - Nigeria and China]]", "[[Line Item - Zambia economy and debt (GDP per capita USD 1,120.60) - Zambia and China]]", "[[Line Item - China Entrepreneur Club brochure fund figures (USD 4.2 billion) - China]]", "[[Line Item - China Entrepreneur Club members' market value (over USD 1.4 trillion) - China]]", "[[Line Item - Company valuations and funds of China Entrepreneur Club members (USD 2.59 billion) - China]]", "[[Line Item - Donation to the Université de Montréal and the Trudeau Foundation (USD 1 million) - Canada and China]]", "[[Line Item - Fosun Pharma deal with BioNTech (USD 85 million upfront) - China and Germany]]", "[[Line Item - Mengniu Dairy investment (USD 26m) - China]]", "[[Line Item - Staple Street Capital transfer to UBS Securities (USD 400 million) - Multiple countries]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[Black Rock]]", "[[China Entrepreneur Club AKA China Inc]]", "[[Dominion Software Systems 7]]", "[[GA VOTE FRAUD Update]]", "[[Solar Winds]]", "[[VA Elections]]"]
 ---
@@ -101,3 +102,17 @@ mind_maps: ["[[Black Rock]]", "[[China Entrepreneur Club AKA China Inc]]", "[[Do
 ## Social media
 - **Platforms based here:** [[Momo|📱 Momo]], [[TikTok|📱 TikTok]], [[WeChat|📱 WeChat]], [[Weibo|📱 Weibo]]
 - **Programs, accounts and influencers here:** [[Dragonbridge|📱 Dragonbridge]], [[Media Unlocked|📱 Media Unlocked]]
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Chinese lending worldwide, 1947–2017 (USD 1.5 trillion) - China|💲 Chinese lending worldwide, 1947–2017]]: \$1.5 trillion · Reported (research data set)
+- [[Line Item - Chinese loans to Nigeria (USD 3.121 billion) - Nigeria and China|💲 Chinese loans to Nigeria]]: US\$3.121 billion (of US\$27.67 billion external debt) · Reported (as of 31 Mar 2020)
+- [[Line Item - Zambia economy and debt (GDP per capita USD 1,120.60) - Zambia and China|💲 Zambia economy and debt]]: GDP per capita US\$1,120.60 (peak US\$1,878.30); \$42.5 million (missed interest payment); \$1.19 billion (copper exports to China); \$1.5 billion (Mopani Copper Mines stake) · Reported
+- [[Line Item - China Entrepreneur Club brochure fund figures (USD 4.2 billion) - China|💲 China Entrepreneur Club brochure fund figures]]: US\$4.2 billion; approximately US\$1 billion; over US \$430 million; 50 billion USD; about USD 1 billion · Reported (member brochure)
+- [[Line Item - China Entrepreneur Club members' market value (over USD 1.4 trillion) - China|💲 China Entrepreneur Club members' market value]]: over \$1.4 trillion · Claimed (market value, 22% of the Nasdaq)
+- [[Line Item - Company valuations and funds of China Entrepreneur Club members (USD 2.59 billion) - China|💲 Company valuations and funds of China Entrepreneur Club members]]: US\$2.59 billion (Sina equity); over US\$4.5 billion (fund manager); US\$4.2 billion (NetScreen sale); \$37 billion (Ant IPO); over \$3 billion (CCRE assets); \$103.74 billion (New China Life assets); US\$2.7 billion (net worth) · Reported (corporate and personal figures)
+- [[Line Item - Donation to the Université de Montréal and the Trudeau Foundation (USD 1 million) - Canada and China|💲 Donation to the Université de Montréal and the Trudeau Foundation]]: \$1 million · Reported (donation)
+- [[Line Item - Fosun Pharma deal with BioNTech (USD 85 million upfront) - China and Germany|💲 Fosun Pharma deal with BioNTech]]: \$85 million upfront; \$50 million (0.7% stake) · Reported (corporate deal)
+- [[Line Item - Mengniu Dairy investment (USD 26m) - China|💲 Mengniu Dairy investment]]: US\$26m (32% stake) · Reported (2002 investment)
+- [[Line Item - Staple Street Capital transfer to UBS Securities (USD 400 million) - Multiple countries|💲 Staple Street Capital transfer to UBS Securities]]: \$400 million (\$400,000,000); \$200,000,000 · Claimed (mind map, citing SEC Form D filings)

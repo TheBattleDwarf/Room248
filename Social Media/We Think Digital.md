@@ -11,6 +11,7 @@ mind_maps: []
 reports: []
 tags: ["social-media", "social-media/program", "social-media/platform-program"]
 generated_by: "add_social"
+line_items: ["[[Line Item - Meta contribution to We Think Digital Indonesia (USD 250k per year) - Indonesia]]"]
 compiled: "2026-11-29"
 ---
 
@@ -41,3 +42,8 @@ Each entry shows the number of matches and the first matching passage.
     - *…n's GDA activity manager requires due diligence before a Global Development Alliance / PSE partnership on the We Think Digital digital literacy program can proceed. ## Extracted text — Page 1 · OCR — Re•. MoU with USAID aqisai@usaid…*
 - 23 Sep 2022 · [[Email - META-FB Points of Contact and Trainings (Nicaragua)|🟠 Email - META-FB Points of Contact and Trainings (Nicaragua)]] — 1 match
     - *…) and impersonated fake accounts in their names. Does this program offer a rapid response to those crises? 4. We Think Digital/Meta Blueprint (digital/media literacy, online entrepreneurship for youth, and economic growth online): Missi…*
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Meta contribution to We Think Digital Indonesia (USD 250k per year) - Indonesia|💲 Meta contribution to We Think Digital Indonesia]]: \$250k per year (cash and in-kind) · Planned (exact split TBD)

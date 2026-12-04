@@ -12,6 +12,7 @@ source_file: "mcgl-note-for-facebook-bdaec1c12adc.pdf"
 pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "concept-note"]
+line_items: ["[[Line Item - Investing in Youth (India) (USD 10-15 million) - India]]"]
 compiled: "2026-11-27"
 social_media: ["[[Facebook]]"]
 ---
@@ -39,6 +40,11 @@ social_media: ["[[Facebook]]"]
 
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Investing in Youth (India) (USD 10-15 million) - India|💲 Investing in Youth (India)]]: USD 10-15 million · Planned funding (over four years)
 
 ## Original document
 ![[_Sources/PDFs/mcgl-note-for-facebook-bdaec1c12adc.pdf#height=700]]

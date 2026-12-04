@@ -18,6 +18,7 @@ source_file: "_Sources/OIG Reports/0-000-27-001-C.pdf"
 pages: 76
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/fs-2026"]
+line_items: ["[[Line Item - Israel loan guarantees (up to USD 9.23 billion in notes) - Israel]]", "[[Line Item - Ukraine Extraordinary Revenue Acceleration (ERA) loan guarantee (USD 20 billion loan) - Ukraine]]", "[[Line Item - USAID budgetary resources and undelivered orders, FY 2026 (USD 20.45 billion) - Global]]", "[[Line Item - FY 2026 financial statement audit- unsupported balances (USD 1.8 billion) - Global]]", "[[Line Item - USAID liabilities and contingent losses, FY 2026 (USD 21.9 million) - Global]]", "[[Line Item - FY 2026 financial statements (tables) (Net cost of operations USD 7,513,473 thousand) - Global]]"]
 compiled: "2026-11-29"
 ---
 
@@ -60,6 +61,16 @@ Each linked note is tagged `#oig/fs-2026` and lists this report in its OIG repor
 
 ## Passing mentions (not tagged)
 - Williams, Adley & Company-DC LLP (audit firm; no vault note)
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Israel loan guarantees (up to USD 9.23 billion in notes) - Israel|💲 Israel loan guarantees]]: up to \$9.23 billion in notes; \$4.1 billion additional notes · Guaranteed (U.S. Government)
+- [[Line Item - Ukraine Extraordinary Revenue Acceleration (ERA) loan guarantee (USD 20 billion loan) - Ukraine|💲 Ukraine Extraordinary Revenue Acceleration (ERA) loan guarantee]]: \$20 billion loan; about \$535 million subsidy appropriation (\$535.25 million) · Guaranteed (loan disbursed FY 2025)
+- [[Line Item - USAID budgetary resources and undelivered orders, FY 2026 (USD 20.45 billion) - Global|💲 USAID budgetary resources and undelivered orders, FY 2026]]: \$20.45 billion (budgetary resources); \$24.6 billion (undelivered orders); approximately \$11 billion (Economic Support Fund) · Reported (as of 30 Sep 2026)
+- [[Line Item - FY 2026 financial statement audit- unsupported balances (USD 1.8 billion) - Global|💲 FY 2026 financial statement audit: unsupported balances]]: \$1.8 billion; \$88 million; \$1.04 billion; \$3 billion; \$2 billion; \$31 million; \$2.7 billion; \$101.7 million · Unsupported or unverified (audit findings)
+- [[Line Item - USAID liabilities and contingent losses, FY 2026 (USD 21.9 million) - Global|💲 USAID liabilities and contingent losses, FY 2026]]: \$21.9 million (FECA); \$11.9 million–\$26.3 million (possible legal losses) · Estimated (liability and contingency)
+- [[Line Item - FY 2026 financial statements (tables) (Net cost of operations USD 7,513,473 thousand) - Global|💲 FY 2026 financial statements (tables)]]: Net cost of operations \$7,513,473 thousand; net position \$29,587,560 thousand; and other statement lines · Reported (audited statements, in \$ thousands)
 
 ## Original document
 ![[_Sources/OIG Reports/0-000-27-001-C.pdf#height=700]]

@@ -7,6 +7,7 @@ first_seen: "2022"
 last_seen: "2025-01-03"
 tags: ["organization", "us-government"]
 batch: 2
+line_items: ["[[Line Item - DoW funding for the Ukraine response (USD 135.59 billion) - Ukraine and Poland]]", "[[Line Item - Northern Triangle assistance, FY 2013–2018 (about USD 2.4 billion) - Northern Triangle]]", "[[Line Item - Operation Enduring Sentinel funding (more than USD 4.2 billion) - Afghanistan]]", "[[Line Item - Operation Inherent Resolve funding (approximately USD 15.9 billion enacted) - Iraq and Syria]]", "[[Line Item - Presidential Drawdown Authority for Ukraine (USD 11.00B) - Ukraine]]", "[[Line Item - U.S. Army Europe and Africa costs (USD 364.6 million) - Multiple countries]]", "[[Line Item - U.S. funding for the Ukraine response (USD 195.03 billion) - Ukraine]]", "[[Line Item - Ukraine response funding by purpose (USD 142.82B) - Ukraine]]", "[[Line Item - Ukraine Security Assistance Initiative (USD 33.51 billion) - Ukraine]]"]
 compiled: "2026-12-03"
 ---
 
@@ -61,3 +62,16 @@ compiled: "2026-12-03"
 - [[Interagency Coordination|🟣 Interagency Coordination]] (2)
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
 - [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - DoW funding for the Ukraine response (USD 135.59 billion) - Ukraine and Poland|💲 DoW funding for the Ukraine response]]: \$135.59 billion (Jun 2026) / \$134.21 billion (Mar 2026); \$50.76 billion (European Deterrence Initiative and military activity); \$45.78 billion (stocks replenishment) · Appropriated
+- [[Line Item - Northern Triangle assistance, FY 2013–2018 (about USD 2.4 billion) - Northern Triangle|💲 Northern Triangle assistance, FY 2013–2018]]: about \$2.4 billion · Allocated (State, DOD, USDA and USAID)
+- [[Line Item - Operation Enduring Sentinel funding (more than USD 4.2 billion) - Afghanistan|💲 Operation Enduring Sentinel funding]]: more than \$4.2 billion (FY 2025 obligations as first reported); \$218.4 million (FY 2026 request); nearly \$5.4 billion (obligations reported as of Jul 2026) · Requested and obligated (DoW)
+- [[Line Item - Operation Inherent Resolve funding (approximately USD 15.9 billion enacted) - Iraq and Syria|💲 Operation Inherent Resolve funding]]: approximately \$15.9 billion enacted (FY 2024–2026); \$10.3 billion (Apr 2026) / \$11.1 billion (Jun 2026) obligated; \$50 million CTEF rescission · Enacted and obligated (DoW)
+- [[Line Item - Presidential Drawdown Authority for Ukraine (USD 11.00B) - Ukraine|💲 Presidential Drawdown Authority for Ukraine]]: \$11.00B (FY 2022); \$14.50B (FY 2023); \$7.80B (FY 2024); \$33.30B total; \$4.96B remaining · Authorized (cap)
+- [[Line Item - U.S. Army Europe and Africa costs (USD 364.6 million) - Multiple countries|💲 U.S. Army Europe and Africa costs]]: \$364.6 million (reprogrammed); approximately \$180 million a year (unfunded V Corps request); approximately \$14 million a year (savings from closures); \$29.1 million (materiel stock for Ukraine) · Reprogrammed / requested / estimated
+- [[Line Item - U.S. funding for the Ukraine response (USD 195.03 billion) - Ukraine|💲 U.S. funding for the Ukraine response]]: \$195.03 billion (Mar 2026) / \$196.43 billion (Jun 2026) made available; \$177.76B / \$180.91B obligated; \$116.02B / \$121.16B disbursed · Appropriated, obligated and disbursed (cumulative since Feb 2022)
+- [[Line Item - Ukraine response funding by purpose (USD 142.82B) - Ukraine|💲 Ukraine response funding by purpose]]: \$142.82B (security); \$45.69B (governance and development); \$4.13B (humanitarian); \$3.80B (operations, incl. \$68.00M for oversight) · Allocated
+- [[Line Item - Ukraine Security Assistance Initiative (USD 33.51 billion) - Ukraine|💲 Ukraine Security Assistance Initiative]]: \$33.51 billion (appropriated); \$19.21 billion (delivered, 57%); \$400.00 million (authorized FY 2026, not appropriated) · Appropriated and delivered

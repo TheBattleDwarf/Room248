@@ -12,6 +12,7 @@ source_file: "authoritarianism-reading-list-2022-3ae3ff29af05.pdf"
 pages: 68
 text_extraction: "PDF text layer"
 tags: ["document", "reading-list"]
+line_items: ["[[Line Item - Chinese lending worldwide, 1947–2017 (USD 1.5 trillion) - China]]", "[[Line Item - Chinese loans to Nigeria (USD 3.121 billion) - Nigeria and China]]", "[[Line Item - Montenegro Belt and Road highway (USD 1 billion) - Montenegro]]"]
 compiled: "2026-11-27"
 universities: ["[[College of William & Mary]]", "[[Columbia University]]", "[[Cornell University]]", "[[Harvard University]]", "[[Johns Hopkins University]]", "[[Stanford University]]", "[[Tufts University]]", "[[University of Cambridge]]", "[[University of Oxford]]", "[[University of Texas]]"]
 states: ["[[Colorado]]", "[[Montana]]", "[[Washington, D.C.]]"]
@@ -55,6 +56,13 @@ social_media: ["[[Facebook]]", "[[Telegram]]", "[[TikTok]]", "[[Twitter]]", "[[Y
 
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[Telegram|📱 Telegram]], [[TikTok|📱 TikTok]], [[Twitter|📱 Twitter]], [[YouTube|📱 YouTube]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Chinese lending worldwide, 1947–2017 (USD 1.5 trillion) - China|💲 Chinese lending worldwide, 1947–2017]]: \$1.5 trillion · Reported (research data set)
+- [[Line Item - Chinese loans to Nigeria (USD 3.121 billion) - Nigeria and China|💲 Chinese loans to Nigeria]]: US\$3.121 billion (of US\$27.67 billion external debt) · Reported (as of 31 Mar 2020)
+- [[Line Item - Montenegro Belt and Road highway (USD 1 billion) - Montenegro|💲 Montenegro Belt and Road highway]]: \$1 billion · Reported cost
 
 ## Original document
 ![[_Sources/PDFs/authoritarianism-reading-list-2022-3ae3ff29af05.pdf#height=700]]

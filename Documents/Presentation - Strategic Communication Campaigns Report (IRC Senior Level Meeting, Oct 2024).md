@@ -14,6 +14,7 @@ pages: 15
 text_extraction: "PDF text layer"
 tags: ["document", "presentation", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - IRC strategic communications campaigns, front-office total (USD 299,000) - Kenya, Serbia, Nepal and Solomon Islands]]", "[[Line Item - EU vs USAID communications budget comparison (EUR 2.5 million) - Nigeria and Kenya]]"]
 compiled: "2026-12-03"
 social_media: ["[[Facebook]]", "[[Social Media Use Index]]"]
 ---
@@ -47,6 +48,12 @@ social_media: ["[[Facebook]]", "[[Social Media Use Index]]"]
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]]
 **Programs, accounts and uses:** [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - IRC strategic communications campaigns, front-office total (USD 299,000) - Kenya, Serbia, Nepal and Solomon Islands|💲 IRC strategic communications campaigns, front-office total]]: \$299,000 · Spent (total front-office investment, 2022–2024)
+- [[Line Item - EU vs USAID communications budget comparison (EUR 2.5 million) - Nigeria and Kenya|💲 EU vs USAID communications budget comparison]]: €2.5 million; €30 million; €8 million; €100 million (EU) / \$0; \$299K; \~\$1 million; \$1 million; \$470 million (USAID) · Budgeted (comparison table)
 
 ## Original document
 ![[_Sources/PDFs/irc-strategic-communication-campaign-8f6c19874cd2.pdf#height=700]]

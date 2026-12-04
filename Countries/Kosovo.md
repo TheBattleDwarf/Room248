@@ -5,6 +5,7 @@ region: "Europe & Eurasia"
 document_count: 4
 tags: ["country", "europe-eurasia"]
 batch: 2
+line_items: ["[[Line Item - Balkan Media Assistance Program Forward (USD 10 million) - Western Balkans]]", "[[Line Item - USAID support to Kosovo over 25 years (more than USD 1 billion) - Kosovo]]", "[[Line Item - USAID-Kosovo COVID-19 vaccine disinformation programming (USD 1,000,000) - Kosovo]]", "[[Line Item - USAID-Kosovo annual budget (approximately USD 30 million) - Kosovo]]"]
 compiled: "2026-12-03"
 ---
 
@@ -49,3 +50,11 @@ compiled: "2026-12-03"
 - [[Artificial Intelligence|🟣 Artificial Intelligence]] (1)
 - [[Democratic Openings & Bright Spots|🟣 Democratic Openings & Bright Spots]] (1)
 - [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Balkan Media Assistance Program Forward (USD 10 million) - Western Balkans|💲 Balkan Media Assistance Program Forward]]: \$10 million · Awarded
+- [[Line Item - USAID support to Kosovo over 25 years (more than USD 1 billion) - Kosovo|💲 USAID support to Kosovo over 25 years]]: more than \$1 billion · Provided (cumulative)
+- [[Line Item - USAID-Kosovo COVID-19 vaccine disinformation programming (USD 1,000,000) - Kosovo|💲 USAID/Kosovo COVID-19 vaccine disinformation programming]]: \$1,000,000 · Planned ("will program")
+- [[Line Item - USAID-Kosovo annual budget (approximately USD 30 million) - Kosovo|💲 USAID/Kosovo annual budget]]: approximately \$30 million · Budgeted (annual)

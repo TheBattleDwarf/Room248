@@ -11,6 +11,7 @@ mind_maps: []
 reports: []
 tags: ["social-media", "social-media/influence-operation"]
 generated_by: "add_social"
+line_items: ["[[Line Item - Keyboard army pay and troll farm budget (USD 10 per day) - Philippines and Russia]]"]
 compiled: "2026-11-29"
 ---
 
@@ -41,3 +42,8 @@ Each entry shows the number of matches and the first matching passage.
     - *…Tom Paskhalis, Jan Zilinsky, Richard Bonneau, Jonathan Nagler, and Joshua A. Tucker, “Exposure to the Russian Internet Research Agency foreign influence campaign on Twitter in the 2016 US election and its relationship to attitudes and voting be…*
 - 20 Sep 2023 · [[Email - Fwd- MisinfoCon Newsletter (OSoMe Speakers and Disinformation Playbook, Sep 2023)|🟠 Email - Fwd- MisinfoCon Newsletter (OSoMe Speakers and Disinformation Playbook, Sep 2023)]] — 3 matches
     - *…the IR Sub Programs group, highlighting Indiana University's OSoMe Awesome Speakers series (opening with the Internet Research Agency), the Code for All/NDI Disinformation and Civic Tech Playbook, and recent misinformation research. ## Extract…*
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Keyboard army pay and troll farm budget (USD 10 per day) - Philippines and Russia|💲 Keyboard army pay and troll farm budget]]: \$10 per day (Philippines); \$400,000 monthly (Internet Research Agency) · Reported (Freedom on the Net 2017)

@@ -7,6 +7,7 @@ first_seen: "2021-07-08"
 last_seen: "2023"
 tags: ["organization", "usaid-unit", "oig/philippines-assets", "oig/severance"]
 oig_reports: ["[[5-000-26-001-P - Philippines Asset Disposition for Terminated Awards]]", "[[1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff]]"]
+line_items: ["[[Line Item - Initiative for Media Freedom (Philippines) (USD 7 million) - Philippines]]", "[[Line Item - Philippines terminated-award assets (about USD 1.5 million) - Philippines]]", "[[Line Item - USAID Philippines portfolio and terminations (about USD 600 million) - Philippines]]"]
 compiled: "2026-11-27"
 ---
 
@@ -82,3 +83,10 @@ compiled: "2026-11-27"
 
 - 9 Mar 2026 · [[5-000-26-001-P - Philippines Asset Disposition for Terminated Awards|🔍 5-000-26-001-P - Philippines Asset Disposition for Terminated Awards]] — Audit (performance)
 - 22 Sep 2026 · [[1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff|🔍 1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff]] — Management advisory
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Initiative for Media Freedom (Philippines) (USD 7 million) - Philippines|💲 Initiative for Media Freedom (Philippines)]]: \$7 million · Awarded (five-year activity)
+- [[Line Item - Philippines terminated-award assets (about USD 1.5 million) - Philippines|💲 Philippines terminated-award assets]]: about \$1.5 million (approved plans); \$1.3 million (297 assets reviewed, \$1,318,560); \$626,444 (32 assets with unclear guidance) · Approved for disposition (253 of 297 for donation)
+- [[Line Item - USAID Philippines portfolio and terminations (about USD 600 million) - Philippines|💲 USAID Philippines portfolio and terminations]]: about \$600 million (33 awards); \$518 million (30 terminated) · Terminated (20 Jan – 25 Mar 2025)

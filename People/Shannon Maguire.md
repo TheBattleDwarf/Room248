@@ -7,6 +7,7 @@ document_count: 33
 first_seen: "2021-02"
 last_seen: "2024-09-30"
 tags: ["person", "usaid"]
+line_items: ["[[Line Item - Balkan Media Assistance Program Forward (USD 10 million) - Western Balkans]]", "[[Line Item - Strengthening Eurasian News (SEN) (USD 6,500,000) - Eurasia]]", "[[Line Item - Strengthening Transparency and Accountability through Investigative Reporting (STAIR) (USD 20 million) - Europe and Eurasia]]", "[[Line Item - Vibrant Information Barometer (VIBE) (USD 1.465 million) - Europe and Eurasia]]"]
 compiled: "2026-11-27"
 ---
 
@@ -93,3 +94,11 @@ compiled: "2026-11-27"
 - [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (4)
 - [[Media & Digital Literacy|🟣 Media & Digital Literacy]] (3)
 - [[Content Moderation|🟣 Content Moderation]] (3)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Balkan Media Assistance Program Forward (USD 10 million) - Western Balkans|💲 Balkan Media Assistance Program Forward]]: \$10 million · Awarded
+- [[Line Item - Strengthening Eurasian News (SEN) (USD 6,500,000) - Eurasia|💲 Strengthening Eurasian News (SEN)]]: \$6,500,000 · Awarded
+- [[Line Item - Strengthening Transparency and Accountability through Investigative Reporting (STAIR) (USD 20 million) - Europe and Eurasia|💲 Strengthening Transparency and Accountability through Investigative Reporting (STAIR)]]: \$20 million · Awarded
+- [[Line Item - Vibrant Information Barometer (VIBE) (USD 1.465 million) - Europe and Eurasia|💲 Vibrant Information Barometer (VIBE)]]: \$1.465 million · Awarded

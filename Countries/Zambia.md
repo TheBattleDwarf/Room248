@@ -5,6 +5,7 @@ region: "Sub-Saharan Africa"
 document_count: 7
 tags: ["country", "sub-saharan-africa", "oig/nfa-questioned-costs", "oig/nfa-g2g"]
 oig_reports: ["[[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]]", "[[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]]"]
+line_items: ["[[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions]]", "[[Line Item - Counter PRC Influence Fund support for Zambia telecommunications (USD 6 million) - Zambia]]", "[[Line Item - Targeted private telecommunications investment in Zambia (USD 100 million) - Zambia]]", "[[Line Item - Zambia G2G audits (BDO Lusaka) (over USD 4 million audited) - Zambia]]", "[[Line Item - Zambia economy and debt (GDP per capita USD 1,120.60) - Zambia and China]]"]
 compiled: "2026-11-27"
 ---
 
@@ -65,3 +66,12 @@ compiled: "2026-11-27"
 
 - 24 Aug 2026 · [[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs|🔍 8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]] — Information brief
 - 17 Sep 2026 · [[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards|🔍 8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]] — Information brief
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions|💲 Advancing Digital Democracy field allowances]]: \$12 million · Planned (to be provided on receipt of FY 2022 funding)
+- [[Line Item - Counter PRC Influence Fund support for Zambia telecommunications (USD 6 million) - Zambia|💲 Counter PRC Influence Fund support for Zambia telecommunications]]: \$6 million · Obtained (CPIF funding secured for USAID/Zambia)
+- [[Line Item - Targeted private telecommunications investment in Zambia (USD 100 million) - Zambia|💲 Targeted private telecommunications investment in Zambia]]: \$100 million · Target (private investment the CPIF funding "aims to attract")
+- [[Line Item - Zambia G2G audits (BDO Lusaka) (over USD 4 million audited) - Zambia|💲 Zambia G2G audits (BDO Lusaka)]]: over \$4 million audited; almost \$700,000 questioned; \$541,887 (Northern Provincial Health Office) · Questioned (\$154,931 ineligible, \$386,956 unsupported); open
+- [[Line Item - Zambia economy and debt (GDP per capita USD 1,120.60) - Zambia and China|💲 Zambia economy and debt]]: GDP per capita US\$1,120.60 (peak US\$1,878.30); \$42.5 million (missed interest payment); \$1.19 billion (copper exports to China); \$1.5 billion (Mopani Copper Mines stake) · Reported

@@ -18,6 +18,7 @@ source_file: "Reports/001-010121 - T-REP - US GOV OF INDIANA - DONATIONS FROM CC
 pages: 2
 text_extraction: "PDF text layer"
 tags: ["reports", "reports/indiana-governor"]
+line_items: ["[[Line Item - Alleged donation to the Indiana governor's campaign (USD 5 million) - United States]]"]
 compiled: "2026-11-28"
 states: ["[[Indiana]]"]
 media: ["[[Hoosier News Network]]", "[[Liberty Talk FM]]", "[[Tribune-Star]]"]
@@ -75,6 +76,11 @@ Each linked note is tagged `#reports/indiana-governor` and lists this report in 
 
 ## Social media
 **Platforms:** [[Medium|📱 Medium]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Alleged donation to the Indiana governor's campaign (USD 5 million) - United States|💲 Alleged donation to the Indiana governor's campaign]]: US\$5 million · Claimed (threat report; unsupported)
 
 ## Original document
 ![[Reports/001-010121 - T-REP - US GOV OF INDIANA - DONATIONS FROM CCP - CHINA TRIP.pdf#height=700]]

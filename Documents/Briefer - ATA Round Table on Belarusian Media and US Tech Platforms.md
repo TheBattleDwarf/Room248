@@ -12,6 +12,7 @@ source_file: "2023-09-08-ata-belarusian-orgs-and-american-tech-companies-579e2d5
 pages: 11
 text_extraction: "PDF text layer"
 tags: ["document", "briefer"]
+line_items: ["[[Line Item - The Media Activity in Belarus (TMA) (USD 14,996,730) - Belarus]]"]
 compiled: "2026-11-27"
 universities: ["[[Belarusian State University]]"]
 states: ["[[Washington, D.C.]]"]
@@ -59,6 +60,11 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[Twitter]]", "[[YouTube]]", "[
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[Instagram|📱 Instagram]], [[Twitter|📱 Twitter]], [[YouTube|📱 YouTube]]
 **Programs, accounts and uses:** [[Meta Cross Check Program|📱 Meta Cross Check Program]], [[Meta Trusted Partner Program|📱 Meta Trusted Partner Program]], [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - The Media Activity in Belarus (TMA) (USD 14,996,730) - Belarus|💲 The Media Activity in Belarus (TMA)]]: \$14,996,730 · Awarded (total estimated cost)
 
 ## Original document
 ![[_Sources/PDFs/2023-09-08-ata-belarusian-orgs-and-american-tech-companies-579e2d5dfdb3.pdf#height=700]]

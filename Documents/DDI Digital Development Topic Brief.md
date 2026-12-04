@@ -12,6 +12,7 @@ source_file: "ddi-digital-development-4c7e3ae601e5.pdf"
 pages: 4
 text_extraction: "PDF text layer"
 tags: ["document", "briefer"]
+line_items: ["[[Line Item - DDI Technology Division digital programming budget (less than USD 5 million) - Global]]", "[[Line Item - Digital Strategy budget requests (upwards of USD 82 million per year) - Global]]", "[[Line Item - Broadband financing gap in Africa (over USD 100 billion) - Africa]]"]
 compiled: "2026-11-27"
 financial_institutions: ["[[Mastercard]]", "[[World Bank]]"]
 ---
@@ -39,6 +40,13 @@ financial_institutions: ["[[Mastercard]]", "[[World Bank]]"]
 
 ## Financial institutions
 [[Mastercard|🏦 Mastercard]], [[World Bank|🏦 World Bank]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - DDI Technology Division digital programming budget (less than USD 5 million) - Global|💲 DDI Technology Division digital programming budget]]: less than \$5 million · Available (FY 2021, after staffing costs)
+- [[Line Item - Digital Strategy budget requests (upwards of USD 82 million per year) - Global|💲 Digital Strategy budget requests]]: upwards of \$82 million per year · Requested (not materialized)
+- [[Line Item - Broadband financing gap in Africa (over USD 100 billion) - Africa|💲 Broadband financing gap in Africa]]: over \$100 billion · Estimated (World Bank)
 
 ## Original document
 ![[_Sources/PDFs/ddi-digital-development-4c7e3ae601e5.pdf#height=700]]

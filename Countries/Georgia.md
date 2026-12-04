@@ -6,6 +6,7 @@ document_count: 20
 tags: ["country", "europe-eurasia", "map/dominion-software-systems", "map/ga-vote-fraud", "reports/botnets", "oig/nfa-questioned-costs"]
 reports: ["[[Cyber Espionage Through Botnets (Security Journal)]]"]
 oig_reports: ["[[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]]"]
+line_items: ["[[Line Item - Georgia Information Integrity Program (GIIP) (USD 7.5 million) - Georgia]]", "[[Line Item - Strengthening Eurasian News (SEN) (USD 6,500,000) - Eurasia]]", "[[Line Item - Strengthening Media and Information Actors in Georgia (USD 10 million) - Georgia]]", "[[Line Item - Strengthening Transparency and Accountability through Investigative Reporting (STAIR) (USD 20 million) - Europe and Eurasia]]", "[[Line Item - Mission communications BPA ceiling (USD 249K) - Candidate Missions]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[Dominion Software Systems 7]]", "[[GA VOTE FRAUD Update]]"]
 ---
@@ -94,3 +95,12 @@ mind_maps: ["[[Dominion Software Systems 7]]", "[[GA VOTE FRAUD Update]]"]
 ## OIG reports
 
 - 24 Aug 2026 · [[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs|🔍 8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]] — Information brief
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Georgia Information Integrity Program (GIIP) (USD 7.5 million) - Georgia|💲 Georgia Information Integrity Program (GIIP)]]: \$7.5 million · Awarded
+- [[Line Item - Strengthening Eurasian News (SEN) (USD 6,500,000) - Eurasia|💲 Strengthening Eurasian News (SEN)]]: \$6,500,000 · Awarded
+- [[Line Item - Strengthening Media and Information Actors in Georgia (USD 10 million) - Georgia|💲 Strengthening Media and Information Actors in Georgia]]: \$10 million · Awarded
+- [[Line Item - Strengthening Transparency and Accountability through Investigative Reporting (STAIR) (USD 20 million) - Europe and Eurasia|💲 Strengthening Transparency and Accountability through Investigative Reporting (STAIR)]]: \$20 million · Awarded
+- [[Line Item - Mission communications BPA ceiling (USD 249K) - Candidate Missions|💲 Mission communications BPA ceiling]]: \$249K (\$249,000 annual ceiling) · Ceiling (existing Mission communications BPAs)

@@ -7,6 +7,7 @@ first_seen: "2022"
 last_seen: "2022-09-23"
 tags: ["organization", "usaid-unit", "oig/thailand-assets"]
 oig_reports: ["[[5-000-26-002-P - Thailand Asset Disposition for Terminated Awards]]"]
+line_items: ["[[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions]]", "[[Line Item - YouTube funding for the Internews-RDMA concept (approximately USD 170K) - Asia]]", "[[Line Item - Thailand terminated-award assets (USD 215,059.52) - Thailand]]", "[[Line Item - USAID-RDMA portfolio and Thailand terminations (about USD 666 million) - Thailand]]"]
 compiled: "2026-11-27"
 ---
 
@@ -79,3 +80,11 @@ compiled: "2026-11-27"
 ## OIG reports
 
 - 11 Mar 2026 · [[5-000-26-002-P - Thailand Asset Disposition for Terminated Awards|🔍 5-000-26-002-P - Thailand Asset Disposition for Terminated Awards]] — Audit (performance)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions|💲 Advancing Digital Democracy field allowances]]: \$12 million · Planned (to be provided on receipt of FY 2022 funding)
+- [[Line Item - YouTube funding for the Internews-RDMA concept (approximately USD 170K) - Asia|💲 YouTube funding for the Internews/RDMA concept]]: approximately \$170K · Agreed in principle (scoped down from about \$1 million)
+- [[Line Item - Thailand terminated-award assets (USD 215,059.52) - Thailand|💲 Thailand terminated-award assets]]: \$215,059.52 (388 items); \$196,542.15 (310 donated); \$18,517.37 (78 sold); \$5,204 (inventory discrepancies) · Donated and sold
+- [[Line Item - USAID-RDMA portfolio and Thailand terminations (about USD 666 million) - Thailand|💲 USAID/RDMA portfolio and Thailand terminations]]: about \$666 million (136 awards); \$214 million (17 terminated); \$20 million (3 PIO awards) · Terminated (20 Jan – 26 Feb 2025)

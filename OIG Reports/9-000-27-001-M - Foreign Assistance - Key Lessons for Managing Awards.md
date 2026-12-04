@@ -18,6 +18,7 @@ source_file: "_Sources/OIG Reports/9-000-27-001-M_0.pdf"
 pages: 23
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/key-lessons"]
+line_items: ["[[Line Item - Development Finance Corporation budget (USD 205 billion) - Global]]", "[[Line Item - DRC Ebola response funding (USD 13 million) - Democratic Republic of the Congo]]", "[[Line Item - Active former USAID awards by sector (USD 23.5 billion health) - Global]]", "[[Line Item - Ethiopia humanitarian assistance without a monitoring plan (USD 1.5 billion) - Ethiopia]]", "[[Line Item - Excess supply inventory (USD 4.6 million) - Global]]", "[[Line Item - Family planning commodities stored in Belgium (USD 9.7 million) - Belgium]]", "[[Line Item - Late-payment interest paid to vendors, 2025 (more than USD 8.9 million) - Global]]", "[[Line Item - USAID award portfolio status after the 2025 terminations (USD 116.1 billion) - Global]]", "[[Line Item - Active former USAID awards by country (table) (USD 785,779,425) - Multiple countries]]"]
 compiled: "2026-11-29"
 ---
 
@@ -69,6 +70,19 @@ Each linked note is tagged `#oig/key-lessons` and lists this report in its OIG r
 ## Passing mentions (not tagged)
 - West Bank and Gaza, Democratic Republic of the Congo, Egypt (no vault notes)
 - Independent Media (only as a program-area line in Appendix A)
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Development Finance Corporation budget (USD 205 billion) - Global|💲 Development Finance Corporation budget]]: \$205 billion · Budgeted (FY 2026, tripled)
+- [[Line Item - DRC Ebola response funding (USD 13 million) - Democratic Republic of the Congo|💲 DRC Ebola response funding]]: \$13 million · Mobilized (State, May 2026)
+- [[Line Item - Active former USAID awards by sector (USD 23.5 billion health) - Global|💲 Active former USAID awards by sector]]: \$23.5 billion health (\$18.4 billion HIV/AIDS); \$12.6 billion disaster and humanitarian; \$4.6 billion other · Active (obligated)
+- [[Line Item - Ethiopia humanitarian assistance without a monitoring plan (USD 1.5 billion) - Ethiopia|💲 Ethiopia humanitarian assistance without a monitoring plan]]: \$1.5 billion · Delivered (OIG 2025 finding)
+- [[Line Item - Excess supply inventory (USD 4.6 million) - Global|💲 Excess supply inventory]]: \$4.6 million · Excess (OIG finding)
+- [[Line Item - Family planning commodities stored in Belgium (USD 9.7 million) - Belgium|💲 Family planning commodities stored in Belgium]]: \$9.7 million (\$8 million unusable; \$1.7 million nearly expired) · Stored, awaiting disposition (OIG finding)
+- [[Line Item - Late-payment interest paid to vendors, 2025 (more than USD 8.9 million) - Global|💲 Late-payment interest paid to vendors, 2025]]: more than \$8.9 million (2025); \$130,000 a year average and about \$1.3 million total (2015–2024) · Paid (interest penalties)
+- [[Line Item - USAID award portfolio status after the 2025 terminations (USD 116.1 billion) - Global|💲 USAID award portfolio status after the 2025 terminations]]: \$116.1 billion (7,003 awards); \$73.3 billion terminated; \$2.1 billion expired; \$40.7 billion (\$40,740,886,536) active; \$39.5 million still with USAID · Active, terminated or expired (as of May 2026)
+- [[Line Item - Active former USAID awards by country (table) (USD 785,779,425) - Multiple countries|💲 Active former USAID awards by country (table)]]: \$785,779,425 (largest country) down to \$0 · Active (obligated)
 
 ## Original document
 ![[_Sources/OIG Reports/9-000-27-001-M_0.pdf#height=700]]

@@ -12,6 +12,7 @@ mind_maps: ["[[Solar Winds]]"]
 reports: ["[[SILVER LAKE Outline (Solar Winds Map Export)]]"]
 tags: ["financial-institution", "finance/private-equity-firm"]
 generated_by: "add_financial"
+line_items: ["[[Line Item - Orlando Bravo and Thoma Bravo (more than USD 79 billion) - United States]]"]
 compiled: "2026-11-29"
 ---
 
@@ -40,3 +41,8 @@ Each entry shows the number of matches and the first matching passage. Matches u
 
 - Dec 2020 · [[SILVER LAKE Outline (Solar Winds Map Export)|📑 SILVER LAKE Outline (Solar Winds Map Export)]] — 32 matches
     - *…F outline of the SolarWinds and Silver Lake mind map. It covers SolarWinds' board, its owners Silver Lake and Thoma Bravo and their partners, and a China Entrepreneur Club branch with Hunter Biden. Its branches match the Solar Wind…*
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Orlando Bravo and Thoma Bravo (more than USD 79 billion) - United States|💲 Orlando Bravo and Thoma Bravo]]: more than \$79 billion (acquisitions); \$100 million (Puerto Rico pledge); \$250K and \$125,000 (political donations); approximately \$45 billion (private credit AUM) · Reported (map, citing the firm and campaign-finance records)

@@ -7,6 +7,7 @@ document_count: 4
 first_seen: "2024-04-08"
 last_seen: "2024-05-03"
 tags: ["person", "usaid"]
+line_items: ["[[Line Item - Private-sector commitments for Central America (USD 1 billion) - Central America]]"]
 compiled: "2026-11-27"
 ---
 
@@ -58,3 +59,8 @@ compiled: "2026-11-27"
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
 - [[Media & Digital Literacy|🟣 Media & Digital Literacy]] (1)
 - [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Private-sector commitments for Central America (USD 1 billion) - Central America|💲 Private-sector commitments for Central America]]: \$1 billion · Announced (25 Mar 2024)

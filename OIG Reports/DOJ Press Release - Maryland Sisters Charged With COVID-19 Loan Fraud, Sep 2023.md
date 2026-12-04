@@ -18,6 +18,7 @@ source_file: "_Sources/OIG Reports/District of Maryland _ Sisters Facing Federal
 source_url: "https://www.justice.gov/usao-md/pr/sisters-facing-federal-charges-fraudulently-obtaining-covid-19-cares-act-paycheck"
 text_extraction: "Saved web page (MHTML), article text"
 tags: ["oig-reports", "oig/doj-maryland-ppp"]
+line_items: ["[[Line Item - U.S. COVID-19 relief spending (more than USD 2 trillion) - United States]]"]
 compiled: "2026-11-29"
 ---
 
@@ -54,6 +55,11 @@ Each linked note is tagged `#oig/doj-maryland-ppp` and lists this report in its 
 
 ## Passing mentions (not tagged)
 - Pandemic Response Accountability Committee, SBA, TIGTA, IRS-CI (no vault notes)
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - U.S. COVID-19 relief spending (more than USD 2 trillion) - United States|💲 U.S. COVID-19 relief spending]]: more than \$2 trillion (CARES Act); more than \$5 trillion (all COVID-19 spending) · Appropriated
 
 ## Original document
 A saved web page (MHTML). Obsidian can't display it; open the file in a browser, or see the source page: https://www.justice.gov/usao-md/pr/sisters-facing-federal-charges-fraudulently-obtaining-covid-19-cares-act-paycheck.

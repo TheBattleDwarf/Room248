@@ -7,6 +7,7 @@ document_count: 15
 first_seen: "2021-10-27"
 last_seen: "2022-09-13"
 tags: ["person", "global-disinformation-index"]
+line_items: ["[[Line Item - GDI ad revenue redirected (nearly USD 100M) - Global]]", "[[Line Item - Speaker honorarium for Daniel Rogers (USD 1000) - United States]]"]
 compiled: "2026-11-27"
 ---
 
@@ -72,3 +73,9 @@ compiled: "2026-11-27"
 - [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (1)
 - [[Democratic Openings & Bright Spots|🟣 Democratic Openings & Bright Spots]] (1)
 - [[Research & Monitoring|🟣 Research & Monitoring]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - GDI ad revenue redirected (nearly USD 100M) - Global|💲 GDI ad revenue redirected]]: nearly \$100M · Reported (GDI claim)
+- [[Line Item - Speaker honorarium for Daniel Rogers (USD 1000) - United States|💲 Speaker honorarium for Daniel Rogers]]: \$1000; under \$500 · Paid elsewhere (\$1,000); proposed (under \$500)

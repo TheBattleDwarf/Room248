@@ -12,6 +12,7 @@ source_file: "re-invite-for-administrator-power-dinner-with-neal-mohan-head-of-y
 pages: 3
 text_extraction: "PDF text layer + OCR (1 page)"
 tags: ["document", "email-thread"]
+line_items: ["[[Line Item - Ethics cost of a YouTube dinner for the Administrator (USD 220 per person) - United States]]"]
 compiled: "2026-11-27"
 states: ["[[Washington, D.C.]]"]
 social_media: ["[[YouTube]]"]
@@ -43,6 +44,11 @@ social_media: ["[[YouTube]]"]
 
 ## Social media
 **Platforms:** [[YouTube|📱 YouTube]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Ethics cost of a YouTube dinner for the Administrator (USD 220 per person) - United States|💲 Ethics cost of a YouTube dinner for the Administrator]]: \$220 per person · Estimated cost (to be paid by the Administrator under ethics rules)
 
 ## Original document
 ![[_Sources/PDFs/re-invite-for-administrator-power-dinner-with-neal-mohan-head-of-youtube-march-29-0131b562c494.pdf#height=700]]

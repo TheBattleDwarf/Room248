@@ -6,6 +6,7 @@ document_count: 27
 first_seen: "2013-04-25"
 last_seen: "2024-03"
 tags: ["organization", "usaid-unit"]
+line_items: ["[[Line Item - Belarus Regional Initiative (OTI) (USD 2.1M) - Belarus]]", "[[Line Item - Iraq Community Resilience Initiative (ICRI) (USD 93,900,000) - Iraq]]", "[[Line Item - Libya Transition Initiative 3 (Approx. USD 631,350) - Libya]]", "[[Line Item - Malaysia Resilience Initiative (MARI) (Approx. USD 488,160) - Malaysia]]", "[[Line Item - Moldova Resilience Initiative (MRI) (USD 2.6M) - Moldova]]", "[[Line Item - OTI Ukraine program funding (USD 5.8 M) - Ukraine]]", "[[Line Item - Peace Support Initiative (PSI) (USD 464,368) - Afghanistan]]", "[[Line Item - Ukraine Confidence Building Initiative (OTI) (Approximately USD 14M since February 2022) - Ukraine]]", "[[Line Item - USAID-Ukraine and OTI obligations for existing media activities (USD 12 million) - Ukraine]]", "[[Line Item - OTI information integrity funding request (USD 10M USD) - Five OTI countries]]"]
 compiled: "2026-11-27"
 ---
 
@@ -100,3 +101,17 @@ compiled: "2026-11-27"
 - [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (4)
 - [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (3)
 - [[Research & Monitoring|🟣 Research & Monitoring]] (3)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Belarus Regional Initiative (OTI) (USD 2.1M) - Belarus|💲 Belarus Regional Initiative (OTI)]]: \$2.1M · Funded (TI 2021–2022; CCF 2022)
+- [[Line Item - Iraq Community Resilience Initiative (ICRI) (USD 93,900,000) - Iraq|💲 Iraq Community Resilience Initiative (ICRI)]]: \$93,900,000 · Awarded (only part used for information-space work)
+- [[Line Item - Libya Transition Initiative 3 (Approx. USD 631,350) - Libya|💲 Libya Transition Initiative 3]]: Approx. \$631,350 for disinformation related activities · Estimated (disinformation share)
+- [[Line Item - Malaysia Resilience Initiative (MARI) (Approx. USD 488,160) - Malaysia|💲 Malaysia Resilience Initiative (MARI)]]: Approx. \$488,160 for disinformation related activities · Estimated (disinformation share)
+- [[Line Item - Moldova Resilience Initiative (MRI) (USD 2.6M) - Moldova|💲 Moldova Resilience Initiative (MRI)]]: \$2.6M · Funded
+- [[Line Item - OTI Ukraine program funding (USD 5.8 M) - Ukraine|💲 OTI Ukraine program funding]]: \$5.8 M (FY21); \$79.8 M (total to date) · Budgeted (FY21 funding and total budget to date)
+- [[Line Item - Peace Support Initiative (PSI) (USD 464,368) - Afghanistan|💲 Peace Support Initiative (PSI)]]: \$464,368 · Funded (award amount)
+- [[Line Item - Ukraine Confidence Building Initiative (OTI) (Approximately USD 14M since February 2022) - Ukraine|💲 Ukraine Confidence Building Initiative (OTI)]]: Approximately \$14M since February 2022 · Funded (since February 2022)
+- [[Line Item - USAID-Ukraine and OTI obligations for existing media activities (USD 12 million) - Ukraine|💲 USAID/Ukraine and OTI obligations for existing media activities]]: \$12 million · Obligated
+- [[Line Item - OTI information integrity funding request (USD 10M USD) - Five OTI countries|💲 OTI information integrity funding request]]: \$10M USD · Requested (internal draft justification)

@@ -4,6 +4,7 @@ type: "country"
 region: "Sub-Saharan Africa"
 document_count: 6
 tags: ["country", "sub-saharan-africa"]
+line_items: ["[[Line Item - Sahel Regional Office information integrity programming (USD 15M + USD 6.6 LW over 5 years) - Sahel]]"]
 compiled: "2026-11-27"
 ---
 
@@ -53,3 +54,8 @@ compiled: "2026-11-27"
 - [[Platform Engagement|🟣 Platform Engagement]] (2)
 - [[Research & Monitoring|🟣 Research & Monitoring]] (1)
 - [[Health Information|🟣 Health Information]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Sahel Regional Office information integrity programming (USD 15M + USD 6.6 LW over 5 years) - Sahel|💲 Sahel Regional Office information integrity programming]]: \$15M + \$6.6 LW over 5 years · Planned (new and planned efforts)

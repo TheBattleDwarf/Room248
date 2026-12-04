@@ -14,6 +14,7 @@ pages: 12
 text_extraction: "PDF text layer"
 tags: ["document", "presentation", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya]]"]
 compiled: "2026-12-03"
 social_media: ["[[Facebook]]", "[[Instagram]]", "[[YouTube]]", "[[Social Media Use Index]]"]
 ---
@@ -44,6 +45,11 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[YouTube]]", "[[Social Media U
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[Instagram|📱 Instagram]], [[YouTube|📱 YouTube]]
 **Programs, accounts and uses:** [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya|💲 Kenya food security digital ad pilot, total budget]]: \$50,000 · Spent (total campaign budget, provided by Washington)
 
 ## Original document
 ![[_Sources/PDFs/irc-kenya-ad-pilot-debrief-presentation-new-version-pptx-google-slides-ab8f25ee8b8d.pdf#height=700]]

@@ -3,6 +3,7 @@ cssclasses: ["type-topic"]
 type: "topic"
 document_count: 51
 tags: ["topic"]
+line_items: ["[[Line Item - IRC request- TDY travel for senior engagement (USD 90,000) - Global]]", "[[Line Item - State Global Engagement Center budget (USD 12 million) - United States]]"]
 compiled: "2026-11-27"
 ---
 
@@ -116,3 +117,9 @@ compiled: "2026-11-27"
 - [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]] (6)
 - [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (5)
 - [[Atrocity Prevention|🟣 Atrocity Prevention]] (4)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - IRC request- TDY travel for senior engagement (USD 90,000) - Global|💲 IRC request: TDY travel for senior engagement]]: \$90,000 · Requested (OE)
+- [[Line Item - State Global Engagement Center budget (USD 12 million) - United States|💲 State Global Engagement Center budget]]: \$12 million · Budgeted (FY 2022)

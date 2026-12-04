@@ -4,6 +4,7 @@ type: "country"
 region: "Europe & Eurasia"
 document_count: 15
 tags: ["country", "europe-eurasia"]
+line_items: ["[[Line Item - Belarus Civil Society Activity (BCSA) (At least USD 1.5 million) - Belarus]]", "[[Line Item - Belarus Regional Initiative (OTI) (USD 2.1M) - Belarus]]", "[[Line Item - Increasing Political Participation in Belarus (USD 5 million) - Belarus]]", "[[Line Item - Strengthening Eurasian News (SEN) (USD 6,500,000) - Eurasia]]", "[[Line Item - Strengthening Transparency and Accountability through Investigative Reporting (STAIR) (USD 20 million) - Europe and Eurasia]]", "[[Line Item - The Media Activity in Belarus (TMA) (USD 14,996,730) - Belarus]]"]
 compiled: "2026-11-27"
 ---
 
@@ -76,3 +77,13 @@ compiled: "2026-11-27"
 
 ## Financial institutions based here
 [[Alfa-Bank Belarus|🏦 Alfa-Bank Belarus]]
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Belarus Civil Society Activity (BCSA) (At least USD 1.5 million) - Belarus|💲 Belarus Civil Society Activity (BCSA)]]: At least \$1.5 million for media/disinfo-related activities · Awarded (media and disinformation share only)
+- [[Line Item - Belarus Regional Initiative (OTI) (USD 2.1M) - Belarus|💲 Belarus Regional Initiative (OTI)]]: \$2.1M · Funded (TI 2021–2022; CCF 2022)
+- [[Line Item - Increasing Political Participation in Belarus (USD 5 million) - Belarus|💲 Increasing Political Participation in Belarus]]: \$5 million · Awarded (part of a larger award)
+- [[Line Item - Strengthening Eurasian News (SEN) (USD 6,500,000) - Eurasia|💲 Strengthening Eurasian News (SEN)]]: \$6,500,000 · Awarded
+- [[Line Item - Strengthening Transparency and Accountability through Investigative Reporting (STAIR) (USD 20 million) - Europe and Eurasia|💲 Strengthening Transparency and Accountability through Investigative Reporting (STAIR)]]: \$20 million · Awarded
+- [[Line Item - The Media Activity in Belarus (TMA) (USD 14,996,730) - Belarus|💲 The Media Activity in Belarus (TMA)]]: \$14,996,730 · Awarded (total estimated cost)

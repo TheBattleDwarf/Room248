@@ -3,6 +3,7 @@ cssclasses: ["type-topic"]
 type: "topic"
 document_count: 15
 tags: ["topic"]
+line_items: ["[[Line Item - IRC request- counter-MDM technology development (USD 1 million) - Global]]"]
 compiled: "2026-11-27"
 ---
 
@@ -80,3 +81,8 @@ compiled: "2026-11-27"
 - [[Interagency Coordination|🟣 Interagency Coordination]] (2)
 - [[Summit for Democracy|🟣 Summit for Democracy]] (2)
 - [[Human Rights Defenders & Civic Space|🟣 Human Rights Defenders & Civic Space]] (2)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - IRC request- counter-MDM technology development (USD 1 million) - Global|💲 IRC request: counter-MDM technology development]]: \$1 million · Requested

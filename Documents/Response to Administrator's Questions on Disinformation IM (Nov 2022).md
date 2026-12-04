@@ -12,6 +12,7 @@ source_file: "fbs-5i-mdm-response-to-feb-2022-disinfo-im-november-7-2022-eebcf5c
 pages: 5
 text_extraction: "PDF text layer"
 tags: ["document", "memo"]
+line_items: ["[[Line Item - Disinformation fund for the Presidential Initiative for Democratic Renewal (~USD 8 to 10M annually) - Global]]", "[[Line Item - E&E investment in media, civil society and MDM work (2021) (approximately USD 358 million) - Europe and Eurasia]]"]
 compiled: "2026-11-27"
 social_media: ["[[Facebook]]", "[[Twitter]]", "[[WhatsApp]]", "[[YouTube]]", "[[Social Media Use Index]]"]
 ---
@@ -40,6 +41,12 @@ social_media: ["[[Facebook]]", "[[Twitter]]", "[[WhatsApp]]", "[[YouTube]]", "[[
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[Twitter|📱 Twitter]], [[WhatsApp|📱 WhatsApp]], [[YouTube|📱 YouTube]]
 **Programs, accounts and uses:** [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Disinformation fund for the Presidential Initiative for Democratic Renewal (~USD 8 to 10M annually) - Global|💲 Disinformation fund for the Presidential Initiative for Democratic Renewal]]: \~\$8 to 10M annually · Proposed
+- [[Line Item - E&E investment in media, civil society and MDM work (2021) (approximately USD 358 million) - Europe and Eurasia|💲 E&E investment in media, civil society and MDM work (2021)]]: approximately \$358 million · Invested (2021; USAID 72%, State 28%)
 
 ## Original document
 ![[_Sources/PDFs/fbs-5i-mdm-response-to-feb-2022-disinfo-im-november-7-2022-eebcf5c11771.pdf#height=700]]

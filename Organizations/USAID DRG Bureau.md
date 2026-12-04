@@ -6,6 +6,7 @@ document_count: 32
 first_seen: "2023"
 last_seen: "2024-12-13"
 tags: ["organization", "usaid-unit"]
+line_items: ["[[Line Item - Advancing Digital Democracy five-year mechanism (USD 165 million) - Global]]", "[[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions]]", "[[Line Item - Counter PRC Influence Fund support for Zambia telecommunications (USD 6 million) - Zambia]]", "[[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global]]"]
 compiled: "2026-11-27"
 ---
 
@@ -105,3 +106,11 @@ compiled: "2026-11-27"
 - [[Disinformation Primer|🟣 Disinformation Primer]] (4)
 - [[Staff & Partner Security|🟣 Staff & Partner Security]] (3)
 - [[Independent Media|🟣 Independent Media]] (3)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Advancing Digital Democracy five-year mechanism (USD 165 million) - Global|💲 Advancing Digital Democracy five-year mechanism]]: \$165 million · Planned (in design, expected to start March 2024)
+- [[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions|💲 Advancing Digital Democracy field allowances]]: \$12 million · Planned (to be provided on receipt of FY 2022 funding)
+- [[Line Item - Counter PRC Influence Fund support for Zambia telecommunications (USD 6 million) - Zambia|💲 Counter PRC Influence Fund support for Zambia telecommunications]]: \$6 million · Obtained (CPIF funding secured for USAID/Zambia)
+- [[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global|💲 Pro-Info (Promoting Information Integrity and Resilience) initiative]]: \$16 million · Planned allocation (up to \$16 million of FY 2023 and FY 2024 funds; later described as pledged and as being invested)

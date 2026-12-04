@@ -4,6 +4,7 @@ type: "country"
 region: "Middle East & North Africa"
 document_count: 4
 tags: ["country", "middle-east-north-africa"]
+line_items: ["[[Line Item - Political Transitions Project (Tunisia) (USD 19M) - Tunisia]]"]
 compiled: "2026-11-27"
 ---
 
@@ -54,3 +55,8 @@ compiled: "2026-11-27"
 - [[Democratic Openings & Bright Spots|🟣 Democratic Openings & Bright Spots]] (1)
 - [[Digital Democracy|🟣 Digital Democracy]] (1)
 - [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Political Transitions Project (Tunisia) (USD 19M) - Tunisia|💲 Political Transitions Project (Tunisia)]]: \$19M (\$2M focusing on Combatting Disinformation activities) · Awarded (part of a larger award)

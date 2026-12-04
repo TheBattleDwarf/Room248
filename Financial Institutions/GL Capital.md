@@ -12,6 +12,7 @@ mind_maps: ["[[China Entrepreneur Club AKA China Inc]]"]
 reports: ["[[China Entrepreneur Club Member Brochure]]", "[[T-REP 001-301220 - Biden Family and China Entrepreneur Club Ties]]"]
 tags: ["financial-institution", "finance/private-equity-firm"]
 generated_by: "add_financial"
+line_items: ["[[Line Item - China Entrepreneur Club brochure fund figures (USD 4.2 billion) - China]]"]
 compiled: "2026-11-29"
 ---
 
@@ -42,3 +43,8 @@ Each entry shows the number of matches and the first matching passage. Matches u
     - *…enterprises seeking both domestic and international recognition. 35 / 53 — Page 36 — Jeffery Li/李振福 CEO, GL Capital Group Jeffrey Li is the founder and CEO of GL Capital Group, a private equity firm specializing in investment in th…*
 - 30 Dec 2020 · [[T-REP 001-301220 - Biden Family and China Entrepreneur Club Ties|📑 T-REP 001-301220 - Biden Family and China Entrepreneur Club Ties]] — 1 match
     - *…inistry’ for PRC/CCP in multiple open sources. One confirmed member of CEC is Jeffrey Li, chairman and CEO of GL Capital Group. Jeffrey Li’s father is Li RuiHuan, a member of the Politburo Standing Committee (PSC). PSC is known to be to…*
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - China Entrepreneur Club brochure fund figures (USD 4.2 billion) - China|💲 China Entrepreneur Club brochure fund figures]]: US\$4.2 billion; approximately US\$1 billion; over US \$430 million; 50 billion USD; about USD 1 billion · Reported (member brochure)

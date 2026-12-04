@@ -14,6 +14,7 @@ pages: 6
 text_extraction: "PDF text layer"
 tags: ["document", "briefer", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - Bea Reaud's past program portfolio (over USD 60 million) - Nigeria]]"]
 compiled: "2026-12-03"
 universities: ["[[Central European University]]", "[[University of Chicago]]", "[[University of Pennsylvania]]", "[[University of Westminster]]"]
 states: ["[[Washington, D.C.]]"]
@@ -47,6 +48,11 @@ states: ["[[Washington, D.C.]]"]
 
 ## U.S. states
 [[Washington, D.C.|🗽 Washington, D.C.]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Bea Reaud's past program portfolio (over USD 60 million) - Nigeria|💲 Bea Reaud's past program portfolio]]: over \$60 million (Nigeria programs); over \$1 billion (budget reviews) · Reported (speaker biography)
 
 ## Original document
 ![[_Sources/PDFs/info-integrity-and-resilience-stocktaking-review-su-of-2023-11-dri-tuesday-c65194ac176f.pdf#height=700]]

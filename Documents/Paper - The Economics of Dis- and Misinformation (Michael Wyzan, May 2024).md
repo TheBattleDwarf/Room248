@@ -14,6 +14,7 @@ pages: 6
 text_extraction: "PDF text layer"
 tags: ["document", "report", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - Cost of -fake news- (CHEQ - University of Baltimore, 2019) (USD 78 billion) - Global]]", "[[Line Item - Cost of vaccine-preventable disease in U.S. adults (USD 9 billion) - United States]]", "[[Line Item - Disinformation-driven market losses (examples) (USD 341 billion) - United States]]"]
 compiled: "2026-12-03"
 financial_institutions: ["[[Federal Reserve Bank of New York]]"]
 social_media: ["[[Social Media Use Index]]"]
@@ -47,6 +48,13 @@ social_media: ["[[Social Media Use Index]]"]
 
 ## Social media
 **Programs, accounts and uses:** [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Cost of -fake news- (CHEQ - University of Baltimore, 2019) (USD 78 billion) - Global|💲 Cost of "fake news" (CHEQ / University of Baltimore, 2019)]]: \$78 billion (\$39B; \$17B; \$9.54B; \$9B; \$3B; \$400M; \$250M) · Estimated (research)
+- [[Line Item - Cost of vaccine-preventable disease in U.S. adults (USD 9 billion) - United States|💲 Cost of vaccine-preventable disease in U.S. adults]]: \$9 billion · Estimated (research)
+- [[Line Item - Disinformation-driven market losses (examples) (USD 341 billion) - United States|💲 Disinformation-driven market losses (examples)]]: \$341 billion (S&P 500, Dec 2017); \$4 billion (Ethereum, Jun 2017) · Reported (paper losses)
 
 ## Original document
 ![[_Sources/PDFs/the-economics-of-disinformation-7bc3dfc73c1c.pdf#height=700]]

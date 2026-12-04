@@ -6,6 +6,7 @@ document_count: 3
 first_seen: "2022-09-19"
 last_seen: "2023-11-14"
 tags: ["organization", "usaid-unit"]
+line_items: ["[[Line Item - MEDIA-M (Media Enabling Democracy, Inclusion and Accountability in Moldova) (USD 8.3 million) - Moldova]]", "[[Line Item - Moldova Resilience Initiative (MRI) (USD 2.6M) - Moldova]]", "[[Line Item - USAID-Moldova public affairs budget (USD 4 million) - Moldova]]", "[[Line Item - Google investment in Moldova cybersecurity and digital literacy (USD 1 million) - Moldova]]"]
 compiled: "2026-11-27"
 ---
 
@@ -65,3 +66,11 @@ compiled: "2026-11-27"
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
 - [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]] (1)
 - [[Independent Media|🟣 Independent Media]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - MEDIA-M (Media Enabling Democracy, Inclusion and Accountability in Moldova) (USD 8.3 million) - Moldova|💲 MEDIA-M (Media Enabling Democracy, Inclusion and Accountability in Moldova)]]: \$8.3 million · Awarded (cost and time extension under way)
+- [[Line Item - Moldova Resilience Initiative (MRI) (USD 2.6M) - Moldova|💲 Moldova Resilience Initiative (MRI)]]: \$2.6M · Funded
+- [[Line Item - USAID-Moldova public affairs budget (USD 4 million) - Moldova|💲 USAID/Moldova public affairs budget]]: \$4 million · Budgeted (annual)
+- [[Line Item - Google investment in Moldova cybersecurity and digital literacy (USD 1 million) - Moldova|💲 Google investment in Moldova cybersecurity and digital literacy]]: \$1 million · Invested (after a USAID-facilitated introduction)

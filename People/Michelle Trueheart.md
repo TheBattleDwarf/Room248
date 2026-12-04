@@ -8,6 +8,7 @@ first_seen: "2022-10-20"
 last_seen: "2025-01-03"
 tags: ["person", "usaid"]
 batch: 2
+line_items: ["[[Line Item - Teams able to run Kenya-style campaigns (USD 200k) - Global]]"]
 compiled: "2026-12-03"
 ---
 
@@ -73,3 +74,8 @@ compiled: "2026-12-03"
 - [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]] (1)
 - [[Advertising & Demonetization|🟣 Advertising & Demonetization]] (1)
 - [[Interagency Coordination|🟣 Interagency Coordination]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Teams able to run Kenya-style campaigns (USD 200k) - Global|💲 Teams able to run Kenya-style campaigns]]: \$200k · Proposed (under discussion)

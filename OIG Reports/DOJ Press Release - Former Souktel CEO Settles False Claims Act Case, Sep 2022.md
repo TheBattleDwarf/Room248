@@ -18,6 +18,7 @@ source_file: "_Sources/OIG Reports/DOJ Press Release Souktel False Claims Act 9-
 pages: 2
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/doj-souktel-settlement"]
+line_items: ["[[Line Item - Souktel CEO False Claims Act settlement (USD 100,000) - United States]]"]
 compiled: "2026-11-29"
 ---
 
@@ -53,6 +54,11 @@ Each linked note is tagged `#oig/doj-souktel-settlement` and lists this report i
 ## Passing mentions (not tagged)
 - Souktel (no vault note)
 - Canada, West Bank (Souktel offices; no vault notes)
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Souktel CEO False Claims Act settlement (USD 100,000) - United States|💲 Souktel CEO False Claims Act settlement]]: \$100,000 (plus slightly more than \$90,000 repaid by Souktel) · Settled (Sep 2022)
 
 ## Original document
 ![[_Sources/OIG Reports/DOJ Press Release Souktel False Claims Act 9-1-22_0.pdf#height=700]]

@@ -5,6 +5,7 @@ region: "Latin America & Caribbean"
 document_count: 18
 tags: ["country", "latin-america-caribbean", "oig/nfa-g2g"]
 oig_reports: ["[[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]]"]
+line_items: ["[[Line Item - Private-sector commitments for Central America (USD 1 billion) - Central America]]", "[[Line Item - Northern Triangle assistance, FY 2013–2018 (about USD 2.4 billion) - Northern Triangle]]"]
 compiled: "2026-11-27"
 ---
 
@@ -75,3 +76,9 @@ compiled: "2026-11-27"
 ## OIG reports
 
 - 17 Sep 2026 · [[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards|🔍 8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]] — Information brief
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Private-sector commitments for Central America (USD 1 billion) - Central America|💲 Private-sector commitments for Central America]]: \$1 billion · Announced (25 Mar 2024)
+- [[Line Item - Northern Triangle assistance, FY 2013–2018 (about USD 2.4 billion) - Northern Triangle|💲 Northern Triangle assistance, FY 2013–2018]]: about \$2.4 billion · Allocated (State, DOD, USDA and USAID)

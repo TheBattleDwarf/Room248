@@ -12,6 +12,7 @@ mind_maps: ["[[Dominion Software Systems 7]]", "[[GA VOTE FRAUD Update]]", "[[Ho
 reports: []
 tags: ["financial-institution", "finance/private-equity-firm"]
 generated_by: "add_financial"
+line_items: ["[[Line Item - Staple Street Capital transfer to UBS Securities (USD 400 million) - Multiple countries]]"]
 compiled: "2026-11-29"
 ---
 
@@ -39,3 +40,8 @@ Each entry shows the number of matches and the first matching passage. Matches u
     - *…on Voting Systems Board of Directors Carlyle Group Managing Director 1998-2009 Co-Founder & Managing Director Staple Street Capital 2009-Present https://www.bloomberg.com/profile/person/16722813 - Hostan Yaghoobzadeh - 📝 Dominon Voting Sys…*
 - [[Hootan Yaghoobzadeh|⚪ Hootan Yaghoobzadeh]] — 1 match
     - *…Profile map of Hootan Yaghoobzadeh, Staple Street Capital co-founder (the firm that bought Dominion): career (Carlyle Group, Cerberus, DLJ), associates and Dominion bo…*
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Staple Street Capital transfer to UBS Securities (USD 400 million) - Multiple countries|💲 Staple Street Capital transfer to UBS Securities]]: \$400 million (\$400,000,000); \$200,000,000 · Claimed (mind map, citing SEC Form D filings)

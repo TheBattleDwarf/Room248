@@ -3,6 +3,7 @@ cssclasses: ["type-topic"]
 type: "topic"
 document_count: 170
 tags: ["topic"]
+line_items: ["[[Line Item - Partners for Transparency (USD 19,889,919.00) - Latin America and the Caribbean]]", "[[Line Item - Sahel Regional Office information integrity programming (USD 15M + USD 6.6 LW over 5 years) - Sahel]]", "[[Line Item - USAID information integrity programs in over 40 countries (approximately USD 150 million) - Global]]", "[[Line Item - USAID-Mali two-year information activity (USD 4.5M) - Mali]]", "[[Line Item - Disinformation fund for the Presidential Initiative for Democratic Renewal (~USD 8 to 10M annually) - Global]]", "[[Line Item - IRC OE and program funding request, total (USD 10,040,000) - Global]]", "[[Line Item - MENA Mission partnership funding gap (USD 500,000) - Middle East and North Africa]]", "[[Line Item - OTI information integrity funding request (USD 10M USD) - Five OTI countries]]", "[[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global]]", "[[Line Item - Pro-Info estimated cost (OECD contribution line) (USD 32,000) - Global]]", "[[Line Item - Sahel counter-disinformation learning funding (USD 5-10 million) - Sahel]]", "[[Line Item - E&E investment in media, civil society and MDM work (2021) (approximately USD 358 million) - Europe and Eurasia]]"]
 compiled: "2026-11-27"
 ---
 
@@ -235,3 +236,19 @@ compiled: "2026-11-27"
 - [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (22)
 - [[Platform Engagement|🟣 Platform Engagement]] (16)
 - [[Staff & Partner Security|🟣 Staff & Partner Security]] (14)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Partners for Transparency (USD 19,889,919.00) - Latin America and the Caribbean|💲 Partners for Transparency]]: \$19,889,919.00 · Awarded
+- [[Line Item - Sahel Regional Office information integrity programming (USD 15M + USD 6.6 LW over 5 years) - Sahel|💲 Sahel Regional Office information integrity programming]]: \$15M + \$6.6 LW over 5 years · Planned (new and planned efforts)
+- [[Line Item - USAID information integrity programs in over 40 countries (approximately USD 150 million) - Global|💲 USAID information integrity programs in over 40 countries]]: approximately \$150 million · Reported (approximate total)
+- [[Line Item - USAID-Mali two-year information activity (USD 4.5M) - Mali|💲 USAID/Mali two-year information activity]]: \$4.5M · Existing (two-year activity)
+- [[Line Item - Disinformation fund for the Presidential Initiative for Democratic Renewal (~USD 8 to 10M annually) - Global|💲 Disinformation fund for the Presidential Initiative for Democratic Renewal]]: \~\$8 to 10M annually · Proposed
+- [[Line Item - IRC OE and program funding request, total (USD 10,040,000) - Global|💲 IRC OE and program funding request, total]]: \$10,040,000 · Requested (total)
+- [[Line Item - MENA Mission partnership funding gap (USD 500,000) - Middle East and North Africa|💲 MENA Mission partnership funding gap]]: \$500,000 · Unfunded need (reported by a Mission)
+- [[Line Item - OTI information integrity funding request (USD 10M USD) - Five OTI countries|💲 OTI information integrity funding request]]: \$10M USD · Requested (internal draft justification)
+- [[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global|💲 Pro-Info (Promoting Information Integrity and Resilience) initiative]]: \$16 million · Planned allocation (up to \$16 million of FY 2023 and FY 2024 funds; later described as pledged and as being invested)
+- [[Line Item - Pro-Info estimated cost (OECD contribution line) (USD 32,000) - Global|💲 Pro-Info estimated cost (OECD contribution line)]]: \$ 32,000 (30,000 Euros) · Estimated cost (FY 2022, State-led objective)
+- [[Line Item - Sahel counter-disinformation learning funding (USD 5-10 million) - Sahel|💲 Sahel counter-disinformation learning funding]]: \$5-10 million · Awarded (to USAID, February 2024)
+- [[Line Item - E&E investment in media, civil society and MDM work (2021) (approximately USD 358 million) - Europe and Eurasia|💲 E&E investment in media, civil society and MDM work (2021)]]: approximately \$358 million · Invested (2021; USAID 72%, State 28%)

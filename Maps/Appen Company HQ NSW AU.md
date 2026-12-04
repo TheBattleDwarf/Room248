@@ -9,6 +9,7 @@ levels: 6
 nodes_with_notes: 24
 tied_notes: ["[[Google]]"]
 tags: ["map", "map/appen"]
+line_items: ["[[Line Item - Appen acquisition of Leapforce (U.S. USD 80M) - Australia]]"]
 compiled: "2026-11-27"
 universities: ["[[Columbia University]]", "[[London School of Economics]]", "[[Macquarie University]]", "[[University of Cambridge]]", "[[University of New South Wales]]", "[[University of Sydney]]"]
 states: ["[[California]]", "[[Connecticut]]", "[[Michigan]]", "[[Texas]]", "[[Washington (state)]]"]
@@ -56,6 +57,11 @@ These names appear only in incidental text, such as a biography or a list, so th
 
 ## Financial institutions
 [[Australian Reinsurance Pool Corporation|🏦 Australian Reinsurance Pool Corporation]], [[Australian Securities Exchange|🏦 Australian Securities Exchange]], [[Nasdaq|🏦 Nasdaq]], [[TPG|🏦 TPG]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Appen acquisition of Leapforce (U.S. USD 80M) - Australia|💲 Appen acquisition of Leapforce]]: U.S. \$80M · Reported (corporate acquisition, 2017)
 
 ## Map outline
 Every node in the map, with its attached note shown beneath it. Personal contact details (phone numbers, email addresses, street addresses) are redacted here; they remain in the original file.

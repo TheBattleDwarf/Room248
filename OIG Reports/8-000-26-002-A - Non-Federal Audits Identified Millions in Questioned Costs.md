@@ -17,6 +17,7 @@ source_file: "_Sources/OIG Reports/8-000-26-002-A.pdf"
 pages: 4
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/nfa-questioned-costs"]
+line_items: ["[[Line Item - Kenya medical supply chain program (USD 549 million) - Kenya]]", "[[Line Item - Kenya supply chain program audit findings (USD 7.5 million audited) - Kenya]]", "[[Line Item - Non-Federal audit program results (USD 2,921,366,511 audited) - Global]]", "[[Line Item - Questioned costs by region and country (USD 26.1 million) - Multiple countries]]"]
 compiled: "2026-11-29"
 ---
 
@@ -65,6 +66,14 @@ Each linked note is tagged `#oig/nfa-questioned-costs` and lists this report in 
 
 ## Passing mentions (not tagged)
 - Egypt, West Bank and Gaza, South Sudan (no vault notes)
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Kenya medical supply chain program (USD 549 million) - Kenya|💲 Kenya medical supply chain program]]: \$549 million · Awarded (2021, five years)
+- [[Line Item - Kenya supply chain program audit findings (USD 7.5 million audited) - Kenya|💲 Kenya supply chain program audit findings]]: \$7.5 million audited; over \$167,000 questioned; approximately \$83,000 recovered; \$2,791 (FY 2025) · Questioned and recovered
+- [[Line Item - Non-Federal audit program results (USD 2,921,366,511 audited) - Global|💲 Non-Federal audit program results]]: \$2,921,366,511 audited; \$50,627,731 questioned; about \$2.7 million recovered · Questioned costs (5% recovered)
+- [[Line Item - Questioned costs by region and country (USD 26.1 million) - Multiple countries|💲 Questioned costs by region and country]]: \$26.1 million (South and Central Asia); Pakistan \$14,817,898; Egypt \$13,156,227; Afghanistan \$11,205,816; Kenya \$3,882,875; West Bank and Gaza \$1,666,093; Haiti \$938,521 · Questioned
 
 ## Original document
 ![[_Sources/OIG Reports/8-000-26-002-A.pdf#height=700]]

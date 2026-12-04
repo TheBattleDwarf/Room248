@@ -7,6 +7,7 @@ document_count: 192
 first_seen: "2022-05-11"
 last_seen: "2025-01-03"
 tags: ["person", "usaid"]
+line_items: ["[[Line Item - USAID seed capital for the International Fund for Public Interest Media (IFPIM) (USD 20 million) - Global]]", "[[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions]]", "[[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global]]", "[[Line Item - Teams able to run Kenya-style campaigns (USD 200k) - Global]]"]
 compiled: "2026-11-27"
 ---
 
@@ -252,3 +253,11 @@ compiled: "2026-11-27"
 - [[Independent Media|🟣 Independent Media]] (19)
 - [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]] (17)
 - [[Research & Monitoring|🟣 Research & Monitoring]] (16)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - USAID seed capital for the International Fund for Public Interest Media (IFPIM) (USD 20 million) - Global|💲 USAID seed capital for the International Fund for Public Interest Media (IFPIM)]]: \$20 million · Committed (announced at the first Summit for Democracy, 2021)
+- [[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions|💲 Advancing Digital Democracy field allowances]]: \$12 million · Planned (to be provided on receipt of FY 2022 funding)
+- [[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global|💲 Pro-Info (Promoting Information Integrity and Resilience) initiative]]: \$16 million · Planned allocation (up to \$16 million of FY 2023 and FY 2024 funds; later described as pledged and as being invested)
+- [[Line Item - Teams able to run Kenya-style campaigns (USD 200k) - Global|💲 Teams able to run Kenya-style campaigns]]: \$200k · Proposed (under discussion)

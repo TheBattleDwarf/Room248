@@ -7,6 +7,7 @@ document_count: 52
 first_seen: "2021-11-19"
 last_seen: "2024-12-20"
 tags: ["person", "usaid"]
+line_items: ["[[Line Item - USAID information integrity programs in over 40 countries (approximately USD 150 million) - Global]]", "[[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya]]"]
 compiled: "2026-11-27"
 ---
 
@@ -112,3 +113,9 @@ compiled: "2026-11-27"
 - [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (3)
 - [[Platform Engagement|🟣 Platform Engagement]] (3)
 - [[Research & Monitoring|🟣 Research & Monitoring]] (3)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - USAID information integrity programs in over 40 countries (approximately USD 150 million) - Global|💲 USAID information integrity programs in over 40 countries]]: approximately \$150 million · Reported (approximate total)
+- [[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya|💲 Kenya food security digital ad pilot, total budget]]: \$50,000 · Spent (total campaign budget, provided by Washington)

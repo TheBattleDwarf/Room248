@@ -4,6 +4,7 @@ type: "country"
 region: "Europe & Eurasia"
 document_count: 1
 tags: ["country", "europe-eurasia"]
+line_items: ["[[Line Item - Fund for the Afghan People (more than USD 4.1 billion) - Afghanistan and Switzerland]]", "[[Line Item - Staple Street Capital transfer to UBS Securities (USD 400 million) - Multiple countries]]"]
 compiled: "2026-11-27"
 ---
 
@@ -38,3 +39,9 @@ compiled: "2026-11-27"
 
 ## Financial institutions based here
 [[Credit Suisse|🏦 Credit Suisse]], [[UBS|🏦 UBS]], [[Zurich Insurance Group|🏦 Zurich Insurance Group]]
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Fund for the Afghan People (more than USD 4.1 billion) - Afghanistan and Switzerland|💲 Fund for the Afghan People]]: more than \$4.1 billion (\$4.146 billion); \$3.5 billion (original central bank reserves) · Held (assets as of 31 Mar 2026)
+- [[Line Item - Staple Street Capital transfer to UBS Securities (USD 400 million) - Multiple countries|💲 Staple Street Capital transfer to UBS Securities]]: \$400 million (\$400,000,000); \$200,000,000 · Claimed (mind map, citing SEC Form D filings)

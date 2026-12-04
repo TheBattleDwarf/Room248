@@ -18,6 +18,7 @@ source_file: "_Sources/OIG Reports/Final Audit Report - West Bank and Gaza Partn
 pages: 19
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/wbg-vetting"]
+line_items: ["[[Line Item - West Bank and Gaza humanitarian awards (USD 650 million) - West Bank and Gaza]]", "[[Line Item - Partner vetting exemption thresholds (USD 1,000) - West Bank and Gaza]]"]
 compiled: "2026-11-29"
 ---
 
@@ -65,6 +66,12 @@ Each linked note is tagged `#oig/wbg-vetting` and lists this report in its OIG r
 - Israel, West Bank and Gaza (no vault notes)
 - UNRWA, World Food Programme, FBI Terrorist Screening Center (no vault notes)
 - Jordan, Virginia (incidental)
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - West Bank and Gaza humanitarian awards (USD 650 million) - West Bank and Gaza|💲 West Bank and Gaza humanitarian awards]]: \$650 million (18 awards); \$477,828,953 (4 sampled awards) · Active awards (Jan 2023 – Oct 2024)
+- [[Line Item - Partner vetting exemption thresholds (USD 1,000) - West Bank and Gaza|💲 Partner vetting exemption thresholds]]: \$1,000 (individuals); \$2,500 (organizations); \$5,000 (micro-enterprise or household); \$25,000 (non-U.S. contractors in 12 months) · Regulatory threshold
 
 ## Original document
 ![[_Sources/OIG Reports/Final Audit Report - West Bank and Gaza Partner Vetting Audit (8-294-26-003-P)_0.pdf#height=700]]

@@ -7,6 +7,7 @@ document_count: 1
 first_seen: "2021-04-26"
 last_seen: "2021-04-26"
 tags: ["person", "map/eric"]
+line_items: ["[[Line Item - Chan Zuckerberg Initiative funding to CEIR (more than USD 70 million) - United States]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[ERIC]]"]
 ---
@@ -42,3 +43,8 @@ mind_maps: ["[[ERIC]]"]
 
 ## Mind maps
 - [[ERIC|⚪ ERIC]]
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Chan Zuckerberg Initiative funding to CEIR (more than USD 70 million) - United States|💲 Chan Zuckerberg Initiative funding to CEIR]]: more than \$70 million; \$13 million (Pennsylvania); nearly \$12 million (Michigan) · Claimed (mind map, citing The Federalist)

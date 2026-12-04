@@ -14,6 +14,7 @@ pages: 12
 text_extraction: "PDF text layer"
 tags: ["document", "presentation", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya]]", "[[Line Item - Serbia -Connected- campaign (USD 80,000) - Serbia]]"]
 compiled: "2026-12-03"
 social_media: ["[[Facebook]]", "[[Instagram]]", "[[YouTube]]"]
 ---
@@ -43,6 +44,12 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[YouTube]]"]
 
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[Instagram|📱 Instagram]], [[YouTube|📱 YouTube]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya|💲 Kenya food security digital ad pilot, total budget]]: \$50,000 · Spent (total campaign budget, provided by Washington)
+- [[Line Item - Serbia -Connected- campaign (USD 80,000) - Serbia|💲 Serbia "Connected" campaign]]: \$80,000 · Spent (from USAID/Washington)
 
 ## Original document
 ![[_Sources/PDFs/irc-strategic-communication-successes-july-3e0bf0f0c197.pdf#height=700]]

@@ -14,6 +14,7 @@ pages: 6
 text_extraction: "PDF text layer"
 tags: ["document", "talking-points", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - USAID seed capital for the International Fund for Public Interest Media (IFPIM) (USD 20 million) - Global]]", "[[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global]]", "[[Line Item - IFPIM grants pool (USD 50 million) - Global]]"]
 compiled: "2026-12-03"
 social_media: ["[[Facebook]]", "[[Instagram]]", "[[YouTube]]", "[[Social Media Use Index]]"]
 ---
@@ -44,6 +45,13 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[YouTube]]", "[[Social Media U
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[Instagram|📱 Instagram]], [[YouTube|📱 YouTube]]
 **Programs, accounts and uses:** [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - USAID seed capital for the International Fund for Public Interest Media (IFPIM) (USD 20 million) - Global|💲 USAID seed capital for the International Fund for Public Interest Media (IFPIM)]]: \$20 million · Committed (announced at the first Summit for Democracy, 2021)
+- [[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global|💲 Pro-Info (Promoting Information Integrity and Resilience) initiative]]: \$16 million · Planned allocation (up to \$16 million of FY 2023 and FY 2024 funds; later described as pledged and as being invested)
+- [[Line Item - IFPIM grants pool (USD 50 million) - Global|💲 IFPIM grants pool]]: \$50 million · Pledged (by democratic governments, philanthropies and tech companies)
 
 ## Original document
 ![[_Sources/PDFs/mdm-webinar-on-march-27th-4bb68c8b1a24.pdf#height=700]]

@@ -14,6 +14,7 @@ pages: 21
 text_extraction: "PDF text layer"
 tags: ["document", "report", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - Georgia Information Integrity Program (GIIP) (USD 7.5 million) - Georgia]]", "[[Line Item - Initiative for Media Freedom (Philippines) (USD 7 million) - Philippines]]", "[[Line Item - MENA Mission partnership funding gap (USD 500,000) - Middle East and North Africa]]", "[[Line Item - USAID-Moldova public affairs budget (USD 4 million) - Moldova]]", "[[Line Item - USAID-Serbia media monitoring budget (USD 6,000 per year) - Serbia]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 media: ["[[MAFINDO]]", "[[RT]]"]
@@ -60,6 +61,15 @@ Other files in this batch that share much of this document's text (drafts, copie
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[Signal|📱 Signal]], [[Telegram|📱 Telegram]], [[TikTok|📱 TikTok]], [[Twitter|📱 Twitter]], [[WhatsApp|📱 WhatsApp]], [[YouTube|📱 YouTube]]
 **Programs, accounts and uses:** [[Georgia Information Integrity Project|📱 Georgia Information Integrity Project]], [[Media Program in Ukraine (MPU)|📱 Media Program in Ukraine (MPU)]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Georgia Information Integrity Program (GIIP) (USD 7.5 million) - Georgia|💲 Georgia Information Integrity Program (GIIP)]]: \$7.5 million · Awarded
+- [[Line Item - Initiative for Media Freedom (Philippines) (USD 7 million) - Philippines|💲 Initiative for Media Freedom (Philippines)]]: \$7 million · Awarded (five-year activity)
+- [[Line Item - MENA Mission partnership funding gap (USD 500,000) - Middle East and North Africa|💲 MENA Mission partnership funding gap]]: \$500,000 · Unfunded need (reported by a Mission)
+- [[Line Item - USAID-Moldova public affairs budget (USD 4 million) - Moldova|💲 USAID/Moldova public affairs budget]]: \$4 million · Budgeted (annual)
+- [[Line Item - USAID-Serbia media monitoring budget (USD 6,000 per year) - Serbia|💲 USAID/Serbia media monitoring budget]]: \$6,000 per year · Budgeted (annual)
 
 ## Original document
 ![[_Sources/PDFs/mdm-report-read-out-5e886d1aaa52.pdf#height=700]]

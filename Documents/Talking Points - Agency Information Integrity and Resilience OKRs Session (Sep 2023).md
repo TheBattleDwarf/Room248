@@ -14,6 +14,7 @@ pages: 15
 text_extraction: "PDF text layer"
 tags: ["document", "talking-points", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - Cleared staffing for monitoring hubs (USD 500,000) - Global]]", "[[Line Item - IIR OKR- crisis communications funding mechanism (USD 20 Million ceiling) - Global]]", "[[Line Item - Regional monitoring hub cost (USD 1 million per year) - Global]]"]
 compiled: "2026-12-03"
 universities: ["[[University of Chicago]]"]
 states: ["[[Washington, D.C.]]"]
@@ -52,6 +53,13 @@ social_media: ["[[Facebook]]", "[[Social Media Use Index]]"]
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]]
 **Programs, accounts and uses:** [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Cleared staffing for monitoring hubs (USD 500,000) - Global|💲 Cleared staffing for monitoring hubs]]: \$500,000 (officer); \$500,000 (two FSNs) · Estimated cost
+- [[Line Item - IIR OKR- crisis communications funding mechanism (USD 20 Million ceiling) - Global|💲 IIR OKR: crisis communications funding mechanism]]: \$20 Million ceiling (\$4–5 million a year) · Proposed (not started)
+- [[Line Item - Regional monitoring hub cost (USD 1 million per year) - Global|💲 Regional monitoring hub cost]]: \$1 million per year · Estimated (talking point, if asked)
 
 ## Original document
 ![[_Sources/PDFs/vera-okr-tps-0be9716c61c9.pdf#height=700]]

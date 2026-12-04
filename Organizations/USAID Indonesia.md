@@ -6,6 +6,7 @@ document_count: 4
 first_seen: "2022-02-17"
 last_seen: "2024-10-23"
 tags: ["organization", "usaid-unit"]
+line_items: ["[[Line Item - USAID contribution to We Think Digital Indonesia (USD 250k) - Indonesia]]"]
 compiled: "2026-11-27"
 ---
 
@@ -55,3 +56,8 @@ compiled: "2026-11-27"
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
 - [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (1)
 - [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - USAID contribution to We Think Digital Indonesia (USD 250k) - Indonesia|💲 USAID contribution to We Think Digital Indonesia]]: \$250k · Planned (cash contribution)

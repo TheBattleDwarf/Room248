@@ -12,6 +12,7 @@ source_file: "digital-threats-to-civic-space-a43c141b80b2.pdf"
 pages: 17
 text_extraction: "OCR"
 tags: ["document", "presentation"]
+line_items: ["[[Line Item - Keyboard army pay and troll farm budget (USD 10 per day) - Philippines and Russia]]"]
 compiled: "2026-11-27"
 universities: ["[[University of Oxford]]"]
 social_media: ["[[Twitter]]", "[[Internet Research Agency]]", "[[Social Media Use Index]]"]
@@ -47,6 +48,11 @@ social_media: ["[[Twitter]]", "[[Internet Research Agency]]", "[[Social Media Us
 ## Social media
 **Platforms:** [[Twitter|📱 Twitter]]
 **Programs, accounts and uses:** [[Internet Research Agency|📱 Internet Research Agency]], [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Keyboard army pay and troll farm budget (USD 10 per day) - Philippines and Russia|💲 Keyboard army pay and troll farm budget]]: \$10 per day (Philippines); \$400,000 monthly (Internet Research Agency) · Reported (Freedom on the Net 2017)
 
 ## Original document
 ![[_Sources/PDFs/digital-threats-to-civic-space-a43c141b80b2.pdf#height=700]]

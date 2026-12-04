@@ -3,6 +3,7 @@ cssclasses: ["type-topic"]
 type: "topic"
 document_count: 24
 tags: ["topic"]
+line_items: ["[[Line Item - Hate speech fines and political ad disclosure threshold (EUR 50 million) - Germany and United States]]"]
 compiled: "2026-11-27"
 ---
 
@@ -89,3 +90,8 @@ compiled: "2026-11-27"
 - [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (3)
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (2)
 - [[Interagency Coordination|🟣 Interagency Coordination]] (2)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Hate speech fines and political ad disclosure threshold (EUR 50 million) - Germany and United States|💲 Hate speech fines and political ad disclosure threshold]]: €50 million; \$500 · Legal provision (proposed or enacted)

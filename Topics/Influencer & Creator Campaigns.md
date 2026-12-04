@@ -3,6 +3,7 @@ cssclasses: ["type-topic"]
 type: "topic"
 document_count: 22
 tags: ["topic"]
+line_items: ["[[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya]]", "[[Line Item - Serbia -Connected- campaign (USD 80,000) - Serbia]]", "[[Line Item - YouTube funding for the Internews-RDMA concept (approximately USD 170K) - Asia]]"]
 compiled: "2026-11-27"
 ---
 
@@ -87,3 +88,10 @@ compiled: "2026-11-27"
 - [[Election Integrity|🟣 Election Integrity]] (2)
 - [[Tech Sanctions & Access|🟣 Tech Sanctions & Access]] (2)
 - [[Atrocity Prevention|🟣 Atrocity Prevention]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya|💲 Kenya food security digital ad pilot, total budget]]: \$50,000 · Spent (total campaign budget, provided by Washington)
+- [[Line Item - Serbia -Connected- campaign (USD 80,000) - Serbia|💲 Serbia "Connected" campaign]]: \$80,000 · Spent (from USAID/Washington)
+- [[Line Item - YouTube funding for the Internews-RDMA concept (approximately USD 170K) - Asia|💲 YouTube funding for the Internews/RDMA concept]]: approximately \$170K · Agreed in principle (scoped down from about \$1 million)

@@ -3,6 +3,7 @@ cssclasses: ["type-topic"]
 type: "topic"
 document_count: 8
 tags: ["topic"]
+line_items: ["[[Line Item - State war crimes accountability programs in Ukraine (USD 93 million) - Ukraine]]"]
 compiled: "2026-11-27"
 ---
 
@@ -64,3 +65,8 @@ compiled: "2026-11-27"
 - [[Hate Speech & Harmful Speech|🟣 Hate Speech & Harmful Speech]] (1)
 - [[Election Integrity|🟣 Election Integrity]] (1)
 - [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - State war crimes accountability programs in Ukraine (USD 93 million) - Ukraine|💲 State war crimes accountability programs in Ukraine]]: \$93 million (18 programs); \$22 million / \$21 million (Atrocity Crimes Advisory Group) · Active programs

@@ -14,6 +14,7 @@ pages: 1
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - Kenya ad pilot, digital ad buys (USD 20,000) - Kenya]]", "[[Line Item - Kenya ad pilot, research and social listening (USD 30,000) - Kenya]]", "[[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 social_media: ["[[Facebook]]", "[[YouTube]]"]
@@ -50,6 +51,13 @@ social_media: ["[[Facebook]]", "[[YouTube]]"]
 
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[YouTube|📱 YouTube]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Kenya ad pilot, digital ad buys (USD 20,000) - Kenya|💲 Kenya ad pilot, digital ad buys]]: \$20,000 · Budgeted, then spent (digital ad buys)
+- [[Line Item - Kenya ad pilot, research and social listening (USD 30,000) - Kenya|💲 Kenya ad pilot, research and social listening]]: \$30,000 · Spent (research, social listening and data analysis)
+- [[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya|💲 Kenya food security digital ad pilot, total budget]]: \$50,000 · Spent (total campaign budget, provided by Washington)
 
 ## Original document
 ![[_Sources/PDFs/information-resilience-council-communications-working-group-update-a3868fb7d600.pdf#height=700]]

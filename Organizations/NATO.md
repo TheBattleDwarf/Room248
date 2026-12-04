@@ -8,6 +8,7 @@ last_seen: "2023-05"
 tags: ["organization", "other", "reports/botnets", "oig/oir-q2-2026", "oig/oar-q2-2026", "oig/oar-q3-2026"]
 reports: ["[[Cyber Espionage Through Botnets (Security Journal)]]"]
 oig_reports: ["[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
+line_items: ["[[Line Item - U.S. and allied security assistance commitments to Ukraine (USD 67.8 billion - more than USD 68.2 billion) - Ukraine]]", "[[Line Item - NATO contributions through PURL and JUMPSTART (USD 4.15B - USD 4.80B transferred) - Multiple countries]]"]
 compiled: "2026-11-27"
 ---
 
@@ -67,3 +68,9 @@ compiled: "2026-11-27"
 - Jan–Mar 2026 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]] — Lead Inspector General quarterly report to Congress
 - Jan–Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — Special Inspector General quarterly report to Congress
 - Apr–Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — Special Inspector General quarterly report to Congress
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - U.S. and allied security assistance commitments to Ukraine (USD 67.8 billion - more than USD 68.2 billion) - Ukraine|💲 U.S. and allied security assistance commitments to Ukraine]]: \$67.8 billion / more than \$68.2 billion (U.S.); approximately \$130 billion (allies and partners) · Committed
+- [[Line Item - NATO contributions through PURL and JUMPSTART (USD 4.15B - USD 4.80B transferred) - Multiple countries|💲 NATO contributions through PURL and JUMPSTART]]: \$4.15B / \$4.80B transferred; \$6.3B pledged (PURL); \$2.8B (JUMPSTART) · Pledged and transferred

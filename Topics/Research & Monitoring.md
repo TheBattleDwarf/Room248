@@ -3,6 +3,7 @@ cssclasses: ["type-topic"]
 type: "topic"
 document_count: 57
 tags: ["topic"]
+line_items: ["[[Line Item - Basiki ni Tagne Kunafoni (Information for Peace and Development), Mali (USD 4,500,000) - Mali]]", "[[Line Item - Georgia Information Integrity Program (GIIP) (USD 7.5 million) - Georgia]]", "[[Line Item - Peace Support Initiative (PSI) (USD 464,368) - Afghanistan]]", "[[Line Item - Vibrant Information Barometer (VIBE) (USD 1.465 million) - Europe and Eurasia]]", "[[Line Item - IIR monitoring capability costs (draft results framework) (USD 250k) - Global]]", "[[Line Item - IRC initial resource ask- OSINT analytics vendor (USD 200,000 DA) - Global]]", "[[Line Item - IRC request- counter-MDM technology development (USD 1 million) - Global]]", "[[Line Item - IRC request- global public opinion polling (USD 3 million) - Global]]", "[[Line Item - IRC request- MDM monitoring pilot subcontract (USD 450,000) - Global]]", "[[Line Item - Regional monitoring hub cost (USD 1 million per year) - Global]]", "[[Line Item - USAID-Serbia media monitoring budget (USD 6,000 per year) - Serbia]]", "[[Line Item - Kenya ad pilot, research and social listening (USD 30,000) - Kenya]]", "[[Line Item - GDI research honorarium for country partners (approximately USD20,000 per partner) - Global]]", "[[Line Item - Google misinformation research and fact-checking funding (Ukraine crisis) (USD 10 million) - Ukraine]]", "[[Line Item - Social listening tool prices (USD 9,000–USD 9,600-year) - Global]]"]
 compiled: "2026-11-27"
 ---
 
@@ -122,3 +123,22 @@ compiled: "2026-11-27"
 - [[Staff & Partner Security|🟣 Staff & Partner Security]] (5)
 - [[Fact-Checking|🟣 Fact-Checking]] (4)
 - [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (4)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Basiki ni Tagne Kunafoni (Information for Peace and Development), Mali (USD 4,500,000) - Mali|💲 Basiki ni Tagne Kunafoni (Information for Peace and Development), Mali]]: \$4,500,000 · Planned (procurement sensitive; 2021 CCF funds)
+- [[Line Item - Georgia Information Integrity Program (GIIP) (USD 7.5 million) - Georgia|💲 Georgia Information Integrity Program (GIIP)]]: \$7.5 million · Awarded
+- [[Line Item - Peace Support Initiative (PSI) (USD 464,368) - Afghanistan|💲 Peace Support Initiative (PSI)]]: \$464,368 · Funded (award amount)
+- [[Line Item - Vibrant Information Barometer (VIBE) (USD 1.465 million) - Europe and Eurasia|💲 Vibrant Information Barometer (VIBE)]]: \$1.465 million · Awarded
+- [[Line Item - IIR monitoring capability costs (draft results framework) (USD 250k) - Global|💲 IIR monitoring capability costs (draft results framework)]]: \$250k (analyst); \$450k (analysis tool) · Estimated cost (current resourcing)
+- [[Line Item - IRC initial resource ask- OSINT analytics vendor (USD 200,000 DA) - Global|💲 IRC initial resource ask: OSINT analytics vendor]]: \$200,000 DA (\$40k/Mo for 6 months) · Requested
+- [[Line Item - IRC request- counter-MDM technology development (USD 1 million) - Global|💲 IRC request: counter-MDM technology development]]: \$1 million · Requested
+- [[Line Item - IRC request- global public opinion polling (USD 3 million) - Global|💲 IRC request: global public opinion polling]]: \$3 million · Requested (preliminary discussion document)
+- [[Line Item - IRC request- MDM monitoring pilot subcontract (USD 450,000) - Global|💲 IRC request: MDM monitoring pilot subcontract]]: \$450,000 · Requested (one-time OE)
+- [[Line Item - Regional monitoring hub cost (USD 1 million per year) - Global|💲 Regional monitoring hub cost]]: \$1 million per year · Estimated (talking point, if asked)
+- [[Line Item - USAID-Serbia media monitoring budget (USD 6,000 per year) - Serbia|💲 USAID/Serbia media monitoring budget]]: \$6,000 per year · Budgeted (annual)
+- [[Line Item - Kenya ad pilot, research and social listening (USD 30,000) - Kenya|💲 Kenya ad pilot, research and social listening]]: \$30,000 · Spent (research, social listening and data analysis)
+- [[Line Item - GDI research honorarium for country partners (approximately USD20,000 per partner) - Global|💲 GDI research honorarium for country partners]]: approximately USD20,000 per partner · Proposed budget (honorarium plus incidental costs)
+- [[Line Item - Google misinformation research and fact-checking funding (Ukraine crisis) (USD 10 million) - Ukraine|💲 Google misinformation research and fact-checking funding (Ukraine crisis)]]: \$10 million (bringing the total to \$45 million) · Announced (Google)
+- [[Line Item - Social listening tool prices (USD 9,000–USD 9,600-year) - Global|💲 Social listening tool prices]]: \$9,000–\$9,600/year; \$39/month; \$79/month; \$2,000/month per user; \$108/month · Price (published or reported)

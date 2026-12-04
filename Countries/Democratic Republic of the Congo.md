@@ -5,6 +5,7 @@ region: "Sub-Saharan Africa"
 document_count: 1
 tags: ["country", "sub-saharan-africa"]
 batch: 2
+line_items: ["[[Line Item - DRC Ebola response funding (USD 13 million) - Democratic Republic of the Congo]]", "[[Line Item - Active former USAID awards by country (table) (USD 785,779,425) - Multiple countries]]"]
 compiled: "2026-12-03"
 ---
 
@@ -30,3 +31,9 @@ compiled: "2026-12-03"
 - [[Cybersecurity|🟣 Cybersecurity]] (1)
 - [[Interagency Coordination|🟣 Interagency Coordination]] (1)
 - [[Summit for Democracy|🟣 Summit for Democracy]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - DRC Ebola response funding (USD 13 million) - Democratic Republic of the Congo|💲 DRC Ebola response funding]]: \$13 million · Mobilized (State, May 2026)
+- [[Line Item - Active former USAID awards by country (table) (USD 785,779,425) - Multiple countries|💲 Active former USAID awards by country (table)]]: \$785,779,425 (largest country) down to \$0 · Active (obligated)

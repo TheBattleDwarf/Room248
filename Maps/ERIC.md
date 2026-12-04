@@ -9,6 +9,7 @@ levels: 8
 nodes_with_notes: 219
 tied_notes: ["[[Election Integrity]]", "[[Facebook]]", "[[Mark Zuckerberg]]", "[[Google]]", "[[National Science Foundation]]", "[[IBM]]", "[[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]]", "[[NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)]]"]
 tags: ["map", "map/eric"]
+line_items: ["[[Line Item - Chan Zuckerberg Initiative funding to CEIR (more than USD 70 million) - United States]]", "[[Line Item - ERIC membership fees and budget (USD 25,000) - United States]]"]
 compiled: "2026-11-27"
 universities: ["[[Barnard College]]", "[[California State University, Fresno]]", "[[Massachusetts Institute of Technology]]", "[[New York University]]", "[[Princeton University]]", "[[Rutgers University]]", "[[University of California, Berkeley]]"]
 states: ["[[Alabama]]", "[[Alaska]]", "[[Arizona]]", "[[California]]", "[[Colorado]]", "[[Connecticut]]", "[[Delaware]]", "[[Florida]]", "[[Georgia (U.S. state)]]", "[[Illinois]]", "[[Iowa]]", "[[Kentucky]]", "[[Louisiana]]", "[[Maine]]", "[[Maryland]]", "[[Massachusetts]]", "[[Michigan]]", "[[Minnesota]]", "[[Missouri]]", "[[Nevada]]", "[[New Jersey]]", "[[New Mexico]]", "[[Ohio]]", "[[Oregon]]", "[[Pennsylvania]]", "[[Rhode Island]]", "[[South Carolina]]", "[[Texas]]", "[[Utah]]", "[[Vermont]]", "[[Virginia]]", "[[Washington (state)]]", "[[Washington, D.C.]]", "[[West Virginia]]", "[[Wisconsin]]"]
@@ -67,6 +68,12 @@ These names appear only in incidental text, such as a biography or a list, so th
 
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[LinkedIn|📱 LinkedIn]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Chan Zuckerberg Initiative funding to CEIR (more than USD 70 million) - United States|💲 Chan Zuckerberg Initiative funding to CEIR]]: more than \$70 million; \$13 million (Pennsylvania); nearly \$12 million (Michigan) · Claimed (mind map, citing The Federalist)
+- [[Line Item - ERIC membership fees and budget (USD 25,000) - United States|💲 ERIC membership fees and budget]]: \$25,000 (joining fee); about \$26,000–\$116,000 (annual dues); approximately \$1,538,000 (FY 2022–23 budget) · Published (ERIC)
 
 ## Map outline
 Every node in the map, with its attached note shown beneath it. Personal contact details (phone numbers, email addresses, street addresses) are redacted here; they remain in the original file.

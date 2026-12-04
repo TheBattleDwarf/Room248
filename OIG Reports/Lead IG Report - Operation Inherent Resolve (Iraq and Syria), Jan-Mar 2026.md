@@ -18,6 +18,7 @@ source_file: "_Sources/OIG Reports/Lead_IG_OIR_Q2_Final_Report_Revised 5.28_0.pd
 pages: 56
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/oir-q2-2026"]
+line_items: ["[[Line Item - Foreign Military Financing for Iraq (USD 1.35 billion) - Iraq]]", "[[Line Item - Operation Inherent Resolve funding (approximately USD 15.9 billion enacted) - Iraq and Syria]]", "[[Line Item - State request to resume presence in Syria (USD 20 million) - Syria]]", "[[Line Item - State security assistance in Iraq (USD 19 million) - Iraq]]", "[[Line Item - U.S. contribution to OCHA's humanitarian framework (USD 2 billion) - Global]]", "[[Line Item - U.S. humanitarian assistance for Syria (USD 187 million) - Syria]]", "[[Line Item - Commodity storage findings cited in the OIR report (USD 4 million) - Global]]", "[[Line Item - Iraq and Syria program management issues (USD 419,000) - Iraq and Syria]]", "[[Line Item - State award tables for Iraq and Syria (Jan–Mar 2026) (USD 250,000.00 – USD 5,114,355.00) - Iraq and Syria]]", "[[Line Item - Syria humanitarian awards transferred from USAID to State (USD 88.1M) - Syria]]", "[[Line Item - Lead IG oversight sunset threshold (USD 100,000,000) - Global]]", "[[Line Item - Iraq context figures (USD 252 million) - Iraq]]"]
 compiled: "2026-11-29"
 ---
 
@@ -62,6 +63,22 @@ Each linked note is tagged `#oig/oir-q2-2026` and lists this report in its OIG r
 - Syria (no vault note)
 - Office of the Director of National Intelligence, National Security Council (Iraq's), Turkey (incidental)
 - Artificial Intelligence (a DoW OIG evaluation of USCENTCOM's AI integration)
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Foreign Military Financing for Iraq (USD 1.35 billion) - Iraq|💲 Foreign Military Financing for Iraq]]: \$1.35 billion (FY 2020–2025); \$109.6 million redirected; \$948.5 million (Mar) / \$973.0 million (Jun 2026) spent · Appropriated and spent
+- [[Line Item - Operation Inherent Resolve funding (approximately USD 15.9 billion enacted) - Iraq and Syria|💲 Operation Inherent Resolve funding]]: approximately \$15.9 billion enacted (FY 2024–2026); \$10.3 billion (Apr 2026) / \$11.1 billion (Jun 2026) obligated; \$50 million CTEF rescission · Enacted and obligated (DoW)
+- [[Line Item - State request to resume presence in Syria (USD 20 million) - Syria|💲 State request to resume presence in Syria]]: \$20 million; \$45.8 million (security) · Requested (FY 2027)
+- [[Line Item - State security assistance in Iraq (USD 19 million) - Iraq|💲 State security assistance in Iraq]]: \$19 million (NADR); \$2.1 million and about \$976,000 (threat reduction); \$2.3 million (border security); \$15 million (weapons destruction) · Allocated or obligated
+- [[Line Item - U.S. contribution to OCHA's humanitarian framework (USD 2 billion) - Global|💲 U.S. contribution to OCHA's humanitarian framework]]: \$2 billion · Contributed (Dec 2025)
+- [[Line Item - U.S. humanitarian assistance for Syria (USD 187 million) - Syria|💲 U.S. humanitarian assistance for Syria]]: \$187 million (new, Jan–Mar 2026, including \$33 million to an international organization); \$150 million (Syria Humanitarian Fund); \$4 million (four bridge grants) · Approved or awarded
+- [[Line Item - Commodity storage findings cited in the OIR report (USD 4 million) - Global|💲 Commodity storage findings cited in the OIR report]]: \$4 million (inventory discrepancy); over \$900,000 (storage costs for \$1.37 million of unused commodities); \$2.5 million (at risk) · Oversight finding (USAID OIG audit)
+- [[Line Item - Iraq and Syria program management issues (USD 419,000) - Iraq and Syria|💲 Iraq and Syria program management issues]]: \$419,000 (equipment pending disposition); \$2,501,000 (invoices 30 days past due) · Pending (end of Mar 2026)
+- [[Line Item - State award tables for Iraq and Syria (Jan–Mar 2026) (USD 250,000.00 – USD 5,114,355.00) - Iraq and Syria|💲 State award tables for Iraq and Syria (Jan–Mar 2026)]]: \$250,000.00 – \$5,114,355.00 (Iraq awards); \$1.25M – \$153.6M (Syria awards); \$5.2 million increased to \$8.3 million; \$3.7 million increased to \$6.7 million · Active awards (obligated totals)
+- [[Line Item - Syria humanitarian awards transferred from USAID to State (USD 88.1M) - Syria|💲 Syria humanitarian awards transferred from USAID to State]]: \$88.1M (LIFE); \$153.6M (food security); \$64.0M (Al-Amal); \$30.2M (northeast Syria health); \$12.4M (northern Syria protection); \$41.9M (HEARTS); \$56.8M (SAFER III); \$6.9M (Idlib/Aleppo primary care); \$8.3M (Jasmine III); \$5.0M (Returning with Hope); \$1.25M (Promoting Accountability); \$22,545,000 (mine action) · Active awards (period of performance to 2026–2027)
+- [[Line Item - Lead IG oversight sunset threshold (USD 100,000,000) - Global|💲 Lead IG oversight sunset threshold]]: \$100,000,000 · Statutory threshold
+- [[Line Item - Iraq context figures (USD 252 million) - Iraq|💲 Iraq context figures]]: \$252 million (base support contract); \$33 billion (Kurdistan Regional Government debt); \$9.5B (fiscal gap) · Reported
 
 ## Original document
 ![[_Sources/OIG Reports/Lead_IG_OIR_Q2_Final_Report_Revised 5.28_0.pdf#height=700]]

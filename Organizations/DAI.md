@@ -6,6 +6,7 @@ document_count: 2
 first_seen: "2022-06-17"
 last_seen: "2024-08-16"
 tags: ["organization", "ngo-implementer"]
+line_items: ["[[Line Item - Peace Support Initiative (PSI) (USD 464,368) - Afghanistan]]"]
 compiled: "2026-11-27"
 ---
 
@@ -51,3 +52,8 @@ compiled: "2026-11-27"
 - [[Inauthentic Behavior|🟣 Inauthentic Behavior]] (1)
 - [[Election Integrity|🟣 Election Integrity]] (1)
 - [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Peace Support Initiative (PSI) (USD 464,368) - Afghanistan|💲 Peace Support Initiative (PSI)]]: \$464,368 · Funded (award amount)

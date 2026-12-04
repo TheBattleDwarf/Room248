@@ -6,6 +6,7 @@ document_count: 24
 first_seen: "2021-06-07"
 last_seen: "2024-11-22"
 tags: ["organization", "usaid-unit"]
+line_items: ["[[Line Item - IRC strategic communications campaigns, front-office total (USD 299,000) - Kenya, Serbia, Nepal and Solomon Islands]]"]
 compiled: "2026-11-27"
 ---
 
@@ -97,3 +98,8 @@ compiled: "2026-11-27"
 - [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]] (2)
 - [[Hate Speech & Harmful Speech|🟣 Hate Speech & Harmful Speech]] (2)
 - [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]] (2)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - IRC strategic communications campaigns, front-office total (USD 299,000) - Kenya, Serbia, Nepal and Solomon Islands|💲 IRC strategic communications campaigns, front-office total]]: \$299,000 · Spent (total front-office investment, 2022–2024)

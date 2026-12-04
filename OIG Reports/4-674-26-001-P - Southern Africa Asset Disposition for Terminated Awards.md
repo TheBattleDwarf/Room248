@@ -18,6 +18,7 @@ source_file: "_Sources/OIG Reports/USAID Southern Africa Asset Disposition Audit
 pages: 25
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/southern-africa-assets"]
+line_items: ["[[Line Item - USAID Southern Africa award portfolio (about USD 2.9 billion) - Southern Africa]]", "[[Line Item - Southern Africa asset examples (vehicles and a mobile clinic) (about USD 175,000) - Southern Africa]]", "[[Line Item - USAID award terminations, 2025 (over USD 76.5 billion of USD 159 billion) - Global]]", "[[Line Item - USAID Southern Africa terminated-award assets (USD 28.7 million) - Southern Africa]]", "[[Line Item - Southern Africa high-value asset tables (appendices) (614 assets, purchase prices USD 10,000–USD 198,394) - Southern Africa]]", "[[Line Item - Asset disposition thresholds (USD 500) - Global]]"]
 compiled: "2026-11-29"
 ---
 
@@ -64,6 +65,16 @@ Each linked note is tagged `#oig/southern-africa-assets` and lists this report i
 
 ## Passing mentions (not tagged)
 - South Africa and the other Southern Africa countries (no vault notes)
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - USAID Southern Africa award portfolio (about USD 2.9 billion) - Southern Africa|💲 USAID Southern Africa award portfolio]]: about \$2.9 billion · Managed (over 80 programmatic awards)
+- [[Line Item - Southern Africa asset examples (vehicles and a mobile clinic) (about USD 175,000) - Southern Africa|💲 Southern Africa asset examples (vehicles and a mobile clinic)]]: about \$175,000 (8 vehicles sold); \$1.55 million (109 vehicles kept); \$98,795 (mobile clinic); \$14,596; \$59,103; \$23,929 · Sold, retained or idle (asset examples)
+- [[Line Item - USAID award terminations, 2025 (over USD 76.5 billion of USD 159 billion) - Global|💲 USAID award terminations, 2025]]: over \$76.5 billion of \$159 billion · Terminated (as of March 2025)
+- [[Line Item - USAID Southern Africa terminated-award assets (USD 28.7 million) - Southern Africa|💲 USAID Southern Africa terminated-award assets]]: \$28.7 million (51 awards); \$15.1 million (614 high-value assets, 16 awards) · Held for disposition (approval pending for 30 of 51 awards)
+- [[Line Item - Southern Africa high-value asset tables (appendices) (614 assets, purchase prices USD 10,000–USD 198,394) - Southern Africa|💲 Southern Africa high-value asset tables (appendices)]]: 614 assets, purchase prices \$10,000–\$198,394; totals \$12,736,588; \$5,879,198; \$2,330,669; \$1,019,551 · Reported (purchase price and market value per asset)
+- [[Line Item - Asset disposition thresholds (USD 500) - Global|💲 Asset disposition thresholds]]: \$500 (contracts); \$10,000 (grants and cooperative agreements); \$1,000 (sale proceeds retained) · Regulatory threshold
 
 ## Original document
 ![[_Sources/OIG Reports/USAID Southern Africa Asset Disposition Audit Final Report No. 4-674-26-001-P.pdf#height=700]]

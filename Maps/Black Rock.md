@@ -9,6 +9,7 @@ levels: 8
 nodes_with_notes: 3
 tied_notes: ["[[China]]", "[[Ukraine]]", "[[Joe Biden]]", "[[Kamala Harris]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]]"]
 tags: ["map", "map/black-rock"]
+line_items: ["[[Line Item - Yanukovych money laundering demand (USD 7.4BN) - Ukraine]]"]
 compiled: "2026-11-27"
 states: ["[[Arizona]]", "[[North Dakota]]", "[[Washington, D.C.]]"]
 media: ["[[Asia Times Financial]]", "[[Interfax-Ukraine]]", "[[The Wall Street Journal]]", "[[Yahoo News]]"]
@@ -55,6 +56,11 @@ Documents whose text shares a specific name or subject with this map. Each docum
 
 ## Financial institutions
 [[Bank of China|🏦 Bank of China]], [[BlackRock|🏦 BlackRock]], [[China International Capital Corporation|🏦 China International Capital Corporation]], [[Goldman Sachs|🏦 Goldman Sachs]], [[JPMorgan Chase|🏦 JPMorgan Chase]], [[Merrill Lynch|🏦 Merrill Lynch]], [[Thrift Savings Plan|🏦 Thrift Savings Plan]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Yanukovych money laundering demand (USD 7.4BN) - Ukraine|💲 Yanukovych money laundering demand]]: USD \$7.4BN · Claimed (mind map node)
 
 ## Map outline
 Every node in the map, with its attached note shown beneath it. Personal contact details (phone numbers, email addresses, street addresses) are redacted here; they remain in the original file.

@@ -5,6 +5,7 @@ document_count: 8
 tags: ["topic", "map/solarwinds", "reports/botnets", "reports/silver-lake", "reports/cec-report", "oig/alert-bec", "oig/inv-liberia-email", "oig/fisma-2025", "oig/oar-q2-2026", "oig/fisma-2026"]
 reports: ["[[Cyber Espionage Through Botnets (Security Journal)]]", "[[SILVER LAKE Outline (Solar Winds Map Export)]]", "[[Report 291220 - China Entrepreneur Club]]"]
 oig_reports: ["[[Fraud Alert - Business Email Compromise Schemes, Sep 2023]]", "[[Investigative Summary - Improper Use of Nonofficial Email by USAID Liberia, Jan 2024]]", "[[A-000-26-004-M - FISMA Evaluation of USAID Information Security, FY 2025]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[A-000-27-001-M - FISMA Evaluation of USAID Information Security, FY 2026]]"]
+line_items: ["[[Line Item - Digital APEX support (Cambodia) (USD 200,000.00) - Cambodia]]", "[[Line Item - Digital APEX support (Kyrgyz Republic) (USD 60,750.00) - Kyrgyzstan]]", "[[Line Item - Digital APEX support (Latin America and the Caribbean) (USD 38,180.00) - Latin America and the Caribbean]]", "[[Line Item - Google investment in Moldova cybersecurity and digital literacy (USD 1 million) - Moldova]]", "[[Line Item - Cybercrime service prices (USD 0.50–USD 2.000) - Global]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[Solar Winds]]"]
 ---
@@ -82,3 +83,12 @@ mind_maps: ["[[Solar Winds]]"]
 - 4 Mar 2026 · [[A-000-26-004-M - FISMA Evaluation of USAID Information Security, FY 2025|🔍 A-000-26-004-M - FISMA Evaluation of USAID Information Security, FY 2025]] — Evaluation (FISMA)
 - Jan–Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — Special Inspector General quarterly report to Congress
 - 23 Nov 2026 · [[A-000-27-001-M - FISMA Evaluation of USAID Information Security, FY 2026|🔍 A-000-27-001-M - FISMA Evaluation of USAID Information Security, FY 2026]] — Evaluation (FISMA)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Digital APEX support (Cambodia) (USD 200,000.00) - Cambodia|💲 Digital APEX support (Cambodia)]]: \$200,000.00 · Funded
+- [[Line Item - Digital APEX support (Kyrgyz Republic) (USD 60,750.00) - Kyrgyzstan|💲 Digital APEX support (Kyrgyz Republic)]]: \$60,750.00 · Funded
+- [[Line Item - Digital APEX support (Latin America and the Caribbean) (USD 38,180.00) - Latin America and the Caribbean|💲 Digital APEX support (Latin America and the Caribbean)]]: \$38,180.00 · Funded
+- [[Line Item - Google investment in Moldova cybersecurity and digital literacy (USD 1 million) - Moldova|💲 Google investment in Moldova cybersecurity and digital literacy]]: \$1 million · Invested (after a USAID-facilitated introduction)
+- [[Line Item - Cybercrime service prices (USD 0.50–USD 2.000) - Global|💲 Cybercrime service prices]]: US\$0.50–US\$2.000 (servers); US\$30–US\$70 per day and US\$1.200 per month (DDoS); US\$10 per million emails; US\$200 for 2,000 bots · Price (Trend Micro 2012, cited)

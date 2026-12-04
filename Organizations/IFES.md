@@ -6,6 +6,7 @@ document_count: 8
 first_seen: "2019-08"
 last_seen: "2024-01-04"
 tags: ["organization", "ngo-implementer"]
+line_items: ["[[Line Item - Iraq elections resilience award (IRI and IFES) (USD 25,400,000) - Iraq]]", "[[Line Item - Hate speech fines and political ad disclosure threshold (EUR 50 million) - Germany and United States]]"]
 compiled: "2026-11-27"
 ---
 
@@ -65,3 +66,9 @@ compiled: "2026-11-27"
 - [[Hate Speech & Harmful Speech|🟣 Hate Speech & Harmful Speech]] (1)
 - [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]] (1)
 - [[Gendered Disinformation|🟣 Gendered Disinformation]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Iraq elections resilience award (IRI and IFES) (USD 25,400,000) - Iraq|💲 Iraq elections resilience award (IRI and IFES)]]: USD 25,400,000 · Awarded (part of a larger award)
+- [[Line Item - Hate speech fines and political ad disclosure threshold (EUR 50 million) - Germany and United States|💲 Hate speech fines and political ad disclosure threshold]]: €50 million; \$500 · Legal provision (proposed or enacted)

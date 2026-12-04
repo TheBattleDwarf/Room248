@@ -6,6 +6,7 @@ document_count: 1
 first_seen: "2024-02-08"
 last_seen: "2024-02-08"
 tags: ["organization", "other"]
+line_items: ["[[Line Item - Other U.S. DRG assistance actors' budgets (USD 300 million) - Global]]"]
 compiled: "2026-11-27"
 ---
 
@@ -45,3 +46,8 @@ compiled: "2026-11-27"
 - [[Summit for Democracy|🟣 Summit for Democracy]] (1)
 - [[Platform Engagement|🟣 Platform Engagement]] (1)
 - [[Artificial Intelligence|🟣 Artificial Intelligence]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Other U.S. DRG assistance actors' budgets (USD 300 million) - Global|💲 Other U.S. DRG assistance actors' budgets]]: \$300 million (NED); \$350 million (INL DRG); \$225 million (DRL) · Budgeted (annual)

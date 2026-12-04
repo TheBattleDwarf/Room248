@@ -12,6 +12,7 @@ source_file: "samantha-power-drg-briefing-notes-pre-conf-d1d97ea57103.pdf"
 pages: 7
 text_extraction: "PDF text layer"
 tags: ["document", "meeting-notes"]
+line_items: ["[[Line Item - Countering Chinese Influence Fund (CCIF) (USD 300M) - Global]]"]
 compiled: "2026-11-27"
 states: ["[[Georgia (U.S. state)]]", "[[Washington, D.C.]]"]
 financial_institutions: ["[[International Monetary Fund]]"]
@@ -43,6 +44,11 @@ financial_institutions: ["[[International Monetary Fund]]"]
 
 ## Financial institutions
 [[International Monetary Fund|🏦 International Monetary Fund]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Countering Chinese Influence Fund (CCIF) (USD 300M) - Global|💲 Countering Chinese Influence Fund (CCIF)]]: \$300M · Appropriated (created by Congress, FY 2021)
 
 ## Original document
 ![[_Sources/PDFs/samantha-power-drg-briefing-notes-pre-conf-d1d97ea57103.pdf#height=700]]

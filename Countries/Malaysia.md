@@ -4,6 +4,7 @@ type: "country"
 region: "Asia"
 document_count: 2
 tags: ["country", "asia"]
+line_items: ["[[Line Item - Malaysia Resilience Initiative (MARI) (Approx. USD 488,160) - Malaysia]]", "[[Line Item - Malaysia economy and 1MDB (GDP per capita a bit above USD 26,200) - Malaysia]]"]
 compiled: "2026-11-27"
 ---
 
@@ -41,3 +42,9 @@ compiled: "2026-11-27"
 
 ## Financial institutions based here
 [[1Malaysia Development Berhad|🏦 1Malaysia Development Berhad]]
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Malaysia Resilience Initiative (MARI) (Approx. USD 488,160) - Malaysia|💲 Malaysia Resilience Initiative (MARI)]]: Approx. \$488,160 for disinformation related activities · Estimated (disinformation share)
+- [[Line Item - Malaysia economy and 1MDB (GDP per capita a bit above USD 26,200) - Malaysia|💲 Malaysia economy and 1MDB]]: GDP per capita a bit above \$26,200; \$700 million (1MDB) · Reported

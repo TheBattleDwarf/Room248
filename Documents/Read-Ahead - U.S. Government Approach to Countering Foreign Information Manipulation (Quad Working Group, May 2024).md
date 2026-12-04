@@ -14,6 +14,7 @@ pages: 4
 text_extraction: "PDF text layer"
 tags: ["document", "briefer", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - Sahel counter-disinformation learning funding (USD 5-10 million) - Sahel]]"]
 compiled: "2026-12-03"
 social_media: ["[[Georgia Information Integrity Project]]"]
 ---
@@ -43,6 +44,11 @@ social_media: ["[[Georgia Information Integrity Project]]"]
 
 ## Social media
 **Programs, accounts and uses:** [[Georgia Information Integrity Project|📱 Georgia Information Integrity Project]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Sahel counter-disinformation learning funding (USD 5-10 million) - Sahel|💲 Sahel counter-disinformation learning funding]]: \$5-10 million · Awarded (to USAID, February 2024)
 
 ## Original document
 ![[_Sources/PDFs/interagency-review-of-counter-fimi-response-one-pager-422614b84061.pdf#height=700]]

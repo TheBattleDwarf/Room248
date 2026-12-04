@@ -14,6 +14,7 @@ pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya]]"]
 compiled: "2026-12-03"
 ---
 
@@ -42,6 +43,11 @@ compiled: "2026-12-03"
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya|💲 Kenya food security digital ad pilot, total budget]]: \$50,000 · Spent (total campaign budget, provided by Washington)
 
 ## Original document
 ![[_Sources/PDFs/re-meeting-today-with-aas-on-mdm-b858be7f24b7.pdf#height=700]]

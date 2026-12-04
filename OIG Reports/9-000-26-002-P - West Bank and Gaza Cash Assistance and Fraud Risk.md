@@ -18,6 +18,7 @@ source_file: "_Sources/OIG Reports/Audit of USAID Cash Assistance to West Bank G
 pages: 18
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/wbg-cash"]
+line_items: ["[[Line Item - West Bank and Gaza multipurpose cash assistance (about USD 36 million) - West Bank and Gaza]]"]
 compiled: "2026-11-29"
 ---
 
@@ -63,6 +64,11 @@ Each linked note is tagged `#oig/wbg-cash` and lists this report in its OIG repo
 ## Passing mentions (not tagged)
 - Israel, West Bank and Gaza (no vault notes)
 - PayPal (named only as an example of a payment method)
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - West Bank and Gaza multipurpose cash assistance (about USD 36 million) - West Bank and Gaza|💲 West Bank and Gaza multipurpose cash assistance]]: about \$36 million (\$35,995,614); \$29,995,614 obligated; \$5,131,460 spent · Awarded FY 2024 (83% obligated, 14% spent by 30 Sep 2024)
 
 ## Original document
 ![[_Sources/OIG Reports/Audit of USAID Cash Assistance to West Bank Gaza  (9-000-26-002-P).pdf#height=700]]

@@ -14,6 +14,7 @@ pages: 4
 text_extraction: "PDF text layer"
 tags: ["document", "policy-draft", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - Transform Digital Spaces (TFGBV) (USD 6 million) - Global]]", "[[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global]]"]
 compiled: "2026-12-03"
 social_media: ["[[Social Media Use Index]]"]
 ---
@@ -40,6 +41,12 @@ social_media: ["[[Social Media Use Index]]"]
 
 ## Social media
 **Programs, accounts and uses:** [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Transform Digital Spaces (TFGBV) (USD 6 million) - Global|💲 Transform Digital Spaces (TFGBV)]]: \$6 million · Implementing (begun); the IIR primer says "will invest up to \$6 million"
+- [[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global|💲 Pro-Info (Promoting Information Integrity and Resilience) initiative]]: \$16 million · Planned allocation (up to \$16 million of FY 2023 and FY 2024 funds; later described as pledged and as being invested)
 
 ## Original document
 ![[_Sources/PDFs/iir-primer-x-gendered-disinfo-docx-a85f54474071.pdf#height=700]]

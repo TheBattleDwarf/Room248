@@ -3,6 +3,7 @@ cssclasses: ["type-topic"]
 type: "topic"
 document_count: 29
 tags: ["topic"]
+line_items: ["[[Line Item - GDI ad revenue redirected (nearly USD 100M) - Global]]", "[[Line Item - GDI research honorarium for country partners (approximately USD20,000 per partner) - Global]]"]
 compiled: "2026-11-27"
 ---
 
@@ -94,3 +95,9 @@ compiled: "2026-11-27"
 - [[Research & Monitoring|🟣 Research & Monitoring]] (5)
 - [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]] (2)
 - [[Hate Speech & Harmful Speech|🟣 Hate Speech & Harmful Speech]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - GDI ad revenue redirected (nearly USD 100M) - Global|💲 GDI ad revenue redirected]]: nearly \$100M · Reported (GDI claim)
+- [[Line Item - GDI research honorarium for country partners (approximately USD20,000 per partner) - Global|💲 GDI research honorarium for country partners]]: approximately USD20,000 per partner · Proposed budget (honorarium plus incidental costs)

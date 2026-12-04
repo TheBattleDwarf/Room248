@@ -6,6 +6,7 @@ document_count: 106
 first_seen: "2020"
 last_seen: "2023-08-14"
 tags: ["organization", "usaid-unit"]
+line_items: ["[[Line Item - U.S. democracy directive and DRG funding (FY 2020) (USD 2.4 billion directive) - Global]]", "[[Line Item - FY 2020 DRG funding by region and program area (USD 1.6 billion total) - Global]]"]
 compiled: "2026-11-27"
 ---
 
@@ -179,3 +180,9 @@ compiled: "2026-11-27"
 - [[Digital Democracy|🟣 Digital Democracy]] (10)
 - [[Democratic Backsliding & Authoritarianism|🟣 Democratic Backsliding & Authoritarianism]] (9)
 - [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]] (7)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - U.S. democracy directive and DRG funding (FY 2020) (USD 2.4 billion directive) - Global|💲 U.S. democracy directive and DRG funding (FY 2020)]]: \$2.4 billion directive; \$1.6 billion managed by USAID; \$130 million by the DRG Center · Appropriated directive and managed funds
+- [[Line Item - FY 2020 DRG funding by region and program area (USD 1.6 billion total) - Global|💲 FY 2020 DRG funding by region and program area]]: \$1.6 billion total (\$185–346 million per region; \$150–463 million per program area) · Budgeted (FY 2020)

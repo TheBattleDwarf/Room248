@@ -17,6 +17,7 @@ source_file: "_Sources/OIG Reports/E-000-27-001-M.pdf"
 pages: 4
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/third-party-monitoring"]
+line_items: ["[[Line Item - Third-party monitoring of State's FY 2026 aid (USD 9.4 billion) - Global]]", "[[Line Item - Ukraine energy equipment (USD 695 million) - Ukraine]]", "[[Line Item - Unused equipment in Pakistan (USD 11.4 million) - Pakistan]]", "[[Line Item - Aid diverted to an al-Qaeda affiliate (over USD 9 million) - Syria]]"]
 compiled: "2026-11-29"
 ---
 
@@ -59,6 +60,14 @@ Each linked note is tagged `#oig/third-party-monitoring` and lists this report i
 - Syria, Somalia (no vault notes)
 - Chad (as the Lake Chad region)
 - Iran (the supplier in the Iraq sanctions case)
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Third-party monitoring of State's FY 2026 aid (USD 9.4 billion) - Global|💲 Third-party monitoring of State's FY 2026 aid]]: \$9.4 billion (global health); \$5.4 billion (humanitarian) · Appropriated to State (FY 2026)
+- [[Line Item - Ukraine energy equipment (USD 695 million) - Ukraine|💲 Ukraine energy equipment]]: \$695 million · Delivered (nearly two-thirds verified by monitors)
+- [[Line Item - Unused equipment in Pakistan (USD 11.4 million) - Pakistan|💲 Unused equipment in Pakistan]]: \$11.4 million · Unused (OIG site visit)
+- [[Line Item - Aid diverted to an al-Qaeda affiliate (over USD 9 million) - Syria|💲 Aid diverted to an al-Qaeda affiliate]]: over \$9 million · Diverted (charged by DOJ, 2024)
 
 ## Original document
 ![[_Sources/OIG Reports/E-000-27-001-M.pdf#height=700]]

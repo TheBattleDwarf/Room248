@@ -4,6 +4,7 @@ type: "country"
 region: "Sub-Saharan Africa"
 document_count: 16
 tags: ["country", "sub-saharan-africa"]
+line_items: ["[[Line Item - Basiki ni Tagne Kunafoni (Information for Peace and Development), Mali (USD 4,500,000) - Mali]]", "[[Line Item - Sahel Regional Office information integrity programming (USD 15M + USD 6.6 LW over 5 years) - Sahel]]", "[[Line Item - Tigne ni Maya radio campaign (Mali) (USD 1,000,000) - Mali]]", "[[Line Item - USAID-Mali two-year information activity (USD 4.5M) - Mali]]", "[[Line Item - Sahel counter-disinformation learning funding (USD 5-10 million) - Sahel]]"]
 compiled: "2026-11-27"
 ---
 
@@ -68,3 +69,12 @@ compiled: "2026-11-27"
 - [[Interagency Coordination|🟣 Interagency Coordination]] (2)
 - [[Platform Engagement|🟣 Platform Engagement]] (2)
 - [[Disinformation Primer|🟣 Disinformation Primer]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Basiki ni Tagne Kunafoni (Information for Peace and Development), Mali (USD 4,500,000) - Mali|💲 Basiki ni Tagne Kunafoni (Information for Peace and Development), Mali]]: \$4,500,000 · Planned (procurement sensitive; 2021 CCF funds)
+- [[Line Item - Sahel Regional Office information integrity programming (USD 15M + USD 6.6 LW over 5 years) - Sahel|💲 Sahel Regional Office information integrity programming]]: \$15M + \$6.6 LW over 5 years · Planned (new and planned efforts)
+- [[Line Item - Tigne ni Maya radio campaign (Mali) (USD 1,000,000) - Mali|💲 Tigne ni Maya radio campaign (Mali)]]: \$1,000,000 · Funded (CCF, part of a larger award)
+- [[Line Item - USAID-Mali two-year information activity (USD 4.5M) - Mali|💲 USAID/Mali two-year information activity]]: \$4.5M · Existing (two-year activity)
+- [[Line Item - Sahel counter-disinformation learning funding (USD 5-10 million) - Sahel|💲 Sahel counter-disinformation learning funding]]: \$5-10 million · Awarded (to USAID, February 2024)

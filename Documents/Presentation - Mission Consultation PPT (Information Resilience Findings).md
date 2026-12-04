@@ -14,6 +14,7 @@ pages: 18
 text_extraction: "PDF text layer + OCR (5 pages)"
 tags: ["document", "presentation", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - Mission communications budget range (from a few USD 1,000 to several million dollars) - Global]]"]
 compiled: "2026-12-03"
 universities: ["[[University of Maryland]]"]
 states: ["[[Washington, D.C.]]"]
@@ -66,6 +67,11 @@ Other files in this batch that share much of this document's text (drafts, copie
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]]
 **Programs, accounts and uses:** [[El Kul|📱 El Kul]], [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Mission communications budget range (from a few USD 1,000 to several million dollars) - Global|💲 Mission communications budget range]]: from a few \$1,000 to several million dollars · Reported range
 
 ## Original document
 ![[_Sources/PDFs/mission-consultation-ppt-53064d2e1591.pdf#height=700]]

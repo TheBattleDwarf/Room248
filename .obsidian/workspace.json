@@ -6,7 +6,7 @@
       {
         "id": "fb97af92882336fc",
         "type": "tabs",
-        "dimension": 32.196969696969695,
+        "dimension": 36.63484486873509,
         "children": [
           {
             "id": "500ae056c9b87d10",
@@ -14,29 +14,29 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Media/Politico.md",
+                "file": "Line Items/Line Items Index.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Politico"
+              "title": "Line Items Index"
             },
-            "group": "58b7ee7d929076c2"
+            "group": "f625a7cab177bd44"
           }
         ]
       },
       {
-        "id": "59b6b5d45d8db3b2",
+        "id": "2bbd513452d9ee03",
         "type": "tabs",
-        "dimension": 67.8030303030303,
+        "dimension": 63.36515513126491,
         "children": [
           {
-            "id": "004c0c93a7741d8a",
+            "id": "e487e21670d70ad1",
             "type": "leaf",
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Media/Politico.md",
+                "file": "Line Items/Line Items Index.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -59,24 +59,14 @@
                   "repelStrength": 10,
                   "linkStrength": 1,
                   "linkDistance": 250,
-                  "scale": 1.5691228509980968,
+                  "scale": 0.7983099209587529,
                   "close": true
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Graph of Politico"
+              "title": "Graph of Line Items Index"
             },
-            "group": "58b7ee7d929076c2"
-          },
-          {
-            "id": "2b8cb18eb1f12c5a",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
-            }
+            "group": "f625a7cab177bd44"
           }
         ]
       }
@@ -98,7 +88,7 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false,
+                "autoReveal": true,
                 "showSearch": false,
                 "searchQuery": ""
               },
@@ -112,7 +102,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "joan donovan",
+                "query": "zakem",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -140,7 +130,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 276.5
+    "width": 200
   },
   "right": {
     "id": "abf333c79bb0de04",
@@ -245,34 +235,34 @@
       "bases:Create new base": false
     }
   },
-  "active": "500ae056c9b87d10",
+  "active": "1e962e0424c37f29",
   "lastOpenFiles": [
+    "Line Items/Line Item - Active former USAID awards by sector (USD 23.5 billion health) - Global.md",
+    "Home.md",
+    "Social Media/YouTube.md",
+    "Social Media/Facebook.md",
+    "Media/PBS.md",
+    "Media/NPR.md",
+    "Media/MSNBC.md",
+    "Media/Mother Jones.md",
+    "Media/Forbes.md",
+    "Media/CBS News.md",
+    "Media/CNN.md",
+    "Media/ABC News.md",
+    "People/Vera Zakem.md",
+    "Documents/Talking Points - Agency Information Integrity and Resilience OKRs Session (Sep 2023).md",
+    "Media/Afghan Voice Agency.md",
+    "Media/ABNA News.md",
+    "Documents/FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID.md",
+    "Documents/Presentation - USAID-Georgia Raising Awareness Campaign (Friends with Georgia, Aug 2023).md",
+    "Topics/Prebunking & Counter-Messaging.md",
+    "People/Terhi Majanen.md",
+    "People/Lauren Shaw.md",
+    "Media/Politico.md",
     "Social Media/YouTube Trusted Flagger Program.md",
     "Social Media/YouTube Partner Program.md",
-    "Social Media/YouTube.md",
-    "Home.md",
     "Documents/Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022).md",
     "Documents/USAID Disinformation Primer (Feb 2021, Public).md",
-    "Media/21st Century Wire.md",
-    "Media/Wired.md",
-    "Social Media/Discord.md",
-    "Maps/Dominion Software Systems 7.md",
-    "Media/ABS-CBN.md",
-    "OIG Reports/Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026.md",
-    "Documents/Consolidated Q&A - Confirmation Hot Topics (DRG Input).md",
-    "Documents/Concept Note - Promoting Information Integrity and Resilience Initiative (PRO-INFO), Jan 2023.md",
-    "Documents/Chat - Joshua Machleder and Lorri Anne Meils (Jan 2021).md",
-    "Topics/Fact-Checking.md",
-    "Organizations/Gates Foundation.md",
-    "Documents/Email - Alliance for Advancing Health Online (Global Health, June 18).md",
-    "Documents/Email - Meeting Request- Administrator Power and YouTube CEO Neal Mohan at Davos.md",
-    "People/Blair Mallin.md",
-    "Documents/Democratic Openings FY23 Country List (SEGA Work Order 3).md",
-    "Reports/China Entrepreneur Club Member Brochure.md",
-    "Countries/Panama.md",
-    "Documents/IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019).md",
-    "Documents/Email - Re- Summit of Americas (Meta Meeting Request).md",
-    "Maps/China Entrepreneur Club AKA China Inc.md",
     "_Sources/External Sources/USAID Employee Archive ICANN Lookup.mhtml",
     "_Sources/External Sources",
     "_Sources/New folder",

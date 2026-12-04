@@ -6,6 +6,7 @@ document_count: 43
 first_seen: "2022-04-28"
 last_seen: "2024-12-16"
 tags: ["organization", "usaid-unit"]
+line_items: ["[[Line Item - IIR OKR- communications training OE (additional USD 1.5M of OE) - Global]]", "[[Line Item - IIR OKR- crisis communications funding mechanism (USD 20 Million ceiling) - Global]]", "[[Line Item - IRC request- communications training for all staff (USD 1.5 million) - Global]]", "[[Line Item - IRC request- global public opinion polling (USD 3 million) - Global]]", "[[Line Item - IRC request- reputation management and crisis communications staffing (USD 4 million) - Global]]", "[[Line Item - IRC strategic communications campaigns, front-office total (USD 299,000) - Kenya, Serbia, Nepal and Solomon Islands]]", "[[Line Item - EU vs USAID communications budget comparison (EUR 2.5 million) - Nigeria and Kenya]]"]
 compiled: "2026-11-27"
 ---
 
@@ -116,3 +117,14 @@ compiled: "2026-11-27"
 - [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]] (5)
 - [[Platform Engagement|🟣 Platform Engagement]] (4)
 - [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (3)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - IIR OKR- communications training OE (additional USD 1.5M of OE) - Global|💲 IIR OKR: communications training OE]]: additional \$1.5M of OE · Proposed (future years)
+- [[Line Item - IIR OKR- crisis communications funding mechanism (USD 20 Million ceiling) - Global|💲 IIR OKR: crisis communications funding mechanism]]: \$20 Million ceiling (\$4–5 million a year) · Proposed (not started)
+- [[Line Item - IRC request- communications training for all staff (USD 1.5 million) - Global|💲 IRC request: communications training for all staff]]: \$1.5 million · Requested
+- [[Line Item - IRC request- global public opinion polling (USD 3 million) - Global|💲 IRC request: global public opinion polling]]: \$3 million · Requested (preliminary discussion document)
+- [[Line Item - IRC request- reputation management and crisis communications staffing (USD 4 million) - Global|💲 IRC request: reputation management and crisis communications staffing]]: \$4 million · Requested
+- [[Line Item - IRC strategic communications campaigns, front-office total (USD 299,000) - Kenya, Serbia, Nepal and Solomon Islands|💲 IRC strategic communications campaigns, front-office total]]: \$299,000 · Spent (total front-office investment, 2022–2024)
+- [[Line Item - EU vs USAID communications budget comparison (EUR 2.5 million) - Nigeria and Kenya|💲 EU vs USAID communications budget comparison]]: €2.5 million; €30 million; €8 million; €100 million (EU) / \$0; \$299K; \~\$1 million; \$1 million; \$470 million (USAID) · Budgeted (comparison table)

@@ -14,6 +14,7 @@ pages: 19
 text_extraction: "PDF text layer"
 tags: ["document", "memo", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - Google investment in Moldova cybersecurity and digital literacy (USD 1 million) - Moldova]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 media: ["[[Reporters Without Borders]]"]
@@ -60,6 +61,11 @@ Other files in this batch that share much of this document's text (drafts, copie
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]]
 **Programs, accounts and uses:** [[Georgia Information Integrity Project|📱 Georgia Information Integrity Project]], [[Meta University Challenge (Saring Daring)|📱 Meta University Challenge (Saring Daring)]], [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Google investment in Moldova cybersecurity and digital literacy (USD 1 million) - Moldova|💲 Google investment in Moldova cybersecurity and digital literacy]]: \$1 million · Invested (after a USAID-facilitated introduction)
 
 ## Original document
 ![[_Sources/PDFs/approved-action-memo-agency-iir-guidance-48205841e7fd.pdf#height=700]]

@@ -10,6 +10,7 @@ nodes_with_notes: 127
 tied_notes: ["[[China]]", "[[Joe Biden]]", "[[White House]]", "[[Facebook]]", "[[Netherlands]]", "[[Ecuador]]", "[[Carnegie Endowment for International Peace]]", "[[World Bank]]"]
 tags: ["map", "map/china-entrepreneur-club"]
 reports: ["[[China Entrepreneur Club Member Brochure]]", "[[SILVER LAKE Outline (Solar Winds Map Export)]]", "[[Report 291220 - China Entrepreneur Club]]", "[[T-REP 001-301220 - Biden Family and China Entrepreneur Club Ties]]"]
+line_items: ["[[Line Item - China Entrepreneur Club members' market value (over USD 1.4 trillion) - China]]", "[[Line Item - Company valuations and funds of China Entrepreneur Club members (USD 2.59 billion) - China]]", "[[Line Item - Donation to the Université de Montréal and the Trudeau Foundation (USD 1 million) - Canada and China]]", "[[Line Item - Equity value created by a China Entrepreneur Club board member (more than USD 2 billion) - United States]]", "[[Line Item - Fosun Pharma deal with BioNTech (USD 85 million upfront) - China and Germany]]", "[[Line Item - Mengniu Dairy investment (USD 26m) - China]]"]
 compiled: "2026-11-27"
 universities: ["[[Amherst College]]", "[[Beihang University]]", "[[Beijing Foreign Studies University]]", "[[Beijing University of Posts and Telecommunications]]", "[[Capital University of Economics and Business]]", "[[Cheung Kong Graduate School of Business]]", "[[China Europe International Business School (CEIBS)]]", "[[China Foreign Affairs University]]", "[[China University of Political Science and Law]]", "[[Fudan University]]", "[[Harvard University]]", "[[Hebei University of Technology]]", "[[Huazhong University of Science and Technology]]", "[[Illinois Institute of Technology]]", "[[Jiangxi University of Finance and Economics]]", "[[Jilin University]]", "[[New York University]]", "[[Northwest University (Xi'an)]]", "[[Peking University]]", "[[Renmin University of China]]", "[[Rutgers University]]", "[[Southwestern University of Finance and Economics]]", "[[Stanford University]]", "[[Tsinghua University]]", "[[University of California (other campuses)]]", "[[University of Pennsylvania]]", "[[University of Southern California]]", "[[Wuhan University]]", "[[Zhengzhou University]]"]
 states: ["[[California]]", "[[New York]]", "[[Washington, D.C.]]"]
@@ -84,6 +85,16 @@ These names appear only in incidental text, such as a biography or a list, so th
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[Instagram|📱 Instagram]], [[LinkedIn|📱 LinkedIn]], [[Twitter|📱 Twitter]], [[WeChat|📱 WeChat]], [[Weibo|📱 Weibo]], [[WhatsApp|📱 WhatsApp]], [[YouTube|📱 YouTube]]
 **Programs, accounts and uses:** [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - China Entrepreneur Club members' market value (over USD 1.4 trillion) - China|💲 China Entrepreneur Club members' market value]]: over \$1.4 trillion · Claimed (market value, 22% of the Nasdaq)
+- [[Line Item - Company valuations and funds of China Entrepreneur Club members (USD 2.59 billion) - China|💲 Company valuations and funds of China Entrepreneur Club members]]: US\$2.59 billion (Sina equity); over US\$4.5 billion (fund manager); US\$4.2 billion (NetScreen sale); \$37 billion (Ant IPO); over \$3 billion (CCRE assets); \$103.74 billion (New China Life assets); US\$2.7 billion (net worth) · Reported (corporate and personal figures)
+- [[Line Item - Donation to the Université de Montréal and the Trudeau Foundation (USD 1 million) - Canada and China|💲 Donation to the Université de Montréal and the Trudeau Foundation]]: \$1 million · Reported (donation)
+- [[Line Item - Equity value created by a China Entrepreneur Club board member (more than USD 2 billion) - United States|💲 Equity value created by a China Entrepreneur Club board member]]: more than \$2 billion · Reported (biography)
+- [[Line Item - Fosun Pharma deal with BioNTech (USD 85 million upfront) - China and Germany|💲 Fosun Pharma deal with BioNTech]]: \$85 million upfront; \$50 million (0.7% stake) · Reported (corporate deal)
+- [[Line Item - Mengniu Dairy investment (USD 26m) - China|💲 Mengniu Dairy investment]]: US\$26m (32% stake) · Reported (2002 investment)
 
 ## Map outline
 Every node in the map, with its attached note shown beneath it. Personal contact details (phone numbers, email addresses, street addresses) are redacted here; they remain in the original file.

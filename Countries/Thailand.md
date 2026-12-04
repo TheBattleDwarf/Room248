@@ -5,6 +5,7 @@ region: "Asia"
 document_count: 9
 tags: ["country", "asia", "oig/thailand-assets"]
 oig_reports: ["[[5-000-26-002-P - Thailand Asset Disposition for Terminated Awards]]"]
+line_items: ["[[Line Item - Thailand terminated-award assets (USD 215,059.52) - Thailand]]", "[[Line Item - USAID-RDMA portfolio and Thailand terminations (about USD 666 million) - Thailand]]", "[[Line Item - Thailand royal investment fund (USD 40 billion) - Thailand]]"]
 compiled: "2026-11-27"
 ---
 
@@ -62,3 +63,10 @@ compiled: "2026-11-27"
 ## OIG reports
 
 - 11 Mar 2026 · [[5-000-26-002-P - Thailand Asset Disposition for Terminated Awards|🔍 5-000-26-002-P - Thailand Asset Disposition for Terminated Awards]] — Audit (performance)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Thailand terminated-award assets (USD 215,059.52) - Thailand|💲 Thailand terminated-award assets]]: \$215,059.52 (388 items); \$196,542.15 (310 donated); \$18,517.37 (78 sold); \$5,204 (inventory discrepancies) · Donated and sold
+- [[Line Item - USAID-RDMA portfolio and Thailand terminations (about USD 666 million) - Thailand|💲 USAID/RDMA portfolio and Thailand terminations]]: about \$666 million (136 awards); \$214 million (17 terminated); \$20 million (3 PIO awards) · Terminated (20 Jan – 26 Feb 2025)
+- [[Line Item - Thailand royal investment fund (USD 40 billion) - Thailand|💲 Thailand royal investment fund]]: US\$40 billion · Reported

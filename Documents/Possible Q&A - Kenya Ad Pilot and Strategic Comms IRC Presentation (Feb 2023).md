@@ -14,6 +14,7 @@ pages: 4
 text_extraction: "PDF text layer"
 tags: ["document", "talking-points", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - Mission communications budgets ($25,000 or less) (USD 25,000 or less) - Global]]", "[[Line Item - Proposed expansion of Kenya-style campaigns (USD 2 million) - Global]]", "[[Line Item - Kenya ad pilot, digital ad buys (USD 20,000) - Kenya]]", "[[Line Item - Kenya ad pilot, research and social listening (USD 30,000) - Kenya]]", "[[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 social_media: ["[[Facebook]]", "[[WhatsApp]]", "[[Social Media Use Index]]"]
@@ -48,6 +49,15 @@ social_media: ["[[Facebook]]", "[[WhatsApp]]", "[[Social Media Use Index]]"]
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[WhatsApp|📱 WhatsApp]]
 **Programs, accounts and uses:** [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Mission communications budgets ($25,000 or less) (USD 25,000 or less) - Global|💲 Mission communications budgets ($25,000 or less)]]: \$25,000 or less · Reported (Mission survey: 59% have \$25,000 or less)
+- [[Line Item - Proposed expansion of Kenya-style campaigns (USD 2 million) - Global|💲 Proposed expansion of Kenya-style campaigns]]: \$2 million · Proposed (Q&A answer)
+- [[Line Item - Kenya ad pilot, digital ad buys (USD 20,000) - Kenya|💲 Kenya ad pilot, digital ad buys]]: \$20,000 · Budgeted, then spent (digital ad buys)
+- [[Line Item - Kenya ad pilot, research and social listening (USD 30,000) - Kenya|💲 Kenya ad pilot, research and social listening]]: \$30,000 · Spent (research, social listening and data analysis)
+- [[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya|💲 Kenya food security digital ad pilot, total budget]]: \$50,000 · Spent (total campaign budget, provided by Washington)
 
 ## Original document
 ![[_Sources/PDFs/possible-questions-and-answers-to-irc-council-presentation-6f180f682437.pdf#height=700]]

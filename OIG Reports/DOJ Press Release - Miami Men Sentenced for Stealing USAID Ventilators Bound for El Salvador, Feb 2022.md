@@ -18,6 +18,7 @@ source_file: "_Sources/OIG Reports/Department of Justice USAO-SDFL Press Release
 pages: 2
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/doj-ventilator-theft"]
+line_items: ["[[Line Item - Stolen USAID ventilators bound for El Salvador (approximately USD 3 million) - El Salvador and United States]]"]
 compiled: "2026-11-29"
 ---
 
@@ -53,6 +54,11 @@ Each linked note is tagged `#oig/doj-ventilator-theft` and lists this report in 
 
 ## Passing mentions (not tagged)
 - FBI and local Florida police departments (no vault notes)
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Stolen USAID ventilators bound for El Salvador (approximately USD 3 million) - El Salvador and United States|💲 Stolen USAID ventilators bound for El Salvador]]: approximately \$3 million · Stolen (192 ventilators)
 
 ## Original document
 ![[_Sources/OIG Reports/Department of Justice USAO-SDFL Press Release.pdf#height=700]]

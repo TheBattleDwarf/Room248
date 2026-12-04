@@ -7,6 +7,7 @@ document_count: 3
 first_seen: "2022-10-04"
 last_seen: "2024-02-14"
 tags: ["person"]
+line_items: ["[[Line Item - Increasing Political Participation in Belarus (USD 5 million) - Belarus]]", "[[Line Item - The Media Activity in Belarus (TMA) (USD 14,996,730) - Belarus]]"]
 compiled: "2026-11-27"
 ---
 
@@ -54,3 +55,9 @@ compiled: "2026-11-27"
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (2)
 - [[Independent Media|🟣 Independent Media]] (1)
 - [[Advertising & Demonetization|🟣 Advertising & Demonetization]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Increasing Political Participation in Belarus (USD 5 million) - Belarus|💲 Increasing Political Participation in Belarus]]: \$5 million · Awarded (part of a larger award)
+- [[Line Item - The Media Activity in Belarus (TMA) (USD 14,996,730) - Belarus|💲 The Media Activity in Belarus (TMA)]]: \$14,996,730 · Awarded (total estimated cost)

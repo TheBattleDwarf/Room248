@@ -7,6 +7,7 @@ document_count: 1
 first_seen: "2021-09-29"
 last_seen: "2021-09-29"
 tags: ["person", "map/black-rock"]
+line_items: ["[[Line Item - Private-sector commitments for Central America (USD 1 billion) - Central America]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[Black Rock]]"]
 ---
@@ -39,3 +40,8 @@ mind_maps: ["[[Black Rock]]"]
 
 ## Mind maps
 - [[Black Rock|⚪ Black Rock]]
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Private-sector commitments for Central America (USD 1 billion) - Central America|💲 Private-sector commitments for Central America]]: \$1 billion · Announced (25 Mar 2024)

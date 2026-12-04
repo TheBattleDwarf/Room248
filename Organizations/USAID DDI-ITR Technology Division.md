@@ -6,6 +6,7 @@ document_count: 9
 first_seen: "2021-11"
 last_seen: "2023-02-15"
 tags: ["organization", "usaid-unit"]
+line_items: ["[[Line Item - DDI Technology Division digital programming budget (less than USD 5 million) - Global]]", "[[Line Item - Digital Strategy budget requests (upwards of USD 82 million per year) - Global]]"]
 compiled: "2026-11-27"
 ---
 
@@ -71,3 +72,9 @@ compiled: "2026-11-27"
 - [[Atrocity Prevention|🟣 Atrocity Prevention]] (1)
 - [[Interagency Coordination|🟣 Interagency Coordination]] (1)
 - [[Media & Digital Literacy|🟣 Media & Digital Literacy]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - DDI Technology Division digital programming budget (less than USD 5 million) - Global|💲 DDI Technology Division digital programming budget]]: less than \$5 million · Available (FY 2021, after staffing costs)
+- [[Line Item - Digital Strategy budget requests (upwards of USD 82 million per year) - Global|💲 Digital Strategy budget requests]]: upwards of \$82 million per year · Requested (not materialized)

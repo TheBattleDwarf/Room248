@@ -5,6 +5,7 @@ region: "Middle East & North Africa"
 document_count: 12
 tags: ["country", "middle-east-north-africa", "oig/alert-currency-arbitrage", "oig/third-party-monitoring"]
 oig_reports: ["[[Referral Memo - Currency Exchange Arbitrage in Complex Emergencies, Sep 2023]]", "[[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]]"]
+line_items: ["[[Line Item - Libya Transition Initiative 3 (Approx. USD 631,350) - Libya]]"]
 compiled: "2026-11-27"
 ---
 
@@ -73,3 +74,8 @@ compiled: "2026-11-27"
 
 - 27 Sep 2023 · [[Referral Memo - Currency Exchange Arbitrage in Complex Emergencies, Sep 2023|🔍 Referral Memo - Currency Exchange Arbitrage in Complex Emergencies, Sep 2023]] — Referral memorandum (situation alert)
 - 29 Oct 2026 · [[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future|🔍 E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]] — Information brief (lessons learned)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Libya Transition Initiative 3 (Approx. USD 631,350) - Libya|💲 Libya Transition Initiative 3]]: Approx. \$631,350 for disinformation related activities · Estimated (disinformation share)

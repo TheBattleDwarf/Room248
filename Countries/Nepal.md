@@ -5,6 +5,7 @@ region: "Asia"
 document_count: 20
 tags: ["country", "asia", "oig/third-party-monitoring"]
 oig_reports: ["[[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]]"]
+line_items: ["[[Line Item - Nepal Hydropower Development Project investment (more than USD 1.7 billion) - Nepal]]", "[[Line Item - Next-phase reputation campaigns, per-country allocation (up to USD 80,000 per country) - Nepal, Serbia and Solomon Islands]]", "[[Line Item - IRC strategic communications campaigns, front-office total (USD 299,000) - Kenya, Serbia, Nepal and Solomon Islands]]", "[[Line Item - Nepal strategic communications campaign (USD 207,638) - Nepal]]", "[[Line Item - USAID-Nepal boosted Facebook posts (USD 3,725) - Nepal]]", "[[Line Item - MCC Nepal Compact (USD 500 million) - Nepal]]", "[[Line Item - Government of Nepal contribution to the MCC compact (USD 130 million) - Nepal]]"]
 compiled: "2026-11-27"
 ---
 
@@ -80,3 +81,14 @@ compiled: "2026-11-27"
 ## OIG reports
 
 - 29 Oct 2026 · [[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future|🔍 E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]] — Information brief (lessons learned)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Nepal Hydropower Development Project investment (more than USD 1.7 billion) - Nepal|💲 Nepal Hydropower Development Project investment]]: more than \$1.7 billion · Mobilized (new investment)
+- [[Line Item - Next-phase reputation campaigns, per-country allocation (up to USD 80,000 per country) - Nepal, Serbia and Solomon Islands|💲 Next-phase reputation campaigns, per-country allocation]]: up to \$80,000 per country · Recommended allocation (FY 2022 DA unallocated reserve, subject to approval)
+- [[Line Item - IRC strategic communications campaigns, front-office total (USD 299,000) - Kenya, Serbia, Nepal and Solomon Islands|💲 IRC strategic communications campaigns, front-office total]]: \$299,000 · Spent (total front-office investment, 2022–2024)
+- [[Line Item - Nepal strategic communications campaign (USD 207,638) - Nepal|💲 Nepal strategic communications campaign]]: \$207,638 (\$83,000 from Washington + \$124,000 from the Mission) · Spent (total cost)
+- [[Line Item - USAID-Nepal boosted Facebook posts (USD 3,725) - Nepal|💲 USAID/Nepal boosted Facebook posts]]: \$3,725 · Spent (Apr–May 2024)
+- [[Line Item - MCC Nepal Compact (USD 500 million) - Nepal|💲 MCC Nepal Compact]]: \$500 million · Signed 2017 (grant; ratification pending at the time)
+- [[Line Item - Government of Nepal contribution to the MCC compact (USD 130 million) - Nepal|💲 Government of Nepal contribution to the MCC compact]]: \$130 million · Committed (host government)

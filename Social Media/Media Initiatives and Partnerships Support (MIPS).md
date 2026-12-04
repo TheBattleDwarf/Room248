@@ -11,6 +11,7 @@ mind_maps: []
 reports: []
 tags: ["social-media", "social-media/program", "social-media/usaid-or-partner-program-or-campaign"]
 generated_by: "add_social"
+line_items: ["[[Line Item - Media Initiatives and Partnerships Support (MIPS), Serbia (USD 3 million) - Serbia]]"]
 compiled: "2026-11-29"
 ---
 
@@ -39,3 +40,8 @@ Each entry shows the number of matches and the first matching passage.
     - *…hose gaps. Ukraine Media Program in Ukraine (MPU) Georgia (GIIP) Georgia Information Integrity Project Serbia Media Initiatives and Partnerships Support (MIPS); Strengthening Media Systems; Media Innovation Activity (MIA) N. Macedonia YouThink Moldova Media Enab…*
 - 6 Sep 2023 · [[Talking Points - NORC Program Review Findings for Vera Zakem at OGP Conference (Sep 2023)|🟠 Talking Points - NORC Program Review Findings for Vera Zakem at OGP Conference (Sep 2023)]] — 1 match
     - *…n increased demand for high-integrity media content by helping citizens recognize low-integrity content ○ The Media Initiatives and Partnerships Support in Serbia has led to improved citizen awareness of media ownership, biases, and other contextual factors ● US…*
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Media Initiatives and Partnerships Support (MIPS), Serbia (USD 3 million) - Serbia|💲 Media Initiatives and Partnerships Support (MIPS), Serbia]]: \$3 million · Awarded

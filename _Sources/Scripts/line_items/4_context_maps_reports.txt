@@ -1,0 +1,466 @@
+# Line items: context figures (economies, foreign governments, markets, research estimates) in the Documents,
+# and figures in the mind maps and reports. These are not USAID spending; they are marked as what they are.
+
+## Russian state spending on RT, Rossiya Segodnya and Sputnik
+amount: $2.88 billion (2021–2025); about $450 million for 2021
+status: Planned (Russian government)
+kind: Context figure
+where: Russia
+who: RT; Sputnik
+topics: Foreign Malign Influence
+when: 2021 – 2025
+src: Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022) :: with about $450 million for 2021
+
+## Kremlin media operations spending (State estimate)
+amount: $1.4 billion annually
+status: Estimated (State Department)
+kind: Context figure
+where: Russia
+who: State Department
+topics: Foreign Malign Influence
+src: Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022) :: $1.4 billion annually
+
+## Russian budget outlays for state media (2022)
+amount: $1.5 billion
+status: Reported (tripled in 2022)
+kind: Context figure
+where: Russia
+topics: Foreign Malign Influence
+when: 2022
+src: Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023) :: ($1.5 billion)
+
+## Spending on bot and amplification firms since 2009
+amount: nearly $60 million
+status: Reported (research estimate)
+kind: Context figure
+where: Global
+topics: Inauthentic Behavior
+src: Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023) :: nearly $60 million
+
+## Russian Laundromat
+amount: more than $20 billion
+status: Reported (OCCRP investigation)
+kind: Context figure
+where: Russia
+who: OCCRP
+topics: Independent Media
+what: Money moved out of Russia through the scheme OCCRP exposed.
+src: Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022) :: more than $20 billion
+
+## Global economic cost of disinformation (Prevency)
+amount: $78 billion per year
+status: Estimated (research)
+kind: Context figure
+where: Global
+topics: Disinformation Primer
+what: Prevency estimate, repeated in the Disinformation Primer. The Wyzan paper attributes the same $78 billion to a 2019 University of Baltimore and CHEQ study and breaks it down (see the separate line item).
+src: USAID Disinformation Primer (Feb 2021, Public) :: $78 billion per year
+also: Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022) :: $78 billion per year
+
+## Costs of internet shutdowns
+amount: $2.4 billion (2015–16, Brookings); $8.05 billion (2019)
+status: Estimated (research)
+kind: Context figure
+where: Global
+topics: Internet Freedom
+src: USAID Disinformation Primer (Feb 2021, Public) :: total economic loss of $8.05 billion
+also: USAID Disinformation Primer (Feb 2021, Public) :: They cost $2.4 billion
+also: Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022) :: total economic loss of $8.05 billion
+
+## Newspaper advertising revenue losses
+amount: about $23.8 billion; around $3 billion (local news)
+status: Estimated (research)
+kind: Context figure
+where: Global
+topics: Independent Media
+when: 2012 – 2021
+src: USAID Disinformation Primer (Feb 2021, Public) :: about $23.8 billion
+also: Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022) :: about $23.8 billion
+
+## Cost of "fake news" (CHEQ / University of Baltimore, 2019)
+amount: $78 billion ($39B; $17B; $9.54B; $9B; $3B; $400M; $250M)
+status: Estimated (research)
+kind: Context figure
+where: Global
+who: Michael Wyzan
+topics: Disinformation Primer
+what: Breakdown: stock market losses $39 billion, financial misinformation $17 billion, reputation management $9.54 billion, public health misinformation $9 billion, platform safety $3 billion, political spend $400 million, brand safety $250 million. Wyzan notes that the definitions are too different for the sum to mean much.
+src: Paper - The Economics of Dis- and Misinformation (Michael Wyzan, May 2024) :: annual spend of $78 billion
+
+## Disinformation-driven market losses (examples)
+amount: $341 billion (S&P 500, Dec 2017); $4 billion (Ethereum, Jun 2017)
+status: Reported (paper losses)
+kind: Context figure
+where: United States
+who: Michael Wyzan
+what: Market drops after false reports: an ABC report about Michael Flynn (largely reversed the next day) and a 4chan hoax about Ethereum's founder.
+src: Paper - The Economics of Dis- and Misinformation (Michael Wyzan, May 2024) :: $341 billion drop
+
+## Cost of vaccine-preventable disease in U.S. adults
+amount: $9 billion
+status: Estimated (research)
+kind: Context figure
+where: United States
+who: Michael Wyzan
+topics: Health Information
+src: Paper - The Economics of Dis- and Misinformation (Michael Wyzan, May 2024) :: carry a $9 billion price tag
+
+## Keyboard army pay and troll farm budget
+amount: $10 per day (Philippines); $400,000 monthly (Internet Research Agency)
+status: Reported (Freedom on the Net 2017)
+kind: Context figure
+where: Philippines; Russia
+who: Internet Research Agency; Freedom House
+topics: Inauthentic Behavior
+src: Presentation - Digital Threats to Civic Space :: $400,000
+
+## Hate speech fines and political ad disclosure threshold
+amount: €50 million; $500
+status: Legal provision (proposed or enacted)
+kind: Context figure
+where: Germany; United States
+who: IFES
+topics: Legal Guidance & Content Restrictions; Platform Regulation
+when: 2019
+what: Fines of up to €50 million for failing to remove hate speech (Germany), and a proposal that platforms keep data on anyone spending more than $500 a year on political ads.
+src: IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019) :: €50 million
+
+## Chinese lending worldwide, 1947–2017
+amount: $1.5 trillion
+status: Reported (research data set)
+kind: Context figure
+where: China
+topics: Democratic Backsliding & Authoritarianism
+src: Authoritarianism Reading List (Dec 2022) :: China has loaned $1.5 trillion
+
+## Montenegro Belt and Road highway
+amount: $1 billion
+status: Reported cost
+kind: Context figure
+where: Montenegro
+topics: Democratic Backsliding & Authoritarianism
+src: Authoritarianism Reading List (Dec 2022) :: despite costing $1 billion
+
+## Chinese loans to Nigeria
+amount: US$3.121 billion (of US$27.67 billion external debt)
+status: Reported (as of 31 Mar 2020)
+kind: Context figure
+where: Nigeria; China
+topics: Democratic Backsliding & Authoritarianism
+src: Authoritarianism Reading List (Dec 2022) :: US$3.121 billion
+
+## Broadband financing gap in Africa
+amount: over $100 billion
+status: Estimated (World Bank)
+kind: Context figure
+place: Africa
+where: Africa
+who: World Bank
+topics: Digital Democracy
+src: DDI Digital Development Topic Brief :: requires over $100 billion
+
+## Malaysia economy and 1MDB
+amount: GDP per capita a bit above $26,200; $700 million (1MDB)
+status: Reported
+kind: Context figure
+where: Malaysia
+who: 1Malaysia Development Berhad
+topics: Democratic Openings & Bright Spots
+what: GDP per capita, and the $700 million channelled from 1MDB into Najib Razak's personal account.
+src: Democratic Openings FY23 Country List (SEGA Work Order 3) :: $700 million was channeled
+
+## Gambia GDP per capita
+amount: US$924.50 (2008); US$607.40 (2014); US$835.60 (2021)
+status: Reported
+kind: Context figure
+where: Gambia
+topics: Democratic Openings & Bright Spots
+src: Democratic Openings FY23 Country List (SEGA Work Order 3) :: US$835.60
+
+## Thailand royal investment fund
+amount: US$40 billion
+status: Reported
+kind: Context figure
+where: Thailand
+topics: Democratic Openings & Bright Spots
+what: A fund of "royal investments", described as really state assets, that the king took direct control of in 2017.
+src: Democratic Openings FY23 Country List (SEGA Work Order 3) :: US$40 billion
+
+## Zambia economy and debt
+amount: GDP per capita US$1,120.60 (peak US$1,878.30); $42.5 million (missed interest payment); $1.19 billion (copper exports to China); $1.5 billion (Mopani Copper Mines stake)
+status: Reported
+kind: Context figure
+where: Zambia; China
+topics: Democratic Openings & Bright Spots
+src: Democratic Openings FY23 Country List (SEGA Work Order 3) :: missing a $42.5 million interest payment
+also: Democratic Openings FY23 Country List (SEGA Work Order 3) :: $1.19 billion worth of raw copper
+also: Democratic Openings FY23 Country List (SEGA Work Order 3) :: $1.5 billion deal funded by debt
+
+## Sri Lanka GDP per capita
+amount: about US$7,455
+status: Reported (down about 32% in a year)
+kind: Context figure
+where: Sri Lanka
+topics: Democratic Openings & Bright Spots
+src: Democratic Openings FY23 Country List (SEGA Work Order 3) :: US$7,455
+
+## Tanzania GDP per capita
+amount: US$2,455
+status: Reported
+kind: Context figure
+where: Tanzania
+topics: Democratic Openings & Bright Spots
+src: Democratic Openings FY23 Country List (SEGA Work Order 3) :: US$2,455
+
+## Togo economy
+amount: GDP per capita US$992.00 (2021); about US$20 million a month (inflation measures)
+status: Reported
+kind: Context figure
+where: Togo
+topics: Democratic Openings & Bright Spots
+src: Democratic Openings FY23 Country List (SEGA Work Order 3) :: US$20 million per month
+
+## Nigeria poverty
+amount: less than $2 per day
+status: Reported (estimated 60% of Nigerians)
+kind: Context figure
+where: Nigeria
+topics: Democratic Openings & Bright Spots
+src: Democratic Openings FY23 Country List (SEGA Work Order 3) :: less than $2 per day
+
+## Benin economy
+amount: GDP per capita US$1,428.40 (2021); poverty line US$1.90 per day
+status: Reported
+kind: Context figure
+where: Benin
+topics: Democratic Openings & Bright Spots
+src: Democratic Openings FY23 Country List (SEGA Work Order 3) :: US$1,428.40
+also: Democratic Openings FY23 Country List (SEGA Work Order 3) :: US$1.90 per day
+
+## Ukraine GDP per capita before the war
+amount: just above US$10,000
+status: Reported
+kind: Context figure
+where: Ukraine
+topics: Democratic Openings & Bright Spots
+src: Democratic Openings FY23 Country List (SEGA Work Order 3) :: just above US$10,000
+
+## Mauritius per capita income
+amount: US$23,000
+status: Reported
+kind: Context figure
+where: Mauritius
+topics: Democratic Openings & Bright Spots
+src: Democratic Openings FY23 Country List (SEGA Work Order 3) :: US$23,000
+
+## Bea Reaud's past program portfolio
+amount: over $60 million (Nigeria programs); over $1 billion (budget reviews)
+status: Reported (speaker biography)
+kind: Context figure
+where: Nigeria
+who: Bea Reaud
+topics: Election Integrity
+src: Planning and Run of Show - DRI Tuesday Group Talk on IIR Stocktaking Review (Nov 2023) :: over $60 million
+
+# ---- Mind maps ----
+
+## Appen acquisition of Leapforce
+amount: U.S. $80M
+status: Reported (corporate acquisition, 2017)
+kind: Claim in mind map or report
+where: Australia
+when: Nov 2017
+src: Appen Company HQ NSW AU :: U.S. $80M
+also: GA VOTE FRAUD Update :: U.S. $80M
+
+## Yanukovych money laundering demand
+amount: USD $7.4BN
+status: Claimed (mind map node)
+kind: Claim in mind map or report
+where: Ukraine
+who: BlackRock
+src: Black Rock :: USD $7.4BN
+
+## Staple Street Capital transfer to UBS Securities
+amount: $400 million ($400,000,000); $200,000,000
+status: Claimed (mind map, citing SEC Form D filings)
+kind: Claim in mind map or report
+where: United States; Switzerland; China
+who: Staple Street Capital; UBS Securities; UBS
+topics: Election Integrity
+when: 8 Oct 2020
+what: Map claim that the firm owning Dominion Voting Systems received $400 million from a bank tied to the Chinese government before the 2020 election, plus another $200 million in December. The claim's sources are partisan sites; check the SEC filings directly.
+src: Dominion Software Systems 7 :: received $400 million from the bank
+also: Dominion Software Systems 7 :: transferred $400,000,000
+also: GA VOTE FRAUD Update :: received $400 million from the bank
+
+## Chan Zuckerberg Initiative funding to CEIR
+amount: more than $70 million; $13 million (Pennsylvania); nearly $12 million (Michigan)
+status: Claimed (mind map, citing The Federalist)
+kind: Claim in mind map or report
+where: United States
+who: Mark Zuckerberg; The Federalist
+topics: Election Integrity
+when: 2020
+what: Map claim that CEIR received more than $70 million from the Chan Zuckerberg Initiative and passed it to secretaries of state, with Pennsylvania and Michigan receiving the most.
+src: ERIC :: After receiving more than $70 million
+also: ERIC :: Pennsylvania’s Department of State receiving $13 million
+
+## ERIC membership fees and budget
+amount: $25,000 (joining fee); about $26,000–$116,000 (annual dues); approximately $1,538,000 (FY 2022–23 budget)
+status: Published (ERIC)
+kind: Claim in mind map or report
+where: United States
+topics: Election Integrity
+src: ERIC :: approximately $1,538,000
+also: ERIC :: one-time joining fee of $25,000
+
+## Court judgments against Hootan Yaghoobzadeh
+amount: $10,992.68; $12,650.75
+status: Awarded (court judgments, principal sums)
+kind: Claim in mind map or report
+where: United States
+src: Hootan Yaghoobzadeh :: $10,992.68
+also: Hootan Yaghoobzadeh :: $12,650.75
+
+## Virginia campaign donation
+amount: $100,000
+status: Claimed (mind map node)
+kind: Claim in mind map or report
+where: United States
+topics: Election Integrity
+src: VA Elections :: $100,000 campaign donation
+
+## SunGard deals (Silver Lake)
+amount: $11.3 billion (2005 buyout); nearly $11 billion (2015 sale); more than $9 billion (data centers sale)
+status: Reported (corporate transactions)
+kind: Claim in mind map or report
+where: United States
+who: Silver Lake; KKR; Bain Capital; Blackstone; Fidelity National Information Services
+src: Solar Winds :: $11.3 billion deal
+also: Solar Winds :: for nearly $11 billion
+also: Solar Winds :: more than $9 billion
+also: SILVER LAKE Outline (Solar Winds Map Export) :: $11.3 billion deal
+
+## Silver Lake assets under management
+amount: $75 billion
+status: Reported (map, citing Newswars)
+kind: Claim in mind map or report
+where: United States
+who: Silver Lake
+src: Solar Winds :: a $75 billion investment firm
+also: SILVER LAKE Outline (Solar Winds Map Export) :: a $75 billion investment firm
+
+## Fosun Pharma deal with BioNTech
+amount: $85 million upfront; $50 million (0.7% stake)
+status: Reported (corporate deal)
+kind: Claim in mind map or report
+where: China; Germany
+topics: COVID-19 Information
+src: China Entrepreneur Club AKA China Inc :: $85 million upfront
+also: Solar Winds :: $85 million upfront
+also: SILVER LAKE Outline (Solar Winds Map Export) :: $85 million upfront
+
+## Mengniu Dairy investment
+amount: US$26m (32% stake)
+status: Reported (2002 investment)
+kind: Claim in mind map or report
+where: China
+who: Morgan Stanley; CDH Investments
+src: China Entrepreneur Club AKA China Inc :: US$26m
+also: Solar Winds :: US$26m
+also: SILVER LAKE Outline (Solar Winds Map Export) :: US$26m
+
+## Donation to the Université de Montréal and the Trudeau Foundation
+amount: $1 million
+status: Reported (donation)
+kind: Claim in mind map or report
+where: Canada; China
+src: China Entrepreneur Club AKA China Inc :: to the tune of $1 million
+also: Solar Winds :: to the tune of $1 million
+also: SILVER LAKE Outline (Solar Winds Map Export) :: to the tune of $1 million
+
+## China Entrepreneur Club members' market value
+amount: over $1.4 trillion
+status: Claimed (market value, 22% of the Nasdaq)
+kind: Claim in mind map or report
+where: China
+who: Nasdaq
+src: China Entrepreneur Club AKA China Inc :: over $1.4 trillion
+also: Solar Winds :: over $1.4 trillion
+also: SILVER LAKE Outline (Solar Winds Map Export) :: over $1.4 trillion
+
+## Company valuations and funds of China Entrepreneur Club members
+amount: US$2.59 billion (Sina equity); over US$4.5 billion (fund manager); US$4.2 billion (NetScreen sale); $37 billion (Ant IPO); over $3 billion (CCRE assets); $103.74 billion (New China Life assets); US$2.7 billion (net worth)
+status: Reported (corporate and personal figures)
+kind: Claim in mind map or report
+where: China
+who: SINA; Northern Light Venture Capital; Ant Group; New China Life Insurance; Nasdaq
+what: Valuations, funds and fortunes of China Entrepreneur Club members gathered in the map, including Wang Wenjing's UFSoft (started with $5,500). The map also notes China Huiyuan Juice Group's debts (USD1.6 billion).
+src: China Entrepreneur Club AKA China Inc :: US$2.59 billion
+also: China Entrepreneur Club AKA China Inc :: $37-billion IPO
+also: China Entrepreneur Club AKA China Inc :: $103.74 billion
+also: China Entrepreneur Club AKA China Inc :: US$ 4.2 billion
+also: Solar Winds :: US$2.59 billion
+also: SILVER LAKE Outline (Solar Winds Map Export) :: US$2.59 billion
+also: China Entrepreneur Club AKA China Inc :: USD1.6 billion
+
+## Equity value created by a China Entrepreneur Club board member
+amount: more than $2 billion
+status: Reported (biography)
+kind: Claim in mind map or report
+where: United States
+src: China Entrepreneur Club AKA China Inc :: more than $2 billion in equity value
+also: Solar Winds :: more than $2 billion in equity value
+also: SILVER LAKE Outline (Solar Winds Map Export) :: more than $2 billion in equity value
+
+## Orlando Bravo and Thoma Bravo
+amount: more than $79 billion (acquisitions); $100 million (Puerto Rico pledge); $250K and $125,000 (political donations); approximately $45 billion (private credit AUM)
+status: Reported (map, citing the firm and campaign-finance records)
+kind: Claim in mind map or report
+where: United States
+who: Thoma Bravo
+topics: Election Integrity
+src: Solar Winds :: Donated $250K to Democrat PAC
+also: Solar Winds :: more than $79 billion
+also: Solar Winds :: committed $100 million
+also: SILVER LAKE Outline (Solar Winds Map Export) :: Donated $250K to Democrat PAC
+also: SILVER LAKE Outline (Solar Winds Map Export) :: Managing Partner $125,000
+
+## China Entrepreneur Club brochure fund figures
+amount: US$4.2 billion; approximately US$1 billion; over US $430 million; 50 billion USD; about USD 1 billion
+status: Reported (member brochure)
+kind: Claim in mind map or report
+where: China
+who: GL Capital
+src: China Entrepreneur Club Member Brochure :: approximately US$ 1 billion in committed capital
+also: China Entrepreneur Club Member Brochure :: over US $430 million
+also: China Entrepreneur Club Member Brochure :: 50 billion USD
+
+## Cybercrime service prices
+amount: US$0.50–US$2.000 (servers); US$30–US$70 per day and US$1.200 per month (DDoS); US$10 per million emails; US$200 for 2,000 bots
+status: Price (Trend Micro 2012, cited)
+kind: Cost or price reference
+where: Global
+topics: Cybersecurity
+src: Cyber Espionage Through Botnets (Security Journal) :: (US$30–US$70)
+also: Cyber Espionage Through Botnets (Security Journal) :: 2000 bots for US$200
+
+## Potash prices
+amount: $500 / ton; $1500 / ton (by 2020)
+status: Price (claimed in report)
+kind: Claim in mind map or report
+where: Global
+what: Commodity price claims in a passage the report copied from a company document.
+src: Report 291220 - China Entrepreneur Club :: $500 / ton
+also: T-REP 001-301220 - Biden Family and China Entrepreneur Club Ties :: $500 / ton
+
+## Alleged donation to the Indiana governor's campaign
+amount: US$5 million
+status: Claimed (threat report; unsupported)
+kind: Claim in mind map or report
+where: United States
+topics: Foreign Malign Influence
+when: Oct 2020
+what: Threat report claim that a group it calls CCP-linked gave about US$5 million to Governor Eric Holcomb's campaign. The report note explains why the claim is not supported.
+src: T-REP 001-010121 - Indiana Governor, CCP-Tied Donations and China Trip :: US$5 million

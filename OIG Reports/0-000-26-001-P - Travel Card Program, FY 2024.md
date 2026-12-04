@@ -18,6 +18,7 @@ source_file: "_Sources/OIG Reports/USAID FY24 Travel Card Audit Report.pdf"
 pages: 11
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/travel-card"]
+line_items: ["[[Line Item - USAID travel card spending, FY 2024 (approximately USD 83.2 million) - Global]]"]
 compiled: "2026-11-29"
 ---
 
@@ -54,6 +55,11 @@ Each linked note is tagged `#oig/travel-card` and lists this report in its OIG r
 
 **Organizations:** [[State Department|🔵 State Department]]  
 **Related OIG reports:** [[1-000-26-002-A - Interest Payments to Vendors in 2025|🔍 1-000-26-002-A - Interest Payments to Vendors in 2025]]  
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - USAID travel card spending, FY 2024 (approximately USD 83.2 million) - Global|💲 USAID travel card spending, FY 2024]]: approximately \$83.2 million (\$83,181,141) · Spent (FY 2024)
 
 ## Original document
 ![[_Sources/OIG Reports/USAID FY24 Travel Card Audit Report.pdf#height=700]]

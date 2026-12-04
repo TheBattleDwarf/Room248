@@ -12,6 +12,7 @@ mind_maps: ["[[Appen Company HQ NSW AU]]", "[[China Entrepreneur Club AKA China 
 reports: ["[[China Entrepreneur Club Member Brochure]]", "[[SILVER LAKE Outline (Solar Winds Map Export)]]"]
 tags: ["financial-institution", "finance/stock-exchange"]
 generated_by: "add_financial"
+line_items: ["[[Line Item - China Entrepreneur Club members' market value (over USD 1.4 trillion) - China]]", "[[Line Item - Company valuations and funds of China Entrepreneur Club members (USD 2.59 billion) - China]]"]
 compiled: "2026-11-29"
 ---
 
@@ -48,3 +49,9 @@ Each entry shows the number of matches and the first matching passage. Matches u
     - *…strategy at Juniper Networks. He was previously a co-founder of NetScreen Technologies, which went public on NASDAQ and was later acquired by Juniper Networks in 2004 for US$ 4.2 billion. Deng has extensive technical and mana…*
 - Dec 2020 · [[SILVER LAKE Outline (Solar Winds Map Export)|📑 SILVER LAKE Outline (Solar Winds Map Export)]] — 23 matches
     - *…B.B.A. from the University of Oklahoma. Mr. Thompson has served on the board of directors of BlackLine, Inc. (Nasdaq: BL) since September 2017 and has served on the board of directors of Instructure, Inc. (NYSE: INST) since No…*
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - China Entrepreneur Club members' market value (over USD 1.4 trillion) - China|💲 China Entrepreneur Club members' market value]]: over \$1.4 trillion · Claimed (market value, 22% of the Nasdaq)
+- [[Line Item - Company valuations and funds of China Entrepreneur Club members (USD 2.59 billion) - China|💲 Company valuations and funds of China Entrepreneur Club members]]: US\$2.59 billion (Sina equity); over US\$4.5 billion (fund manager); US\$4.2 billion (NetScreen sale); \$37 billion (Ant IPO); over \$3 billion (CCRE assets); \$103.74 billion (New China Life assets); US\$2.7 billion (net worth) · Reported (corporate and personal figures)

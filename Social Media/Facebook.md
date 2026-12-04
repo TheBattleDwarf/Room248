@@ -11,6 +11,7 @@ mind_maps: ["[[China Entrepreneur Club AKA China Inc]]", "[[Dominion Software Sy
 reports: ["[[SILVER LAKE Outline (Solar Winds Map Export)]]"]
 tags: ["social-media", "social-media/platform", "social-media/social-network", "tech-company", "map/china-entrepreneur-club", "map/eric", "map/ga-vote-fraud", "map/hootan-yaghoobzadeh", "map/solarwinds", "reports/silver-lake", "oig/inv-liberia-email"]
 oig_reports: ["[[Investigative Summary - Improper Use of Nonofficial Email by USAID Liberia, Jan 2024]]"]
+line_items: ["[[Line Item - Investing in Youth (India) (USD 10-15 million) - India]]", "[[Line Item - Kenya ad pilot, digital ad buys (USD 20,000) - Kenya]]", "[[Line Item - Kenya ad pilot, first week of Facebook ads (USD 2,000) - Kenya]]", "[[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya]]", "[[Line Item - Solomon Islands strategic communications campaign (USD 83,000) - Solomon Islands]]", "[[Line Item - USAID-Nepal boosted Facebook posts (USD 3,725) - Nepal]]", "[[Line Item - Facebook ad credits for COVID-19 vaccine information (more than USD 30 million) - Global]]", "[[Line Item - Facebook and Merck contribution to the Alliance for Advancing Health Online (USD 40M) - Global]]", "[[Line Item - Facebook donations to partners (as recalled) (USD 250K) - Global]]", "[[Line Item - Facebook trusted partner program funding (as recalled) (USD 1M) - Global]]", "[[Line Item - Meta contribution to We Think Digital Indonesia (USD 250k per year) - Indonesia]]", "[[Line Item - Kenya ad pilot cost metrics by platform (USD 4,990) - Kenya]]"]
 compiled: "2026-11-29"
 moved_from: "Organizations"
 first_seen: "2013-04-30"
@@ -466,3 +467,19 @@ Each entry shows the number of matches and the first matching passage.
 ## OIG reports
 
 - 3 Jan 2024 · [[Investigative Summary - Improper Use of Nonofficial Email by USAID Liberia, Jan 2024|🔍 Investigative Summary - Improper Use of Nonofficial Email by USAID Liberia, Jan 2024]] — Investigative summary
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Investing in Youth (India) (USD 10-15 million) - India|💲 Investing in Youth (India)]]: USD 10-15 million · Planned funding (over four years)
+- [[Line Item - Kenya ad pilot, digital ad buys (USD 20,000) - Kenya|💲 Kenya ad pilot, digital ad buys]]: \$20,000 · Budgeted, then spent (digital ad buys)
+- [[Line Item - Kenya ad pilot, first week of Facebook ads (USD 2,000) - Kenya|💲 Kenya ad pilot, first week of Facebook ads]]: \$2,000 · Spent (first week of ads)
+- [[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya|💲 Kenya food security digital ad pilot, total budget]]: \$50,000 · Spent (total campaign budget, provided by Washington)
+- [[Line Item - Solomon Islands strategic communications campaign (USD 83,000) - Solomon Islands|💲 Solomon Islands strategic communications campaign]]: \$83,000 · Received (from Washington)
+- [[Line Item - USAID-Nepal boosted Facebook posts (USD 3,725) - Nepal|💲 USAID/Nepal boosted Facebook posts]]: \$3,725 · Spent (Apr–May 2024)
+- [[Line Item - Facebook ad credits for COVID-19 vaccine information (more than USD 30 million) - Global|💲 Facebook ad credits for COVID-19 vaccine information]]: more than \$30 million · Given (ad credits)
+- [[Line Item - Facebook and Merck contribution to the Alliance for Advancing Health Online (USD 40M) - Global|💲 Facebook and Merck contribution to the Alliance for Advancing Health Online]]: \$40M · Contributed
+- [[Line Item - Facebook donations to partners (as recalled) (USD 250K) - Global|💲 Facebook donations to partners (as recalled)]]: \$250K · Reported (secondhand, in a chat)
+- [[Line Item - Facebook trusted partner program funding (as recalled) (USD 1M) - Global|💲 Facebook trusted partner program funding (as recalled)]]: \$1M · Reported (secondhand, in a chat)
+- [[Line Item - Meta contribution to We Think Digital Indonesia (USD 250k per year) - Indonesia|💲 Meta contribution to We Think Digital Indonesia]]: \$250k per year (cash and in-kind) · Planned (exact split TBD)
+- [[Line Item - Kenya ad pilot cost metrics by platform (USD 4,990) - Kenya|💲 Kenya ad pilot cost metrics by platform]]: \$4,990; \$4,000; \$2,146; \$3,453.45; \$1,847.62; \$2,598.93 (spend); \$0.001–\$0.96 (unit costs) · Spent (per-platform spend and unit costs)

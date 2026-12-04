@@ -3,6 +3,7 @@ cssclasses: ["type-topic"]
 type: "topic"
 document_count: 163
 tags: ["topic"]
+line_items: ["[[Line Item - Private-sector commitments for Central America (USD 1 billion) - Central America]]", "[[Line Item - YouTube funding for the Internews-RDMA concept (approximately USD 170K) - Asia]]"]
 compiled: "2026-11-27"
 ---
 
@@ -228,3 +229,9 @@ compiled: "2026-11-27"
 - [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (16)
 - [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]] (15)
 - [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]] (15)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Private-sector commitments for Central America (USD 1 billion) - Central America|💲 Private-sector commitments for Central America]]: \$1 billion · Announced (25 Mar 2024)
+- [[Line Item - YouTube funding for the Internews-RDMA concept (approximately USD 170K) - Asia|💲 YouTube funding for the Internews/RDMA concept]]: approximately \$170K · Agreed in principle (scoped down from about \$1 million)

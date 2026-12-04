@@ -19,6 +19,7 @@ source_file: "_Sources/OIG Reports/Situational Alert - Diversion and Material Su
 pages: 2
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/alert-gaza-diversion"]
+line_items: ["[[Line Item - U.S. humanitarian aid announced for Gaza and the West Bank (USD 100 million) - West Bank and Gaza]]", "[[Line Item - False Claims Act settlements over support to designated groups (over USD 2 million) - Multiple countries]]"]
 compiled: "2026-11-29"
 ---
 
@@ -54,6 +55,12 @@ Each linked note is tagged `#oig/alert-gaza-diversion` and lists this report in 
 - West Bank and Gaza, Lebanon (no vault notes)
 - Iran (as a past recipient of support in the Norwegian People's Aid case)
 - Norwegian People's Aid, American University of Beirut (no vault notes)
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - U.S. humanitarian aid announced for Gaza and the West Bank (USD 100 million) - West Bank and Gaza|💲 U.S. humanitarian aid announced for Gaza and the West Bank]]: \$100 million · Announced (18 Oct 2023)
+- [[Line Item - False Claims Act settlements over support to designated groups (over USD 2 million) - Multiple countries|💲 False Claims Act settlements over support to designated groups]]: over \$2 million (Norwegian People's Aid, 2018); \$700,000 (American University of Beirut, 2017) · Settled
 
 ## Original document
 ![[_Sources/OIG Reports/Situational Alert - Diversion and Material Support_0.pdf#height=700]]

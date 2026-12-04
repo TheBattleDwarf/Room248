@@ -5,6 +5,7 @@ region: "Europe & Eurasia"
 document_count: 5
 tags: ["country", "europe-eurasia", "oig/oar-q2-2026", "oig/oar-q3-2026"]
 oig_reports: ["[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
+line_items: ["[[Line Item - DoW funding for the Ukraine response (USD 135.59 billion) - Ukraine and Poland]]", "[[Line Item - Foreign Military Financing for Ukraine and the region (USD 7.11 billion) - Ukraine and Poland]]", "[[Line Item - U.S. Army Europe and Africa costs (USD 364.6 million) - Multiple countries]]", "[[Line Item - Other donors to the Russian Language News Exchange (EUR 1.3 million) - Eurasia]]"]
 compiled: "2026-11-27"
 ---
 
@@ -61,3 +62,11 @@ compiled: "2026-11-27"
 
 - Jan–Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — Special Inspector General quarterly report to Congress
 - Apr–Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — Special Inspector General quarterly report to Congress
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - DoW funding for the Ukraine response (USD 135.59 billion) - Ukraine and Poland|💲 DoW funding for the Ukraine response]]: \$135.59 billion (Jun 2026) / \$134.21 billion (Mar 2026); \$50.76 billion (European Deterrence Initiative and military activity); \$45.78 billion (stocks replenishment) · Appropriated
+- [[Line Item - Foreign Military Financing for Ukraine and the region (USD 7.11 billion) - Ukraine and Poland|💲 Foreign Military Financing for Ukraine and the region]]: \$7.11 billion (total); approximately \$4.3 billion (disbursed); \$120 million (Poland subsidy); \$60 million (Romania subsidy) · Appropriated and disbursed
+- [[Line Item - U.S. Army Europe and Africa costs (USD 364.6 million) - Multiple countries|💲 U.S. Army Europe and Africa costs]]: \$364.6 million (reprogrammed); approximately \$180 million a year (unfunded V Corps request); approximately \$14 million a year (savings from closures); \$29.1 million (materiel stock for Ukraine) · Reprogrammed / requested / estimated
+- [[Line Item - Other donors to the Russian Language News Exchange (EUR 1.3 million) - Eurasia|💲 Other donors to the Russian Language News Exchange]]: €1.3 million; €1 million; €330,000; €250,000; €300,000 · Contributed (other donors)

@@ -18,6 +18,7 @@ source_file: "Reports/001-301220 - T-REP - BIDEN FAMILY - CHINA ENTREPRENEUR CLU
 pages: 4
 text_extraction: "PDF text layer; page 3 (email screenshot) transcribed by hand"
 tags: ["reports", "reports/biden-cec"]
+line_items: ["[[Line Item - Potash prices (USD 500 - ton) - Global]]"]
 compiled: "2026-11-28"
 states: ["[[New York]]"]
 media: ["[[En-Volve]]", "[[Maggie Cheng]]", "[[The New American]]"]
@@ -91,6 +92,11 @@ Each linked note is tagged `#reports/biden-cec` and lists this report in its Rep
 
 ## Financial institutions
 [[China Merchants Bank|🏦 China Merchants Bank]], [[GL Capital|🏦 GL Capital]], [[Silver Lake|🏦 Silver Lake]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Potash prices (USD 500 - ton) - Global|💲 Potash prices]]: \$500 / ton; \$1500 / ton (by 2020) · Price (claimed in report)
 
 ## Original document
 ![[Reports/001-301220 - T-REP - BIDEN FAMILY - CHINA ENTREPRENEUR CLUB TIES.pdf#height=700]]

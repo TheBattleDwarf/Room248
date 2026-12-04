@@ -12,6 +12,7 @@ source_file: "talking-points-and-asks-for-google-and-youtube-e0c2dabe86a6.pdf"
 pages: 9
 text_extraction: "PDF text layer"
 tags: ["document", "talking-points"]
+line_items: ["[[Line Item - Google for Startups Ukraine Support Fund (USD 5 million) - Ukraine]]", "[[Line Item - Google misinformation research and fact-checking funding (Ukraine crisis) (USD 10 million) - Ukraine]]"]
 compiled: "2026-11-27"
 media: ["[[Financial Times]]", "[[International Fact-Checking Network]]", "[[Poynter Institute]]", "[[RT]]", "[[Sputnik]]"]
 financial_institutions: ["[[International Monetary Fund]]", "[[World Bank]]"]
@@ -51,6 +52,12 @@ social_media: ["[[YouTube]]", "[[Media Program in Ukraine (MPU)]]", "[[YouTube T
 ## Social media
 **Platforms:** [[YouTube|📱 YouTube]]
 **Programs, accounts and uses:** [[Media Program in Ukraine (MPU)|📱 Media Program in Ukraine (MPU)]], [[YouTube Trusted Flagger Program|📱 YouTube Trusted Flagger Program]], [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Google for Startups Ukraine Support Fund (USD 5 million) - Ukraine|💲 Google for Startups Ukraine Support Fund]]: \$5 million · Announced (Google)
+- [[Line Item - Google misinformation research and fact-checking funding (Ukraine crisis) (USD 10 million) - Ukraine|💲 Google misinformation research and fact-checking funding (Ukraine crisis)]]: \$10 million (bringing the total to \$45 million) · Announced (Google)
 
 ## Original document
 ![[_Sources/PDFs/talking-points-and-asks-for-google-and-youtube-e0c2dabe86a6.pdf#height=700]]

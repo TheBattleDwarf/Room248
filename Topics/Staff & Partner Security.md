@@ -3,6 +3,7 @@ cssclasses: ["type-topic"]
 type: "topic"
 document_count: 30
 tags: ["topic"]
+line_items: ["[[Line Item - Cleared staffing for monitoring hubs (USD 500,000) - Global]]"]
 compiled: "2026-11-27"
 ---
 
@@ -95,3 +96,8 @@ compiled: "2026-11-27"
 - [[Platform Engagement|🟣 Platform Engagement]] (5)
 - [[Research & Monitoring|🟣 Research & Monitoring]] (5)
 - [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (4)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Cleared staffing for monitoring hubs (USD 500,000) - Global|💲 Cleared staffing for monitoring hubs]]: \$500,000 (officer); \$500,000 (two FSNs) · Estimated cost

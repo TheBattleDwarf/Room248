@@ -7,6 +7,7 @@ document_count: 5
 first_seen: "2022-10-04"
 last_seen: "2024"
 tags: ["person"]
+line_items: ["[[Line Item - MEDIA-M (Media Enabling Democracy, Inclusion and Accountability in Moldova) (USD 8.3 million) - Moldova]]"]
 compiled: "2026-11-27"
 ---
 
@@ -64,3 +65,8 @@ compiled: "2026-11-27"
 - [[Independent Media|🟣 Independent Media]] (1)
 - [[Disinformation Primer|🟣 Disinformation Primer]] (1)
 - [[Artificial Intelligence|🟣 Artificial Intelligence]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - MEDIA-M (Media Enabling Democracy, Inclusion and Accountability in Moldova) (USD 8.3 million) - Moldova|💲 MEDIA-M (Media Enabling Democracy, Inclusion and Accountability in Moldova)]]: \$8.3 million · Awarded (cost and time extension under way)

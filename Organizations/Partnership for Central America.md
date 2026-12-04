@@ -6,6 +6,7 @@ document_count: 6
 first_seen: "2021"
 last_seen: "2024-04-09"
 tags: ["organization", "ngo-implementer"]
+line_items: ["[[Line Item - Private-sector commitments for Central America (USD 1 billion) - Central America]]"]
 compiled: "2026-11-27"
 ---
 
@@ -70,3 +71,8 @@ compiled: "2026-11-27"
 - [[Content Moderation|🟣 Content Moderation]] (1)
 - [[Election Integrity|🟣 Election Integrity]] (1)
 - [[Media & Digital Literacy|🟣 Media & Digital Literacy]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Private-sector commitments for Central America (USD 1 billion) - Central America|💲 Private-sector commitments for Central America]]: \$1 billion · Announced (25 Mar 2024)

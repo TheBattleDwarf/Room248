@@ -12,6 +12,7 @@ source_file: "harmful-speech-monitoring-and-tracking-methodology-pilot-802c5191d
 pages: 26
 text_extraction: "PDF text layer"
 tags: ["document", "report"]
+line_items: ["[[Line Item - Social listening tool prices (USD 9,000–USD 9,600-year) - Global]]"]
 compiled: "2026-11-27"
 universities: ["[[University of Oxford]]", "[[University of Sussex]]", "[[Yale University]]"]
 states: ["[[Washington, D.C.]]"]
@@ -49,6 +50,11 @@ social_media: ["[[CrowdTangle]]", "[[Facebook]]", "[[Instagram]]", "[[Reddit]]",
 ## Social media
 **Platforms:** [[CrowdTangle|📱 CrowdTangle]], [[Facebook|📱 Facebook]], [[Instagram|📱 Instagram]], [[Reddit|📱 Reddit]], [[Snapchat|📱 Snapchat]], [[Tumblr|📱 Tumblr]], [[Twitter|📱 Twitter]], [[YouTube|📱 YouTube]]
 **Programs, accounts and uses:** [[Meta Third-Party Fact-Checking Program|📱 Meta Third-Party Fact-Checking Program]], [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Social listening tool prices (USD 9,000–USD 9,600-year) - Global|💲 Social listening tool prices]]: \$9,000–\$9,600/year; \$39/month; \$79/month; \$2,000/month per user; \$108/month · Price (published or reported)
 
 ## Original document
 ![[_Sources/PDFs/harmful-speech-monitoring-and-tracking-methodology-pilot-802c5191ddec.pdf#height=700]]

@@ -5,6 +5,7 @@ region: "Latin America & Caribbean"
 document_count: 25
 tags: ["country", "latin-america-caribbean", "oig/doj-ms13-arrest"]
 oig_reports: ["[[DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023]]"]
+line_items: ["[[Line Item - CREDIBLE – Voces de la Juventud (USD 5M) - Guatemala, Peru and Dominican Republic]]", "[[Line Item - Private-sector commitments for Central America (USD 1 billion) - Central America]]", "[[Line Item - Northern Triangle assistance, FY 2013–2018 (about USD 2.4 billion) - Northern Triangle]]"]
 compiled: "2026-11-27"
 ---
 
@@ -82,3 +83,10 @@ compiled: "2026-11-27"
 ## OIG reports
 
 - 15 Nov 2023 · [[DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023|🔍 DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023]] — DOJ press release (arrest)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - CREDIBLE – Voces de la Juventud (USD 5M) - Guatemala, Peru and Dominican Republic|💲 CREDIBLE – Voces de la Juventud]]: \$5M · Awarded
+- [[Line Item - Private-sector commitments for Central America (USD 1 billion) - Central America|💲 Private-sector commitments for Central America]]: \$1 billion · Announced (25 Mar 2024)
+- [[Line Item - Northern Triangle assistance, FY 2013–2018 (about USD 2.4 billion) - Northern Triangle|💲 Northern Triangle assistance, FY 2013–2018]]: about \$2.4 billion · Allocated (State, DOD, USDA and USAID)

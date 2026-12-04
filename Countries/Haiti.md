@@ -5,6 +5,7 @@ region: "Latin America & Caribbean"
 document_count: 1
 tags: ["country", "latin-america-caribbean", "oig/nfa-questioned-costs", "oig/third-party-monitoring"]
 oig_reports: ["[[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]]", "[[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]]"]
+line_items: ["[[Line Item - Questioned costs by region and country (USD 26.1 million) - Multiple countries]]"]
 compiled: "2026-11-27"
 ---
 
@@ -35,3 +36,8 @@ compiled: "2026-11-27"
 
 - 24 Aug 2026 · [[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs|🔍 8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]] — Information brief
 - 29 Oct 2026 · [[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future|🔍 E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]] — Information brief (lessons learned)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Questioned costs by region and country (USD 26.1 million) - Multiple countries|💲 Questioned costs by region and country]]: \$26.1 million (South and Central Asia); Pakistan \$14,817,898; Egypt \$13,156,227; Afghanistan \$11,205,816; Kenya \$3,882,875; West Bank and Gaza \$1,666,093; Haiti \$938,521 · Questioned

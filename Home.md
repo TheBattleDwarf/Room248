@@ -18,6 +18,7 @@ Entry point for the vault: 459 documents. 248 source files (PDFs, spreadsheets a
 - 🎓 Universities (128)
 - 📑 Reports (9)
 - 🔍 OIG reports (46)
+- 💲 Line items (318)
 - 📰 Media (241)
 - 🗽 U.S. states (45, plus Washington, D.C.)
 - 🏦 Financial institutions (153)
@@ -125,6 +126,11 @@ Nine PDFs added in `Reports/` (28 Nov 2026). They are not USAID records: six are
 - [[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Dec 2018|🔍 USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Dec 2018]] (1 Jan 2019): 333 allegations and 27 open cases. New in this edition: Sixth Syria Investigations Working Group; OIG team visits Syria.
 - [[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Mar 2019|🔍 USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Mar 2019]] (31 Mar 2019): 358 allegations and 28 open cases. New in this edition: $87.9 million in northwest Syria programs resumes.
 - [[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2019|🔍 USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2019]] (30 Jun 2019): 372 allegations and 27 open cases. New in this edition: Two debarred over falsified documents.
+
+## Line items
+318 💲 line items catalogue every passage in the collection that names an amount of money: what the money is (planned, requested, awarded, spent, estimated, a context figure or a claim), who and where it concerns, and links to the 139 notes that mention it. They are a research aid, not financial records; no totals are calculated. Start at [[Line Items Index|💲 Line Items Index]]. Source, country, organization, people and topic notes list their line items in a Line items section.
+
+USAID program or award (70) · USAID budget, request or allocation (34) · USAID communications campaign (13) · Tech platform or private-sector funding (13) · U.S. government appropriation (49) · Other government or donor funding (9) · Oversight finding (37) · Fraud, settlement or recovery (19) · Table of figures (12) · Cost or price reference (7) · Context figure (36) · Claim in mind map or report (19)
 
 ## Media
 241 news and media organizations, journalists and media personalities are referenced across the documents, mind maps and reports, by name or by a link to their website. Counts are the number of documents, maps and reports that reference each one. Each 📰 note quotes the passages, and document, map and report notes have a `media` property and a Media section.

@@ -6,6 +6,7 @@ document_count: 44
 tags: ["country", "europe-eurasia", "reports/botnets", "oig/ukraine-budget-support", "oig/oar-q2-2026", "oig/oar-q3-2026"]
 reports: ["[[Cyber Espionage Through Botnets (Security Journal)]]"]
 oig_reports: ["[[9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
+line_items: ["[[Line Item - Strengthening Eurasian News (SEN) (USD 6,500,000) - Eurasia]]", "[[Line Item - Immobilized Russian sovereign assets and the G7 ERA loan (approximately USD 300 billion) - Russia and Ukraine]]", "[[Line Item - Keyboard army pay and troll farm budget (USD 10 per day) - Philippines and Russia]]", "[[Line Item - Kremlin media operations spending (State estimate) (USD 1.4 billion annually) - Russia]]", "[[Line Item - Russian budget outlays for state media (2022) (USD 1.5 billion) - Russia]]", "[[Line Item - Russian Laundromat (more than USD 20 billion) - Russia]]", "[[Line Item - Russian state spending on RT, Rossiya Segodnya and Sputnik (USD 2.88 billion) - Russia]]", "[[Line Item - Ukraine and Russia economic context (USD 250 million a day) - Ukraine and Russia]]"]
 compiled: "2026-11-27"
 ---
 
@@ -115,3 +116,15 @@ compiled: "2026-11-27"
 - 3 Mar 2026 · [[9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund|🔍 9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund]] — Audit (performance)
 - Jan–Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — Special Inspector General quarterly report to Congress
 - Apr–Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — Special Inspector General quarterly report to Congress
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Strengthening Eurasian News (SEN) (USD 6,500,000) - Eurasia|💲 Strengthening Eurasian News (SEN)]]: \$6,500,000 · Awarded
+- [[Line Item - Immobilized Russian sovereign assets and the G7 ERA loan (approximately USD 300 billion) - Russia and Ukraine|💲 Immobilized Russian sovereign assets and the G7 ERA loan]]: approximately \$300 billion (frozen worldwide); approximately \$5 billion (in the U.S.); \$50 billion (G7 ERA loan) · Immobilized
+- [[Line Item - Keyboard army pay and troll farm budget (USD 10 per day) - Philippines and Russia|💲 Keyboard army pay and troll farm budget]]: \$10 per day (Philippines); \$400,000 monthly (Internet Research Agency) · Reported (Freedom on the Net 2017)
+- [[Line Item - Kremlin media operations spending (State estimate) (USD 1.4 billion annually) - Russia|💲 Kremlin media operations spending (State estimate)]]: \$1.4 billion annually · Estimated (State Department)
+- [[Line Item - Russian budget outlays for state media (2022) (USD 1.5 billion) - Russia|💲 Russian budget outlays for state media (2022)]]: \$1.5 billion · Reported (tripled in 2022)
+- [[Line Item - Russian Laundromat (more than USD 20 billion) - Russia|💲 Russian Laundromat]]: more than \$20 billion · Reported (OCCRP investigation)
+- [[Line Item - Russian state spending on RT, Rossiya Segodnya and Sputnik (USD 2.88 billion) - Russia|💲 Russian state spending on RT, Rossiya Segodnya and Sputnik]]: \$2.88 billion (2021–2025); about \$450 million for 2021 · Planned (Russian government)
+- [[Line Item - Ukraine and Russia economic context (USD 250 million a day) - Ukraine and Russia|💲 Ukraine and Russia economic context]]: \$250 million a day (added Russian oil revenue); \$67 billion revenue vs \$114 billion spending needs (Ukraine 2026); about \$90 billion (agriculture damage and losses); \$2.3 billion (UN appeal); \$1.4 million (food lost in WFP warehouse strike); about \$15,000 (drone interceptor) · Reported / estimated

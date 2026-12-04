@@ -14,6 +14,7 @@ pages: 1
 text_extraction: "PDF text layer"
 tags: ["document", "spreadsheet", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - IRC initial resource ask- OSINT analytics vendor (USD 200,000 DA) - Global]]"]
 compiled: "2026-12-03"
 ---
 
@@ -36,6 +37,11 @@ compiled: "2026-12-03"
 
 ## Topics
 [[Research & Monitoring|🟣 Research & Monitoring]], [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - IRC initial resource ask- OSINT analytics vendor (USD 200,000 DA) - Global|💲 IRC initial resource ask: OSINT analytics vendor]]: \$200,000 DA (\$40k/Mo for 6 months) · Requested
 
 ## Original document
 ![[_Sources/PDFs/irc-initial-resource-asks-xlsx-google-sheets-f8009109c5e9.pdf#height=700]]

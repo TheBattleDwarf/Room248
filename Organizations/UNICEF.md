@@ -7,6 +7,7 @@ first_seen: "2021-04-26"
 last_seen: "2021-11-16"
 tags: ["organization", "other", "oig/oes-q2-2026", "oig/oir-q2-2026", "oig/oar-q2-2026", "oig/oes-q3-2026", "oig/oir-q3-2026", "oig/oar-q3-2026"]
 oig_reports: ["[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
+line_items: ["[[Line Item - UNICEF India COVID-19 risk communication and community engagement (USD 2 million) - India]]"]
 compiled: "2026-11-27"
 ---
 
@@ -69,3 +70,8 @@ compiled: "2026-11-27"
 - Apr–Jun 2026 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]] — Lead Inspector General quarterly report to Congress
 - Apr–Jun 2026 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026]] — Lead Inspector General quarterly report to Congress
 - Apr–Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — Special Inspector General quarterly report to Congress
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - UNICEF India COVID-19 risk communication and community engagement (USD 2 million) - India|💲 UNICEF India COVID-19 risk communication and community engagement]]: USD \$ 2 million · Awarded (USG funding)

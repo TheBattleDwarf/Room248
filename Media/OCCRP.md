@@ -11,6 +11,7 @@ mind_maps: []
 reports: []
 domains: ["occrp.org", "cdn.occrp.org"]
 tags: ["media", "media/journalism-organization"]
+line_items: ["[[Line Item - Strengthening Transparency and Accountability through Investigative Reporting (STAIR) (USD 20 million) - Europe and Eurasia]]", "[[Line Item - Russian Laundromat (more than USD 20 billion) - Russia]]"]
 compiled: "2026-11-28"
 moved_from: "Organizations"
 first_seen: "2022-11-22"
@@ -66,3 +67,9 @@ Each entry shows the number of matches and the first matching passage. Matches i
     - *…ID/Ukraine’s Media Program in Ukraine Tab 7—(SBU) USAID/EE’s Strengthening Eurasian News Tab 8—(U) USAID/EE’s Regional Investigative Journalism Network Drafter: E&E/TSO/DG: Shannon Maguire, Approved: E&E/A-AA: Margot Ellis Bureau Level Clearances EE/DAA:L. Ma…*
 - 22 Nov 2022 · [[Chat - Shannon Maguire and Susan Abbott (Nov 2022)|🟠 Chat - Shannon Maguire and Susan Abbott (Nov 2022)]] — 1 match
     - *…d networks for OSINT and tracking disinfo narratives/MDM...these things are networked. To steal a phrase from OCCRP, it takes a network to fight a network  Susan Abbott To:  Shannon Maguir…*
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Strengthening Transparency and Accountability through Investigative Reporting (STAIR) (USD 20 million) - Europe and Eurasia|💲 Strengthening Transparency and Accountability through Investigative Reporting (STAIR)]]: \$20 million · Awarded
+- [[Line Item - Russian Laundromat (more than USD 20 billion) - Russia|💲 Russian Laundromat]]: more than \$20 billion · Reported (OCCRP investigation)

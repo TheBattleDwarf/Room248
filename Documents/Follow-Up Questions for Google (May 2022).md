@@ -12,6 +12,7 @@ source_file: "follow-up-questions-for-google-54f10aa3c388.pdf"
 pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "talking-points"]
+line_items: ["[[Line Item - Google for Startups Ukraine Support Fund (USD 5 million) - Ukraine]]"]
 compiled: "2026-11-27"
 social_media: ["[[YouTube]]", "[[Social Media Use Index]]"]
 ---
@@ -40,6 +41,11 @@ social_media: ["[[YouTube]]", "[[Social Media Use Index]]"]
 ## Social media
 **Platforms:** [[YouTube|📱 YouTube]]
 **Programs, accounts and uses:** [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Google for Startups Ukraine Support Fund (USD 5 million) - Ukraine|💲 Google for Startups Ukraine Support Fund]]: \$5 million · Announced (Google)
 
 ## Original document
 ![[_Sources/PDFs/follow-up-questions-for-google-54f10aa3c388.pdf#height=700]]

@@ -6,6 +6,7 @@ document_count: 30
 first_seen: "2021-02"
 last_seen: "2024-05"
 tags: ["organization", "us-government"]
+line_items: ["[[Line Item - State Global Engagement Center budget (USD 12 million) - United States]]"]
 compiled: "2026-11-27"
 ---
 
@@ -103,3 +104,8 @@ compiled: "2026-11-27"
 - [[Summit for Democracy|🟣 Summit for Democracy]] (3)
 - [[Content Moderation|🟣 Content Moderation]] (3)
 - [[Election Integrity|🟣 Election Integrity]] (3)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - State Global Engagement Center budget (USD 12 million) - United States|💲 State Global Engagement Center budget]]: \$12 million · Budgeted (FY 2022)

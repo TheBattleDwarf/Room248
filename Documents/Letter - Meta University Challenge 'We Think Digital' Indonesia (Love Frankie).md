@@ -12,6 +12,7 @@ source_file: "university-challenge-final-df88371d332b.pdf"
 pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "letter"]
+line_items: ["[[Line Item - Meta contribution to We Think Digital Indonesia (USD 250k per year) - Indonesia]]"]
 compiled: "2026-11-27"
 social_media: ["[[Meta University Challenge (Saring Daring)]]", "[[We Think Digital]]"]
 ---
@@ -42,6 +43,11 @@ social_media: ["[[Meta University Challenge (Saring Daring)]]", "[[We Think Digi
 
 ## Social media
 **Programs, accounts and uses:** [[Meta University Challenge (Saring Daring)|📱 Meta University Challenge (Saring Daring)]], [[We Think Digital|📱 We Think Digital]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Meta contribution to We Think Digital Indonesia (USD 250k per year) - Indonesia|💲 Meta contribution to We Think Digital Indonesia]]: \$250k per year (cash and in-kind) · Planned (exact split TBD)
 
 ## Original document
 ![[_Sources/PDFs/university-challenge-final-df88371d332b.pdf#height=700]]

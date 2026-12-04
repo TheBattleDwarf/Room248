@@ -5,6 +5,7 @@ region: "Latin America & Caribbean"
 document_count: 21
 tags: ["country", "latin-america-caribbean", "oig/doj-ventilator-theft", "oig/doj-ms13-arrest"]
 oig_reports: ["[[DOJ Press Release - Miami Men Sentenced for Stealing USAID Ventilators Bound for El Salvador, Feb 2022]]", "[[DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023]]"]
+line_items: ["[[Line Item - Private-sector commitments for Central America (USD 1 billion) - Central America]]", "[[Line Item - Northern Triangle assistance, FY 2013–2018 (about USD 2.4 billion) - Northern Triangle]]", "[[Line Item - Reward for MS-13 fugitives (USD 20,000) - United States and El Salvador]]", "[[Line Item - Stolen USAID ventilators bound for El Salvador (approximately USD 3 million) - El Salvador and United States]]"]
 compiled: "2026-11-27"
 ---
 
@@ -82,3 +83,11 @@ compiled: "2026-11-27"
 
 - 4 Feb 2022 · [[DOJ Press Release - Miami Men Sentenced for Stealing USAID Ventilators Bound for El Salvador, Feb 2022|🔍 DOJ Press Release - Miami Men Sentenced for Stealing USAID Ventilators Bound for El Salvador, Feb 2022]] — DOJ press release (sentencing)
 - 15 Nov 2023 · [[DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023|🔍 DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023]] — DOJ press release (arrest)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Private-sector commitments for Central America (USD 1 billion) - Central America|💲 Private-sector commitments for Central America]]: \$1 billion · Announced (25 Mar 2024)
+- [[Line Item - Northern Triangle assistance, FY 2013–2018 (about USD 2.4 billion) - Northern Triangle|💲 Northern Triangle assistance, FY 2013–2018]]: about \$2.4 billion · Allocated (State, DOD, USDA and USAID)
+- [[Line Item - Reward for MS-13 fugitives (USD 20,000) - United States and El Salvador|💲 Reward for MS-13 fugitives]]: \$20,000 · Offered (FBI and HSI)
+- [[Line Item - Stolen USAID ventilators bound for El Salvador (approximately USD 3 million) - El Salvador and United States|💲 Stolen USAID ventilators bound for El Salvador]]: approximately \$3 million · Stolen (192 ventilators)

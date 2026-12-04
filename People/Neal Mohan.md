@@ -7,6 +7,7 @@ document_count: 7
 first_seen: "2023-03-23"
 last_seen: "2024-02-14"
 tags: ["person", "youtube"]
+line_items: ["[[Line Item - Ethics cost of a YouTube dinner for the Administrator (USD 220 per person) - United States]]"]
 compiled: "2026-11-27"
 ---
 
@@ -65,3 +66,8 @@ compiled: "2026-11-27"
 - [[Summit for Democracy|🟣 Summit for Democracy]] (1)
 - [[Artificial Intelligence|🟣 Artificial Intelligence]] (1)
 - [[Advertising & Demonetization|🟣 Advertising & Demonetization]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Ethics cost of a YouTube dinner for the Administrator (USD 220 per person) - United States|💲 Ethics cost of a YouTube dinner for the Administrator]]: \$220 per person · Estimated cost (to be paid by the Administrator under ethics rules)

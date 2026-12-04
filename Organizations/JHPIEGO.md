@@ -6,6 +6,7 @@ document_count: 1
 first_seen: "2021"
 last_seen: "2021"
 tags: ["organization", "other"]
+line_items: ["[[Line Item - Investing in Youth (India) (USD 10-15 million) - India]]"]
 compiled: "2026-11-27"
 ---
 
@@ -35,3 +36,8 @@ compiled: "2026-11-27"
 ## Topics
 - [[Platform Engagement|🟣 Platform Engagement]] (1)
 - [[Health Information|🟣 Health Information]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Investing in Youth (India) (USD 10-15 million) - India|💲 Investing in Youth (India)]]: USD 10-15 million · Planned funding (over four years)

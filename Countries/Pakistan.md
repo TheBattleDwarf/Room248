@@ -5,6 +5,7 @@ region: "Asia"
 document_count: 1
 tags: ["country", "asia", "map/kavtech", "oig/oes-q2-2026", "oig/oes-q3-2026", "oig/nfa-questioned-costs", "oig/nfa-g2g", "oig/third-party-monitoring", "oig/key-lessons"]
 oig_reports: ["[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]]", "[[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]]", "[[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]]", "[[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
+line_items: ["[[Line Item - Unused equipment in Pakistan (USD 11.4 million) - Pakistan]]", "[[Line Item - Questioned costs by region and country (USD 26.1 million) - Multiple countries]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[Kavtech]]"]
 ---
@@ -54,3 +55,9 @@ mind_maps: ["[[Kavtech]]"]
 - 17 Sep 2026 · [[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards|🔍 8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]] — Information brief
 - 29 Oct 2026 · [[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future|🔍 E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]] — Information brief (lessons learned)
 - 3 Nov 2026 · [[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards|🔍 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]] — Evaluation
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Unused equipment in Pakistan (USD 11.4 million) - Pakistan|💲 Unused equipment in Pakistan]]: \$11.4 million · Unused (OIG site visit)
+- [[Line Item - Questioned costs by region and country (USD 26.1 million) - Multiple countries|💲 Questioned costs by region and country]]: \$26.1 million (South and Central Asia); Pakistan \$14,817,898; Egypt \$13,156,227; Afghanistan \$11,205,816; Kenya \$3,882,875; West Bank and Gaza \$1,666,093; Haiti \$938,521 · Questioned

@@ -12,6 +12,7 @@ source_file: "s4d-concept-note-promoting-information-integrity-and-resilience-01
 pages: 11
 text_extraction: "PDF text layer"
 tags: ["document", "concept-note"]
+line_items: ["[[Line Item - Pro-Info estimated cost (OECD contribution line) (USD 32,000) - Global]]"]
 compiled: "2026-11-27"
 ---
 
@@ -32,6 +33,11 @@ compiled: "2026-11-27"
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Summit for Democracy|🟣 Summit for Democracy]], [[Gendered Disinformation|🟣 Gendered Disinformation]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Pro-Info estimated cost (OECD contribution line) (USD 32,000) - Global|💲 Pro-Info estimated cost (OECD contribution line)]]: \$ 32,000 (30,000 Euros) · Estimated cost (FY 2022, State-led objective)
 
 ## Original document
 ![[_Sources/PDFs/s4d-concept-note-promoting-information-integrity-and-resilience-011623-8821f55c6500.pdf#height=700]]

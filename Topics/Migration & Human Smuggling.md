@@ -3,6 +3,7 @@ cssclasses: ["type-topic"]
 type: "topic"
 document_count: 9
 tags: ["topic"]
+line_items: ["[[Line Item - USAID countering trafficking in persons (USD 340M since 2001) - Global]]", "[[Line Item - Private-sector commitments for Central America (USD 1 billion) - Central America]]", "[[Line Item - Northern Triangle assistance, FY 2013–2018 (about USD 2.4 billion) - Northern Triangle]]"]
 compiled: "2026-11-27"
 ---
 
@@ -68,3 +69,10 @@ compiled: "2026-11-27"
 - [[Gendered Disinformation|🟣 Gendered Disinformation]] (1)
 - [[Staff & Partner Security|🟣 Staff & Partner Security]] (1)
 - [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - USAID countering trafficking in persons (USD 340M since 2001) - Global|💲 USAID countering trafficking in persons]]: \$340M since 2001; C-TIP directive \$22M/yr; spending \$30–35M · Spent (cumulative) and directive
+- [[Line Item - Private-sector commitments for Central America (USD 1 billion) - Central America|💲 Private-sector commitments for Central America]]: \$1 billion · Announced (25 Mar 2024)
+- [[Line Item - Northern Triangle assistance, FY 2013–2018 (about USD 2.4 billion) - Northern Triangle|💲 Northern Triangle assistance, FY 2013–2018]]: about \$2.4 billion · Allocated (State, DOD, USDA and USAID)

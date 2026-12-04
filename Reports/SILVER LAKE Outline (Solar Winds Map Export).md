@@ -16,6 +16,7 @@ source_file: "Reports/SILVER LAKE outline.pdf"
 pages: 34
 text_extraction: "PDF text layer"
 tags: ["reports", "reports/silver-lake"]
+line_items: ["[[Line Item - China Entrepreneur Club members' market value (over USD 1.4 trillion) - China]]", "[[Line Item - Company valuations and funds of China Entrepreneur Club members (USD 2.59 billion) - China]]", "[[Line Item - Donation to the Université de Montréal and the Trudeau Foundation (USD 1 million) - Canada and China]]", "[[Line Item - Equity value created by a China Entrepreneur Club board member (more than USD 2 billion) - United States]]", "[[Line Item - Fosun Pharma deal with BioNTech (USD 85 million upfront) - China and Germany]]", "[[Line Item - Mengniu Dairy investment (USD 26m) - China]]", "[[Line Item - Orlando Bravo and Thoma Bravo (more than USD 79 billion) - United States]]", "[[Line Item - Silver Lake assets under management (USD 75 billion) - United States]]", "[[Line Item - SunGard deals (Silver Lake) (USD 11.3 billion) - United States]]"]
 compiled: "2026-11-28"
 states: ["[[California]]", "[[Connecticut]]", "[[Illinois]]", "[[Massachusetts]]", "[[New Jersey]]", "[[New York]]", "[[Rhode Island]]", "[[Texas]]", "[[Washington (state)]]", "[[Washington, D.C.]]"]
 media: ["[[American Thinker]]", "[[BBC]]", "[[Bloomberg News]]", "[[CGTN]]", "[[Chicago Sun-Times]]", "[[China Daily]]", "[[China.org.cn]]", "[[Daily Sabah]]", "[[Deutsche Welle]]", "[[En-Volve]]", "[[Fairfax Media]]", "[[Financial Times]]", "[[Forbes]]", "[[Fortune]]", "[[Infowars]]", "[[Liu Donghua]]", "[[Maggie Cheng]]", "[[MarketWatch]]", "[[National File]]", "[[Political Knocks]]", "[[Principia Scientific International]]", "[[Reuters]]", "[[SINA]]", "[[The Asian Venture Capital Journal]]", "[[The New American]]", "[[The New York Times]]", "[[The Sydney Morning Herald]]", "[[The Wall Street Journal]]", "[[The Washington Post]]", "[[Vision Times]]", "[[Xinhua]]", "[[Yahoo News]]"]
@@ -78,6 +79,19 @@ Each linked note is tagged `#reports/silver-lake` and lists this report in its R
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[Instagram|📱 Instagram]], [[LinkedIn|📱 LinkedIn]], [[Momo|📱 Momo]], [[Twitter|📱 Twitter]], [[WeChat|📱 WeChat]], [[Weibo|📱 Weibo]], [[WhatsApp|📱 WhatsApp]], [[YouTube|📱 YouTube]]
 **Programs, accounts and uses:** [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - China Entrepreneur Club members' market value (over USD 1.4 trillion) - China|💲 China Entrepreneur Club members' market value]]: over \$1.4 trillion · Claimed (market value, 22% of the Nasdaq)
+- [[Line Item - Company valuations and funds of China Entrepreneur Club members (USD 2.59 billion) - China|💲 Company valuations and funds of China Entrepreneur Club members]]: US\$2.59 billion (Sina equity); over US\$4.5 billion (fund manager); US\$4.2 billion (NetScreen sale); \$37 billion (Ant IPO); over \$3 billion (CCRE assets); \$103.74 billion (New China Life assets); US\$2.7 billion (net worth) · Reported (corporate and personal figures)
+- [[Line Item - Donation to the Université de Montréal and the Trudeau Foundation (USD 1 million) - Canada and China|💲 Donation to the Université de Montréal and the Trudeau Foundation]]: \$1 million · Reported (donation)
+- [[Line Item - Equity value created by a China Entrepreneur Club board member (more than USD 2 billion) - United States|💲 Equity value created by a China Entrepreneur Club board member]]: more than \$2 billion · Reported (biography)
+- [[Line Item - Fosun Pharma deal with BioNTech (USD 85 million upfront) - China and Germany|💲 Fosun Pharma deal with BioNTech]]: \$85 million upfront; \$50 million (0.7% stake) · Reported (corporate deal)
+- [[Line Item - Mengniu Dairy investment (USD 26m) - China|💲 Mengniu Dairy investment]]: US\$26m (32% stake) · Reported (2002 investment)
+- [[Line Item - Orlando Bravo and Thoma Bravo (more than USD 79 billion) - United States|💲 Orlando Bravo and Thoma Bravo]]: more than \$79 billion (acquisitions); \$100 million (Puerto Rico pledge); \$250K and \$125,000 (political donations); approximately \$45 billion (private credit AUM) · Reported (map, citing the firm and campaign-finance records)
+- [[Line Item - Silver Lake assets under management (USD 75 billion) - United States|💲 Silver Lake assets under management]]: \$75 billion · Reported (map, citing Newswars)
+- [[Line Item - SunGard deals (Silver Lake) (USD 11.3 billion) - United States|💲 SunGard deals (Silver Lake)]]: \$11.3 billion (2005 buyout); nearly \$11 billion (2015 sale); more than \$9 billion (data centers sale) · Reported (corporate transactions)
 
 ## Original document
 ![[Reports/SILVER LAKE outline.pdf#height=700]]

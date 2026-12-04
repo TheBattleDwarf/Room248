@@ -18,6 +18,7 @@ source_file: "_Sources/OIG Reports/Situation Alert - Currency Exchange Transacti
 pages: 4
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/alert-currency-arbitrage"]
+line_items: ["[[Line Item - Currency exchange arbitrage gains (USD 461,340) - Yemen and Lebanon]]"]
 compiled: "2026-11-29"
 ---
 
@@ -67,6 +68,11 @@ Each linked note is tagged `#oig/alert-currency-arbitrage` and lists this report
 - Syria, Yemen, Lebanon (no vault notes)
 - Afghanistan, Ethiopia, Iraq, Pakistan, Philippines, Sudan, Ukraine and others (only in USAID's list of designated complex emergencies)
 - Foundation for Defense of Democracies (cited research; no vault note)
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Currency exchange arbitrage gains (USD 461,340) - Yemen and Lebanon|💲 Currency exchange arbitrage gains]]: \$461,340 (Yemen); more than \$33,000 (Lebanon) · Retained (undeclared or fraudulent gains)
 
 ## Original document
 ![[_Sources/OIG Reports/Situation Alert - Currency Exchange Transactions.pdf#height=700]]

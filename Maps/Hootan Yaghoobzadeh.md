@@ -9,6 +9,7 @@ levels: 6
 nodes_with_notes: 3
 tied_notes: ["[[Election Integrity]]", "[[Facebook]]", "[[Iran]]", "[[Philippines]]", "[[South Korea]]"]
 tags: ["map", "map/hootan-yaghoobzadeh"]
+line_items: ["[[Line Item - Court judgments against Hootan Yaghoobzadeh (USD 10,992.68) - United States]]"]
 compiled: "2026-11-27"
 universities: ["[[Cornell University]]", "[[Emory University]]", "[[Harvard University]]", "[[Hebrew University of Jerusalem]]", "[[Stanford University]]", "[[Tufts University]]", "[[University of Oxford]]", "[[Yale University]]"]
 states: ["[[Georgia (U.S. state)]]"]
@@ -52,6 +53,11 @@ Entities that appear in this map, searched at every level of the map: node title
 
 ## Financial institutions
 [[Cerberus Capital Management|🏦 Cerberus Capital Management]], [[Deutsche Bundesbank|🏦 Deutsche Bundesbank]], [[Donaldson, Lufkin & Jenrette|🏦 Donaldson, Lufkin & Jenrette]], [[HSBC|🏦 HSBC]], [[Lehman Brothers|🏦 Lehman Brothers]], [[Staple Street Capital|🏦 Staple Street Capital]], [[The Carlyle Group|🏦 The Carlyle Group]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Court judgments against Hootan Yaghoobzadeh (USD 10,992.68) - United States|💲 Court judgments against Hootan Yaghoobzadeh]]: \$10,992.68; \$12,650.75 · Awarded (court judgments, principal sums)
 
 ## Map outline
 Every node in the map, with its attached note shown beneath it. Personal contact details (phone numbers, email addresses, street addresses) are redacted here; they remain in the original file.

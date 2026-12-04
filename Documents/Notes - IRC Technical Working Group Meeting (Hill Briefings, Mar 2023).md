@@ -14,6 +14,7 @@ pages: 3
 text_extraction: "PDF text layer"
 tags: ["document", "meeting-notes", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - Teams able to run Kenya-style campaigns (USD 200k) - Global]]"]
 compiled: "2026-12-03"
 ---
 
@@ -42,6 +43,11 @@ compiled: "2026-12-03"
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Cybersecurity|🟣 Cybersecurity]], [[Interagency Coordination|🟣 Interagency Coordination]], [[Summit for Democracy|🟣 Summit for Democracy]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Teams able to run Kenya-style campaigns (USD 200k) - Global|💲 Teams able to run Kenya-style campaigns]]: \$200k · Proposed (under discussion)
 
 ## Original document
 ![[_Sources/PDFs/irc-technical-meeting-3-6-2023-ea65777bce04.pdf#height=700]]

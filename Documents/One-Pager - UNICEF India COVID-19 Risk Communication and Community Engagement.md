@@ -12,6 +12,7 @@ source_file: "unicef-rcce-one-pager-35e6b92448c2.pdf"
 pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "concept-note"]
+line_items: ["[[Line Item - UNICEF India COVID-19 risk communication and community engagement (USD 2 million) - India]]"]
 compiled: "2026-11-27"
 social_media: ["[[Facebook]]"]
 ---
@@ -39,6 +40,11 @@ social_media: ["[[Facebook]]"]
 
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - UNICEF India COVID-19 risk communication and community engagement (USD 2 million) - India|💲 UNICEF India COVID-19 risk communication and community engagement]]: USD \$ 2 million · Awarded (USG funding)
 
 ## Original document
 ![[_Sources/PDFs/unicef-rcce-one-pager-35e6b92448c2.pdf#height=700]]

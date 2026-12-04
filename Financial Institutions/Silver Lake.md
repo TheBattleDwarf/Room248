@@ -12,6 +12,7 @@ mind_maps: ["[[Solar Winds]]"]
 reports: ["[[SILVER LAKE Outline (Solar Winds Map Export)]]", "[[Report 291220 - China Entrepreneur Club]]", "[[T-REP 001-301220 - Biden Family and China Entrepreneur Club Ties]]"]
 tags: ["financial-institution", "finance/private-equity-firm"]
 generated_by: "add_financial"
+line_items: ["[[Line Item - Silver Lake assets under management (USD 75 billion) - United States]]", "[[Line Item - SunGard deals (Silver Lake) (USD 11.3 billion) - United States]]"]
 compiled: "2026-11-29"
 ---
 
@@ -44,3 +45,9 @@ Each entry shows the number of matches and the first matching passage. Matches u
     - *…Report describing the China Entrepreneur Club (CEC) as an elite CCP organization tied through Silver Lake's investments to SolarWinds and the December 2020 SolarWinds Orion hack. It warns that Jeffrey Zients would g…*
 - 30 Dec 2020 · [[T-REP 001-301220 - Biden Family and China Entrepreneur Club Ties|📑 T-REP 001-301220 - Biden Family and China Entrepreneur Club Ties]] — 1 match
     - *…sonable doubt that both Hunter and Joe Biden knew of CEC’s connections to CCP at the time of the meeting. The SILVER LAKE map produced by [REDACTED] shows the extensive infiltration of CEC throughout US business and investment infr…*
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Silver Lake assets under management (USD 75 billion) - United States|💲 Silver Lake assets under management]]: \$75 billion · Reported (map, citing Newswars)
+- [[Line Item - SunGard deals (Silver Lake) (USD 11.3 billion) - United States|💲 SunGard deals (Silver Lake)]]: \$11.3 billion (2005 buyout); nearly \$11 billion (2015 sale); more than \$9 billion (data centers sale) · Reported (corporate transactions)

@@ -14,6 +14,7 @@ pages: 3
 text_extraction: "PDF text layer"
 tags: ["document", "policy-draft", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - IIR monitoring capability costs (draft results framework) (USD 250k) - Global]]"]
 compiled: "2026-12-03"
 ---
 
@@ -39,6 +40,11 @@ compiled: "2026-12-03"
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]], [[Staff & Partner Security|🟣 Staff & Partner Security]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - IIR monitoring capability costs (draft results framework) (USD 250k) - Global|💲 IIR monitoring capability costs (draft results framework)]]: \$250k (analyst); \$450k (analysis tool) · Estimated cost (current resourcing)
 
 ## Original document
 ![[_Sources/PDFs/agency-iir-objectives-docx-86c278663bfe.pdf#height=700]]

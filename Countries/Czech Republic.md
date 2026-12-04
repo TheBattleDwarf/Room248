@@ -4,6 +4,7 @@ type: "country"
 region: "Europe & Eurasia"
 document_count: 2
 tags: ["country", "europe-eurasia"]
+line_items: ["[[Line Item - Other donors to the Russian Language News Exchange (EUR 1.3 million) - Eurasia]]"]
 compiled: "2026-11-27"
 ---
 
@@ -44,3 +45,8 @@ compiled: "2026-11-27"
 
 ## Universities located here
 [[Masaryk University|🎓 Masaryk University]]
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Other donors to the Russian Language News Exchange (EUR 1.3 million) - Eurasia|💲 Other donors to the Russian Language News Exchange]]: €1.3 million; €1 million; €330,000; €250,000; €300,000 · Contributed (other donors)

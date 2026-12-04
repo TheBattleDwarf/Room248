@@ -1,0 +1,393 @@
+# Line items: awards listed in the Disinformation Activity Data Sheet (Agency Inventory), 2021-2022.
+# Unless noted, the amount is the sheet's "Funding Amount" for the award.
+
+## Peace Support Initiative (PSI)
+amount: $464,368
+status: Funded (award amount)
+kind: USAID program or award
+where: Afghanistan
+who: USAID OTI; DAI
+topics: Hate Speech & Harmful Speech; Research & Monitoring
+when: Aug 2020 – Aug 2021
+what: OTI/Afghanistan social listening on disinformation and hate speech around the peace process (ES-OCO funds).
+src: Disinformation Activity Data Sheet (Agency Inventory) :: $464,368
+
+## The Media Program in Armenia (TMPA)
+amount: $15 million
+status: Planned (award number TBD)
+kind: USAID program or award
+where: Armenia
+who: Internews
+topics: Independent Media
+when: Winter 2023 – Winter 2028
+what: Five-year activity to strengthen the integrity of Armenia's information space (AEECA).
+src: Disinformation Activity Data Sheet (Agency Inventory) :: The Media Program in Armenia
+
+## The Media and Journalism Activity (Azerbaijan)
+amount: $3.5 million
+status: Awarded
+kind: USAID program or award
+where: Azerbaijan
+who: IREX
+topics: Independent Media; Media & Digital Literacy
+when: Jul 2021 – Jul 2025
+what: Journalist capacity building, media literacy and counter-disinformation skills (award 72011221CA00001, AEECA).
+src: Disinformation Activity Data Sheet (Agency Inventory) :: 72011221CA00001
+
+## Increasing Political Participation in Belarus
+amount: $5 million
+status: Awarded (part of a larger award)
+kind: USAID program or award
+where: Belarus
+who: NDI; Edgar Mason
+topics: Prebunking & Counter-Messaging
+when: Apr 2019 – Sep 2024
+what: CEPPS/NDI/IRI program offering alternatives to Kremlin messaging and supporting pro-democracy forces (award 72011319LA00001, AEECA).
+src: Disinformation Activity Data Sheet (Agency Inventory) :: 72011319LA00001
+
+## Belarus Civil Society Activity (BCSA)
+amount: At least $1.5 million for media/disinfo-related activities
+status: Awarded (media and disinformation share only)
+kind: USAID program or award
+where: Belarus
+who: FHI 360
+topics: Human Rights Defenders & Civic Space; Independent Media
+when: May 2021 – May 2024
+what: Associate award under the SCS Global LWA; the amount is only the media and disinformation share.
+src: Disinformation Activity Data Sheet (Agency Inventory) :: At least $1.5 million
+
+## Belarus Regional Initiative (OTI)
+amount: $2.1M
+status: Funded (TI 2021–2022; CCF 2022)
+kind: USAID program or award
+where: Belarus
+who: USAID OTI; Chemonics; Nathaniel Myers
+topics: Prebunking & Counter-Messaging; Independent Media
+when: Apr 2021 – Feb 2025
+what: OTI support for alternative narratives and independent media toward a democratic, sovereign Belarus (part of a larger award, 7200AA19D00015).
+src: Disinformation Activity Data Sheet (Agency Inventory) :: $2.1M
+
+## Media Engagement Activity (Bosnia and Herzegovina)
+amount: $10 million
+status: Awarded
+kind: USAID program or award
+where: Bosnia and Herzegovina
+who: Internews; Freedom House
+topics: Independent Media
+when: Sep 2021 – Sep 2024
+src: Disinformation Activity Data Sheet (Agency Inventory) :: Media Engagement Activity
+
+## Investigative Journalism in Bosnia and Herzegovina
+amount: $2.5 million
+status: Awarded
+kind: USAID program or award
+where: Bosnia and Herzegovina
+topics: Independent Media
+when: Sep 2019 – Sep 2024
+what: Implemented by the Center for Media Development and Research.
+src: Disinformation Activity Data Sheet (Agency Inventory) :: Investigative Journalism in Bosnia and Herzegovina
+
+## Digital APEX support (Cambodia)
+amount: $200,000.00
+status: Funded
+kind: USAID program or award
+where: Cambodia
+topics: Cybersecurity; Media & Digital Literacy
+when: Jul 2022 – ongoing
+what: Digital APEX support implemented by Omelas.
+src: Disinformation Activity Data Sheet (Agency Inventory) :: $200,000.00
+
+## Chad Civil Society Strengthening Activity (CCSSA)
+amount: $8,514,730 (ceiling)
+status: Ceiling
+kind: USAID program or award
+where: Chad
+topics: Human Rights Defenders & Civic Space
+when: 2019 – 2023
+src: Disinformation Activity Data Sheet (Agency Inventory) :: $8,514,730
+
+## Partners for Transparency
+amount: $19,889,919.00
+status: Awarded
+kind: USAID program or award
+place: Latin America and the Caribbean
+where: Latin America and the Caribbean
+topics: Independent Media; Information Integrity & Resilience
+when: 5 Aug 2020 – 4 Aug 2025
+what: Counter-disinformation and media development and sustainability (award 72051420CA00001).
+src: Disinformation Activity Data Sheet (Agency Inventory) :: $19,889,919.00
+
+## Citizens Empowered
+amount: $30.5 million
+status: Awarded
+kind: USAID program or award
+place: Latin America and the Caribbean
+where: Latin America and the Caribbean
+topics: Independent Media; Media & Digital Literacy
+what: Media development, safety and digital literacy, and counter-disinformation, to strengthen social accountability.
+src: Disinformation Activity Data Sheet (Agency Inventory) :: $30.5 million
+
+## Strengthening Media and Information Actors in Georgia
+amount: $10 million
+status: Awarded
+kind: USAID program or award
+where: Georgia
+who: IREX
+topics: Independent Media
+when: Sep 2022 – Sep 2027
+src: Disinformation Activity Data Sheet (Agency Inventory) :: Strengthening Media and Information Actors in Georgia
+
+## Iraq elections resilience award (IRI and IFES)
+amount: USD 25,400,000
+status: Awarded (part of a larger award)
+kind: USAID program or award
+where: Iraq
+who: IFES
+topics: Election Integrity; Media & Digital Literacy; Foreign Malign Influence
+when: 30 Sep 2018 – 29 Sep 2023
+what: Building resilience of Iraqi election processes against Iranian malign influence (award 72026718LA00002-03, ESF).
+src: Disinformation Activity Data Sheet (Agency Inventory) :: USD 25,400,000
+
+## Iraq Community Resilience Initiative (ICRI)
+amount: $93,900,000
+status: Awarded (only part used for information-space work)
+kind: USAID program or award
+where: Iraq
+who: USAID OTI; Chemonics
+topics: Hate Speech & Harmful Speech; Prebunking & Counter-Messaging
+when: Jul 2018 – Feb 2022
+what: OTI/Iraq award (TI, ESF). The sheet notes that only a subset funded dis/misinformation and information-space work, including support to Tech4Peace.
+src: Disinformation Activity Data Sheet (Agency Inventory) :: $93,900,000
+
+## Strengthening Civil Society System (Sawt), Jordan
+amount: Approx. $1.5 million for disinformation related activities
+status: Estimated (disinformation share of a planned award)
+kind: USAID program or award
+where: Jordan
+who: USAID Jordan
+topics: Human Rights Defenders & Civic Space
+when: Estimated Jan 2022 – Dec 2026
+src: Disinformation Activity Data Sheet (Agency Inventory) :: Approx. $1.5 million for disinformation
+
+## Digital APEX support (Kyrgyz Republic)
+amount: $60,750.00
+status: Funded
+kind: USAID program or award
+where: Kyrgyzstan
+topics: Cybersecurity
+when: Oct 2021
+what: Digital APEX support implemented by Stratigos Security.
+src: Disinformation Activity Data Sheet (Agency Inventory) :: $60,750.00
+
+## Libya Transition Initiative 3
+amount: Approx. $631,350 for disinformation related activities
+status: Estimated (disinformation share)
+kind: USAID program or award
+where: Libya
+who: USAID OTI; Chemonics; USAID Libya
+topics: Prebunking & Counter-Messaging
+when: May 2017 – Feb 2022
+src: Disinformation Activity Data Sheet (Agency Inventory) :: $631,350
+
+## MEDIA-M (Media Enabling Democracy, Inclusion and Accountability in Moldova)
+amount: $8.3 million
+status: Awarded (cost and time extension under way)
+kind: USAID program or award
+where: Moldova
+who: Internews; Roman Purici; USAID Moldova
+topics: Independent Media
+when: Apr 2017 – Sep 2023
+src: Disinformation Activity Data Sheet (Agency Inventory) :: $8.3 million
+
+## Moldova Resilience Initiative (MRI)
+amount: $2.6M
+status: Funded
+kind: USAID program or award
+where: Moldova
+who: USAID OTI; USAID Moldova
+topics: Prebunking & Counter-Messaging
+when: Apr 2022 – May 2023
+what: OTI initiative implemented by Dexis.
+src: Disinformation Activity Data Sheet (Agency Inventory) :: $2.6M
+
+## Malaysia Resilience Initiative (MARI)
+amount: Approx. $488,160 for disinformation related activities
+status: Estimated (disinformation share)
+kind: USAID program or award
+where: Malaysia
+who: USAID OTI
+topics: Prebunking & Counter-Messaging
+when: Oct 2018 – Jan 2022
+src: Disinformation Activity Data Sheet (Agency Inventory) :: $488,160
+
+## Tigne ni Maya radio campaign (Mali)
+amount: $1,000,000
+status: Funded (CCF, part of a larger award)
+kind: USAID program or award
+where: Mali
+who: Maya Radio
+topics: Prebunking & Counter-Messaging; Fact-Checking
+when: Jul 2022 – May 2023
+what: Radio campaign under the Peace, Stabilization and Reconciliation Project (Creative Associates) to raise awareness of mis- and disinformation and fact-check.
+src: Disinformation Activity Data Sheet (Agency Inventory) :: Mali 07/2022-05/2023 $1,000,000
+
+## Basiki ni Tagne Kunafoni (Information for Peace and Development), Mali
+amount: $4,500,000
+status: Planned (procurement sensitive; 2021 CCF funds)
+kind: USAID program or award
+where: Mali
+topics: Media & Digital Literacy; Research & Monitoring
+what: Standalone counter-disinformation and media literacy activity, in procurement at the time.
+src: Disinformation Activity Data Sheet (Agency Inventory) :: $4,500,000 2021 CCF
+
+## CREDIBLE – Voces de la Juventud
+amount: $5M
+status: Awarded
+kind: USAID program or award
+place: Guatemala, Peru and Dominican Republic
+where: Guatemala; Peru; Dominican Republic
+who: IREX
+topics: Media & Digital Literacy
+when: FY 2022 – 2026
+src: Disinformation Activity Data Sheet (Agency Inventory) :: CREDIBLE-Voces de la Juventud
+
+## Digital APEX support (Latin America and the Caribbean)
+amount: $38,180.00
+status: Funded
+kind: USAID program or award
+place: Latin America and the Caribbean
+where: Latin America and the Caribbean
+topics: Cybersecurity
+when: Dec 2021 – Jul 2022
+what: Digital APEX support implemented by Omelas.
+src: Disinformation Activity Data Sheet (Agency Inventory) :: $38,180.00
+
+## YouThink (North Macedonia)
+amount: $4.4 million
+status: Awarded
+kind: USAID program or award
+where: North Macedonia
+who: IREX
+topics: Media & Digital Literacy
+when: 5 May 2021 – 4 May 2026
+src: Disinformation Activity Data Sheet (Agency Inventory) :: $4.4 million
+
+## Citizen Voices and Engagement Activity (Peru)
+amount: $2,346,445.00
+status: Awarded
+kind: USAID program or award
+where: Peru
+topics: Human Rights Defenders & Civic Space
+when: 7 Jun 2021 – 6 Dec 2023
+what: IDEA International civic education and participation activity (DV funds).
+src: Disinformation Activity Data Sheet (Agency Inventory) :: $2,346,445.00
+
+## Media Initiatives and Partnerships Support (MIPS), Serbia
+amount: $3 million
+status: Awarded
+kind: USAID program or award
+where: Serbia
+who: Media Initiatives and Partnerships Support (MIPS)
+topics: Independent Media
+when: Aug 2019 – Aug 2023
+what: Implemented by Propulsion One.
+src: Disinformation Activity Data Sheet (Agency Inventory) :: Media Initiatives and Partnerships Support OU of issue
+
+## Media Investment Fund Serbia
+amount: $8 million
+status: Planned (implementer TBD)
+kind: USAID program or award
+where: Serbia
+topics: Independent Media
+when: Winter 2023 – Winter 2028
+what: Planned investment vehicle to finance innovative media, information and communications products in the Western Balkans.
+src: Disinformation Activity Data Sheet (Agency Inventory) :: Media Investment Fund Serbia
+
+## Political Transitions Project (Tunisia)
+amount: $19M ($2M focusing on Combatting Disinformation activities)
+status: Awarded (part of a larger award)
+kind: USAID program or award
+where: Tunisia
+topics: Media & Digital Literacy; Fact-Checking; Platform Accountability
+when: Sep 2020 – Aug 2025
+what: ES-OCO-funded award; $2 million of it was for counter-disinformation work (award 72066420LA00001).
+src: Disinformation Activity Data Sheet (Agency Inventory) :: $19M ($2M
+
+## Ukraine Confidence Building Initiative (OTI)
+amount: Approximately $14M since February 2022
+status: Funded (since February 2022)
+kind: USAID program or award
+where: Ukraine
+who: USAID OTI; Chemonics
+topics: Prebunking & Counter-Messaging
+when: Apr 2017 – Sep 2026
+src: Disinformation Activity Data Sheet (Agency Inventory) :: Approximately $14M since February 2022
+
+## Assisting Independent News Supply (Venezuela)
+amount: $19,906,259.00
+status: Awarded
+kind: USAID program or award
+where: Venezuela
+who: International Republican Institute
+topics: Independent Media
+when: 1 Apr 2014 – 31 Mar 2024
+what: IRI media development and counter-disinformation award managed by the LAC Venezuela office (ESF and DV).
+src: Disinformation Activity Data Sheet (Agency Inventory) :: $19,906,259.00
+
+## Freedom House media award (Venezuela)
+amount: $12,798,000.00
+status: Awarded
+kind: USAID program or award
+where: Venezuela
+who: Freedom House
+topics: Independent Media
+when: 1 Apr 2014 – 31 Mar 2024
+what: Companion Freedom House award on the same data sheet as IRI's Assisting Independent News Supply (ESF and DV).
+src: Disinformation Activity Data Sheet (Agency Inventory) :: $12,798,000.00
+
+## Strengthening Transparency and Accountability through Investigative Reporting (STAIR)
+amount: $20 million
+status: Awarded
+kind: USAID program or award
+place: Europe and Eurasia
+where: Ukraine; Moldova; Belarus; Georgia; Armenia; Azerbaijan
+who: OCCRP; Shannon Maguire
+topics: Independent Media
+when: Sep 2022 – Sep 2027
+what: Five-year regional investigative journalism program (award 7200AA22CA00009).
+src: Disinformation Activity Data Sheet (Agency Inventory) :: through Investigative Reporting
+also: Disinformation Activity Data Sheet (Agency Inventory) :: STAIR is a five-year, $20 million
+
+## Vibrant Information Barometer (VIBE)
+amount: $1.465 million
+status: Awarded
+kind: USAID program or award
+place: Europe and Eurasia
+where: Europe and Eurasia
+who: IREX; Shannon Maguire
+topics: Research & Monitoring
+when: Sep 2019 – Sep 2024
+src: Disinformation Activity Data Sheet (Agency Inventory) :: $1.465 million
+
+## Trusts to Unite Societies in Transatlantic Space (TRUSTS)
+amount: $5.3 million (disinformation-related share only)
+status: Awarded (part of a larger award)
+kind: USAID program or award
+place: Europe and Eurasia
+where: Europe and Eurasia
+who: Erin McCarthy
+topics: Media & Digital Literacy; Fact-Checking
+when: Sep 2017 – Sep 2025
+what: German Marshall Fund award; the figure covers only the disinformation-related grants.
+src: Disinformation Activity Data Sheet (Agency Inventory) :: $5.3 million (this is just
+
+## Balkan Media Assistance Program Forward
+amount: $10 million
+status: Awarded
+kind: USAID program or award
+place: Western Balkans
+where: Bosnia and Herzegovina; Kosovo; North Macedonia; Serbia
+who: Internews; Freedom House; Shannon Maguire
+topics: Independent Media
+when: Sep 2021 – Sep 2025
+src: Disinformation Activity Data Sheet (Agency Inventory) :: Balkan Media Assistance Program Forward

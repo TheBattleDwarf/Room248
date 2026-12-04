@@ -14,6 +14,7 @@ pages: 11
 text_extraction: "PDF text layer"
 tags: ["document", "concept-note", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - Mission communications BPA ceiling (USD 249K) - Candidate Missions]]", "[[Line Item - Mission digital ads through a media partner (roughly USD 5.5K monthly) - Iraq]]"]
 compiled: "2026-12-03"
 social_media: ["[[Social Media Use Index]]"]
 ---
@@ -51,6 +52,12 @@ Other files in this batch that share much of this document's text (drafts, copie
 
 ## Social media
 **Programs, accounts and uses:** [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Mission communications BPA ceiling (USD 249K) - Candidate Missions|💲 Mission communications BPA ceiling]]: \$249K (\$249,000 annual ceiling) · Ceiling (existing Mission communications BPAs)
+- [[Line Item - Mission digital ads through a media partner (roughly USD 5.5K monthly) - Iraq|💲 Mission digital ads through a media partner]]: roughly \$5.5K monthly · Spent (ongoing, monthly)
 
 ## Original document
 ![[_Sources/PDFs/disinformation-pilot-campaigns-concept-note-march-2023-e30a14bc6090.pdf#height=700]]

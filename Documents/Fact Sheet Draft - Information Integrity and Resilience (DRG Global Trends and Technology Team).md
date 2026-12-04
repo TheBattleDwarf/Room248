@@ -14,6 +14,7 @@ pages: 3
 text_extraction: "PDF text layer"
 tags: ["document", "fact-sheet", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global]]"]
 compiled: "2026-12-03"
 universities: ["[[University of Chicago]]"]
 ---
@@ -46,6 +47,11 @@ universities: ["[[University of Chicago]]"]
 
 ## Universities
 [[University of Chicago|🎓 University of Chicago]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global|💲 Pro-Info (Promoting Information Integrity and Resilience) initiative]]: \$16 million · Planned allocation (up to \$16 million of FY 2023 and FY 2024 funds; later described as pledged and as being invested)
 
 ## Original document
 ![[_Sources/PDFs/draft-info-resilience-1-pager-docx-28765d3442bd.pdf#height=700]]

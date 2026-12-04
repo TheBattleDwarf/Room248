@@ -14,6 +14,7 @@ pages: 5
 text_extraction: "PDF text layer"
 tags: ["document", "memo", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - Next-phase reputation campaigns, per-country allocation (up to USD 80,000 per country) - Nepal, Serbia and Solomon Islands]]", "[[Line Item - MCC Nepal Compact (USD 500 million) - Nepal]]"]
 compiled: "2026-12-03"
 ---
 
@@ -42,6 +43,12 @@ compiled: "2026-12-03"
 
 ## Topics
 [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]], [[Foreign Malign Influence|🟣 Foreign Malign Influence]], [[Advertising & Demonetization|🟣 Advertising & Demonetization]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Next-phase reputation campaigns, per-country allocation (up to USD 80,000 per country) - Nepal, Serbia and Solomon Islands|💲 Next-phase reputation campaigns, per-country allocation]]: up to \$80,000 per country · Recommended allocation (FY 2022 DA unallocated reserve, subject to approval)
+- [[Line Item - MCC Nepal Compact (USD 500 million) - Nepal|💲 MCC Nepal Compact]]: \$500 million · Signed 2017 (grant; ratification pending at the time)
 
 ## Original document
 ![[_Sources/PDFs/irc-communications-pilot-information-memo-1e40d118de2d.pdf#height=700]]

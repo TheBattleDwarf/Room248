@@ -14,6 +14,7 @@ pages: 17
 text_extraction: "PDF text layer"
 tags: ["document", "presentation", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - Disinformation fund for the Presidential Initiative for Democratic Renewal (~USD 8 to 10M annually) - Global]]"]
 compiled: "2026-12-03"
 ---
 
@@ -39,6 +40,11 @@ compiled: "2026-12-03"
 
 ## Topics
 [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]], [[Disinformation Primer|🟣 Disinformation Primer]], [[Research & Monitoring|🟣 Research & Monitoring]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Disinformation fund for the Presidential Initiative for Democratic Renewal (~USD 8 to 10M annually) - Global|💲 Disinformation fund for the Presidential Initiative for Democratic Renewal]]: \~\$8 to 10M annually · Proposed
 
 ## Original document
 ![[_Sources/PDFs/programming-committee-irc-brainstorm-goals-a1ae1ad5ddda.pdf#height=700]]

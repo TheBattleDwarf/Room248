@@ -7,6 +7,7 @@ first_seen: "2021-04-26"
 last_seen: "2023-01-13"
 tags: ["organization", "usaid-unit", "oig/fisma-2025", "oig/fisma-2026"]
 oig_reports: ["[[A-000-26-004-M - FISMA Evaluation of USAID Information Security, FY 2025]]", "[[A-000-27-001-M - FISMA Evaluation of USAID Information Security, FY 2026]]"]
+line_items: ["[[Line Item - USAID travel card spending, FY 2024 (approximately USD 83.2 million) - Global]]"]
 compiled: "2026-11-27"
 ---
 
@@ -71,3 +72,8 @@ compiled: "2026-11-27"
 
 - 4 Mar 2026 · [[A-000-26-004-M - FISMA Evaluation of USAID Information Security, FY 2025|🔍 A-000-26-004-M - FISMA Evaluation of USAID Information Security, FY 2025]] — Evaluation (FISMA)
 - 23 Nov 2026 · [[A-000-27-001-M - FISMA Evaluation of USAID Information Security, FY 2026|🔍 A-000-27-001-M - FISMA Evaluation of USAID Information Security, FY 2026]] — Evaluation (FISMA)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - USAID travel card spending, FY 2024 (approximately USD 83.2 million) - Global|💲 USAID travel card spending, FY 2024]]: approximately \$83.2 million (\$83,181,141) · Spent (FY 2024)

@@ -12,6 +12,7 @@ source_file: "usaid-disinformation-primer-3-5-21-final-public-18db212f9db2.pdf"
 pages: 92
 text_extraction: "PDF text layer + OCR (1 page)"
 tags: ["document", "report", "map/black-rock", "map/solarwinds"]
+line_items: ["[[Line Item - Costs of internet shutdowns (USD 2.4 billion) - Global]]", "[[Line Item - Global economic cost of disinformation (Prevency) (USD 78 billion per year) - Global]]", "[[Line Item - Newspaper advertising revenue losses (about USD 23.8 billion) - Global]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[Black Rock]]", "[[Solar Winds]]"]
 universities: ["[[Central European University]]", "[[Columbia University]]", "[[Duke University]]", "[[Harvard University]]", "[[Lagos State University]]", "[[Massachusetts Institute of Technology]]", "[[Stanford University]]", "[[University of Cape Town]]", "[[University of Chicago]]", "[[University of Ghana]]", "[[University of Maryland]]", "[[University of North Carolina]]", "[[University of Notre Dame]]", "[[University of Oregon]]", "[[University of Oxford]]", "[[University of Virginia]]", "[[University of Washington]]", "[[University of the Witwatersrand]]", "[[Yale University]]"]
@@ -53,6 +54,13 @@ social_media: ["[[Discord]]", "[[Facebook]]", "[[Facebook Messenger]]", "[[Insta
 ## Social media
 **Platforms:** [[Discord|📱 Discord]], [[Facebook|📱 Facebook]], [[Facebook Messenger|📱 Facebook Messenger]], [[Instagram|📱 Instagram]], [[LinkedIn|📱 LinkedIn]], [[Medium|📱 Medium]], [[Pinterest|📱 Pinterest]], [[Reddit|📱 Reddit]], [[Signal|📱 Signal]], [[Snapchat|📱 Snapchat]], [[Telegram|📱 Telegram]], [[TikTok|📱 TikTok]], [[Twitch|📱 Twitch]], [[Twitter|📱 Twitter]], [[Viber|📱 Viber]], [[WeChat|📱 WeChat]], [[WhatsApp|📱 WhatsApp]], [[YouTube|📱 YouTube]]
 **Programs, accounts and uses:** [[Flower Speech Campaign (Panzagar)|📱 Flower Speech Campaign (Panzagar)]], [[Mutya Bautista|📱 Mutya Bautista]], [[Myanmar Military Network|📱 Myanmar Military Network]], [[Twitter Birdwatch|📱 Twitter Birdwatch]], [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Costs of internet shutdowns (USD 2.4 billion) - Global|💲 Costs of internet shutdowns]]: \$2.4 billion (2015–16, Brookings); \$8.05 billion (2019) · Estimated (research)
+- [[Line Item - Global economic cost of disinformation (Prevency) (USD 78 billion per year) - Global|💲 Global economic cost of disinformation (Prevency)]]: \$78 billion per year · Estimated (research)
+- [[Line Item - Newspaper advertising revenue losses (about USD 23.8 billion) - Global|💲 Newspaper advertising revenue losses]]: about \$23.8 billion; around \$3 billion (local news) · Estimated (research)
 
 ## Original document
 ![[_Sources/PDFs/usaid-disinformation-primer-3-5-21-final-public-18db212f9db2.pdf#height=700]]

@@ -3,6 +3,7 @@ cssclasses: ["type-topic"]
 type: "topic"
 document_count: 16
 tags: ["topic"]
+line_items: ["[[Line Item - Advancing Digital Democracy five-year mechanism (USD 165 million) - Global]]", "[[Line Item - Transform Digital Spaces (TFGBV) (USD 6 million) - Global]]", "[[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions]]", "[[Line Item - Counter PRC Influence Fund support for Zambia telecommunications (USD 6 million) - Zambia]]", "[[Line Item - DDI Technology Division digital programming budget (less than USD 5 million) - Global]]", "[[Line Item - Digital Strategy budget requests (upwards of USD 82 million per year) - Global]]", "[[Line Item - Targeted private telecommunications investment in Zambia (USD 100 million) - Zambia]]", "[[Line Item - Broadband financing gap in Africa (over USD 100 billion) - Africa]]"]
 compiled: "2026-11-27"
 ---
 
@@ -81,3 +82,15 @@ compiled: "2026-11-27"
 - [[Democratic Backsliding & Authoritarianism|🟣 Democratic Backsliding & Authoritarianism]] (2)
 - [[Internet Freedom|🟣 Internet Freedom]] (2)
 - [[Interagency Coordination|🟣 Interagency Coordination]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Advancing Digital Democracy five-year mechanism (USD 165 million) - Global|💲 Advancing Digital Democracy five-year mechanism]]: \$165 million · Planned (in design, expected to start March 2024)
+- [[Line Item - Transform Digital Spaces (TFGBV) (USD 6 million) - Global|💲 Transform Digital Spaces (TFGBV)]]: \$6 million · Implementing (begun); the IIR primer says "will invest up to \$6 million"
+- [[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions|💲 Advancing Digital Democracy field allowances]]: \$12 million · Planned (to be provided on receipt of FY 2022 funding)
+- [[Line Item - Counter PRC Influence Fund support for Zambia telecommunications (USD 6 million) - Zambia|💲 Counter PRC Influence Fund support for Zambia telecommunications]]: \$6 million · Obtained (CPIF funding secured for USAID/Zambia)
+- [[Line Item - DDI Technology Division digital programming budget (less than USD 5 million) - Global|💲 DDI Technology Division digital programming budget]]: less than \$5 million · Available (FY 2021, after staffing costs)
+- [[Line Item - Digital Strategy budget requests (upwards of USD 82 million per year) - Global|💲 Digital Strategy budget requests]]: upwards of \$82 million per year · Requested (not materialized)
+- [[Line Item - Targeted private telecommunications investment in Zambia (USD 100 million) - Zambia|💲 Targeted private telecommunications investment in Zambia]]: \$100 million · Target (private investment the CPIF funding "aims to attract")
+- [[Line Item - Broadband financing gap in Africa (over USD 100 billion) - Africa|💲 Broadband financing gap in Africa]]: over \$100 billion · Estimated (World Bank)

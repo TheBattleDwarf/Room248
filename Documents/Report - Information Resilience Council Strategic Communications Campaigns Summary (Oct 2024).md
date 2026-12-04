@@ -14,6 +14,7 @@ pages: 8
 text_extraction: "PDF text layer"
 tags: ["document", "report", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - IRC strategic communications campaigns, front-office total (USD 299,000) - Kenya, Serbia, Nepal and Solomon Islands]]", "[[Line Item - Kenya ad pilot, digital ad buys (USD 20,000) - Kenya]]", "[[Line Item - Kenya ad pilot, first week of Facebook ads (USD 2,000) - Kenya]]", "[[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya]]", "[[Line Item - Nepal strategic communications campaign (USD 207,638) - Nepal]]", "[[Line Item - Serbia -Connected- campaign (USD 80,000) - Serbia]]", "[[Line Item - Solomon Islands strategic communications campaign (USD 83,000) - Solomon Islands]]", "[[Line Item - USAID-Kenya FY 2025 ad campaign allocation (USD 60,000) - Kenya]]", "[[Line Item - USAID-Nepal boosted Facebook posts (USD 3,725) - Nepal]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 social_media: ["[[Facebook]]", "[[Instagram]]", "[[YouTube]]", "[[Social Media Use Index]]"]
@@ -54,6 +55,19 @@ Other files in this batch that share much of this document's text (drafts, copie
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[Instagram|📱 Instagram]], [[YouTube|📱 YouTube]]
 **Programs, accounts and uses:** [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - IRC strategic communications campaigns, front-office total (USD 299,000) - Kenya, Serbia, Nepal and Solomon Islands|💲 IRC strategic communications campaigns, front-office total]]: \$299,000 · Spent (total front-office investment, 2022–2024)
+- [[Line Item - Kenya ad pilot, digital ad buys (USD 20,000) - Kenya|💲 Kenya ad pilot, digital ad buys]]: \$20,000 · Budgeted, then spent (digital ad buys)
+- [[Line Item - Kenya ad pilot, first week of Facebook ads (USD 2,000) - Kenya|💲 Kenya ad pilot, first week of Facebook ads]]: \$2,000 · Spent (first week of ads)
+- [[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya|💲 Kenya food security digital ad pilot, total budget]]: \$50,000 · Spent (total campaign budget, provided by Washington)
+- [[Line Item - Nepal strategic communications campaign (USD 207,638) - Nepal|💲 Nepal strategic communications campaign]]: \$207,638 (\$83,000 from Washington + \$124,000 from the Mission) · Spent (total cost)
+- [[Line Item - Serbia -Connected- campaign (USD 80,000) - Serbia|💲 Serbia "Connected" campaign]]: \$80,000 · Spent (from USAID/Washington)
+- [[Line Item - Solomon Islands strategic communications campaign (USD 83,000) - Solomon Islands|💲 Solomon Islands strategic communications campaign]]: \$83,000 · Received (from Washington)
+- [[Line Item - USAID-Kenya FY 2025 ad campaign allocation (USD 60,000) - Kenya|💲 USAID/Kenya FY 2025 ad campaign allocation]]: \$60,000 · Allocated (Mission funds for FY 2025)
+- [[Line Item - USAID-Nepal boosted Facebook posts (USD 3,725) - Nepal|💲 USAID/Nepal boosted Facebook posts]]: \$3,725 · Spent (Apr–May 2024)
 
 ## Original document
 ![[_Sources/PDFs/information-resilience-council-campaigns-report-edfb7794ec00.pdf#height=700]]

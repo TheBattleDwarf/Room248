@@ -1,0 +1,829 @@
+# Line items: IRC budgets and requests, communications campaigns, and tech-platform money in the Documents.
+
+## IRC strategic communications campaigns, front-office total
+amount: $299,000
+status: Spent (total front-office investment, 2022–2024)
+kind: USAID communications campaign
+place: Kenya, Serbia, Nepal and Solomon Islands
+where: Kenya; Serbia; Nepal; Solomon Islands
+who: USAID Information Resilience Council; USAID Office of the Administrator; USAID Bureau for Legislative and Public Affairs
+topics: Prebunking & Counter-Messaging; Foreign Malign Influence
+when: 2022 – 2024
+what: Total from the Administrator's front office (DA's discretionary funds) for the four reputation campaigns, which reached more than 43 million people.
+src: Info Memo - Strategic Communications Campaign Outcomes in Kenya, Nepal, Serbia and Solomon Islands (DAPP Queries, Oct 2024) :: With a $299,000 investment
+also: Presentation - Strategic Communication Campaigns Report (IRC Senior Level Meeting, Oct 2024) :: $299,000 investment from the DA
+also: Report - IRC Strategic Communications Campaigns Summary Report (Oct 2024, Final Layout) :: which included a $299,000 investment
+also: Report - Information Resilience Council Strategic Communications Campaigns Summary (Oct 2024) :: $299,000 total investment
+
+## Kenya food security digital ad pilot, total budget
+amount: $50,000
+status: Spent (total campaign budget, provided by Washington)
+kind: USAID communications campaign
+where: Kenya
+who: USAID Information Resilience Council; Isobel Coleman; Roman Napoli; Facebook; Instagram; YouTube
+topics: Prebunking & Counter-Messaging; Influencer & Creator Campaigns
+when: Nov/Dec 2022 – Jan 2023
+what: The IRC's first reputation campaign, on USAID's food security work in Kenya. The $50,000 covered public opinion research and social listening ($30,000) and ad buys ($20,000). In August 2022 DA Coleman wrote that Roman Napoli had found the $50,000.
+src: Presentation - IRC Kenya Food Security Digital Ad Pilot Debrief (Feb 2023) :: Total budget: $50,000
+also: Email - Re- Meeting Today with AAs on MDM (Kenya Pilot Funding, Aug 2022) :: Roman has found $50,000
+also: Email - IRC Communications Working Group Update to E&E (Feb 2023) :: $50K budget
+also: Possible Q&A - Kenya Ad Pilot and Strategic Comms IRC Presentation (Feb 2023) :: Total campaign budget was $50,000
+also: Presentation - IRC Kenya Food Security Digital Ad Pilot Debrief (Interagency Version, Feb 2023) :: Total budget: $50,000
+also: IRC Campaigns Report (Draft) :: Total cost: $50,000
+also: Presentation - IRC Strategic Communication Successes (Jul 2024) :: Total budget: $50,000
+also: Info Memo - Strategic Communications Campaign Outcomes in Kenya, Nepal, Serbia and Solomon Islands (DAPP Queries, Oct 2024) :: used the $50,000 budget
+also: Report - IRC Strategic Communications Campaigns Summary Report (Oct 2024, Final Layout) :: Budget: $50,000
+also: Report - Information Resilience Council Strategic Communications Campaigns Summary (Oct 2024) :: used the $50,000 budget
+
+## Kenya ad pilot, digital ad buys
+amount: $20,000
+status: Budgeted, then spent (digital ad buys)
+kind: USAID communications campaign
+where: Kenya
+who: Facebook; Instagram; YouTube; WhatsApp
+topics: Prebunking & Counter-Messaging
+when: Six weeks, Nov 2022 – Jan 2023
+what: The ad-buy portion of the Kenya pilot, run on Facebook, Instagram, YouTube, Google and the Eskimi platform. Reports say it reached about 13.6 million people.
+src: IRC Campaigns Report (Draft) :: USAID/Kenya spent $20,000 on digital ads
+also: Presentation - IR Council Briefing (SBU, Dec 2022) :: Total budgeted ad buys: $20,000
+also: Presentation - IR Council Briefing to DA Coleman (Dec 2022, Copy) :: Total budgeted ad buys: $20,000
+also: Presentation - IR Council Briefing, Communications Working Group Preliminary Requests (Dec 2022) :: Total budgeted ad buys: $20,000
+also: Possible Q&A - Kenya Ad Pilot and Strategic Comms IRC Presentation (Feb 2023) :: Digital ad buy: $20,000
+also: Email - IRC Communications Working Group Update to E&E (Feb 2023) :: $20K for ad buys
+also: Info Memo - Strategic Communications Campaign Outcomes in Kenya, Nepal, Serbia and Solomon Islands (DAPP Queries, Oct 2024) :: with a budget of $20,000
+also: Report - IRC Strategic Communications Campaigns Summary Report (Oct 2024, Final Layout) :: with a budget of $20,000
+also: Report - Information Resilience Council Strategic Communications Campaigns Summary (Oct 2024) :: with a budget of $20,000
+
+## Kenya ad pilot, research and social listening
+amount: $30,000
+status: Spent (research, social listening and data analysis)
+kind: USAID communications campaign
+where: Kenya
+topics: Research & Monitoring
+what: The non-ad share of the Kenya pilot budget: public opinion research, social listening and data analysis.
+src: Possible Q&A - Kenya Ad Pilot and Strategic Comms IRC Presentation (Feb 2023) :: made up the remaining $30,000
+also: Email - IRC Communications Working Group Update to E&E (Feb 2023) :: $30K for social listening
+
+## Kenya ad pilot, first week of Facebook ads
+amount: $2,000
+status: Spent (first week of ads)
+kind: USAID communications campaign
+where: Kenya
+who: Facebook
+topics: Prebunking & Counter-Messaging
+what: One week of Facebook ads that produced about 775% (later 773%) more engagement than the Mission's organic content for the whole previous year.
+src: IRC Campaigns Report (Draft) :: One week of ads on Facebook ($2,000)
+also: Info Memo - Strategic Communications Campaign Outcomes in Kenya, Nepal, Serbia and Solomon Islands (DAPP Queries, Oct 2024) :: with only $2,000 in the first week
+also: Report - Information Resilience Council Strategic Communications Campaigns Summary (Oct 2024) :: with only $2,000 in the first week
+
+## Kenya ad pilot cost metrics by platform
+amount: $4,990; $4,000; $2,146; $3,453.45; $1,847.62; $2,598.93 (spend); $0.001–$0.96 (unit costs)
+status: Spent (per-platform spend and unit costs)
+kind: Table of figures
+where: Kenya
+who: Facebook; Instagram; YouTube
+topics: Prebunking & Counter-Messaging
+what: Results table from the interagency debrief deck: spend by platform and unit costs (cost per engagement, cost per view and similar). The table's column labels did not survive text extraction; see page 12 of the original.
+src: Presentation - IRC Kenya Food Security Digital Ad Pilot Debrief (Interagency Version, Feb 2023) :: Spend $4,990 $4,000 $2,146
+
+## USAID/Kenya FY 2025 ad campaign allocation
+amount: $60,000
+status: Allocated (Mission funds for FY 2025)
+kind: USAID communications campaign
+where: Kenya
+topics: Prebunking & Counter-Messaging
+when: FY 2025
+what: Mission money for further social media ad campaigns on strategic issues, after the food security pilot.
+src: Info Memo - Strategic Communications Campaign Outcomes in Kenya, Nepal, Serbia and Solomon Islands (DAPP Queries, Oct 2024) :: USAID/Kenya has allocated $60,000 for FY25
+also: Report - IRC Strategic Communications Campaigns Summary Report (Oct 2024, Final Layout) :: has allocated $60,000 for FY25
+also: Report - Information Resilience Council Strategic Communications Campaigns Summary (Oct 2024) :: has allocated $60,000 for FY25
+
+## Kenyan Prosperity campaign ad buys
+amount: $5,000
+status: Spent (five weeks of ad buys)
+kind: USAID communications campaign
+where: Kenya
+topics: Prebunking & Counter-Messaging
+what: Ad buys across platforms that reached over 18 million people with more than 8 million video views.
+src: Info Memo - Strategic Communications Campaign Outcomes in Kenya, Nepal, Serbia and Solomon Islands (DAPP Queries, Oct 2024) :: By spending $5,000 on ad buys
+
+## Serbia "Connected" campaign
+amount: $80,000
+status: Spent (from USAID/Washington)
+kind: USAID communications campaign
+where: Serbia
+who: Milan Maglov; Instagram; YouTube
+topics: Influencer & Creator Campaigns; Prebunking & Counter-Messaging
+when: Oct 2023 – May 2024
+what: Youth-focused influencer campaign on EU–Serbia integration. Most sources give $80,000; the July 2024 deck gives a total budget of $83,000.
+src: Info Memo - Strategic Communications Campaign Outcomes in Kenya, Nepal, Serbia and Solomon Islands (DAPP Queries, Oct 2024) :: With $80,000 from USAID/Washington
+also: IRC Campaigns Report (Draft) :: Total cost: $80,000
+also: Report - IRC Strategic Communications Campaigns Summary Report (Oct 2024, Final Layout) :: Budget: $80,000
+also: Report - Information Resilience Council Strategic Communications Campaigns Summary (Oct 2024) :: With $80,000 from USAID/Washington
+also: Trip Report - Vera Zakem to Serbia and Kosovo (2024) :: With only $80,000
+also: Presentation - IRC Strategic Communication Successes (Jul 2024) :: Total budget: $83,000
+
+## Nepal strategic communications campaign
+amount: $207,638 ($83,000 from Washington + $124,000 from the Mission)
+status: Spent (total cost)
+kind: USAID communications campaign
+where: Nepal
+topics: Prebunking & Counter-Messaging
+when: Nov 2023 – Sep 2024
+what: Social media, radio and road-show campaign on the U.S.–Nepal partnership, reaching about 24.8 million people.
+src: IRC Campaigns Report (Draft) :: Total cost: $207,638
+also: Info Memo - Strategic Communications Campaign Outcomes in Kenya, Nepal, Serbia and Solomon Islands (DAPP Queries, Oct 2024) :: With $83,000 from Washington and $124,000
+also: Report - IRC Strategic Communications Campaigns Summary Report (Oct 2024, Final Layout) :: Budget: $207,000
+also: Report - Information Resilience Council Strategic Communications Campaigns Summary (Oct 2024) :: With $83,000 from Washington and $124,000
+
+## USAID/Nepal boosted Facebook posts
+amount: $3,725
+status: Spent (Apr–May 2024)
+kind: USAID communications campaign
+where: Nepal
+who: Facebook
+topics: Prebunking & Counter-Messaging
+when: Apr – May 2024
+what: Boosted posts that reached 4.7 million Facebook users.
+src: Info Memo - Strategic Communications Campaign Outcomes in Kenya, Nepal, Serbia and Solomon Islands (DAPP Queries, Oct 2024) :: boosted posts with $3,725
+also: Report - IRC Strategic Communications Campaigns Summary Report (Oct 2024, Final Layout) :: boosted posts with $3,725
+also: Report - Information Resilience Council Strategic Communications Campaigns Summary (Oct 2024) :: boosted posts with $3,725
+
+## Solomon Islands strategic communications campaign
+amount: $83,000
+status: Received (from Washington)
+kind: USAID communications campaign
+where: Solomon Islands
+who: Facebook
+topics: Prebunking & Counter-Messaging
+what: Washington funding for the Solomon Islands campaign (Tok Stori and Facebook ads), which reached about 167,000 people.
+src: Info Memo - Strategic Communications Campaign Outcomes in Kenya, Nepal, Serbia and Solomon Islands (DAPP Queries, Oct 2024) :: USAID/Solomon Islands received $83,000
+also: Report - IRC Strategic Communications Campaigns Summary Report (Oct 2024, Final Layout) :: Budget: $83,000 167
+also: Report - Information Resilience Council Strategic Communications Campaigns Summary (Oct 2024) :: USAID/Solomon Islands received $83,000
+
+## Next-phase reputation campaigns, per-country allocation
+amount: up to $80,000 per country
+status: Recommended allocation (FY 2022 DA unallocated reserve, subject to approval)
+kind: USAID budget, request or allocation
+place: Nepal, Serbia and Solomon Islands
+where: Nepal; Serbia; Solomon Islands
+who: USAID Information Resilience Council
+topics: Prebunking & Counter-Messaging
+when: May 2023
+what: Recommendation that Missions split the FY 2022 Development Assistance unallocated reserve, up to $80,000 each, for the next three campaigns.
+src: Info Memo - Next Phase of Reputational Communications Campaigns (Nepal, Serbia, Solomon Islands, May 2023) :: up to $80,000 per country
+
+## Mission communications budgets ($25,000 or less)
+amount: $25,000 or less
+status: Reported (Mission survey: 59% have $25,000 or less)
+kind: USAID budget, request or allocation
+where: Global
+who: USAID Information Resilience Council
+topics: Prebunking & Counter-Messaging
+when: Dec 2022 – Feb 2023
+what: Survey finding that more than half of Missions (59%) have $25,000 or less a year for communications.
+src: Presentation - IR Council Briefing, Communications Working Group Preliminary Requests (Dec 2022) :: $25,000 or less
+also: Presentation - IR Council Briefing (SBU, Dec 2022) :: $25,000 or less
+also: Presentation - IR Council Briefing to DA Coleman (Dec 2022, Copy) :: $25,000 or less
+also: Possible Q&A - Kenya Ad Pilot and Strategic Comms IRC Presentation (Feb 2023) :: less than $25K
+
+## Mission communications budget range
+amount: from a few $1,000 to several million dollars
+status: Reported range
+kind: USAID budget, request or allocation
+where: Global
+topics: Prebunking & Counter-Messaging
+what: Mission consultations found communications budgets "vary widely from a few $1000 to several million dollars".
+src: Presentation - Information Resilience Mission Consultations Findings, Recommendations and Next Steps :: from a few $ 1000
+also: Presentation - Mission Consultation PPT (Information Resilience Findings) :: from a few $ 1000
+also: Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023) :: from a few $ 1000
+also: Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023) :: from a few $ 1000
+
+## USAID/Moldova public affairs budget
+amount: $4 million
+status: Budgeted (annual)
+kind: USAID budget, request or allocation
+where: Moldova
+who: USAID Moldova
+topics: Prebunking & Counter-Messaging
+what: Annual budget of the public affairs section in Moldova, cited as an example of how widely communications budgets vary.
+src: Memo - Information Resilience Mission Consultations Read-Out (Final, 2023) :: annual budget for their public affairs section of $4 million
+also: Memo - Information Resilience Mission Findings Read-Out (Backup Draft, May 2023) :: $4 million USD
+
+## USAID/Serbia media monitoring budget
+amount: $6,000 per year
+status: Budgeted (annual)
+kind: USAID budget, request or allocation
+where: Serbia
+topics: Research & Monitoring
+what: Annual spending on media monitoring by a local firm.
+src: Memo - Information Resilience Mission Consultations Read-Out (Final, 2023) :: $6,000 per year
+also: Memo - Information Resilience Mission Findings Read-Out (Backup Draft, May 2023) :: $6 K a year
+
+## MENA Mission partnership funding gap
+amount: $500,000
+status: Unfunded need (reported by a Mission)
+kind: USAID budget, request or allocation
+place: Middle East and North Africa
+where: Middle East and North Africa
+topics: Information Integrity & Resilience
+what: An unnamed MENA Mission said a long-running partnership would end because it lacked about $500,000 (or $600,000) to keep it going for another year.
+src: Memo - Information Resilience Mission Consultations Read-Out (Final, 2023) :: needed $500,000
+also: Memo - Information Resilience Mission Findings Read-Out (Backup Draft, May 2023) :: we don't have $500,000
+
+## Proposed expansion of Kenya-style campaigns
+amount: $2 million
+status: Proposed (Q&A answer)
+kind: USAID budget, request or allocation
+where: Global
+topics: Prebunking & Counter-Messaging
+what: A suggested answer proposing $2 million to repeat the Kenya approach in a few countries.
+src: Possible Q&A - Kenya Ad Pilot and Strategic Comms IRC Presentation (Feb 2023) :: We put a $2 million
+
+## Teams able to run Kenya-style campaigns
+amount: $200k
+status: Proposed (under discussion)
+kind: USAID budget, request or allocation
+where: Global
+who: Michelle Trueheart; Vera Zakem
+topics: Prebunking & Counter-Messaging
+when: Mar 2023
+what: Meeting note on which teams could take on $200,000 to run campaigns like Kenya's.
+src: Notes - IRC Technical Working Group Meeting (Hill Briefings, Mar 2023) :: take on $200k
+
+## IRC request: global public opinion polling
+amount: $3 million
+status: Requested (preliminary discussion document)
+kind: USAID budget, request or allocation
+where: Global
+who: USAID Bureau for Legislative and Public Affairs; USAID Information Resilience Council
+topics: Research & Monitoring
+what: LPA-led annual global polling on USAID's reputation relative to malign actors. One of six items in the IRC's $10,040,000 OE and program request.
+src: IRC OE and Program Funding Request (Preliminary Discussion Document) :: malign actors ($3 million)
+also: IRC OE and Program Funding Request (Preliminary Discussion Document, Word Version) :: malign actors ($3 million)
+also: Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023) :: malign actors ($3 million)
+also: Email - Fwd- IRC LPA Budget Request (BRM OE Funding, Jan 2023) :: $3M Program
+
+## IRC request: reputation management and crisis communications staffing
+amount: $4 million
+status: Requested
+kind: USAID budget, request or allocation
+where: Global
+who: USAID Bureau for Legislative and Public Affairs; USAID Information Resilience Council
+topics: Prebunking & Counter-Messaging
+src: IRC OE and Program Funding Request (Preliminary Discussion Document) :: crisis communications staffing ($4 million)
+also: IRC OE and Program Funding Request (Preliminary Discussion Document, Word Version) :: crisis communications staffing ($4 million)
+also: Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023) :: crisis communications staffing ($4 million)
+also: Email - Fwd- IRC LPA Budget Request (BRM OE Funding, Jan 2023) :: $4M Program
+
+## IRC request: communications training for all staff
+amount: $1.5 million
+status: Requested
+kind: USAID budget, request or allocation
+where: Global
+who: USAID Bureau for Legislative and Public Affairs
+topics: Prebunking & Counter-Messaging
+src: IRC OE and Program Funding Request (Preliminary Discussion Document) :: USAID staff ($1.5 million)
+also: IRC OE and Program Funding Request (Preliminary Discussion Document, Word Version) :: USAID staff ($1.5 million)
+also: Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023) :: USAID staff ($1.5 million)
+
+## IRC request: TDY travel for senior engagement
+amount: $90,000
+status: Requested (OE)
+kind: USAID budget, request or allocation
+where: Global
+who: USAID Information Resilience Council
+topics: Interagency Coordination
+what: OE-funded travel for senior engagement with peer donors, interagency partners and field Missions.
+src: IRC OE and Program Funding Request (Preliminary Discussion Document) :: (OE funded staff) ($90,000)
+also: IRC OE and Program Funding Request (Preliminary Discussion Document, Word Version) :: (OE funded staff) ($90,000)
+also: Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023) :: (OE funded staff) ($90,000)
+also: Email - Fwd- IRC LPA Budget Request (BRM OE Funding, Jan 2023) :: $0.09M
+
+## IRC request: counter-MDM technology development
+amount: $1 million
+status: Requested
+kind: USAID budget, request or allocation
+where: Global
+who: USAID Information Resilience Council
+topics: Research & Monitoring; Artificial Intelligence
+src: IRC OE and Program Funding Request (Preliminary Discussion Document) :: Counter-MDM technology development ($1 million)
+also: IRC OE and Program Funding Request (Preliminary Discussion Document, Word Version) :: Counter-MDM technology development ($1 million)
+also: Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023) :: Counter-MDM technology development ($1 million)
+
+## IRC request: MDM monitoring pilot subcontract
+amount: $450,000
+status: Requested (one-time OE)
+kind: USAID budget, request or allocation
+where: Global
+who: USAID Information Resilience Council
+topics: Research & Monitoring
+when: 12 months
+what: Vendor pilot to monitor, report on and mitigate MDM threats to USAID (OSINT threat analytics).
+src: IRC OE and Program Funding Request (Preliminary Discussion Document) :: globally ($450,000)
+also: IRC OE and Program Funding Request (Preliminary Discussion Document, Word Version) :: globally ($450,000)
+also: Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023) :: globally ($450,000)
+also: Email - Fwd- IRC LPA Budget Request (BRM OE Funding, Jan 2023) :: $0.450M OE One-Time
+
+## IRC OE and program funding request, total
+amount: $10,040,000
+status: Requested (total)
+kind: USAID budget, request or allocation
+where: Global
+who: USAID Information Resilience Council
+topics: Information Integrity & Resilience
+what: Total of the six IRC requests (polling, staffing, training, travel, technology and the monitoring pilot).
+src: IRC OE and Program Funding Request (Preliminary Discussion Document) :: $10,040,000
+also: IRC OE and Program Funding Request (Preliminary Discussion Document, Word Version) :: $10,040,000
+also: Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023) :: $10,040,000
+
+## IRC initial resource ask: OSINT analytics vendor
+amount: $200,000 DA ($40k/Mo for 6 months)
+status: Requested
+kind: USAID budget, request or allocation
+where: Global
+who: USAID Information Resilience Council
+topics: Research & Monitoring
+what: Development Assistance funds for a vendor subcontract to monitor, report on and mitigate MDM challenges facing USAID.
+src: Spreadsheet - IRC Initial Resource Asks (OSINT Analytics) :: $200,000 DA
+
+## IIR monitoring capability costs (draft results framework)
+amount: $250k (analyst); $450k (analysis tool)
+status: Estimated cost (current resourcing)
+kind: USAID budget, request or allocation
+where: Global
+topics: Research & Monitoring
+what: Draft framework costing: one analyst ($250k) plus an analysis tool ($450k) gives roughly 32 hours per incident for about 55 incidents a year; a program manager and expanded analysis would add another $250k.
+src: Agency IIR Objectives (Draft Results Framework) :: 1 Analyst ($250k)
+
+## IIR OKR: crisis communications funding mechanism
+amount: $20 Million ceiling ($4–5 million a year)
+status: Proposed (not started)
+kind: USAID budget, request or allocation
+where: Global
+who: USAID Bureau for Legislative and Public Affairs
+topics: Prebunking & Counter-Messaging
+what: Proposed mechanism (two years plus three option years) for surge communications staff and reputation campaigns at Missions. The Sep 2023 talking points put the need at a minimum of $4 million a year for five years ($20 million).
+src: Information Integrity and Resilience OKRs (Jan 2023) :: ceiling of $20 Million
+also: Talking Points - Agency Information Integrity and Resilience OKRs Session (Sep 2023) :: minimum of $4 million per year
+
+## IIR OKR: resourcing request of $2 million over two years
+amount: $2 Million for two years (up to $1 Million per year)
+status: Requested
+kind: USAID budget, request or allocation
+where: Global
+topics: Prebunking & Counter-Messaging
+what: Resourcing note in the OKR table beside the Regional Mission Hub pilot (key result 2.2.3).
+src: Information Integrity and Resilience OKRs (Jan 2023) :: request of $2 Million for two years
+
+## IIR OKR: communications training OE
+amount: additional $1.5M of OE
+status: Proposed (future years)
+kind: USAID budget, request or allocation
+where: Global
+who: USAID Bureau for Legislative and Public Affairs
+topics: Prebunking & Counter-Messaging
+what: Additional operating expense funds to keep LPA's communications training going.
+src: Information Integrity and Resilience OKRs (Jan 2023) :: additional $1.5M of OE
+
+## Regional monitoring hub cost
+amount: $1 million per year
+status: Estimated (talking point, if asked)
+kind: USAID budget, request or allocation
+where: Global
+topics: Research & Monitoring
+what: Assumed annual cost of a regional Mission hub for monitoring and reputation management.
+src: Talking Points - Agency Information Integrity and Resilience OKRs Session (Sep 2023) :: We assume $1 million per year
+
+## Cleared staffing for monitoring hubs
+amount: $500,000 (officer); $500,000 (two FSNs)
+status: Estimated cost
+kind: USAID budget, request or allocation
+where: Global
+topics: Staff & Partner Security
+what: Estimated cost of one full-time officer with a secret clearance and two Foreign Service Nationals.
+src: Talking Points - Agency Information Integrity and Resilience OKRs Session (Sep 2023) :: About $500,000 to staff
+
+## Disinformation fund for the Presidential Initiative for Democratic Renewal
+amount: ~$8 to 10M annually
+status: Proposed
+kind: USAID budget, request or allocation
+where: Global
+topics: Summit for Democracy; Information Integrity & Resilience
+when: Nov 2022
+what: Idea of adding an annual disinformation fund to PIDR, or seeking it separately. The working group brainstorm lists "$8-10 million USD" as a new ask tied to the Summit.
+src: Response to Administrator's Questions on Disinformation IM (Nov 2022) :: ~$8 to 10M annually
+also: Presentation - IR Council Programming Working Group Goal Brainstorm (Oct 2022-Jan 2023) :: $8-10 million USD
+
+## Mission communications BPA ceiling
+amount: $249K ($249,000 annual ceiling)
+status: Ceiling (existing Mission communications BPAs)
+kind: USAID budget, request or allocation
+place: Candidate Missions
+where: Iraq; Georgia
+topics: Prebunking & Counter-Messaging
+when: Mar 2023
+what: Candidate Missions' communications blanket purchase agreements in the pilot campaign concept note, each with a $249,000 ceiling. One Mission was already running a campaign to the BPA's maximum.
+src: Concept Note - Disinformation Pilot Campaigns (Mar 2023) :: BPA for Comms with a $249K annual ceiling
+also: Concept Note - Disinformation Pilot Campaigns (Mar 2023) :: max of their BPA ($249K)
+also: Concept Note - Disinformation Pilot Campaigns (Mar 2023) :: $249,000 ceiling
+
+## Mission digital ads through a media partner
+amount: roughly $5.5K monthly
+status: Spent (ongoing, monthly)
+kind: USAID communications campaign
+where: Iraq
+topics: Prebunking & Counter-Messaging
+when: Mar 2023
+what: A candidate Mission's existing monthly digital ad spending through a media partner (the page appears to describe Iraq).
+src: Concept Note - Disinformation Pilot Campaigns (Mar 2023) :: roughly $5.5K in digital ads monthly
+
+## USAID/Jordan economic growth campaign ads
+amount: $2,000
+status: Spent (two weeks of digital ads, May 2023)
+kind: USAID communications campaign
+where: Jordan
+who: USAID Jordan; Clinton White
+topics: Prebunking & Counter-Messaging
+when: May 2023
+what: Ads for the "With drive, nothing is impossible" campaign, which reached more than 3.9 million people.
+src: Trip Report - Counselor White to Brussels and the Middle East (May 2023) :: With just $2,000 on digital ads
+
+## Jordan cash transfer
+amount: $845.1 million (FY 2022); $350 million (FY 2023); $610 million (FY 2024)
+status: Attributed (FY 2022) and requested (FY 2023, FY 2024)
+kind: Other government or donor funding
+where: Jordan
+who: USAID Jordan
+when: FY 2022 – FY 2024
+what: U.S. budget support cash transfer to the Government of Jordan, set by the U.S.–Jordan MOU.
+src: Trip Report - Counselor White to Brussels and the Middle East (May 2023) :: $845.1 million cash transfer
+also: Trip Report - Counselor White to Brussels and the Middle East (May 2023) :: $350 million in FY 2023
+
+## Pro-Info estimated cost (OECD contribution line)
+amount: $ 32,000 (30,000 Euros)
+status: Estimated cost (FY 2022, State-led objective)
+kind: USAID budget, request or allocation
+where: Global
+who: OECD; State Department
+topics: Information Integrity & Resilience
+when: FY 2022
+what: Costing line in the Pro-Info concept note for a State-led objective to strengthen an existing multilateral/OECD contribution.
+src: Concept Note - Promoting Information Integrity and Resilience Initiative (PRO-INFO), Jan 2023 :: $ 32,000 (30,000 Euros
+
+## Northern Triangle assistance, FY 2013–2018
+amount: about $2.4 billion
+status: Allocated (State, DOD, USDA and USAID)
+kind: U.S. government appropriation
+place: Northern Triangle
+where: Guatemala; Honduras; El Salvador
+who: State Department; Department of Defense
+topics: Migration & Human Smuggling
+when: FY 2013 – 2018
+what: Funds four agencies allocated to 370 projects in the Northern Triangle, mostly through USAID and State.
+src: Consolidated Q&A - Confirmation Hot Topics (DRG Input) :: allocated about $2.4
+
+## DDI Technology Division digital programming budget
+amount: less than $5 million
+status: Available (FY 2021, after staffing costs)
+kind: USAID budget, request or allocation
+where: Global
+who: USAID DDI-ITR Technology Division
+topics: Digital Democracy
+when: FY 2021
+src: DDI Digital Development Topic Brief :: less than $5 million
+
+## Digital Strategy budget requests
+amount: upwards of $82 million per year
+status: Requested (not materialized)
+kind: USAID budget, request or allocation
+where: Global
+who: USAID DDI-ITR Technology Division
+topics: Digital Democracy
+what: Earlier budget requests to carry out USAID's Digital Strategy, which "have yet to materialize".
+src: DDI Digital Development Topic Brief :: upwards of $82 million per year
+
+## U.S. democracy directive and DRG funding (FY 2020)
+amount: $2.4 billion directive; $1.6 billion managed by USAID; $130 million by the DRG Center
+status: Appropriated directive and managed funds
+kind: U.S. government appropriation
+where: Global
+who: USAID DDI-DRG; Samantha Power
+topics: USAID Internal Strategy
+when: FY 2020
+what: Confirmation briefing figures: the $2.4 billion democracy directive (since 2016), of which about $1.6 billion is managed by USAID and $130 million by the DRG Center.
+src: DDI-DRG Center Briefing for Samantha Power (Confirmation) :: $2.4 billion democracy directive
+
+## FY 2020 DRG funding by region and program area
+amount: $1.6 billion total ($185–346 million per region; $150–463 million per program area)
+status: Budgeted (FY 2020)
+kind: Table of figures
+where: Global
+who: USAID DDI-DRG
+topics: USAID Internal Strategy
+when: FY 2020
+what: Two tables in the confirmation briefing. By region: AID/Washington $186M, Middle East $301M, Latin America and Caribbean $251M, Africa $185M, Asia $346M, Europe and Eurasia $332M. By program area: political competition $150M, media $158M, human rights $193M, rule of law $249M, governance $463M, civil society $388M.
+src: DDI-DRG Center Briefing for Samantha Power (Confirmation) :: AID/Washington - $186 mil
+
+## Other U.S. DRG assistance actors' budgets
+amount: $300 million (NED); $350 million (INL DRG); $225 million (DRL)
+status: Budgeted (annual)
+kind: U.S. government appropriation
+where: Global
+who: National Endowment for Democracy; State Department
+topics: USAID Internal Strategy
+what: Comparison in the confirmation briefing: NED's annual budget (separate from the directive), the DRG budget of State's INL bureau, and State DRL's budget, which more than doubled in five years.
+src: DDI-DRG Center Briefing for Samantha Power (Confirmation) :: $300 million annual budget
+
+## Countering Chinese Influence Fund (CCIF)
+amount: $300M
+status: Appropriated (created by Congress, FY 2021)
+kind: U.S. government appropriation
+where: Global
+who: US Congress; Nils Mueller
+topics: Foreign Malign Influence
+when: 2021
+what: Fund created by Congress, flagged as an opportunity for DRG programming.
+src: DDI-DRG Center Briefing for Samantha Power (Confirmation) :: $300M Countering Chinese Influence Fund
+also: Notes - DRG Briefing for Ambassador Power before Confirmation (Feb 2021) :: $300 m
+
+## USAID countering trafficking in persons
+amount: $340M since 2001; C-TIP directive $22M/yr; spending $30–35M
+status: Spent (cumulative) and directive
+kind: USAID program or award
+where: Global
+topics: Migration & Human Smuggling
+what: USAID C-TIP figures: $340 million spent in 88 countries and regions since 2001, against a $22 million-a-year directive, with actual spending of $30–35 million.
+src: DDI-DRG Center Briefing for Samantha Power (Confirmation) :: $340M spent in 88 countries
+
+## E&E investment in media, civil society and MDM work (2021)
+amount: approximately $358 million
+status: Invested (2021; USAID 72%, State 28%)
+kind: U.S. government appropriation
+place: Europe and Eurasia
+where: Europe and Eurasia
+who: USAID Europe & Eurasia Bureau; State Department
+topics: Independent Media; Information Integrity & Resilience
+when: 2021
+src: Response to Administrator's Questions on Disinformation IM (Nov 2022) :: approximately $358 million
+
+## USAID investment in Serbia since 2001
+amount: $935 million
+status: Invested (cumulative)
+kind: USAID program or award
+where: Serbia
+when: 2001 – 2024
+src: Trip Report - Vera Zakem to Serbia and Kosovo (2024) :: invested $935 million
+
+## USAID support to Kosovo over 25 years
+amount: more than $1 billion
+status: Provided (cumulative)
+kind: USAID program or award
+where: Kosovo
+src: Trip Report - Vera Zakem to Serbia and Kosovo (2024) :: more than $1 billion in support
+
+## USAID/Kosovo annual budget
+amount: approximately $30 million
+status: Budgeted (annual)
+kind: USAID budget, request or allocation
+where: Kosovo
+what: USAID/Kosovo, the largest USAID mission in the Balkans.
+src: Trip Report - Vera Zakem to Serbia and Kosovo (2024) :: approximately $30 million
+
+## USAID contribution to We Think Digital Indonesia
+amount: $250k
+status: Planned (cash contribution)
+kind: USAID program or award
+where: Indonesia
+who: USAID Indonesia; Love Frankie; Meta
+topics: Media & Digital Literacy
+what: USAID's planned cash share of the We Think Digital partnership with Love Frankie and Meta.
+src: Email - USAID x Love Frankie x Meta Indonesia (We Think Digital) :: USAID: $250k cash contribution
+
+## Meta contribution to We Think Digital Indonesia
+amount: $250k per year (cash and in-kind)
+status: Planned (exact split TBD)
+kind: Tech platform or private-sector funding
+where: Indonesia
+who: Meta; Facebook; Love Frankie; We Think Digital
+topics: Media & Digital Literacy
+when: Jul 2022 – Jul 2023
+what: Facebook/Meta's matching contribution: $70k cash + $180k in-kind, or $100k cash + $150k in-kind. Meta's letter of intent gives about USD 150K in-kind materials and trainers, USD 30K in ad credits and about USD 70K in funding.
+src: Email - USAID x Love Frankie x Meta Indonesia (We Think Digital) :: FB will each contribute $250k per year
+also: Letter - Meta University Challenge 'We Think Digital' Indonesia (Love Frankie) :: USD 150K
+
+## YouTube funding for the Internews/RDMA concept
+amount: approximately $170K
+status: Agreed in principle (scoped down from about $1 million)
+kind: Tech platform or private-sector funding
+place: Asia
+where: Asia
+who: YouTube; Internews; Joshua Machleder; USAID RDMA
+topics: Platform Engagement; Influencer & Creator Campaigns
+when: Sep 2022
+what: YouTube funding to go directly to Internews, scoped down from Internews' $1 million concept and capped around $170,000 with no NICRA on top. It was meant to leverage a $500,000 USAID activity under INSPIRES as a pilot public-private partnership.
+src: Email - Potential Synergies with YouTube (Scoped-Down Concept, Sept 21) :: approximately $170K
+also: Email - Potential Synergies with YouTube (Internews Budget Questions, Sept 23) :: capped at around $170k
+
+## Facebook ad credits for COVID-19 vaccine information
+amount: more than $30 million
+status: Given (ad credits)
+kind: Tech platform or private-sector funding
+where: Global
+who: Facebook; WhatsApp
+topics: COVID-19 Information; Health Information
+what: Ad credits Facebook gave governments, NGOs and others to reach people with COVID-19 vaccine information.
+src: Concept Note - COVID-19 Vaccine Information via Facebook and WhatsApp :: more than $30 million in ad credits
+
+## Facebook and Merck contribution to the Alliance for Advancing Health Online
+amount: $40M
+status: Contributed
+kind: Tech platform or private-sector funding
+where: Global
+who: Facebook; Alliance for Advancing Health Online
+topics: Health Information
+when: Jun 2021
+src: Email - Alliance for Advancing Health Online (Facebook, June 15) :: contributing $40M
+also: Email - Alliance for Advancing Health Online (Global Health, June 18) :: contributing $40M
+
+## Facebook trusted partner program funding (as recalled)
+amount: $1M
+status: Reported (secondhand, in a chat)
+kind: Tech platform or private-sector funding
+where: Global
+who: Facebook; Joshua Machleder; Lorri Anne Meils; Meta Trusted Partner Program
+topics: Trusted Partner & Flagger Programs
+when: Jan 2021
+what: Chat remark that Facebook "were able to squeeze out $1M for the WHOLE trusted partners program".
+src: Chat - Joshua Machleder and Lorri Anne Meils (Jan 2021) :: squeeze out $1M
+
+## Facebook donations to partners (as recalled)
+amount: $250K
+status: Reported (secondhand, in a chat)
+kind: Tech platform or private-sector funding
+where: Global
+who: Facebook; Joshua Machleder; Lorri Anne Meils
+topics: Trusted Partner & Flagger Programs
+when: Jan 2021
+src: Chat - Joshua Machleder and Lorri Anne Meils (Jan 2021) :: donations of $250K
+
+## Google investment in Moldova cybersecurity and digital literacy
+amount: $1 million
+status: Invested (after a USAID-facilitated introduction)
+kind: Tech platform or private-sector funding
+where: Moldova
+who: Google; USAID Moldova
+topics: Cybersecurity; Media & Digital Literacy
+src: Action Memo - Agency Guidance on Information Integrity and Resilience (Approved, Apr 2024) :: Google investing $1 million
+
+## Google misinformation research and fact-checking funding (Ukraine crisis)
+amount: $10 million (bringing the total to $45 million)
+status: Announced (Google)
+kind: Tech platform or private-sector funding
+where: Ukraine
+who: Google; Joshua Machleder
+topics: Fact-Checking; Research & Monitoring
+when: 29 Mar 2022
+what: New Google funding for region-specific misinformation research and cash grants to fact-checkers and nonprofits, bringing Google's Ukraine-related total to $45 million. USAID's talking points asked how the $10 million would be distributed.
+src: Talking Points and Asks for Google and YouTube (Ukraine Crisis, 2022) :: bringing you to $45 million
+also: Talking Points and Asks for Google and YouTube (Ukraine Crisis, 2022) :: committing an additional $10 million
+
+## Google for Startups Ukraine Support Fund
+amount: $5 million
+status: Announced (Google)
+kind: Tech platform or private-sector funding
+where: Ukraine
+who: Google
+when: 2022
+what: Equity-free cash awards to Ukrainian startups throughout 2022.
+src: Follow-Up Questions for Google - with Google's Answers (May 2022) :: $5 million Google for Startups
+also: Follow-Up Questions for Google (May 2022) :: $5 million Google for Startups
+also: Talking Points and Asks for Google and YouTube (Ukraine Crisis, 2022) :: $5 million Google for Startups
+
+## Private-sector commitments for Central America
+amount: $1 billion
+status: Announced (25 Mar 2024)
+kind: Tech platform or private-sector funding
+place: Central America
+where: Guatemala; Honduras; El Salvador
+who: Kamala Harris; Partnership for Central America; Meta; Mileydi Guilarte
+topics: Platform Engagement; Migration & Human Smuggling
+when: 25 Mar 2024
+what: New private-sector commitments announced by the Vice President under Central America Forward, raised as background for a meeting with Meta.
+src: Briefer - DAA Guilarte Meeting with Meta (Central America) :: $1 billion in new private sector commitments
+
+## GDI ad revenue redirected
+amount: nearly $100M
+status: Reported (GDI claim)
+kind: Tech platform or private-sector funding
+where: Global
+who: Global Disinformation Index; Daniel Rogers
+topics: Advertising & Demonetization
+what: Ad revenue GDI says it and its partners redirected away from disinforming sites.
+src: GDI Presentation by Daniel Rogers to USAID :: nearly $100M worth of ad revenue
+
+## Speaker honorarium for Daniel Rogers
+amount: $1000; under $500
+status: Paid elsewhere ($1,000); proposed (under $500)
+kind: Cost or price reference
+where: United States
+who: Daniel Rogers; Global Disinformation Index
+what: Rogers was paid $1,000 for another presentation; USAID staff suggested offering under $500 for its webinar.
+src: Email - Re- The Next Guest Speaker (Proposing Daniel Rogers) :: paid him $1000
+
+## Ethics cost of a YouTube dinner for the Administrator
+amount: $220 per person
+status: Estimated cost (to be paid by the Administrator under ethics rules)
+kind: Cost or price reference
+where: United States
+who: Samantha Power; Neal Mohan; YouTube; Google
+when: 29 Mar 2023
+src: Email - Invite for Administrator Power- Dinner with Neal Mohan (Mar 2023) :: is $220
+
+## Social listening tool prices
+amount: $9,000–$9,600/year; $39/month; $79/month; $2,000/month per user; $108/month
+status: Price (published or reported)
+kind: Cost or price reference
+where: Global
+topics: Research & Monitoring
+what: Prices of social media monitoring tools reviewed for the GIF harmful speech pilot: Talkwalker's basic plan ($9,000–9,600 a year), a tracker's profile analytics ($39/month) and listening plans ($79/month), NewsWhip (reportedly from $2,000 per user per month), and an essentials package ($108/month). Tableau's plans are USD70, USD42 and USD15 a month.
+src: Harmful Speech Monitoring and Tracking Methodology (GIF Pilot) :: between $9,000 and $9,600/year
+also: Harmful Speech Monitoring and Tracking Methodology (GIF Pilot) :: Tableau Creator (USD70/mo.)
+
+## EU strategic communications budget
+amount: approximately $30 million
+status: Budgeted (EU INTPA central communications budget)
+kind: Other government or donor funding
+place: European Union
+where: Global
+who: European Union; European Commission
+topics: Prebunking & Counter-Messaging; Foreign Malign Influence
+what: The EU's flexible headquarters budget for communications campaigns, cited as dwarfing what USAID has.
+src: FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID :: approximately $30 million
+
+## EU vs USAID communications budget comparison
+amount: €2.5 million; €30 million; €8 million; €100 million (EU) / $0; $299K; ~$1 million; $1 million; $470 million (USAID)
+status: Budgeted (comparison table)
+kind: Table of figures
+where: Nigeria; Kenya
+who: European Union; USAID Bureau for Legislative and Public Affairs
+topics: Prebunking & Counter-Messaging
+when: Oct 2024
+what: Deck comparing the EU and USAID. EU: €2.5 million for polls and media analysis, a €30 million central communications budget, €8 million and €100 million lines for Nigeria. USAID: $0 central spend in host countries apart from the DA's $299,000, about $1 million at LPA, and $1 million and $470 million lines for Kenya/East Africa. The table's row labels are only partly legible.
+src: Presentation - Strategic Communication Campaigns Report (IRC Senior Level Meeting, Oct 2024) :: €2.5 Million
+
+## IFPIM grants pool
+amount: $50 million
+status: Pledged (by democratic governments, philanthropies and tech companies)
+kind: Other government or donor funding
+where: Global
+topics: Independent Media
+when: 2022 – 2023
+src: Talking Points - Vera Zakem for MDM Webinar (Mar 2023) :: reached $50 million
+
+## State Global Engagement Center budget
+amount: $12 million
+status: Budgeted (FY 2022)
+kind: U.S. government appropriation
+where: United States
+who: State Department Global Engagement Center
+topics: Foreign Malign Influence; Interagency Coordination
+when: FY 2022
+src: Action Memo - Request to Establish the Information Resilience Council and Agency Coordinator (Aug 2022) :: FY22 budget of $12 million
+
+## MCC Nepal Compact
+amount: $500 million
+status: Signed 2017 (grant; ratification pending at the time)
+kind: U.S. government appropriation
+where: Nepal
+topics: Foreign Malign Influence
+when: 2017 – 2022
+what: Millennium Challenge Corporation grant for electricity and roads, and a target of disinformation in Nepal.
+src: Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022) :: The planned $500 million MCC Compact
+also: Info Memo - Next Phase of Reputational Communications Campaigns (Nepal, Serbia, Solomon Islands, May 2023) :: $500 million MCC Nepal compact
+
+## Government of Nepal contribution to the MCC compact
+amount: $130 million
+status: Committed (host government)
+kind: Other government or donor funding
+where: Nepal
+what: Nepal's up-front contribution, the largest by any MCC partner country.
+src: Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022) :: committed to contributing $130 million
+
+## Nepal Hydropower Development Project investment
+amount: more than $1.7 billion
+status: Mobilized (new investment)
+kind: USAID program or award
+where: Nepal
+what: New investment a completed USAID project helped mobilize, alongside setting up Nepal's Electricity Regulatory Commission.
+src: Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022) :: mobilized more than $1.7 billion
+
+## GDI research honorarium for country partners
+amount: approximately USD20,000 per partner
+status: Proposed budget (honorarium plus incidental costs)
+kind: Tech platform or private-sector funding
+where: Global
+who: Global Disinformation Index
+topics: Advertising & Demonetization; Research & Monitoring
+what: Honorarium GDI offered each country partner for media market risk assessments.
+src: GDI Call for Country Partners - Media Market Risk Assessments :: approximately USD20,000

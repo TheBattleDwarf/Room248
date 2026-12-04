@@ -14,6 +14,7 @@ pages: 9
 text_extraction: "PDF text layer"
 tags: ["document", "report", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - Kenya ad pilot, digital ad buys (USD 20,000) - Kenya]]", "[[Line Item - Kenya ad pilot, first week of Facebook ads (USD 2,000) - Kenya]]", "[[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya]]", "[[Line Item - Nepal strategic communications campaign (USD 207,638) - Nepal]]", "[[Line Item - Serbia -Connected- campaign (USD 80,000) - Serbia]]"]
 compiled: "2026-12-03"
 social_media: ["[[Facebook]]", "[[Instagram]]", "[[WhatsApp]]", "[[Social Media Use Index]]"]
 ---
@@ -44,6 +45,15 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[WhatsApp]]", "[[Social Media 
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[Instagram|📱 Instagram]], [[WhatsApp|📱 WhatsApp]]
 **Programs, accounts and uses:** [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Kenya ad pilot, digital ad buys (USD 20,000) - Kenya|💲 Kenya ad pilot, digital ad buys]]: \$20,000 · Budgeted, then spent (digital ad buys)
+- [[Line Item - Kenya ad pilot, first week of Facebook ads (USD 2,000) - Kenya|💲 Kenya ad pilot, first week of Facebook ads]]: \$2,000 · Spent (first week of ads)
+- [[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya|💲 Kenya food security digital ad pilot, total budget]]: \$50,000 · Spent (total campaign budget, provided by Washington)
+- [[Line Item - Nepal strategic communications campaign (USD 207,638) - Nepal|💲 Nepal strategic communications campaign]]: \$207,638 (\$83,000 from Washington + \$124,000 from the Mission) · Spent (total cost)
+- [[Line Item - Serbia -Connected- campaign (USD 80,000) - Serbia|💲 Serbia "Connected" campaign]]: \$80,000 · Spent (from USAID/Washington)
 
 ## Original document
 ![[_Sources/PDFs/irc-campaigns-report-ba719867b21f.pdf#height=700]]

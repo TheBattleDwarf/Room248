@@ -14,6 +14,7 @@ pages: 28
 text_extraction: "PDF text layer"
 tags: ["document", "presentation", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - Mission communications budgets ($25,000 or less) (USD 25,000 or less) - Global]]", "[[Line Item - Kenya ad pilot, digital ad buys (USD 20,000) - Kenya]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 media: ["[[Voice of America]]"]
@@ -61,6 +62,12 @@ Other files in this batch that share much of this document's text (drafts, copie
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[Instagram|📱 Instagram]], [[Twitter|📱 Twitter]], [[WhatsApp|📱 WhatsApp]], [[YouTube|📱 YouTube]]
 **Programs, accounts and uses:** [[Georgia Information Integrity Project|📱 Georgia Information Integrity Project]], [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Mission communications budgets ($25,000 or less) (USD 25,000 or less) - Global|💲 Mission communications budgets ($25,000 or less)]]: \$25,000 or less · Reported (Mission survey: 59% have \$25,000 or less)
+- [[Line Item - Kenya ad pilot, digital ad buys (USD 20,000) - Kenya|💲 Kenya ad pilot, digital ad buys]]: \$20,000 · Budgeted, then spent (digital ad buys)
 
 ## Original document
 ![[_Sources/PDFs/ir-council-briefing-12-6-b85c541c29d7.pdf#height=700]]

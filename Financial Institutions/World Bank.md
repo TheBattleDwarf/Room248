@@ -12,6 +12,7 @@ mind_maps: ["[[China Entrepreneur Club AKA China Inc]]", "[[Dominion Software Sy
 reports: ["[[China Entrepreneur Club Member Brochure]]"]
 tags: ["financial-institution", "finance/multilateral-or-development-finance-institution", "map/china-entrepreneur-club", "oig/ukraine-budget-support", "oig/oar-q2-2026", "oig/oar-q3-2026"]
 oig_reports: ["[[9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
+line_items: ["[[Line Item - Direct budget support to Ukraine and the PEACE fund (about USD 30.7 billion) - Ukraine]]", "[[Line Item - Other World Bank channels for Ukraine (USD 2.7 billion) - Ukraine]]", "[[Line Item - Treasury loan to Ukraine and the Financial Intermediary Fund (USD 20 billion loan) - Ukraine]]", "[[Line Item - World Bank administration fees for Ukraine budget support (USD 5 million) - Ukraine]]", "[[Line Item - Zambia G2G audits (BDO Lusaka) (over USD 4 million audited) - Zambia]]", "[[Line Item - Broadband financing gap in Africa (over USD 100 billion) - Africa]]"]
 compiled: "2026-11-29"
 moved_from: "Organizations"
 first_seen: "2021-06-15"
@@ -107,3 +108,13 @@ Each entry shows the number of matches and the first matching passage. Matches u
 - 3 Mar 2026 · [[9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund|🔍 9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund]] — Audit (performance)
 - Jan–Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — Special Inspector General quarterly report to Congress
 - Apr–Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — Special Inspector General quarterly report to Congress
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Direct budget support to Ukraine and the PEACE fund (about USD 30.7 billion) - Ukraine|💲 Direct budget support to Ukraine and the PEACE fund]]: about \$30.7 billion (FY 2022–2024); \$25.9 billion to the PEACE fund · Obligated (Congress appropriated; USAID obligated)
+- [[Line Item - Other World Bank channels for Ukraine (USD 2.7 billion) - Ukraine|💲 Other World Bank channels for Ukraine]]: \$2.7 billion (other trust funds); \$2.1 billion (loan guarantees, unlocking \$18.2 billion) · Contributed
+- [[Line Item - Treasury loan to Ukraine and the Financial Intermediary Fund (USD 20 billion loan) - Ukraine|💲 Treasury loan to Ukraine and the Financial Intermediary Fund]]: \$20 billion loan; \$15 billion to the Financial Intermediary Fund; \$11.4 billion undisbursed · Granted; mostly undisbursed (as of June 2025)
+- [[Line Item - World Bank administration fees for Ukraine budget support (USD 5 million) - Ukraine|💲 World Bank administration fees for Ukraine budget support]]: \$5 million (PEACE, 1%); \$10 million (all three trust funds) · Paid
+- [[Line Item - Zambia G2G audits (BDO Lusaka) (over USD 4 million audited) - Zambia|💲 Zambia G2G audits (BDO Lusaka)]]: over \$4 million audited; almost \$700,000 questioned; \$541,887 (Northern Provincial Health Office) · Questioned (\$154,931 ineligible, \$386,956 unsupported); open
+- [[Line Item - Broadband financing gap in Africa (over USD 100 billion) - Africa|💲 Broadband financing gap in Africa]]: over \$100 billion · Estimated (World Bank)

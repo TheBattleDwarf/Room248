@@ -12,6 +12,7 @@ source_file: "re-usaid-x-lf-x-fb-indonesia-pse-accelerator-platform-discussion-1
 pages: 9
 text_extraction: "PDF text layer + OCR (2 pages)"
 tags: ["document", "email-thread"]
+line_items: ["[[Line Item - USAID contribution to We Think Digital Indonesia (USD 250k) - Indonesia]]", "[[Line Item - Meta contribution to We Think Digital Indonesia (USD 250k per year) - Indonesia]]"]
 compiled: "2026-11-27"
 universities: ["[[University of Notre Dame]]"]
 social_media: ["[[Facebook]]", "[[We Think Digital]]", "[[Social Media Use Index]]"]
@@ -47,6 +48,12 @@ social_media: ["[[Facebook]]", "[[We Think Digital]]", "[[Social Media Use Index
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]]
 **Programs, accounts and uses:** [[We Think Digital|📱 We Think Digital]], [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - USAID contribution to We Think Digital Indonesia (USD 250k) - Indonesia|💲 USAID contribution to We Think Digital Indonesia]]: \$250k · Planned (cash contribution)
+- [[Line Item - Meta contribution to We Think Digital Indonesia (USD 250k per year) - Indonesia|💲 Meta contribution to We Think Digital Indonesia]]: \$250k per year (cash and in-kind) · Planned (exact split TBD)
 
 ## Original document
 ![[_Sources/PDFs/re-usaid-x-lf-x-fb-indonesia-pse-accelerator-platform-discussion-150c5ba33619.pdf#height=700]]

@@ -5,6 +5,7 @@ region: "Europe & Eurasia"
 document_count: 5
 tags: ["country", "europe-eurasia"]
 batch: 2
+line_items: ["[[Line Item - Strengthening Transparency and Accountability through Investigative Reporting (STAIR) (USD 20 million) - Europe and Eurasia]]", "[[Line Item - The Media and Journalism Activity (Azerbaijan) (USD 3.5 million) - Azerbaijan]]"]
 compiled: "2026-12-03"
 ---
 
@@ -47,3 +48,9 @@ compiled: "2026-12-03"
 - [[Research & Monitoring|🟣 Research & Monitoring]] (4)
 - [[Staff & Partner Security|🟣 Staff & Partner Security]] (3)
 - [[Platform Engagement|🟣 Platform Engagement]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Strengthening Transparency and Accountability through Investigative Reporting (STAIR) (USD 20 million) - Europe and Eurasia|💲 Strengthening Transparency and Accountability through Investigative Reporting (STAIR)]]: \$20 million · Awarded
+- [[Line Item - The Media and Journalism Activity (Azerbaijan) (USD 3.5 million) - Azerbaijan|💲 The Media and Journalism Activity (Azerbaijan)]]: \$3.5 million · Awarded

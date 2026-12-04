@@ -6,6 +6,7 @@ document_count: 12
 first_seen: "2021-03-15"
 last_seen: "2024-09-30"
 tags: ["organization", "usaid-unit"]
+line_items: ["[[Line Item - E&E investment in media, civil society and MDM work (2021) (approximately USD 358 million) - Europe and Eurasia]]"]
 compiled: "2026-11-27"
 ---
 
@@ -85,3 +86,8 @@ compiled: "2026-11-27"
 - [[Research & Monitoring|🟣 Research & Monitoring]] (2)
 - [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (1)
 - [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - E&E investment in media, civil society and MDM work (2021) (approximately USD 358 million) - Europe and Eurasia|💲 E&E investment in media, civil society and MDM work (2021)]]: approximately \$358 million · Invested (2021; USAID 72%, State 28%)

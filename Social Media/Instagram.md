@@ -10,6 +10,7 @@ documents: ["[[IFES Working Paper - Social Media, Disinformation and Electoral I
 mind_maps: ["[[China Entrepreneur Club AKA China Inc]]", "[[Solar Winds]]"]
 reports: ["[[SILVER LAKE Outline (Solar Winds Map Export)]]"]
 tags: ["social-media", "social-media/platform", "social-media/social-network"]
+line_items: ["[[Line Item - Kenya ad pilot, digital ad buys (USD 20,000) - Kenya]]", "[[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya]]", "[[Line Item - Serbia -Connected- campaign (USD 80,000) - Serbia]]", "[[Line Item - Kenya ad pilot cost metrics by platform (USD 4,990) - Kenya]]"]
 compiled: "2026-11-29"
 moved_from: "Organizations"
 first_seen: "2021-06-07"
@@ -161,3 +162,11 @@ Each entry shows the number of matches and the first matching passage.
 
 - Dec 2020 · [[SILVER LAKE Outline (Solar Winds Map Export)|📑 SILVER LAKE Outline (Solar Winds Map Export)]] — 1 match
     - *…mpanies since 1972, including Apple, Google, Oracle, Nvidia, GitHub, PayPal, LinkedIn, Stripe, Bird, YouTube, Instagram, Yahoo!, PicsArt, Klarna and WhatsApp. The combined current public market value for these companies is over $…*
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Kenya ad pilot, digital ad buys (USD 20,000) - Kenya|💲 Kenya ad pilot, digital ad buys]]: \$20,000 · Budgeted, then spent (digital ad buys)
+- [[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya|💲 Kenya food security digital ad pilot, total budget]]: \$50,000 · Spent (total campaign budget, provided by Washington)
+- [[Line Item - Serbia -Connected- campaign (USD 80,000) - Serbia|💲 Serbia "Connected" campaign]]: \$80,000 · Spent (from USAID/Washington)
+- [[Line Item - Kenya ad pilot cost metrics by platform (USD 4,990) - Kenya|💲 Kenya ad pilot cost metrics by platform]]: \$4,990; \$4,000; \$2,146; \$3,453.45; \$1,847.62; \$2,598.93 (spend); \$0.001–\$0.96 (unit costs) · Spent (per-platform spend and unit costs)

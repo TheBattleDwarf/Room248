@@ -5,6 +5,7 @@ document_count: 42
 tags: ["topic", "reports/secular-democrats", "reports/chicom-intentions", "reports/cec-report", "reports/biden-cec", "reports/indiana-governor", "oig/oar-q2-2026"]
 reports: ["[[T-REP 002-181220 - Secular Democrats of America and CHICOM Language]]", "[[Report 211220 - Possible CHICOM Intentions in the USA]]", "[[Report 291220 - China Entrepreneur Club]]", "[[T-REP 001-301220 - Biden Family and China Entrepreneur Club Ties]]", "[[T-REP 001-010121 - Indiana Governor, CCP-Tied Donations and China Trip]]"]
 oig_reports: ["[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]"]
+line_items: ["[[Line Item - Iraq elections resilience award (IRI and IFES) (USD 25,400,000) - Iraq]]", "[[Line Item - Counter PRC Influence Fund support for Zambia telecommunications (USD 6 million) - Zambia]]", "[[Line Item - Sahel counter-disinformation learning funding (USD 5-10 million) - Sahel]]", "[[Line Item - IRC strategic communications campaigns, front-office total (USD 299,000) - Kenya, Serbia, Nepal and Solomon Islands]]", "[[Line Item - Countering Chinese Influence Fund (CCIF) (USD 300M) - Global]]", "[[Line Item - MCC Nepal Compact (USD 500 million) - Nepal]]", "[[Line Item - State Global Engagement Center budget (USD 12 million) - United States]]", "[[Line Item - EU strategic communications budget (approximately USD 30 million) - European Union]]", "[[Line Item - Kremlin media operations spending (State estimate) (USD 1.4 billion annually) - Russia]]", "[[Line Item - Russian budget outlays for state media (2022) (USD 1.5 billion) - Russia]]", "[[Line Item - Russian state spending on RT, Rossiya Segodnya and Sputnik (USD 2.88 billion) - Russia]]", "[[Line Item - Alleged donation to the Indiana governor's campaign (USD 5 million) - United States]]"]
 compiled: "2026-11-27"
 ---
 
@@ -121,3 +122,19 @@ compiled: "2026-11-27"
 ## OIG reports
 
 - Jan–Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — Special Inspector General quarterly report to Congress
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Iraq elections resilience award (IRI and IFES) (USD 25,400,000) - Iraq|💲 Iraq elections resilience award (IRI and IFES)]]: USD 25,400,000 · Awarded (part of a larger award)
+- [[Line Item - Counter PRC Influence Fund support for Zambia telecommunications (USD 6 million) - Zambia|💲 Counter PRC Influence Fund support for Zambia telecommunications]]: \$6 million · Obtained (CPIF funding secured for USAID/Zambia)
+- [[Line Item - Sahel counter-disinformation learning funding (USD 5-10 million) - Sahel|💲 Sahel counter-disinformation learning funding]]: \$5-10 million · Awarded (to USAID, February 2024)
+- [[Line Item - IRC strategic communications campaigns, front-office total (USD 299,000) - Kenya, Serbia, Nepal and Solomon Islands|💲 IRC strategic communications campaigns, front-office total]]: \$299,000 · Spent (total front-office investment, 2022–2024)
+- [[Line Item - Countering Chinese Influence Fund (CCIF) (USD 300M) - Global|💲 Countering Chinese Influence Fund (CCIF)]]: \$300M · Appropriated (created by Congress, FY 2021)
+- [[Line Item - MCC Nepal Compact (USD 500 million) - Nepal|💲 MCC Nepal Compact]]: \$500 million · Signed 2017 (grant; ratification pending at the time)
+- [[Line Item - State Global Engagement Center budget (USD 12 million) - United States|💲 State Global Engagement Center budget]]: \$12 million · Budgeted (FY 2022)
+- [[Line Item - EU strategic communications budget (approximately USD 30 million) - European Union|💲 EU strategic communications budget]]: approximately \$30 million · Budgeted (EU INTPA central communications budget)
+- [[Line Item - Kremlin media operations spending (State estimate) (USD 1.4 billion annually) - Russia|💲 Kremlin media operations spending (State estimate)]]: \$1.4 billion annually · Estimated (State Department)
+- [[Line Item - Russian budget outlays for state media (2022) (USD 1.5 billion) - Russia|💲 Russian budget outlays for state media (2022)]]: \$1.5 billion · Reported (tripled in 2022)
+- [[Line Item - Russian state spending on RT, Rossiya Segodnya and Sputnik (USD 2.88 billion) - Russia|💲 Russian state spending on RT, Rossiya Segodnya and Sputnik]]: \$2.88 billion (2021–2025); about \$450 million for 2021 · Planned (Russian government)
+- [[Line Item - Alleged donation to the Indiana governor's campaign (USD 5 million) - United States|💲 Alleged donation to the Indiana governor's campaign]]: US\$5 million · Claimed (threat report; unsupported)

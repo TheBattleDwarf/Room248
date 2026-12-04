@@ -14,6 +14,7 @@ pages: 29
 text_extraction: "PDF text layer + OCR (4 pages)"
 tags: ["document", "briefer", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - Advancing Digital Democracy five-year mechanism (USD 165 million) - Global]]", "[[Line Item - Transform Digital Spaces (TFGBV) (USD 6 million) - Global]]", "[[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions]]", "[[Line Item - Counter PRC Influence Fund support for Zambia telecommunications (USD 6 million) - Zambia]]", "[[Line Item - Mission communications budget range (from a few USD 1,000 to several million dollars) - Global]]", "[[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global]]", "[[Line Item - Targeted private telecommunications investment in Zambia (USD 100 million) - Zambia]]"]
 compiled: "2026-12-03"
 universities: ["[[University of Maryland]]"]
 states: ["[[Washington, D.C.]]"]
@@ -67,6 +68,17 @@ Other files in this batch that share much of this document's text (drafts, copie
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[WhatsApp|📱 WhatsApp]]
 **Programs, accounts and uses:** [[El Kul|📱 El Kul]], [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Advancing Digital Democracy five-year mechanism (USD 165 million) - Global|💲 Advancing Digital Democracy five-year mechanism]]: \$165 million · Planned (in design, expected to start March 2024)
+- [[Line Item - Transform Digital Spaces (TFGBV) (USD 6 million) - Global|💲 Transform Digital Spaces (TFGBV)]]: \$6 million · Implementing (begun); the IIR primer says "will invest up to \$6 million"
+- [[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions|💲 Advancing Digital Democracy field allowances]]: \$12 million · Planned (to be provided on receipt of FY 2022 funding)
+- [[Line Item - Counter PRC Influence Fund support for Zambia telecommunications (USD 6 million) - Zambia|💲 Counter PRC Influence Fund support for Zambia telecommunications]]: \$6 million · Obtained (CPIF funding secured for USAID/Zambia)
+- [[Line Item - Mission communications budget range (from a few USD 1,000 to several million dollars) - Global|💲 Mission communications budget range]]: from a few \$1,000 to several million dollars · Reported range
+- [[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global|💲 Pro-Info (Promoting Information Integrity and Resilience) initiative]]: \$16 million · Planned allocation (up to \$16 million of FY 2023 and FY 2024 funds; later described as pledged and as being invested)
+- [[Line Item - Targeted private telecommunications investment in Zambia (USD 100 million) - Zambia|💲 Targeted private telecommunications investment in Zambia]]: \$100 million · Target (private investment the CPIF funding "aims to attract")
 
 ## Original document
 ![[_Sources/PDFs/2-briefer-aaid-digital-democracy-mission-director-engagement-6-9-23-7982f01a39f4.pdf#height=700]]

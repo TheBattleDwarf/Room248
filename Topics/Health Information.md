@@ -3,6 +3,7 @@ cssclasses: ["type-topic"]
 type: "topic"
 document_count: 6
 tags: ["topic"]
+line_items: ["[[Line Item - Investing in Youth (India) (USD 10-15 million) - India]]", "[[Line Item - Kenya medical supply chain program (USD 549 million) - Kenya]]", "[[Line Item - UNICEF India COVID-19 risk communication and community engagement (USD 2 million) - India]]", "[[Line Item - USAID-Kosovo COVID-19 vaccine disinformation programming (USD 1,000,000) - Kosovo]]", "[[Line Item - Facebook ad credits for COVID-19 vaccine information (more than USD 30 million) - Global]]", "[[Line Item - Facebook and Merck contribution to the Alliance for Advancing Health Online (USD 40M) - Global]]", "[[Line Item - DRC Ebola response funding (USD 13 million) - Democratic Republic of the Congo]]", "[[Line Item - State health programs in Ukraine (USD 217 million) - Ukraine]]", "[[Line Item - Active former USAID awards by sector (USD 23.5 billion health) - Global]]", "[[Line Item - Family planning commodities stored in Belgium (USD 9.7 million) - Belgium]]", "[[Line Item - Cost of vaccine-preventable disease in U.S. adults (USD 9 billion) - United States]]"]
 compiled: "2026-11-27"
 ---
 
@@ -71,3 +72,18 @@ compiled: "2026-11-27"
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
 - [[Research & Monitoring|🟣 Research & Monitoring]] (1)
 - [[Gendered Disinformation|🟣 Gendered Disinformation]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Investing in Youth (India) (USD 10-15 million) - India|💲 Investing in Youth (India)]]: USD 10-15 million · Planned funding (over four years)
+- [[Line Item - Kenya medical supply chain program (USD 549 million) - Kenya|💲 Kenya medical supply chain program]]: \$549 million · Awarded (2021, five years)
+- [[Line Item - UNICEF India COVID-19 risk communication and community engagement (USD 2 million) - India|💲 UNICEF India COVID-19 risk communication and community engagement]]: USD \$ 2 million · Awarded (USG funding)
+- [[Line Item - USAID-Kosovo COVID-19 vaccine disinformation programming (USD 1,000,000) - Kosovo|💲 USAID/Kosovo COVID-19 vaccine disinformation programming]]: \$1,000,000 · Planned ("will program")
+- [[Line Item - Facebook ad credits for COVID-19 vaccine information (more than USD 30 million) - Global|💲 Facebook ad credits for COVID-19 vaccine information]]: more than \$30 million · Given (ad credits)
+- [[Line Item - Facebook and Merck contribution to the Alliance for Advancing Health Online (USD 40M) - Global|💲 Facebook and Merck contribution to the Alliance for Advancing Health Online]]: \$40M · Contributed
+- [[Line Item - DRC Ebola response funding (USD 13 million) - Democratic Republic of the Congo|💲 DRC Ebola response funding]]: \$13 million · Mobilized (State, May 2026)
+- [[Line Item - State health programs in Ukraine (USD 217 million) - Ukraine|💲 State health programs in Ukraine]]: \$217 million (6 programs, Jun 2026; largest \$61 million for TB); \$208.3 million (5 programs, Mar 2026); approximately \$10 million (drugs and commodities) · Active programs
+- [[Line Item - Active former USAID awards by sector (USD 23.5 billion health) - Global|💲 Active former USAID awards by sector]]: \$23.5 billion health (\$18.4 billion HIV/AIDS); \$12.6 billion disaster and humanitarian; \$4.6 billion other · Active (obligated)
+- [[Line Item - Family planning commodities stored in Belgium (USD 9.7 million) - Belgium|💲 Family planning commodities stored in Belgium]]: \$9.7 million (\$8 million unusable; \$1.7 million nearly expired) · Stored, awaiting disposition (OIG finding)
+- [[Line Item - Cost of vaccine-preventable disease in U.S. adults (USD 9 billion) - United States|💲 Cost of vaccine-preventable disease in U.S. adults]]: \$9 billion · Estimated (research)

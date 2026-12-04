@@ -4,6 +4,7 @@ type: "country"
 region: "Asia"
 document_count: 11
 tags: ["country", "asia"]
+line_items: ["[[Line Item - Investing in Youth (India) (USD 10-15 million) - India]]", "[[Line Item - UNICEF India COVID-19 risk communication and community engagement (USD 2 million) - India]]"]
 compiled: "2026-11-27"
 ---
 
@@ -69,3 +70,9 @@ compiled: "2026-11-27"
 
 ## Media based here
 [[Rana Ayyub|📰 Rana Ayyub]], [[The Times of India|📰 The Times of India]], [[The Wire (India)|📰 The Wire (India)]]
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Investing in Youth (India) (USD 10-15 million) - India|💲 Investing in Youth (India)]]: USD 10-15 million · Planned funding (over four years)
+- [[Line Item - UNICEF India COVID-19 risk communication and community engagement (USD 2 million) - India|💲 UNICEF India COVID-19 risk communication and community engagement]]: USD \$ 2 million · Awarded (USG funding)

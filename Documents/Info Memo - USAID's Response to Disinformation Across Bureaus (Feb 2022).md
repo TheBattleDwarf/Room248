@@ -12,6 +12,7 @@ source_file: "3a-im-on-usaids-response-to-disinformation-across-bureaus-february
 pages: 167
 text_extraction: "PDF text layer + OCR (2 pages)"
 tags: ["document", "memo", "map/black-rock"]
+line_items: ["[[Line Item - Central Asia Media Program (MediaCAMP) (USD 15 million) - Central Asia]]", "[[Line Item - Media Program in Ukraine (MPU) (USD 35 million) - Ukraine]]", "[[Line Item - Nepal Hydropower Development Project investment (more than USD 1.7 billion) - Nepal]]", "[[Line Item - OTI Ukraine program funding (USD 5.8 M) - Ukraine]]", "[[Line Item - Strengthening Eurasian News (SEN) (USD 6,500,000) - Eurasia]]", "[[Line Item - Transformation Communications Activity (Ukraine) (USD 24,000,000) - Ukraine]]", "[[Line Item - USAID-Ukraine and OTI obligations for existing media activities (USD 12 million) - Ukraine]]", "[[Line Item - USAID-Ukraine media-related programs (USD 60 million) - Ukraine]]", "[[Line Item - Central Asia counter-disinformation funding (approximately USD 3.9 million) - Central Asia]]", "[[Line Item - MCC Nepal Compact (USD 500 million) - Nepal]]", "[[Line Item - Government of Nepal contribution to the MCC compact (USD 130 million) - Nepal]]", "[[Line Item - Other donors to the Russian Language News Exchange (EUR 1.3 million) - Eurasia]]", "[[Line Item - Costs of internet shutdowns (USD 2.4 billion) - Global]]", "[[Line Item - Global economic cost of disinformation (Prevency) (USD 78 billion per year) - Global]]", "[[Line Item - Kremlin media operations spending (State estimate) (USD 1.4 billion annually) - Russia]]", "[[Line Item - Newspaper advertising revenue losses (about USD 23.8 billion) - Global]]", "[[Line Item - Russian Laundromat (more than USD 20 billion) - Russia]]", "[[Line Item - Russian state spending on RT, Rossiya Segodnya and Sputnik (USD 2.88 billion) - Russia]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[Black Rock]]"]
 universities: ["[[Central European University]]", "[[Columbia University]]", "[[Duke University]]", "[[Harvard University]]", "[[Lagos State University]]", "[[Massachusetts Institute of Technology]]", "[[Stanford University]]", "[[University of Cape Town]]", "[[University of Chicago]]", "[[University of Ghana]]", "[[University of Maryland]]", "[[University of North Carolina]]", "[[University of Notre Dame]]", "[[University of Oregon]]", "[[University of Oxford]]", "[[University of Virginia]]", "[[University of Washington]]", "[[University of the Witwatersrand]]", "[[Yale University]]"]
@@ -59,6 +60,28 @@ social_media: ["[[Discord]]", "[[Facebook]]", "[[Facebook Messenger]]", "[[imo]]
 ## Social media
 **Platforms:** [[Discord|📱 Discord]], [[Facebook|📱 Facebook]], [[Facebook Messenger|📱 Facebook Messenger]], [[imo|📱 imo]], [[Instagram|📱 Instagram]], [[KakaoTalk|📱 KakaoTalk]], [[LINE|📱 LINE]], [[Medium|📱 Medium]], [[Pinterest|📱 Pinterest]], [[Reddit|📱 Reddit]], [[Signal|📱 Signal]], [[Snapchat|📱 Snapchat]], [[Telegram|📱 Telegram]], [[TikTok|📱 TikTok]], [[Twitch|📱 Twitch]], [[Twitter|📱 Twitter]], [[Viber|📱 Viber]], [[WeChat|📱 WeChat]], [[WhatsApp|📱 WhatsApp]], [[YouTube|📱 YouTube]], [[Zalo|📱 Zalo]]
 **Programs, accounts and uses:** [[Anatoly Shariy|📱 Anatoly Shariy]], [[Flower Speech Campaign (Panzagar)|📱 Flower Speech Campaign (Panzagar)]], [[Media Program in Ukraine (MPU)|📱 Media Program in Ukraine (MPU)]], [[Mutya Bautista|📱 Mutya Bautista]], [[Myanmar Military Network|📱 Myanmar Military Network]], [[Twitter Birdwatch|📱 Twitter Birdwatch]], [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Central Asia Media Program (MediaCAMP) (USD 15 million) - Central Asia|💲 Central Asia Media Program (MediaCAMP)]]: \$15 million · Awarded (five-year program)
+- [[Line Item - Media Program in Ukraine (MPU) (USD 35 million) - Ukraine|💲 Media Program in Ukraine (MPU)]]: \$35 million; extended by \$40 million (\$75 million) · Awarded, then extended
+- [[Line Item - Nepal Hydropower Development Project investment (more than USD 1.7 billion) - Nepal|💲 Nepal Hydropower Development Project investment]]: more than \$1.7 billion · Mobilized (new investment)
+- [[Line Item - OTI Ukraine program funding (USD 5.8 M) - Ukraine|💲 OTI Ukraine program funding]]: \$5.8 M (FY21); \$79.8 M (total to date) · Budgeted (FY21 funding and total budget to date)
+- [[Line Item - Strengthening Eurasian News (SEN) (USD 6,500,000) - Eurasia|💲 Strengthening Eurasian News (SEN)]]: \$6,500,000 · Awarded
+- [[Line Item - Transformation Communications Activity (Ukraine) (USD 24,000,000) - Ukraine|💲 Transformation Communications Activity (Ukraine)]]: \$24,000,000 · Projected total investment
+- [[Line Item - USAID-Ukraine and OTI obligations for existing media activities (USD 12 million) - Ukraine|💲 USAID/Ukraine and OTI obligations for existing media activities]]: \$12 million · Obligated
+- [[Line Item - USAID-Ukraine media-related programs (USD 60 million) - Ukraine|💲 USAID/Ukraine media-related programs]]: \$60 million · Reported total
+- [[Line Item - Central Asia counter-disinformation funding (approximately USD 3.9 million) - Central Asia|💲 Central Asia counter-disinformation funding]]: approximately \$3.9 million · Allocated (as of April 2021)
+- [[Line Item - MCC Nepal Compact (USD 500 million) - Nepal|💲 MCC Nepal Compact]]: \$500 million · Signed 2017 (grant; ratification pending at the time)
+- [[Line Item - Government of Nepal contribution to the MCC compact (USD 130 million) - Nepal|💲 Government of Nepal contribution to the MCC compact]]: \$130 million · Committed (host government)
+- [[Line Item - Other donors to the Russian Language News Exchange (EUR 1.3 million) - Eurasia|💲 Other donors to the Russian Language News Exchange]]: €1.3 million; €1 million; €330,000; €250,000; €300,000 · Contributed (other donors)
+- [[Line Item - Costs of internet shutdowns (USD 2.4 billion) - Global|💲 Costs of internet shutdowns]]: \$2.4 billion (2015–16, Brookings); \$8.05 billion (2019) · Estimated (research)
+- [[Line Item - Global economic cost of disinformation (Prevency) (USD 78 billion per year) - Global|💲 Global economic cost of disinformation (Prevency)]]: \$78 billion per year · Estimated (research)
+- [[Line Item - Kremlin media operations spending (State estimate) (USD 1.4 billion annually) - Russia|💲 Kremlin media operations spending (State estimate)]]: \$1.4 billion annually · Estimated (State Department)
+- [[Line Item - Newspaper advertising revenue losses (about USD 23.8 billion) - Global|💲 Newspaper advertising revenue losses]]: about \$23.8 billion; around \$3 billion (local news) · Estimated (research)
+- [[Line Item - Russian Laundromat (more than USD 20 billion) - Russia|💲 Russian Laundromat]]: more than \$20 billion · Reported (OCCRP investigation)
+- [[Line Item - Russian state spending on RT, Rossiya Segodnya and Sputnik (USD 2.88 billion) - Russia|💲 Russian state spending on RT, Rossiya Segodnya and Sputnik]]: \$2.88 billion (2021–2025); about \$450 million for 2021 · Planned (Russian government)
 
 ## Original document
 ![[_Sources/PDFs/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf#height=700]]

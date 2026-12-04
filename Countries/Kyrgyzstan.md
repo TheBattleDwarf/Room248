@@ -4,6 +4,7 @@ type: "country"
 region: "Asia"
 document_count: 4
 tags: ["country", "asia"]
+line_items: ["[[Line Item - Central Asia Media Program (MediaCAMP) (USD 15 million) - Central Asia]]", "[[Line Item - Digital APEX support (Kyrgyz Republic) (USD 60,750.00) - Kyrgyzstan]]", "[[Line Item - Central Asia counter-disinformation funding (approximately USD 3.9 million) - Central Asia]]"]
 compiled: "2026-11-27"
 ---
 
@@ -50,3 +51,10 @@ compiled: "2026-11-27"
 
 ## Social media
 - **Programs, accounts and influencers here:** [[Bitter Truth (Ачуу чындык)|📱 Bitter Truth (Ачуу чындык)]]
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Central Asia Media Program (MediaCAMP) (USD 15 million) - Central Asia|💲 Central Asia Media Program (MediaCAMP)]]: \$15 million · Awarded (five-year program)
+- [[Line Item - Digital APEX support (Kyrgyz Republic) (USD 60,750.00) - Kyrgyzstan|💲 Digital APEX support (Kyrgyz Republic)]]: \$60,750.00 · Funded
+- [[Line Item - Central Asia counter-disinformation funding (approximately USD 3.9 million) - Central Asia|💲 Central Asia counter-disinformation funding]]: approximately \$3.9 million · Allocated (as of April 2021)

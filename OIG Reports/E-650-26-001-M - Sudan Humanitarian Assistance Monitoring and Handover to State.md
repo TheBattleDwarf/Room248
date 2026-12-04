@@ -18,6 +18,7 @@ source_file: "_Sources/OIG Reports/Final Evaluation Report - Sudan USAID Did Not
 pages: 19
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/sudan"]
+line_items: ["[[Line Item - U.S. humanitarian aid to Sudan, 2024 (USD 880.3 million) - Sudan]]", "[[Line Item - Sudan humanitarian awards and monitoring (USD 1.04 billion) - Sudan]]", "[[Line Item - Looting and diversion losses in Sudan (USD 244,000) - Sudan]]"]
 compiled: "2026-11-29"
 ---
 
@@ -69,6 +70,13 @@ Each linked note is tagged `#oig/sudan` and lists this report in its OIG reports
 ## Passing mentions (not tagged)
 - Microsoft (Excel, the format of the tracker)
 - World Food Programme, UN agencies (no vault notes)
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - U.S. humanitarian aid to Sudan, 2024 (USD 880.3 million) - Sudan|💲 U.S. humanitarian aid to Sudan, 2024]]: \$880.3 million (of \$2.05 billion from all donors) · Provided
+- [[Line Item - Sudan humanitarian awards and monitoring (USD 1.04 billion) - Sudan|💲 Sudan humanitarian awards and monitoring]]: \$1.04 billion (monitored awards); nearly \$853 million (31 active awards); \$202 million (5 sampled) · Active (Jan – Jun 2025)
+- [[Line Item - Looting and diversion losses in Sudan (USD 244,000) - Sudan|💲 Looting and diversion losses in Sudan]]: \$244,000; \$62,438; up to \$250,000 (fuel); \$45,000–\$50,000 (seized fuel) · Loss (alleged)
 
 ## Original document
 ![[_Sources/OIG Reports/Final Evaluation Report - Sudan USAID Did Not Continuously Monitor Humanitarian Assistance or Share Unresolved Fraud and Other Allegations and Key Documents with the Department of State -.pdf#height=700]]

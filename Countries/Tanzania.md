@@ -5,6 +5,7 @@ region: "Sub-Saharan Africa"
 document_count: 1
 tags: ["country", "sub-saharan-africa"]
 batch: 2
+line_items: ["[[Line Item - Tanzania Media and Civil Society Strengthening (Boresha Habari) (USD 9.7 million) - Tanzania]]", "[[Line Item - Tanzania GDP per capita (USD 2,455) - Tanzania]]"]
 compiled: "2026-12-03"
 ---
 
@@ -28,3 +29,9 @@ compiled: "2026-12-03"
 - [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (1)
 - [[Independent Media|🟣 Independent Media]] (1)
 - [[Media & Digital Literacy|🟣 Media & Digital Literacy]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Tanzania Media and Civil Society Strengthening (Boresha Habari) (USD 9.7 million) - Tanzania|💲 Tanzania Media and Civil Society Strengthening (Boresha Habari)]]: \$9.7 million · Awarded
+- [[Line Item - Tanzania GDP per capita (USD 2,455) - Tanzania|💲 Tanzania GDP per capita]]: US\$2,455 · Reported

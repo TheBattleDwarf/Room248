@@ -7,6 +7,7 @@ document_count: 2
 first_seen: "2013-04-25"
 last_seen: "2013-04-30"
 tags: ["person"]
+line_items: ["[[Line Item - Belarus Regional Initiative (OTI) (USD 2.1M) - Belarus]]"]
 compiled: "2026-11-27"
 ---
 
@@ -38,3 +39,8 @@ compiled: "2026-11-27"
 - [[Hate Speech & Harmful Speech|🟣 Hate Speech & Harmful Speech]] (2)
 - [[Content Moderation|🟣 Content Moderation]] (1)
 - [[Platform Engagement|🟣 Platform Engagement]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Belarus Regional Initiative (OTI) (USD 2.1M) - Belarus|💲 Belarus Regional Initiative (OTI)]]: \$2.1M · Funded (TI 2021–2022; CCF 2022)

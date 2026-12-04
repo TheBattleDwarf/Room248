@@ -5,6 +5,7 @@ region: "Asia"
 document_count: 2
 tags: ["country", "asia"]
 batch: 2
+line_items: ["[[Line Item - Appen acquisition of Leapforce (U.S. USD 80M) - Australia]]"]
 compiled: "2026-12-03"
 ---
 
@@ -37,3 +38,8 @@ compiled: "2026-12-03"
 
 ## Financial institutions based here
 [[Australian Reinsurance Pool Corporation|🏦 Australian Reinsurance Pool Corporation]], [[Australian Securities Exchange|🏦 Australian Securities Exchange]]
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Appen acquisition of Leapforce (U.S. USD 80M) - Australia|💲 Appen acquisition of Leapforce]]: U.S. \$80M · Reported (corporate acquisition, 2017)

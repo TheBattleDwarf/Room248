@@ -12,6 +12,7 @@ source_file: "chatlog-jmachleder-lmeils-20210124-e0b04097c616.pdf"
 pages: 11
 text_extraction: "PDF text layer"
 tags: ["document", "chat-log"]
+line_items: ["[[Line Item - Facebook donations to partners (as recalled) (USD 250K) - Global]]", "[[Line Item - Facebook trusted partner program funding (as recalled) (USD 1M) - Global]]"]
 compiled: "2026-11-27"
 social_media: ["[[Facebook]]", "[[Twitter]]", "[[Social Media Use Index]]"]
 ---
@@ -40,6 +41,12 @@ social_media: ["[[Facebook]]", "[[Twitter]]", "[[Social Media Use Index]]"]
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[Twitter|📱 Twitter]]
 **Programs, accounts and uses:** [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Facebook donations to partners (as recalled) (USD 250K) - Global|💲 Facebook donations to partners (as recalled)]]: \$250K · Reported (secondhand, in a chat)
+- [[Line Item - Facebook trusted partner program funding (as recalled) (USD 1M) - Global|💲 Facebook trusted partner program funding (as recalled)]]: \$1M · Reported (secondhand, in a chat)
 
 ## Original document
 ![[_Sources/PDFs/chatlog-jmachleder-lmeils-20210124-e0b04097c616.pdf#height=700]]

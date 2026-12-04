@@ -18,6 +18,7 @@ source_file: "_Sources/OIG Reports/Lead_IG_OIR_Q3_Final_Report_0.pdf"
 pages: 32
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/oir-q3-2026"]
+line_items: ["[[Line Item - Foreign Military Financing for Iraq (USD 1.35 billion) - Iraq]]", "[[Line Item - Operation Inherent Resolve funding (approximately USD 15.9 billion enacted) - Iraq and Syria]]", "[[Line Item - State assistance awards in Iraq and Syria (USD 163.06 million) - Iraq and Syria]]", "[[Line Item - State security assistance in Iraq (USD 19 million) - Iraq]]", "[[Line Item - U.S. humanitarian assistance for Syria (USD 187 million) - Syria]]", "[[Line Item - State award tables for Iraq and Syria (Apr–Jun 2026) (USD 0.50M – USD 150.00M per award) - Iraq and Syria]]", "[[Line Item - Lead IG oversight sunset threshold (USD 100,000,000) - Global]]"]
 compiled: "2026-11-29"
 ---
 
@@ -60,6 +61,17 @@ Each linked note is tagged `#oig/oir-q3-2026` and lists this report in its OIG r
 
 ## Passing mentions (not tagged)
 - Syria (no vault note)
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Foreign Military Financing for Iraq (USD 1.35 billion) - Iraq|💲 Foreign Military Financing for Iraq]]: \$1.35 billion (FY 2020–2025); \$109.6 million redirected; \$948.5 million (Mar) / \$973.0 million (Jun 2026) spent · Appropriated and spent
+- [[Line Item - Operation Inherent Resolve funding (approximately USD 15.9 billion enacted) - Iraq and Syria|💲 Operation Inherent Resolve funding]]: approximately \$15.9 billion enacted (FY 2024–2026); \$10.3 billion (Apr 2026) / \$11.1 billion (Jun 2026) obligated; \$50 million CTEF rescission · Enacted and obligated (DoW)
+- [[Line Item - State assistance awards in Iraq and Syria (USD 163.06 million) - Iraq and Syria|💲 State assistance awards in Iraq and Syria]]: \$163.06 million (34 awards, Iraq); \$468.22 million (28 awards, Syria) · Managed (Apr – Jun 2026)
+- [[Line Item - State security assistance in Iraq (USD 19 million) - Iraq|💲 State security assistance in Iraq]]: \$19 million (NADR); \$2.1 million and about \$976,000 (threat reduction); \$2.3 million (border security); \$15 million (weapons destruction) · Allocated or obligated
+- [[Line Item - U.S. humanitarian assistance for Syria (USD 187 million) - Syria|💲 U.S. humanitarian assistance for Syria]]: \$187 million (new, Jan–Mar 2026, including \$33 million to an international organization); \$150 million (Syria Humanitarian Fund); \$4 million (four bridge grants) · Approved or awarded
+- [[Line Item - State award tables for Iraq and Syria (Apr–Jun 2026) (USD 0.50M – USD 150.00M per award) - Iraq and Syria|💲 State award tables for Iraq and Syria (Apr–Jun 2026)]]: \$0.50M – \$150.00M per award · Active awards
+- [[Line Item - Lead IG oversight sunset threshold (USD 100,000,000) - Global|💲 Lead IG oversight sunset threshold]]: \$100,000,000 · Statutory threshold
 
 ## Original document
 ![[_Sources/OIG Reports/Lead_IG_OIR_Q3_Final_Report_0.pdf#height=700]]

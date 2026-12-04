@@ -12,6 +12,7 @@ reports: []
 domains: ["freepressunlimited.org"]
 tags: ["media", "media/journalism-organization"]
 generated_by: "add_media"
+line_items: ["[[Line Item - Strengthening Eurasian News (SEN) (USD 6,500,000) - Eurasia]]"]
 compiled: "2026-11-28"
 ---
 
@@ -37,3 +38,8 @@ Each entry shows the number of matches and the first matching passage. Matches i
     - *…r / Funding Type AEECA AOR / Contacts: Shannon Maguire,  Implementing Partner(s) / POC: Free Press Unlimited Was this standalone or part of a larger award? Standalone Typle of Activity (Primary) Media Development…*
 - 22 Feb 2022 · [[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)|🟠 Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]] — 1 match
     - *…lassified Strengthening Eurasian News (SEN) Duration: 3/2018-3/2023 Amount: \$6,500,000 Implementing Partner: Free Press Unlimited Strengthening Eurasian News (SEN) provides support to the Russian Language News Exchange, a multi-lateral don…*
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Strengthening Eurasian News (SEN) (USD 6,500,000) - Eurasia|💲 Strengthening Eurasian News (SEN)]]: \$6,500,000 · Awarded

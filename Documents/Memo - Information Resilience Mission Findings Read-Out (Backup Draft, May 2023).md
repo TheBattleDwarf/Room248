@@ -14,6 +14,7 @@ pages: 19
 text_extraction: "PDF text layer"
 tags: ["document", "report", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - Georgia Information Integrity Program (GIIP) (USD 7.5 million) - Georgia]]", "[[Line Item - MENA Mission partnership funding gap (USD 500,000) - Middle East and North Africa]]", "[[Line Item - USAID-Moldova public affairs budget (USD 4 million) - Moldova]]", "[[Line Item - USAID-Serbia media monitoring budget (USD 6,000 per year) - Serbia]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 media: ["[[RT]]"]
@@ -59,6 +60,14 @@ Other files in this batch that share much of this document's text (drafts, copie
 
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[Signal|📱 Signal]], [[Telegram|📱 Telegram]], [[TikTok|📱 TikTok]], [[Twitter|📱 Twitter]], [[WhatsApp|📱 WhatsApp]], [[YouTube|📱 YouTube]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Georgia Information Integrity Program (GIIP) (USD 7.5 million) - Georgia|💲 Georgia Information Integrity Program (GIIP)]]: \$7.5 million · Awarded
+- [[Line Item - MENA Mission partnership funding gap (USD 500,000) - Middle East and North Africa|💲 MENA Mission partnership funding gap]]: \$500,000 · Unfunded need (reported by a Mission)
+- [[Line Item - USAID-Moldova public affairs budget (USD 4 million) - Moldova|💲 USAID/Moldova public affairs budget]]: \$4 million · Budgeted (annual)
+- [[Line Item - USAID-Serbia media monitoring budget (USD 6,000 per year) - Serbia|💲 USAID/Serbia media monitoring budget]]: \$6,000 per year · Budgeted (annual)
 
 ## Original document
 ![[_Sources/PDFs/back-up-mdm-report-read-out-docx-converted-f08c517b50cd.pdf#height=700]]

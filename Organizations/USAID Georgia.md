@@ -6,6 +6,7 @@ document_count: 6
 first_seen: "2022-09-19"
 last_seen: "2024-08-16"
 tags: ["organization", "usaid-unit"]
+line_items: ["[[Line Item - Georgia Information Integrity Program (GIIP) (USD 7.5 million) - Georgia]]"]
 compiled: "2026-11-27"
 ---
 
@@ -70,3 +71,8 @@ compiled: "2026-11-27"
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
 - [[Inauthentic Behavior|🟣 Inauthentic Behavior]] (1)
 - [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Georgia Information Integrity Program (GIIP) (USD 7.5 million) - Georgia|💲 Georgia Information Integrity Program (GIIP)]]: \$7.5 million · Awarded

@@ -5,6 +5,7 @@ region: "Latin America & Caribbean"
 document_count: 6
 tags: ["country", "latin-america-caribbean"]
 batch: 2
+line_items: ["[[Line Item - Citizen Voices and Engagement Activity (Peru) (USD 2,346,445.00) - Peru]]", "[[Line Item - CREDIBLE – Voces de la Juventud (USD 5M) - Guatemala, Peru and Dominican Republic]]"]
 compiled: "2026-12-03"
 ---
 
@@ -55,3 +56,9 @@ compiled: "2026-12-03"
 - [[Independent Media|🟣 Independent Media]] (1)
 - [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (1)
 - [[Media & Digital Literacy|🟣 Media & Digital Literacy]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Citizen Voices and Engagement Activity (Peru) (USD 2,346,445.00) - Peru|💲 Citizen Voices and Engagement Activity (Peru)]]: \$2,346,445.00 · Awarded
+- [[Line Item - CREDIBLE – Voces de la Juventud (USD 5M) - Guatemala, Peru and Dominican Republic|💲 CREDIBLE – Voces de la Juventud]]: \$5M · Awarded

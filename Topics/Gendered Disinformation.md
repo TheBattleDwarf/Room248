@@ -3,6 +3,7 @@ cssclasses: ["type-topic"]
 type: "topic"
 document_count: 9
 tags: ["topic"]
+line_items: ["[[Line Item - Transform Digital Spaces (TFGBV) (USD 6 million) - Global]]"]
 compiled: "2026-11-27"
 ---
 
@@ -71,3 +72,8 @@ compiled: "2026-11-27"
 - [[Platform Engagement|🟣 Platform Engagement]] (1)
 - [[Migration & Human Smuggling|🟣 Migration & Human Smuggling]] (1)
 - [[Staff & Partner Security|🟣 Staff & Partner Security]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Transform Digital Spaces (TFGBV) (USD 6 million) - Global|💲 Transform Digital Spaces (TFGBV)]]: \$6 million · Implementing (begun); the IIR primer says "will invest up to \$6 million"

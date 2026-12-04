@@ -12,6 +12,7 @@ source_file: "04-09-24-briefer-for-daa-guilarte-meeting-with-meta-cam-097544194b
 pages: 13
 text_extraction: "PDF text layer"
 tags: ["document", "briefer"]
+line_items: ["[[Line Item - Private-sector commitments for Central America (USD 1 billion) - Central America]]"]
 compiled: "2026-11-27"
 universities: ["[[Ibero-American University]]", "[[London School of Economics]]"]
 states: ["[[Colorado]]", "[[Missouri]]", "[[Washington, D.C.]]"]
@@ -55,6 +56,11 @@ social_media: ["[[CrowdTangle]]", "[[Facebook]]", "[[Instagram]]", "[[WhatsApp]]
 ## Social media
 **Platforms:** [[CrowdTangle|📱 CrowdTangle]], [[Facebook|📱 Facebook]], [[Instagram|📱 Instagram]], [[WhatsApp|📱 WhatsApp]]
 **Programs, accounts and uses:** [[Boost Your Cause|📱 Boost Your Cause]], [[MetaDay|📱 MetaDay]], [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Private-sector commitments for Central America (USD 1 billion) - Central America|💲 Private-sector commitments for Central America]]: \$1 billion · Announced (25 Mar 2024)
 
 ## Original document
 ![[_Sources/PDFs/04-09-24-briefer-for-daa-guilarte-meeting-with-meta-cam-097544194b54.pdf#height=700]]

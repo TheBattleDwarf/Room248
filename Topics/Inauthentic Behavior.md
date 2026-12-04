@@ -3,6 +3,7 @@ cssclasses: ["type-topic"]
 type: "topic"
 document_count: 7
 tags: ["topic"]
+line_items: ["[[Line Item - Keyboard army pay and troll farm budget (USD 10 per day) - Philippines and Russia]]", "[[Line Item - Spending on bot and amplification firms since 2009 (nearly USD 60 million) - Global]]"]
 compiled: "2026-11-27"
 ---
 
@@ -67,3 +68,9 @@ compiled: "2026-11-27"
 - [[Human Rights Defenders & Civic Space|🟣 Human Rights Defenders & Civic Space]] (1)
 - [[Staff & Partner Security|🟣 Staff & Partner Security]] (1)
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Keyboard army pay and troll farm budget (USD 10 per day) - Philippines and Russia|💲 Keyboard army pay and troll farm budget]]: \$10 per day (Philippines); \$400,000 monthly (Internet Research Agency) · Reported (Freedom on the Net 2017)
+- [[Line Item - Spending on bot and amplification firms since 2009 (nearly USD 60 million) - Global|💲 Spending on bot and amplification firms since 2009]]: nearly \$60 million · Reported (research estimate)

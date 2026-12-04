@@ -14,6 +14,7 @@ pages: 3
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - IRC request- global public opinion polling (USD 3 million) - Global]]", "[[Line Item - IRC request- MDM monitoring pilot subcontract (USD 450,000) - Global]]", "[[Line Item - IRC request- reputation management and crisis communications staffing (USD 4 million) - Global]]", "[[Line Item - IRC request- TDY travel for senior engagement (USD 90,000) - Global]]"]
 compiled: "2026-12-03"
 ---
 
@@ -39,6 +40,14 @@ compiled: "2026-12-03"
 
 ## Topics
 [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]], [[Research & Monitoring|🟣 Research & Monitoring]], [[USAID Internal Strategy|🟣 USAID Internal Strategy]], [[Cybersecurity|🟣 Cybersecurity]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - IRC request- global public opinion polling (USD 3 million) - Global|💲 IRC request: global public opinion polling]]: \$3 million · Requested (preliminary discussion document)
+- [[Line Item - IRC request- MDM monitoring pilot subcontract (USD 450,000) - Global|💲 IRC request: MDM monitoring pilot subcontract]]: \$450,000 · Requested (one-time OE)
+- [[Line Item - IRC request- reputation management and crisis communications staffing (USD 4 million) - Global|💲 IRC request: reputation management and crisis communications staffing]]: \$4 million · Requested
+- [[Line Item - IRC request- TDY travel for senior engagement (USD 90,000) - Global|💲 IRC request: TDY travel for senior engagement]]: \$90,000 · Requested (OE)
 
 ## Original document
 ![[_Sources/PDFs/fwd-information-resilience-council-lpa-budget-request-705b506dd702.pdf#height=700]]

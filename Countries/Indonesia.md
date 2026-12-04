@@ -4,6 +4,7 @@ type: "country"
 region: "Asia"
 document_count: 18
 tags: ["country", "asia"]
+line_items: ["[[Line Item - USAID contribution to We Think Digital Indonesia (USD 250k) - Indonesia]]", "[[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions]]", "[[Line Item - Meta contribution to We Think Digital Indonesia (USD 250k per year) - Indonesia]]"]
 compiled: "2026-11-27"
 ---
 
@@ -79,3 +80,10 @@ compiled: "2026-11-27"
 
 ## Social media
 - **Programs, accounts and influencers here:** [[Advancing Media Literacy for New Digital Arrivals|📱 Advancing Media Literacy for New Digital Arrivals]], [[Meta University Challenge (Saring Daring)|📱 Meta University Challenge (Saring Daring)]], [[We Think Digital|📱 We Think Digital]]
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - USAID contribution to We Think Digital Indonesia (USD 250k) - Indonesia|💲 USAID contribution to We Think Digital Indonesia]]: \$250k · Planned (cash contribution)
+- [[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions|💲 Advancing Digital Democracy field allowances]]: \$12 million · Planned (to be provided on receipt of FY 2022 funding)
+- [[Line Item - Meta contribution to We Think Digital Indonesia (USD 250k per year) - Indonesia|💲 Meta contribution to We Think Digital Indonesia]]: \$250k per year (cash and in-kind) · Planned (exact split TBD)

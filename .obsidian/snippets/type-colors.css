@@ -164,3 +164,16 @@
 .nav-folder-title[data-path="OIG Reports"] .nav-folder-title-content { color: #84cc16; font-weight: 600; }
 .nav-file-title[data-path^="OIG Reports/"] { border-left: 3px solid #84cc16; border-radius: 0; }
 .nav-file-title[data-path^="OIG Reports/"] .nav-file-title-content { color: #84cc16; }
+
+/* Line items (pink) */
+.type-line-item { --tc: #ec4899; }
+.type-line-item .inline-title,
+.type-line-item h1, .type-line-item h2, .type-line-item h3,
+.type-line-item .cm-header { color: #ec4899; }
+.type-line-item h1, .type-line-item h2 { border-bottom: 2px solid #ec489955; padding-bottom: 2px; }
+.type-line-item blockquote, .type-line-item .cm-quote { border-left: 4px solid #ec4899; }
+.type-line-item th { background: #ec489922; border-bottom: 2px solid #ec4899; }
+.type-line-item .metadata-container { border-left: 4px solid #ec4899; padding-left: 8px; }
+.nav-folder-title[data-path="Line Items"] .nav-folder-title-content { color: #ec4899; font-weight: 600; }
+.nav-file-title[data-path^="Line Items/"] { border-left: 3px solid #ec4899; border-radius: 0; }
+.nav-file-title[data-path^="Line Items/"] .nav-file-title-content { color: #ec4899; }

@@ -12,6 +12,7 @@ mind_maps: ["[[Dominion Software Systems 7]]", "[[GA VOTE FRAUD Update]]"]
 reports: []
 tags: ["financial-institution", "finance/investment-bank-or-securities-firm"]
 generated_by: "add_financial"
+line_items: ["[[Line Item - Staple Street Capital transfer to UBS Securities (USD 400 million) - Multiple countries]]"]
 compiled: "2026-11-29"
 ---
 
@@ -37,3 +38,8 @@ Each entry shows the number of matches and the first matching passage. Matches u
     - *…Place Strategies), Sequoia, staff and patents (Eric Coomer and others), Tides Foundation office-sharing, and UBS financing. Also covers Dominion/Sequoia deployments abroad, including the 2010 Philippine elections and the c…*
 - [[GA VOTE FRAUD Update|⚪ GA VOTE FRAUD Update]] — 59 matches
     - *…2020 Georgia (US) election: Dominion Voting Systems (servers, 'Kraken', owners, spokespeople, patent holders, UBS financing), Smartmatic and Eric Coomer, Scytl (Amazon), Bluelink (formerly Shadow Inc.), DocuSign/LexisNexis,…*
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Staple Street Capital transfer to UBS Securities (USD 400 million) - Multiple countries|💲 Staple Street Capital transfer to UBS Securities]]: \$400 million (\$400,000,000); \$200,000,000 · Claimed (mind map, citing SEC Form D filings)

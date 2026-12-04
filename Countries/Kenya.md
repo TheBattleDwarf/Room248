@@ -5,6 +5,7 @@ region: "Sub-Saharan Africa"
 document_count: 43
 tags: ["country", "sub-saharan-africa", "oig/inv-22-0646", "oig/nfa-questioned-costs", "oig/nfa-g2g"]
 oig_reports: ["[[Investigative Summary 22-0646 - MCC Senior Executive Failed to Report Robbery and Extortion]]", "[[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]]", "[[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]]"]
+line_items: ["[[Line Item - Kenya medical supply chain program (USD 549 million) - Kenya]]", "[[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions]]", "[[Line Item - IRC strategic communications campaigns, front-office total (USD 299,000) - Kenya, Serbia, Nepal and Solomon Islands]]", "[[Line Item - Kenya ad pilot, digital ad buys (USD 20,000) - Kenya]]", "[[Line Item - Kenya ad pilot, first week of Facebook ads (USD 2,000) - Kenya]]", "[[Line Item - Kenya ad pilot, research and social listening (USD 30,000) - Kenya]]", "[[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya]]", "[[Line Item - Kenyan Prosperity campaign ad buys (USD 5,000) - Kenya]]", "[[Line Item - USAID-Kenya FY 2025 ad campaign allocation (USD 60,000) - Kenya]]", "[[Line Item - Kenya supply chain program audit findings (USD 7.5 million audited) - Kenya]]", "[[Line Item - EU vs USAID communications budget comparison (EUR 2.5 million) - Nigeria and Kenya]]", "[[Line Item - Kenya ad pilot cost metrics by platform (USD 4,990) - Kenya]]", "[[Line Item - Questioned costs by region and country (USD 26.1 million) - Multiple countries]]"]
 compiled: "2026-11-27"
 ---
 
@@ -102,3 +103,20 @@ compiled: "2026-11-27"
 - Jul 2023, file date · [[Investigative Summary 22-0646 - MCC Senior Executive Failed to Report Robbery and Extortion|🔍 Investigative Summary 22-0646 - MCC Senior Executive Failed to Report Robbery and Extortion]] — Investigative summary
 - 24 Aug 2026 · [[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs|🔍 8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]] — Information brief
 - 17 Sep 2026 · [[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards|🔍 8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]] — Information brief
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Kenya medical supply chain program (USD 549 million) - Kenya|💲 Kenya medical supply chain program]]: \$549 million · Awarded (2021, five years)
+- [[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions|💲 Advancing Digital Democracy field allowances]]: \$12 million · Planned (to be provided on receipt of FY 2022 funding)
+- [[Line Item - IRC strategic communications campaigns, front-office total (USD 299,000) - Kenya, Serbia, Nepal and Solomon Islands|💲 IRC strategic communications campaigns, front-office total]]: \$299,000 · Spent (total front-office investment, 2022–2024)
+- [[Line Item - Kenya ad pilot, digital ad buys (USD 20,000) - Kenya|💲 Kenya ad pilot, digital ad buys]]: \$20,000 · Budgeted, then spent (digital ad buys)
+- [[Line Item - Kenya ad pilot, first week of Facebook ads (USD 2,000) - Kenya|💲 Kenya ad pilot, first week of Facebook ads]]: \$2,000 · Spent (first week of ads)
+- [[Line Item - Kenya ad pilot, research and social listening (USD 30,000) - Kenya|💲 Kenya ad pilot, research and social listening]]: \$30,000 · Spent (research, social listening and data analysis)
+- [[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya|💲 Kenya food security digital ad pilot, total budget]]: \$50,000 · Spent (total campaign budget, provided by Washington)
+- [[Line Item - Kenyan Prosperity campaign ad buys (USD 5,000) - Kenya|💲 Kenyan Prosperity campaign ad buys]]: \$5,000 · Spent (five weeks of ad buys)
+- [[Line Item - USAID-Kenya FY 2025 ad campaign allocation (USD 60,000) - Kenya|💲 USAID/Kenya FY 2025 ad campaign allocation]]: \$60,000 · Allocated (Mission funds for FY 2025)
+- [[Line Item - Kenya supply chain program audit findings (USD 7.5 million audited) - Kenya|💲 Kenya supply chain program audit findings]]: \$7.5 million audited; over \$167,000 questioned; approximately \$83,000 recovered; \$2,791 (FY 2025) · Questioned and recovered
+- [[Line Item - EU vs USAID communications budget comparison (EUR 2.5 million) - Nigeria and Kenya|💲 EU vs USAID communications budget comparison]]: €2.5 million; €30 million; €8 million; €100 million (EU) / \$0; \$299K; \~\$1 million; \$1 million; \$470 million (USAID) · Budgeted (comparison table)
+- [[Line Item - Kenya ad pilot cost metrics by platform (USD 4,990) - Kenya|💲 Kenya ad pilot cost metrics by platform]]: \$4,990; \$4,000; \$2,146; \$3,453.45; \$1,847.62; \$2,598.93 (spend); \$0.001–\$0.96 (unit costs) · Spent (per-platform spend and unit costs)
+- [[Line Item - Questioned costs by region and country (USD 26.1 million) - Multiple countries|💲 Questioned costs by region and country]]: \$26.1 million (South and Central Asia); Pakistan \$14,817,898; Egypt \$13,156,227; Afghanistan \$11,205,816; Kenya \$3,882,875; West Bank and Gaza \$1,666,093; Haiti \$938,521 · Questioned

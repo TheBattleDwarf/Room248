@@ -6,6 +6,7 @@ document_count: 5
 first_seen: "2023-01-17"
 last_seen: "2024-03-19"
 tags: ["organization", "other"]
+line_items: ["[[Line Item - Pro-Info estimated cost (OECD contribution line) (USD 32,000) - Global]]"]
 compiled: "2026-11-27"
 ---
 
@@ -68,3 +69,8 @@ compiled: "2026-11-27"
 - [[Artificial Intelligence|🟣 Artificial Intelligence]] (1)
 - [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]] (1)
 - [[Election Integrity|🟣 Election Integrity]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Pro-Info estimated cost (OECD contribution line) (USD 32,000) - Global|💲 Pro-Info estimated cost (OECD contribution line)]]: \$ 32,000 (30,000 Euros) · Estimated cost (FY 2022, State-led objective)

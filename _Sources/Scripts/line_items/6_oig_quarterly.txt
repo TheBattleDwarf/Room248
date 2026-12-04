@@ -1,0 +1,545 @@
+# Line items: Lead IG (Afghanistan, Iraq/Syria) and Special IG (Ukraine) quarterly reports to Congress, 2026.
+
+# ---- Operation Enduring Sentinel (Afghanistan) ----
+
+## Operation Enduring Sentinel funding
+amount: more than $4.2 billion (FY 2025 obligations as first reported); $218.4 million (FY 2026 request); nearly $5.4 billion (obligations reported as of Jul 2026)
+status: Requested and obligated (DoW)
+kind: U.S. government appropriation
+where: Afghanistan
+who: Department of Defense
+when: FY 2024 – FY 2026
+what: The DoW's FY 2026 request was $218.4 million ($172.4 million for the Navy and Marine Corps), but DoW Components reported nearly $5.4 billion in obligations, which the Comptroller says still include costs unrelated to Afghanistan. A table gives FY 2024–2026 funding by service in $ thousands.
+src: Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026 :: requested $218.4 million
+also: Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026 :: nearly $5.4 billion in obligations
+also: Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026 :: $172.4 million
+also: Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026 :: $1,471,947
+
+## Rewards for kidnapped U.S. citizen Paul Overby
+amount: $1 million (DOJ); $5 million (Rewards for Justice)
+status: Offered
+kind: Context figure
+where: Afghanistan
+who: State Department
+when: 2026
+src: Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026 :: $1 million reward
+
+## Fund for the Afghan People
+amount: more than $4.1 billion ($4.146 billion); $3.5 billion (original central bank reserves)
+status: Held (assets as of 31 Mar 2026)
+kind: Other government or donor funding
+where: Afghanistan; Switzerland
+when: 2022 – 2026
+what: Fund set up in 2022 with Switzerland to safeguard $3.5 billion of Afghan central bank reserves for the benefit of Afghans.
+src: Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026 :: Assets of the fund grew to more than $4.1 billion
+also: Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026 :: more than $4.146 billion
+
+## USAGM Afghanistan budget
+amount: $25 million (FY 2026); $3.71 million spent in the quarter; $6 million spent by Mar 2026
+status: Budgeted and spent
+kind: U.S. government appropriation
+where: Afghanistan
+who: U.S. Agency for Global Media
+topics: Independent Media
+when: FY 2026
+src: Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026 :: USAGM expended $3.71 million
+also: Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026 :: The USAGM’s FY 2026 budget for Afghanistan is $25 million
+
+## Afghan education programs
+amount: $50 million (Women's Scholarship Endowment); nearly $20 million (Supporting Student Success in Afghanistan); $3 million (one-time obligation, $4.72 million short)
+status: Funded (the two programs kept after the April 2025 freeze)
+kind: U.S. government appropriation
+where: Afghanistan; Oman
+who: State Department
+when: 2018 – 2028
+what: The two U.S.-funded education programs that continued after aid to Afghanistan was frozen on 4 Apr 2025. In May 2026 State averted the host university's closure with a one-time $3 million obligation.
+src: Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026 :: which has a $50 million endowment
+also: Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026 :: nearly $20 million program
+also: Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026 :: onetime $3 million obligation
+
+## Afghan relocation wind-down funds and repatriation payments
+amount: $490 million / $462 million (unobligated balance); $4,575 per main applicant; $1,145 per extra household member; $381 per member above nine
+status: Unobligated balance; payments offered
+kind: U.S. government appropriation
+where: Afghanistan; Qatar
+who: State Department
+when: 2026
+src: Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026 :: unobligated balance of $490 million
+also: Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026 :: unobligated balance of $462 million
+also: Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026 :: $4,575 for the main applicant
+
+## Afghanistan humanitarian aid shortfall
+amount: $1 billion
+status: Shortfall (as described by Ambassador Waltz)
+kind: Context figure
+where: Afghanistan
+when: Jan – Mar 2026
+src: Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026 :: $1 billion humanitarian aid shortfall
+
+## Lead IG oversight sunset threshold
+amount: $100,000,000
+status: Statutory threshold
+kind: Cost or price reference
+where: Global
+what: Lead IG oversight of an operation ends after the first fiscal year in which appropriations for it fall below $100 million.
+src: Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026 :: less than $100,000,000
+also: Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026 :: less than $100 million
+
+# ---- Operation Inherent Resolve (Iraq and Syria) ----
+also: Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026 :: less than $100 million
+also: Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026 :: less than $100,000,000
+
+## State assistance awards in Iraq and Syria
+amount: $163.06 million (34 awards, Iraq); $468.22 million (28 awards, Syria)
+status: Managed (Apr – Jun 2026)
+kind: U.S. government appropriation
+where: Iraq; Syria
+who: State Department
+when: Apr – Jun 2026
+src: Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026 :: valued at $163.06 million
+
+## Operation Inherent Resolve funding
+amount: approximately $15.9 billion enacted (FY 2024–2026); $10.3 billion (Apr 2026) / $11.1 billion (Jun 2026) obligated; $50 million CTEF rescission
+status: Enacted and obligated (DoW)
+kind: U.S. government appropriation
+where: Iraq; Syria
+who: Department of Defense
+when: FY 2024 – FY 2026
+what: DoW funding for the operation. Tables give CTEF and other lines in $ millions.
+src: Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026 :: $11.1 billion had been obligated
+also: Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026 :: $10.3 billion had been obligated
+also: Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026 :: $50 million rescission
+also: Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026 :: Enacted $212.5
+
+## Foreign Military Financing for Iraq
+amount: $1.35 billion (FY 2020–2025); $109.6 million redirected; $948.5 million (Mar) / $973.0 million (Jun 2026) spent
+status: Appropriated and spent
+kind: U.S. government appropriation
+where: Iraq
+who: State Department
+when: FY 2020 – 2026
+src: Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026 :: $973.0 million (78 percent)
+also: Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026 :: $948.5 million (70 percent)
+
+## State security assistance in Iraq
+amount: $19 million (NADR); $2.1 million and about $976,000 (threat reduction); $2.3 million (border security); $15 million (weapons destruction)
+status: Allocated or obligated
+kind: U.S. government appropriation
+where: Iraq
+who: State Department
+when: Jan – Jun 2026
+src: Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026 :: allocated an additional $19 million
+also: Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026 :: obligating $15 million
+also: Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026 :: approximately $976,000
+
+## U.S. humanitarian assistance for Syria
+amount: $187 million (new, Jan–Mar 2026, including $33 million to an international organization); $150 million (Syria Humanitarian Fund); $4 million (four bridge grants)
+status: Approved or awarded
+kind: U.S. government appropriation
+where: Syria
+who: State Department
+when: 2026
+src: Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026 :: approved $187 million
+also: Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026 :: approved $150 million for the OCHA
+also: Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026 :: pledged $150 million to the Syria Humanitarian Fund
+also: Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026 :: four new grants totaling $4 million
+
+## U.S. contribution to OCHA's humanitarian framework
+amount: $2 billion
+status: Contributed (Dec 2025)
+kind: U.S. government appropriation
+where: Global
+who: State Department
+when: Dec 2025
+src: Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026 :: accompanied by a $2 billion contribution
+
+## Syria humanitarian awards transferred from USAID to State
+amount: $88.1M (LIFE); $153.6M (food security); $64.0M (Al-Amal); $30.2M (northeast Syria health); $12.4M (northern Syria protection); $41.9M (HEARTS); $56.8M (SAFER III); $6.9M (Idlib/Aleppo primary care); $8.3M (Jasmine III); $5.0M (Returning with Hope); $1.25M (Promoting Accountability); $22,545,000 (mine action)
+status: Active awards (period of performance to 2026–2027)
+kind: Table of figures
+where: Syria
+who: State Department
+when: 2023 – 2027
+what: Named awards in the Jan–Mar 2026 report's humanitarian table. Some periods were extended and some amounts increased (e.g. "$5.2 million increased to $8.3 million"). Five USAID programs worth $27 million moved to State on 1 Jul 2025.
+src: Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026 :: Lifesaving Interventions for Emergencies (LIFE) $88.1 million
+also: Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026 :: $153.6 million
+also: Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026 :: Mine Action in Northeast Syria $22,545,000
+also: Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026 :: totaling $27 million, were transferred
+
+## State award tables for Iraq and Syria (Apr–Jun 2026)
+amount: $0.50M – $150.00M per award
+status: Active awards
+kind: Table of figures
+where: Iraq; Syria
+who: State Department
+when: Apr – Jun 2026
+what: Award-by-award tables (amounts in $ millions with periods of performance). Program names did not survive text extraction; use the original PDF.
+src: Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026 :: $150.00 Feb 2026–Dec 2026
+
+## Iraq and Syria program management issues
+amount: $419,000 (equipment pending disposition); $2,501,000 (invoices 30 days past due)
+status: Pending (end of Mar 2026)
+kind: Oversight finding
+where: Iraq; Syria
+who: State Department
+src: Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026 :: Approximately $419,000
+also: Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026 :: totaling $2,501,000
+
+## Commodity storage findings cited in the OIR report
+amount: $4 million (inventory discrepancy); over $900,000 (storage costs for $1.37 million of unused commodities); $2.5 million (at risk)
+status: Oversight finding (USAID OIG audit)
+kind: Oversight finding
+where: Global
+when: Oct 2022 – Jul 2024
+src: Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026 :: over $900,000 in costs to store $1.37 million
+
+## State request to resume presence in Syria
+amount: $20 million; $45.8 million (security)
+status: Requested (FY 2027)
+kind: U.S. government appropriation
+where: Syria
+who: State Department
+when: FY 2027
+src: Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026 :: requested $20 million for a phased resumption
+
+## Iraq context figures
+amount: $252 million (base support contract); $33 billion (Kurdistan Regional Government debt); $9.5B (fiscal gap)
+status: Reported
+kind: Context figure
+where: Iraq
+src: Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026 :: $33 billion in debt
+also: Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026 :: one $252 million contract
+
+# ---- Operation Atlantic Resolve (Ukraine) ----
+
+## U.S. funding for the Ukraine response
+amount: $195.03 billion (Mar 2026) / $196.43 billion (Jun 2026) made available; $177.76B / $180.91B obligated; $116.02B / $121.16B disbursed
+status: Appropriated, obligated and disbursed (cumulative since Feb 2022)
+kind: U.S. government appropriation
+where: Ukraine
+who: US Congress; Department of Defense; State Department
+when: Feb 2022 – Jun 2026
+what: Cumulative funding for Operation Atlantic Resolve and the Ukraine response: $174.19 billion from five supplemental acts (of which $10.59 billion went to other, mainly humanitarian, purposes), regular appropriations ($26.14B, then $26.89B), $1.14 billion from other supplementals, and NATO contributions through PURL. The last Ukraine-specific appropriation was $60.78 billion (24 Apr 2024).
+src: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: approximately $180.91 billion has been obligated
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: At least $177.76 billion had been obligated
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: provided $60.78 billion in funding
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: allocated $163.60 billion
+
+## Ukraine response funding by purpose
+amount: $142.82B (security); $45.69B (governance and development); $4.13B (humanitarian); $3.80B (operations, incl. $68.00M for oversight)
+status: Allocated
+kind: U.S. government appropriation
+where: Ukraine
+who: Department of Defense; State Department
+when: As of Jun 2026
+what: Split of the $196.43 billion (the Jan–Mar report gives $141.43B for security and $45.67B for governance). About $7.68 billion of the funding from the largest accounts went to countries other than Ukraine.
+src: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: $142.82 billion was provided
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: $141.43 billion was allocated
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: including $68.00 million
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: Of the $89.58 billion
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: Of the $55.65 billion
+
+## Status of Ukraine response funds
+amount: $10.02B available; $59.75B obligated not disbursed; $121.16B disbursed; $4.08B expired; $1.42B unassigned (Jun 2026)
+status: Execution status
+kind: U.S. government appropriation
+where: Ukraine
+when: Jun 2026
+what: Funding by stage of execution. The unassigned $1.42 billion (Jan–Mar: $1.43 billion) is mostly USAID ESF and AEECA money whose status is uncertain because data is missing. As of March: $11.91 billion available, $61.74 billion obligated but not disbursed, $116.02 billion disbursed and $3.92 billion expired.
+src: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: An additional $1.42 billion in funding
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: An additional $1.43 billion
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: $11.91 billion that has been appropriated and remains available
+
+## Ukraine response appropriation tables
+amount: $196,431.86M total and account-level lines (in $ millions)
+status: Reported
+kind: Table of figures
+where: Ukraine
+when: Jan – Jun 2026
+what: Tables of appropriations, obligations and disbursements by agency and account (e.g. DoW $135,590.33 million), and FY 2025/2026 amounts (FY 2026: European Deterrence Initiative $3.40 billion, NATO contributions $3.73 billion). Row labels are partly lost in text extraction. Jan–Mar: $5.06 billion (FY 2025) and $6.30 billion (FY 2026) available, of which EDI $3.14 billion and NATO contributions $3.09 billion. State also allocated $15.00 million of the new National Security Investment Programs account to Ukraine.
+src: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: $196,431.86
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: 3,798.97 $195,029.55
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: Only $5.13 billion in FY 2025
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: Only $5.06 billion in FY 2025
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: State allocated $15.00 million
+
+## DoW funding for the Ukraine response
+amount: $135.59 billion (Jun 2026) / $134.21 billion (Mar 2026); $50.76 billion (European Deterrence Initiative and military activity); $45.78 billion (stocks replenishment)
+status: Appropriated
+kind: U.S. government appropriation
+where: Ukraine; Poland
+who: Department of Defense
+when: Feb 2022 – Jun 2026
+what: DoW share of Ukraine funding. A DoW OIG audit found a $38.6 billion backlog of unfunded stocks replenishment needs, since reduced to $38.4 billion. The Jan–Mar report splits the DoW total into $65.90 billion for the Army and $42.74 billion for Defense-wide accounts; the Apr–Jun report gives $32.65 billion in supplemental military support plus $18.45 billion in EDI funds ($51.10 billion).
+src: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: made available $135.59 billion
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: $50.76 billion for increased U.S. military activity
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: reduced to $38.4 billion
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: including $65.90 billion for the Army
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: totaling $51.10 billion
+
+## Presidential Drawdown Authority for Ukraine
+amount: $11.00B (FY 2022); $14.50B (FY 2023); $7.80B (FY 2024); $33.30B total; $4.96B remaining
+status: Authorized (cap)
+kind: U.S. government appropriation
+where: Ukraine
+who: Department of Defense
+when: FY 2022 – 2026
+what: Raised caps on drawing weapons from U.S. stocks for Ukraine (normally $100 million a year worldwide). $4.96 billion remained available as of 30 Jun 2026.
+src: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: providing $33.30 billion in cumulative PDA
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: stood at $4.96 billion
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: decrease from the $5.49 billion
+
+## Ukraine Security Assistance Initiative
+amount: $33.51 billion (appropriated); $19.21 billion (delivered, 57%); $400.00 million (authorized FY 2026, not appropriated)
+status: Appropriated and delivered
+kind: U.S. government appropriation
+where: Ukraine
+who: Department of Defense
+when: Feb 2022 – Aug 2026
+what: $32.31 billion came from the five supplementals and $1.20 billion from regular appropriations; with the $400 million European Capacity Building appropriation (fully allocated to Ukraine in FY 2026) the category totals $33.91 billion.
+src: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: equaled $19.21 billion
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: Congress authorized $400.00 million
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: appropriated $32.31 billion for USAI
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: The European Capacity Building (ECB) appropriation ($400.00 million)
+
+## Foreign Military Financing for Ukraine and the region
+amount: $7.11 billion (total); approximately $4.3 billion (disbursed); $120 million (Poland subsidy); $60 million (Romania subsidy)
+status: Appropriated and disbursed
+kind: U.S. government appropriation
+where: Ukraine; Poland
+who: State Department
+what: The subsidies support more than $15 billion in loans and guarantees for Poland and a $920 million loan for Romania; $80 million for Taiwan is excluded. A table lists FMF by purpose in $ thousands.
+src: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: disbursed approximately $4.3 billion
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: $120 million in FMF grant assistance
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: A portion of the total $7.11 billion
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: for a $920 million FMF loan
+
+## U.S. and allied security assistance commitments to Ukraine
+amount: $67.8 billion / more than $68.2 billion (U.S.); approximately $130 billion (allies and partners)
+status: Committed
+kind: U.S. government appropriation
+where: Ukraine
+who: NATO
+when: Feb 2022 – Jun 2026
+src: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: The United States has committed $67.8 billion
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: more than $68.2 billion
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: approximately $130 billion in security assistance
+
+## NATO contributions through PURL and JUMPSTART
+amount: $4.15B / $4.80B transferred; $6.3B pledged (PURL); $2.8B (JUMPSTART)
+status: Pledged and transferred
+kind: Other government or donor funding
+where: Ukraine; Belgium; Canada; Germany; Netherlands
+who: NATO
+when: Aug 2025 – Jun 2026
+what: Allied money for U.S. weapons for Ukraine. A table lists contributions by country (largest $765,796,743.03; total $4,151,515,848.52 as of March). Of the $4.80 billion received, $2.27 billion went to Ukraine Security Assistance and $2.53 billion to DoW Stocks Replenishment.
+src: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: announced $6.3 billion for the PURL
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: $4,151,515,848.52
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: collectively contributed $2.8 billion
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: Ukraine Security Assistance ($2.27 billion)
+
+## EU support loan to Ukraine
+amount: €90 billion (about $105 billion); €45 billion (about $53 billion) by end-2026
+status: Approved (23 Apr 2026)
+kind: Other government or donor funding
+where: Ukraine
+who: European Union
+when: 2026 – 2027
+src: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: €90 billion (approximately $105 billion)
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: €45 billion (approximately $53 billion)
+
+## Immobilized Russian sovereign assets and the G7 ERA loan
+amount: approximately $300 billion (frozen worldwide); approximately $5 billion (in the U.S.); $50 billion (G7 ERA loan)
+status: Immobilized
+kind: Context figure
+where: Russia; Ukraine
+who: European Union
+src: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: roughly $300 billion in Russian sovereign assets
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: collective $50 billion
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: approximately $300 billion in Russian sovereign assets
+
+## U.S.-Ukraine Reconstruction Investment Fund
+amount: $75.00 million
+status: Invested (DFC seed capital)
+kind: U.S. government appropriation
+where: Ukraine
+who: U.S. International Development Finance Corporation
+when: Sep 2025
+src: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: $75.00 million in seed capital
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: $75.00 million in seed capital
+
+## State non-military assistance programs in Ukraine
+amount: approximately $4 billion (180+ programs, Mar 2026); $3.5 billion (115 programs, Jun 2026)
+status: Active programs (combined award value)
+kind: U.S. government appropriation
+where: Ukraine
+who: State Department
+when: 2026
+src: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: combined total award value of approximately $4 billion
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: combined value of $3.5 billion
+
+## State humanitarian programs in Ukraine
+amount: $1.4 billion (23 programs); $155 million (UN pooled fund); $51.8 million (heating, water and sewage repairs)
+status: Active programs / provided
+kind: U.S. government appropriation
+where: Ukraine
+who: State Department
+when: 2026
+what: Table 15 lists the quarter's largest humanitarian programs ($225.2 million, $155 million, $154 million, $143 million).
+src: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: combined value of $1.4 billion
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: provided $155 million to a UN-managed pooled fund
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: allocated $51.8 million
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: $225.2 million
+
+## State energy programs in Ukraine
+amount: $1 billion (12 programs); $897.3 million (largest program); $75 million (Ukraine Energy Support Fund)
+status: Active programs / contributed
+kind: U.S. government appropriation
+where: Ukraine
+who: State Department
+when: 2026
+src: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: The largest program ($897.3 million)
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: contributed $75 million to this fund
+
+## Terminated USAID Energy Security Project (Ukraine)
+amount: approximately $250 million (remaining); about $37 million (owed to the implementer); approximately $376,000 (interest in the quarter); over $4,000 per day
+status: Unpaid and accruing interest
+kind: Oversight finding
+where: Ukraine
+who: USAID Ukraine; State Department
+when: Jan – Mar 2026
+what: About $250 million remained in the terminated project, and the implementer said it was still owed about $37 million for delivered items. USAID OIG estimated Prompt Payment Act interest of $376,000 in the quarter, over $1 million to date, accruing at more than $4,000 a day.
+src: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: Approximately $250 million remained
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: over $4,000 per day
+
+## State demining programs in Ukraine
+amount: $321 million (8 programs); $247.6 million (largest)
+status: Active programs
+kind: U.S. government appropriation
+where: Ukraine
+who: State Department
+src: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: combined value of $321 million
+
+## State health programs in Ukraine
+amount: $217 million (6 programs, Jun 2026; largest $61 million for TB); $208.3 million (5 programs, Mar 2026); approximately $10 million (drugs and commodities)
+status: Active programs
+kind: U.S. government appropriation
+where: Ukraine
+who: State Department
+topics: Health Information
+src: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: combined value of $217 million
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: combined value of $208.3 million
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: approximately $10 million worth of lifesaving drugs
+
+## Agriculture Growing Rural Opportunities (AGRO), Ukraine
+amount: $205 million (program); nearly $2.7 billion (estimated economic impact); $48 million (U.S. equipment exports)
+status: Active program / estimated impact
+kind: U.S. government appropriation
+where: Ukraine
+who: State Department
+src: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: $205 million Agriculture Growing Rural Opportunities (AGRO) program has increased
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: valued at $205 million
+
+## State war crimes accountability programs in Ukraine
+amount: $93 million (18 programs); $22 million / $21 million (Atrocity Crimes Advisory Group)
+status: Active programs
+kind: U.S. government appropriation
+where: Ukraine
+who: State Department; European Union
+topics: Atrocity Prevention
+src: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: combined value of $93 million
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: valued at $21 million
+
+## State public affairs programs in Ukraine (Learn to Discern)
+amount: $22.3 million (13 programs); $7 million (Learn to Discern in Education)
+status: Active programs
+kind: U.S. government appropriation
+where: Ukraine
+who: State Department; IREX
+topics: Media & Digital Literacy; Prebunking & Counter-Messaging
+when: Apr – Jun 2026
+what: The largest program aims to strengthen Ukrainian educators' "resilience to adversarial, anti-American and anti-Ukrainian propaganda" and enrolled more than 2,000 teachers in a new cohort.
+src: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: Learn to Discern in Education program, valued at $7 million
+
+## Other State programs in Ukraine (nonproliferation, anti-corruption, border, trafficking, children)
+amount: $22 million (nonproliferation, 3 × $5 million); $2.7 million (anti-corruption; $2.5 million DOJ legal adviser); $40 million (border guard equipment); $5 million (anti-trafficking; one $2 million program); $25 million (return of transferred children)
+status: Active programs / announced
+kind: U.S. government appropriation
+where: Ukraine
+who: State Department
+src: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: combined value of $22 million
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: combined value of $2.7 million
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: valued at $40 million
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: new $25 million program
+
+## Corruption cases investigated in Ukraine
+amount: $120 million (UAS procurement scheme); $1.3 billion (arms deal); over $23.7 million and about $18 million (arbitration awards); $100 million (Energoatom); $750,000; $220,000; $7.5 million; $68,000; $100,000; at least $77 million; $683,950
+status: Under investigation / alleged
+kind: Fraud, settlement or recovery
+where: Ukraine
+when: Jan – Mar 2026
+what: Cases from NABU, the Prosecutor General and U.S. partners: a drone procurement scheme, an international arms deal, the Energoatom scandal, embezzlement of agricultural products and fuel, bribes in the border service and security service, money laundering, and at least $77 million embezzled or lost in defense procurement.
+src: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: $120 million UAS procurement scheme
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: $100 million corruption scandal at Energoatom
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: at least $77 million identified
+
+## Oversight results in Ukraine
+amount: $103,500 (civil settlement); $4.5 billion (Army contracts reviewed); $439.3 million (services without assurance); $3.78 billion (HHS refugee funds)
+status: Oversight finding
+kind: Oversight finding
+where: Ukraine; United States
+when: 2026
+src: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: civil settlement for $103,500
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: $439.3 million in services
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: HHS received $3.78 billion
+
+## U.S. Army Europe and Africa costs
+amount: $364.6 million (reprogrammed); approximately $180 million a year (unfunded V Corps request); approximately $14 million a year (savings from closures); $29.1 million (materiel stock for Ukraine)
+status: Reprogrammed / requested / estimated
+kind: U.S. government appropriation
+where: Ukraine; Poland; Slovakia; Hungary
+who: Department of Defense
+when: 2026
+src: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: re-programmed $364.6 million
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: managing $29.1 million worth of materiel
+
+## Ukraine and Russia economic context
+amount: $250 million a day (added Russian oil revenue); $67 billion revenue vs $114 billion spending needs (Ukraine 2026); about $90 billion (agriculture damage and losses); $2.3 billion (UN appeal); $1.4 million (food lost in WFP warehouse strike); about $15,000 (drone interceptor)
+status: Reported / estimated
+kind: Context figure
+where: Ukraine; Russia
+when: 2026
+src: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: an additional $250 million per day
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: projected $114 billion in spending needs
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: approximately $90 billion in combined damage
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: approximately $1.4 million worth of food assistance
+
+## UK funding for a possible Ukraine deployment
+amount: $270 Million
+status: Allocated (UK, per Reuters)
+kind: Other government or donor funding
+where: United Kingdom; Ukraine
+when: Jan 2026
+src: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: $270 Million
+
+## State award tables for Iraq and Syria (Jan–Mar 2026)
+amount: $250,000.00 – $5,114,355.00 (Iraq awards); $1.25M – $153.6M (Syria awards); $5.2 million increased to $8.3 million; $3.7 million increased to $6.7 million
+status: Active awards (obligated totals)
+kind: Table of figures
+where: Iraq; Syria
+who: State Department
+when: Jan – Mar 2026
+what: Award tables in the Jan–Mar report: Iraq awards with obligated totals (largest $5,114,355.00), and Syria humanitarian and stabilization awards, some "inclusive of foreign donor funding" ($22.1M, $26.9M, $25.1M) and one paused when al-Hol closed ($2.9M). Most program names are lost in text extraction; the named Syria awards have their own line item.
+src: Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026 :: $5,114,355.00
+also: Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026 :: $5.2 million increased to $8.3 million
+
+## State non-military assistance in Ukraine by sector (table)
+amount: $3,546 million total; $1,366 million (humanitarian) down to $3 million
+status: Active programs (combined value by sector, Apr–Jun 2026)
+kind: Table of figures
+where: Ukraine
+who: State Department
+when: Apr – Jun 2026
+what: Table of State's non-military programs in Ukraine by sector and number of programs, in $ millions: humanitarian $1,366, then $1,011, $321, $227, $217, $205, $93, $59, $22 and $3, totalling $3,546 million. Matching sector lines in the text: energy $1 billion, demining $321 million, health $217 million, agriculture $205 million, war crimes $93 million, nonproliferation $22 million.
+src: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: $1,366
+

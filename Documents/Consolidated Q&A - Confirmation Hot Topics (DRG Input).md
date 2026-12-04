@@ -12,6 +12,7 @@ source_file: "consolidated-q-a-a8cbdb8346b0.pdf"
 pages: 14
 text_extraction: "OCR"
 tags: ["document", "talking-points"]
+line_items: ["[[Line Item - Northern Triangle assistance, FY 2013–2018 (about USD 2.4 billion) - Northern Triangle]]"]
 compiled: "2026-11-27"
 states: ["[[Washington, D.C.]]"]
 social_media: ["[[Facebook]]"]
@@ -46,6 +47,11 @@ social_media: ["[[Facebook]]"]
 
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Northern Triangle assistance, FY 2013–2018 (about USD 2.4 billion) - Northern Triangle|💲 Northern Triangle assistance, FY 2013–2018]]: about \$2.4 billion · Allocated (State, DOD, USDA and USAID)
 
 ## Original document
 ![[_Sources/PDFs/consolidated-q-a-a8cbdb8346b0.pdf#height=700]]

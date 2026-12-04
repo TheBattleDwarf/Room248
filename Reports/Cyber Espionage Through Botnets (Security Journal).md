@@ -17,6 +17,7 @@ source_file: "Reports/Cyber Espionage Through Botnets.pdf"
 pages: 21
 text_extraction: "PDF text layer"
 tags: ["reports", "reports/botnets"]
+line_items: ["[[Line Item - Cybercrime service prices (USD 0.50–USD 2.000) - Global]]"]
 compiled: "2026-11-28"
 states: ["[[Illinois]]", "[[Maryland]]", "[[Washington, D.C.]]"]
 ---
@@ -75,6 +76,11 @@ Each linked note is tagged `#reports/botnets` and lists this report in its Repor
 
 ## U.S. states
 [[Illinois|🗽 Illinois]], [[Maryland|🗽 Maryland]], [[Washington, D.C.|🗽 Washington, D.C.]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Cybercrime service prices (USD 0.50–USD 2.000) - Global|💲 Cybercrime service prices]]: US\$0.50–US\$2.000 (servers); US\$30–US\$70 per day and US\$1.200 per month (DDoS); US\$10 per million emails; US\$200 for 2,000 bots · Price (Trend Micro 2012, cited)
 
 ## Original document
 ![[Reports/Cyber Espionage Through Botnets.pdf#height=700]]

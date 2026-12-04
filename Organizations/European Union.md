@@ -7,6 +7,7 @@ first_seen: "2022-04-26"
 last_seen: "2024-01"
 tags: ["organization", "other", "oig/oar-q2-2026", "oig/oar-q3-2026"]
 oig_reports: ["[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
+line_items: ["[[Line Item - State war crimes accountability programs in Ukraine (USD 93 million) - Ukraine]]", "[[Line Item - EU strategic communications budget (approximately USD 30 million) - European Union]]", "[[Line Item - EU support loan to Ukraine (EUR 90 billion) - Ukraine]]", "[[Line Item - EU vs USAID communications budget comparison (EUR 2.5 million) - Nigeria and Kenya]]", "[[Line Item - Immobilized Russian sovereign assets and the G7 ERA loan (approximately USD 300 billion) - Russia and Ukraine]]"]
 compiled: "2026-11-27"
 ---
 
@@ -85,3 +86,12 @@ compiled: "2026-11-27"
 
 - Jan–Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — Special Inspector General quarterly report to Congress
 - Apr–Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — Special Inspector General quarterly report to Congress
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - State war crimes accountability programs in Ukraine (USD 93 million) - Ukraine|💲 State war crimes accountability programs in Ukraine]]: \$93 million (18 programs); \$22 million / \$21 million (Atrocity Crimes Advisory Group) · Active programs
+- [[Line Item - EU strategic communications budget (approximately USD 30 million) - European Union|💲 EU strategic communications budget]]: approximately \$30 million · Budgeted (EU INTPA central communications budget)
+- [[Line Item - EU support loan to Ukraine (EUR 90 billion) - Ukraine|💲 EU support loan to Ukraine]]: €90 billion (about \$105 billion); €45 billion (about \$53 billion) by end-2026 · Approved (23 Apr 2026)
+- [[Line Item - EU vs USAID communications budget comparison (EUR 2.5 million) - Nigeria and Kenya|💲 EU vs USAID communications budget comparison]]: €2.5 million; €30 million; €8 million; €100 million (EU) / \$0; \$299K; \~\$1 million; \$1 million; \$470 million (USAID) · Budgeted (comparison table)
+- [[Line Item - Immobilized Russian sovereign assets and the G7 ERA loan (approximately USD 300 billion) - Russia and Ukraine|💲 Immobilized Russian sovereign assets and the G7 ERA loan]]: approximately \$300 billion (frozen worldwide); approximately \$5 billion (in the U.S.); \$50 billion (G7 ERA loan) · Immobilized

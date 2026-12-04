@@ -4,6 +4,7 @@ type: "country"
 region: "Europe & Eurasia"
 document_count: 3
 tags: ["country", "europe-eurasia"]
+line_items: ["[[Line Item - U.S. Army Europe and Africa costs (USD 364.6 million) - Multiple countries]]"]
 compiled: "2026-11-27"
 ---
 
@@ -50,3 +51,8 @@ compiled: "2026-11-27"
 - [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]] (1)
 - [[Election Integrity|🟣 Election Integrity]] (1)
 - [[Content Moderation|🟣 Content Moderation]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - U.S. Army Europe and Africa costs (USD 364.6 million) - Multiple countries|💲 U.S. Army Europe and Africa costs]]: \$364.6 million (reprogrammed); approximately \$180 million a year (unfunded V Corps request); approximately \$14 million a year (savings from closures); \$29.1 million (materiel stock for Ukraine) · Reprogrammed / requested / estimated

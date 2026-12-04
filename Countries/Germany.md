@@ -6,6 +6,7 @@ document_count: 3
 tags: ["country", "europe-eurasia", "map/ga-vote-fraud", "reports/botnets", "oig/oar-q2-2026", "oig/oar-q3-2026"]
 reports: ["[[Cyber Espionage Through Botnets (Security Journal)]]"]
 oig_reports: ["[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
+line_items: ["[[Line Item - NATO contributions through PURL and JUMPSTART (USD 4.15B - USD 4.80B transferred) - Multiple countries]]", "[[Line Item - Hate speech fines and political ad disclosure threshold (EUR 50 million) - Germany and United States]]", "[[Line Item - Fosun Pharma deal with BioNTech (USD 85 million upfront) - China and Germany]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[GA VOTE FRAUD Update]]"]
 ---
@@ -68,3 +69,10 @@ mind_maps: ["[[GA VOTE FRAUD Update]]"]
 
 - Jan–Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — Special Inspector General quarterly report to Congress
 - Apr–Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — Special Inspector General quarterly report to Congress
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - NATO contributions through PURL and JUMPSTART (USD 4.15B - USD 4.80B transferred) - Multiple countries|💲 NATO contributions through PURL and JUMPSTART]]: \$4.15B / \$4.80B transferred; \$6.3B pledged (PURL); \$2.8B (JUMPSTART) · Pledged and transferred
+- [[Line Item - Hate speech fines and political ad disclosure threshold (EUR 50 million) - Germany and United States|💲 Hate speech fines and political ad disclosure threshold]]: €50 million; \$500 · Legal provision (proposed or enacted)
+- [[Line Item - Fosun Pharma deal with BioNTech (USD 85 million upfront) - China and Germany|💲 Fosun Pharma deal with BioNTech]]: \$85 million upfront; \$50 million (0.7% stake) · Reported (corporate deal)

@@ -5,6 +5,7 @@ region: "Latin America & Caribbean"
 document_count: 4
 tags: ["country", "latin-america-caribbean", "map/china-entrepreneur-club", "map/solarwinds", "reports/silver-lake"]
 reports: ["[[SILVER LAKE Outline (Solar Winds Map Export)]]"]
+line_items: ["[[Line Item - OTI information integrity funding request (USD 10M USD) - Five OTI countries]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[China Entrepreneur Club AKA China Inc]]", "[[Solar Winds]]"]
 ---
@@ -61,3 +62,8 @@ mind_maps: ["[[China Entrepreneur Club AKA China Inc]]", "[[Solar Winds]]"]
 ## Reports
 
 - Dec 2020 · [[SILVER LAKE Outline (Solar Winds Map Export)|📑 SILVER LAKE Outline (Solar Winds Map Export)]] — Mind map outline (PDF export)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - OTI information integrity funding request (USD 10M USD) - Five OTI countries|💲 OTI information integrity funding request]]: \$10M USD · Requested (internal draft justification)

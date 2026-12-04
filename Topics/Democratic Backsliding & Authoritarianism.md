@@ -3,6 +3,7 @@ cssclasses: ["type-topic"]
 type: "topic"
 document_count: 16
 tags: ["topic"]
+line_items: ["[[Line Item - Chinese lending worldwide, 1947–2017 (USD 1.5 trillion) - China]]", "[[Line Item - Chinese loans to Nigeria (USD 3.121 billion) - Nigeria and China]]", "[[Line Item - Montenegro Belt and Road highway (USD 1 billion) - Montenegro]]"]
 compiled: "2026-11-27"
 ---
 
@@ -81,3 +82,10 @@ compiled: "2026-11-27"
 - [[Digital Democracy|🟣 Digital Democracy]] (2)
 - [[Research & Monitoring|🟣 Research & Monitoring]] (2)
 - [[Platform Engagement|🟣 Platform Engagement]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Chinese lending worldwide, 1947–2017 (USD 1.5 trillion) - China|💲 Chinese lending worldwide, 1947–2017]]: \$1.5 trillion · Reported (research data set)
+- [[Line Item - Chinese loans to Nigeria (USD 3.121 billion) - Nigeria and China|💲 Chinese loans to Nigeria]]: US\$3.121 billion (of US\$27.67 billion external debt) · Reported (as of 31 Mar 2020)
+- [[Line Item - Montenegro Belt and Road highway (USD 1 billion) - Montenegro|💲 Montenegro Belt and Road highway]]: \$1 billion · Reported cost

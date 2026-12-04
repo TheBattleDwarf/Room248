@@ -14,6 +14,7 @@ pages: 28
 text_extraction: "PDF text layer"
 tags: ["document", "briefer", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - USAID information integrity programs in over 40 countries (approximately USD 150 million) - Global]]", "[[Line Item - USAID-Kosovo COVID-19 vaccine disinformation programming (USD 1,000,000) - Kosovo]]"]
 compiled: "2026-12-03"
 universities: ["[[Harvard University]]", "[[University of Notre Dame]]", "[[University of Oxford]]"]
 states: ["[[Washington, D.C.]]"]
@@ -55,6 +56,12 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[Twitter]]", "[[Georgia Inform
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[Instagram|📱 Instagram]], [[Twitter|📱 Twitter]]
 **Programs, accounts and uses:** [[Georgia Information Integrity Project|📱 Georgia Information Integrity Project]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - USAID information integrity programs in over 40 countries (approximately USD 150 million) - Global|💲 USAID information integrity programs in over 40 countries]]: approximately \$150 million · Reported (approximate total)
+- [[Line Item - USAID-Kosovo COVID-19 vaccine disinformation programming (USD 1,000,000) - Kosovo|💲 USAID/Kosovo COVID-19 vaccine disinformation programming]]: \$1,000,000 · Planned ("will program")
 
 ## Original document
 ![[_Sources/PDFs/da-aid-dc-on-usg-efforts-to-counter-information-manipulation-867d54b42c5e.pdf#height=700]]

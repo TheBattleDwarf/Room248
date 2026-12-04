@@ -12,6 +12,7 @@ mind_maps: ["[[China Entrepreneur Club AKA China Inc]]", "[[Solar Winds]]"]
 reports: ["[[SILVER LAKE Outline (Solar Winds Map Export)]]"]
 tags: ["financial-institution", "finance/investment-bank-or-securities-firm"]
 generated_by: "add_financial"
+line_items: ["[[Line Item - Mengniu Dairy investment (USD 26m) - China]]"]
 compiled: "2026-11-29"
 ---
 
@@ -42,3 +43,8 @@ Each entry shows the number of matches and the first matching passage. Matches u
 
 - Dec 2020 · [[SILVER LAKE Outline (Solar Winds Map Export)|📑 SILVER LAKE Outline (Solar Winds Map Export)]] — 8 matches
     - *…. Durban currently serves on the Business Council and Business Roundtable. Prior to Silver Lake, he worked in Morgan Stanley's Investment Banking Division. Mr. Durban graduated from Georgetown University with a B.S.B.A. in Finance. \…*
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Mengniu Dairy investment (USD 26m) - China|💲 Mengniu Dairy investment]]: US\$26m (32% stake) · Reported (2002 investment)

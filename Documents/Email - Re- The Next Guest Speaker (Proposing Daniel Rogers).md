@@ -12,6 +12,7 @@ source_file: "re-the-next-guest-speaker-cde738392940.pdf"
 pages: 3
 text_extraction: "PDF text layer + OCR (2 pages)"
 tags: ["document", "email-thread"]
+line_items: ["[[Line Item - Speaker honorarium for Daniel Rogers (USD 1000) - United States]]"]
 compiled: "2026-11-27"
 universities: ["[[Johns Hopkins University]]", "[[New York University]]"]
 states: ["[[Washington, D.C.]]"]
@@ -43,6 +44,11 @@ states: ["[[Washington, D.C.]]"]
 
 ## U.S. states
 [[Washington, D.C.|🗽 Washington, D.C.]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Speaker honorarium for Daniel Rogers (USD 1000) - United States|💲 Speaker honorarium for Daniel Rogers]]: \$1000; under \$500 · Paid elsewhere (\$1,000); proposed (under \$500)
 
 ## Original document
 ![[_Sources/PDFs/re-the-next-guest-speaker-cde738392940.pdf#height=700]]

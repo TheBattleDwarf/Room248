@@ -12,6 +12,7 @@ mind_maps: ["[[Dominion Software Systems 7]]", "[[GA VOTE FRAUD Update]]"]
 reports: []
 tags: ["financial-institution", "finance/investment-bank-or-securities-firm"]
 generated_by: "add_financial"
+line_items: ["[[Line Item - Staple Street Capital transfer to UBS Securities (USD 400 million) - Multiple countries]]"]
 compiled: "2026-11-29"
 ---
 
@@ -36,3 +37,8 @@ Each entry shows the number of matches and the first matching passage. Matches u
     - *…ed SEC Form D offerings and sales amount of $400,000,000 with the Sales Compensation Recipient identified as UBS Securities,” states the investigation, which also notes that another payment of $200,000,000 was received in December 2…*
 - [[GA VOTE FRAUD Update|⚪ GA VOTE FRAUD Update]] — 16 matches
     - *…ed SEC Form D offerings and sales amount of $400,000,000 with the Sales Compensation Recipient identified as UBS Securities,” states the investigation, which also notes that another payment of $200,000,000 was received in December 2…*
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Staple Street Capital transfer to UBS Securities (USD 400 million) - Multiple countries|💲 Staple Street Capital transfer to UBS Securities]]: \$400 million (\$400,000,000); \$200,000,000 · Claimed (mind map, citing SEC Form D filings)

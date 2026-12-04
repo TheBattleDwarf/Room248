@@ -14,6 +14,7 @@ pages: 34
 text_extraction: "PDF text layer + OCR (4 pages)"
 tags: ["document", "memo", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - Advancing Digital Democracy five-year mechanism (USD 165 million) - Global]]", "[[Line Item - Transform Digital Spaces (TFGBV) (USD 6 million) - Global]]", "[[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions]]", "[[Line Item - Counter PRC Influence Fund support for Zambia telecommunications (USD 6 million) - Zambia]]", "[[Line Item - IRC OE and program funding request, total (USD 10,040,000) - Global]]", "[[Line Item - IRC request- communications training for all staff (USD 1.5 million) - Global]]", "[[Line Item - IRC request- counter-MDM technology development (USD 1 million) - Global]]", "[[Line Item - IRC request- global public opinion polling (USD 3 million) - Global]]", "[[Line Item - IRC request- MDM monitoring pilot subcontract (USD 450,000) - Global]]", "[[Line Item - IRC request- reputation management and crisis communications staffing (USD 4 million) - Global]]", "[[Line Item - IRC request- TDY travel for senior engagement (USD 90,000) - Global]]", "[[Line Item - Mission communications budget range (from a few USD 1,000 to several million dollars) - Global]]", "[[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global]]", "[[Line Item - Targeted private telecommunications investment in Zambia (USD 100 million) - Zambia]]", "[[Line Item - Russian budget outlays for state media (2022) (USD 1.5 billion) - Russia]]", "[[Line Item - Spending on bot and amplification firms since 2009 (nearly USD 60 million) - Global]]"]
 compiled: "2026-12-03"
 universities: ["[[University of Cambridge]]", "[[University of Maryland]]", "[[University of Notre Dame]]"]
 states: ["[[Washington, D.C.]]"]
@@ -69,6 +70,26 @@ Other files in this batch that share much of this document's text (drafts, copie
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[TikTok|📱 TikTok]], [[WhatsApp|📱 WhatsApp]]
 **Programs, accounts and uses:** [[El Kul|📱 El Kul]], [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Advancing Digital Democracy five-year mechanism (USD 165 million) - Global|💲 Advancing Digital Democracy five-year mechanism]]: \$165 million · Planned (in design, expected to start March 2024)
+- [[Line Item - Transform Digital Spaces (TFGBV) (USD 6 million) - Global|💲 Transform Digital Spaces (TFGBV)]]: \$6 million · Implementing (begun); the IIR primer says "will invest up to \$6 million"
+- [[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions|💲 Advancing Digital Democracy field allowances]]: \$12 million · Planned (to be provided on receipt of FY 2022 funding)
+- [[Line Item - Counter PRC Influence Fund support for Zambia telecommunications (USD 6 million) - Zambia|💲 Counter PRC Influence Fund support for Zambia telecommunications]]: \$6 million · Obtained (CPIF funding secured for USAID/Zambia)
+- [[Line Item - IRC OE and program funding request, total (USD 10,040,000) - Global|💲 IRC OE and program funding request, total]]: \$10,040,000 · Requested (total)
+- [[Line Item - IRC request- communications training for all staff (USD 1.5 million) - Global|💲 IRC request: communications training for all staff]]: \$1.5 million · Requested
+- [[Line Item - IRC request- counter-MDM technology development (USD 1 million) - Global|💲 IRC request: counter-MDM technology development]]: \$1 million · Requested
+- [[Line Item - IRC request- global public opinion polling (USD 3 million) - Global|💲 IRC request: global public opinion polling]]: \$3 million · Requested (preliminary discussion document)
+- [[Line Item - IRC request- MDM monitoring pilot subcontract (USD 450,000) - Global|💲 IRC request: MDM monitoring pilot subcontract]]: \$450,000 · Requested (one-time OE)
+- [[Line Item - IRC request- reputation management and crisis communications staffing (USD 4 million) - Global|💲 IRC request: reputation management and crisis communications staffing]]: \$4 million · Requested
+- [[Line Item - IRC request- TDY travel for senior engagement (USD 90,000) - Global|💲 IRC request: TDY travel for senior engagement]]: \$90,000 · Requested (OE)
+- [[Line Item - Mission communications budget range (from a few USD 1,000 to several million dollars) - Global|💲 Mission communications budget range]]: from a few \$1,000 to several million dollars · Reported range
+- [[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global|💲 Pro-Info (Promoting Information Integrity and Resilience) initiative]]: \$16 million · Planned allocation (up to \$16 million of FY 2023 and FY 2024 funds; later described as pledged and as being invested)
+- [[Line Item - Targeted private telecommunications investment in Zambia (USD 100 million) - Zambia|💲 Targeted private telecommunications investment in Zambia]]: \$100 million · Target (private investment the CPIF funding "aims to attract")
+- [[Line Item - Russian budget outlays for state media (2022) (USD 1.5 billion) - Russia|💲 Russian budget outlays for state media (2022)]]: \$1.5 billion · Reported (tripled in 2022)
+- [[Line Item - Spending on bot and amplification firms since 2009 (nearly USD 60 million) - Global|💲 Spending on bot and amplification firms since 2009]]: nearly \$60 million · Reported (research estimate)
 
 ## Original document
 ![[_Sources/PDFs/3i-im-on-digital-democracy-update-june-2023-6-9-23-8c919cb21671.pdf#height=700]]

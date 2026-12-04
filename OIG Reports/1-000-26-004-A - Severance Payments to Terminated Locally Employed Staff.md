@@ -18,6 +18,7 @@ source_file: "_Sources/OIG Reports/1-000-26-004-A.pdf"
 pages: 3
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/severance"]
+line_items: ["[[Line Item - Severance paid to terminated local staff (approximately USD 10 million) - Mozambique and Philippines]]"]
 compiled: "2026-11-29"
 ---
 
@@ -64,6 +65,11 @@ Each linked note is tagged `#oig/severance` and lists this report in its OIG rep
 
 ## Passing mentions (not tagged)
 - Mozambique (no vault note)
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Severance paid to terminated local staff (approximately USD 10 million) - Mozambique and Philippines|💲 Severance paid to terminated local staff]]: approximately \$10 million; \$17.8 million (148 staff, Mozambique); \$7.4 million documented; \$10.4 million gap · Paid (records incomplete)
 
 ## Original document
 ![[_Sources/OIG Reports/1-000-26-004-A.pdf#height=700]]

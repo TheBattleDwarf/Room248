@@ -4,6 +4,7 @@ type: "country"
 region: "Latin America & Caribbean"
 document_count: 2
 tags: ["country", "latin-america-caribbean"]
+line_items: ["[[Line Item - CREDIBLE – Voces de la Juventud (USD 5M) - Guatemala, Peru and Dominican Republic]]", "[[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions]]"]
 compiled: "2026-11-27"
 ---
 
@@ -37,3 +38,9 @@ compiled: "2026-11-27"
 - [[Election Integrity|🟣 Election Integrity]] (1)
 - [[Media & Digital Literacy|🟣 Media & Digital Literacy]] (1)
 - [[Migration & Human Smuggling|🟣 Migration & Human Smuggling]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - CREDIBLE – Voces de la Juventud (USD 5M) - Guatemala, Peru and Dominican Republic|💲 CREDIBLE – Voces de la Juventud]]: \$5M · Awarded
+- [[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions|💲 Advancing Digital Democracy field allowances]]: \$12 million · Planned (to be provided on receipt of FY 2022 funding)

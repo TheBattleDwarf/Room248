@@ -3,6 +3,7 @@ cssclasses: ["type-topic"]
 type: "topic"
 document_count: 7
 tags: ["topic"]
+line_items: ["[[Line Item - Costs of internet shutdowns (USD 2.4 billion) - Global]]"]
 compiled: "2026-11-27"
 ---
 
@@ -70,3 +71,8 @@ compiled: "2026-11-27"
 - [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (1)
 - [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]] (1)
 - [[Content Moderation|🟣 Content Moderation]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Costs of internet shutdowns (USD 2.4 billion) - Global|💲 Costs of internet shutdowns]]: \$2.4 billion (2015–16, Brookings); \$8.05 billion (2019) · Estimated (research)

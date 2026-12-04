@@ -14,6 +14,7 @@ pages: 4
 text_extraction: "PDF text layer"
 tags: ["document", "memo", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - State Global Engagement Center budget (USD 12 million) - United States]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 ---
@@ -43,6 +44,11 @@ states: ["[[Washington, D.C.]]"]
 
 ## U.S. states
 [[Washington, D.C.|🗽 Washington, D.C.]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - State Global Engagement Center budget (USD 12 million) - United States|💲 State Global Engagement Center budget]]: \$12 million · Budgeted (FY 2022)
 
 ## Original document
 ![[_Sources/PDFs/action-memo-information-resilience-council-6-28-2022-5082cf2b8389.pdf#height=700]]

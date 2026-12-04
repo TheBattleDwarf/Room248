@@ -3,6 +3,7 @@ cssclasses: ["type-topic"]
 type: "topic"
 document_count: 20
 tags: ["topic"]
+line_items: ["[[Line Item - Belarus Civil Society Activity (BCSA) (At least USD 1.5 million) - Belarus]]", "[[Line Item - Chad Civil Society Strengthening Activity (CCSSA) (USD 8,514,730) - Chad]]", "[[Line Item - Citizen Voices and Engagement Activity (Peru) (USD 2,346,445.00) - Peru]]", "[[Line Item - Strengthening Civil Society System (Sawt), Jordan (Approx. USD 1.5 million) - Jordan]]"]
 compiled: "2026-11-27"
 ---
 
@@ -85,3 +86,11 @@ compiled: "2026-11-27"
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (2)
 - [[Election Integrity|🟣 Election Integrity]] (2)
 - [[Gendered Disinformation|🟣 Gendered Disinformation]] (2)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Belarus Civil Society Activity (BCSA) (At least USD 1.5 million) - Belarus|💲 Belarus Civil Society Activity (BCSA)]]: At least \$1.5 million for media/disinfo-related activities · Awarded (media and disinformation share only)
+- [[Line Item - Chad Civil Society Strengthening Activity (CCSSA) (USD 8,514,730) - Chad|💲 Chad Civil Society Strengthening Activity (CCSSA)]]: \$8,514,730 (ceiling) · Ceiling
+- [[Line Item - Citizen Voices and Engagement Activity (Peru) (USD 2,346,445.00) - Peru|💲 Citizen Voices and Engagement Activity (Peru)]]: \$2,346,445.00 · Awarded
+- [[Line Item - Strengthening Civil Society System (Sawt), Jordan (Approx. USD 1.5 million) - Jordan|💲 Strengthening Civil Society System (Sawt), Jordan]]: Approx. \$1.5 million for disinformation related activities · Estimated (disinformation share of a planned award)

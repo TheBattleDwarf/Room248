@@ -12,6 +12,7 @@ reports: ["[[China Entrepreneur Club Member Brochure]]", "[[SILVER LAKE Outline 
 domains: ["sina.com", "sina.com.cn"]
 tags: ["media", "media/media-company"]
 generated_by: "add_media"
+line_items: ["[[Line Item - Company valuations and funds of China Entrepreneur Club members (USD 2.59 billion) - China]]"]
 compiled: "2026-11-28"
 ---
 
@@ -44,3 +45,8 @@ Each entry shows the number of matches and the first matching passage. Matches i
     - *…ee from Concordia College in the United States. 47 / 53 — Page 48 — Charles Chao/曹国伟 Chairman and CEO, SINA Corporation Charles Chao has been CEO and President of SINA Corporation since May 2006. Joining the corporati…*
 - Dec 2020 · [[SILVER LAKE Outline (Solar Winds Map Export)|📑 SILVER LAKE Outline (Solar Winds Map Export)]] — 27 matches
     - *…a club like this possibly work? The answer, according to Charles Chao, chief executive of giant internet firm Sina, is that the members come from different industries, so they are not competing with one another. "It's an hon…*
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Company valuations and funds of China Entrepreneur Club members (USD 2.59 billion) - China|💲 Company valuations and funds of China Entrepreneur Club members]]: US\$2.59 billion (Sina equity); over US\$4.5 billion (fund manager); US\$4.2 billion (NetScreen sale); \$37 billion (Ant IPO); over \$3 billion (CCRE assets); \$103.74 billion (New China Life assets); US\$2.7 billion (net worth) · Reported (corporate and personal figures)

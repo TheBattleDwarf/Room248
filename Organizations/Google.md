@@ -6,6 +6,7 @@ document_count: 34
 first_seen: "2022-01-05"
 last_seen: "2024-01-21"
 tags: ["organization", "tech-company", "map/appen", "map/eric", "map/ga-vote-fraud"]
+line_items: ["[[Line Item - Google for Startups Ukraine Support Fund (USD 5 million) - Ukraine]]", "[[Line Item - Google investment in Moldova cybersecurity and digital literacy (USD 1 million) - Moldova]]", "[[Line Item - Google misinformation research and fact-checking funding (Ukraine crisis) (USD 10 million) - Ukraine]]", "[[Line Item - Ethics cost of a YouTube dinner for the Administrator (USD 220 per person) - United States]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[Appen Company HQ NSW AU]]", "[[ERIC]]", "[[GA VOTE FRAUD Update]]"]
 ---
@@ -113,3 +114,11 @@ mind_maps: ["[[Appen Company HQ NSW AU]]", "[[ERIC]]", "[[GA VOTE FRAUD Update]]
 - [[Appen Company HQ NSW AU|⚪ Appen Company HQ NSW AU]]
 - [[ERIC|⚪ ERIC]]
 - [[GA VOTE FRAUD Update|⚪ GA VOTE FRAUD Update]]
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Google for Startups Ukraine Support Fund (USD 5 million) - Ukraine|💲 Google for Startups Ukraine Support Fund]]: \$5 million · Announced (Google)
+- [[Line Item - Google investment in Moldova cybersecurity and digital literacy (USD 1 million) - Moldova|💲 Google investment in Moldova cybersecurity and digital literacy]]: \$1 million · Invested (after a USAID-facilitated introduction)
+- [[Line Item - Google misinformation research and fact-checking funding (Ukraine crisis) (USD 10 million) - Ukraine|💲 Google misinformation research and fact-checking funding (Ukraine crisis)]]: \$10 million (bringing the total to \$45 million) · Announced (Google)
+- [[Line Item - Ethics cost of a YouTube dinner for the Administrator (USD 220 per person) - United States|💲 Ethics cost of a YouTube dinner for the Administrator]]: \$220 per person · Estimated cost (to be paid by the Administrator under ethics rules)

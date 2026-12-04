@@ -5,6 +5,7 @@ region: "Europe & Eurasia"
 document_count: 5
 tags: ["country", "europe-eurasia"]
 batch: 2
+line_items: ["[[Line Item - Strengthening Eurasian News (SEN) (USD 6,500,000) - Eurasia]]", "[[Line Item - Strengthening Transparency and Accountability through Investigative Reporting (STAIR) (USD 20 million) - Europe and Eurasia]]", "[[Line Item - The Media Program in Armenia (TMPA) (USD 15 million) - Armenia]]"]
 compiled: "2026-12-03"
 ---
 
@@ -46,3 +47,10 @@ compiled: "2026-12-03"
 - [[Research & Monitoring|🟣 Research & Monitoring]] (3)
 - [[Platform Engagement|🟣 Platform Engagement]] (2)
 - [[Staff & Partner Security|🟣 Staff & Partner Security]] (2)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Strengthening Eurasian News (SEN) (USD 6,500,000) - Eurasia|💲 Strengthening Eurasian News (SEN)]]: \$6,500,000 · Awarded
+- [[Line Item - Strengthening Transparency and Accountability through Investigative Reporting (STAIR) (USD 20 million) - Europe and Eurasia|💲 Strengthening Transparency and Accountability through Investigative Reporting (STAIR)]]: \$20 million · Awarded
+- [[Line Item - The Media Program in Armenia (TMPA) (USD 15 million) - Armenia|💲 The Media Program in Armenia (TMPA)]]: \$15 million · Planned (award number TBD)

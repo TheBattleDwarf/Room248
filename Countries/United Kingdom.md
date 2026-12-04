@@ -4,6 +4,7 @@ type: "country"
 region: "Europe & Eurasia"
 document_count: 3
 tags: ["country", "europe-eurasia"]
+line_items: ["[[Line Item - Other donors to the Russian Language News Exchange (EUR 1.3 million) - Eurasia]]", "[[Line Item - UK funding for a possible Ukraine deployment (USD 270 Million) - United Kingdom and Ukraine]]"]
 compiled: "2026-11-27"
 ---
 
@@ -58,3 +59,9 @@ compiled: "2026-11-27"
 
 ## Financial institutions based here
 [[Barclays|🏦 Barclays]], [[GLG Partners|🏦 GLG Partners]], [[HSBC|🏦 HSBC]], [[Topiary Finance|🏦 Topiary Finance]]
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Other donors to the Russian Language News Exchange (EUR 1.3 million) - Eurasia|💲 Other donors to the Russian Language News Exchange]]: €1.3 million; €1 million; €330,000; €250,000; €300,000 · Contributed (other donors)
+- [[Line Item - UK funding for a possible Ukraine deployment (USD 270 Million) - United Kingdom and Ukraine|💲 UK funding for a possible Ukraine deployment]]: \$270 Million · Allocated (UK, per Reuters)

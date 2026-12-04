@@ -7,6 +7,7 @@ document_count: 5
 first_seen: "2021-02"
 last_seen: "2022-09-23"
 tags: ["person", "usaid"]
+line_items: ["[[Line Item - Countering Chinese Influence Fund (CCIF) (USD 300M) - Global]]"]
 compiled: "2026-11-27"
 ---
 
@@ -57,3 +58,8 @@ compiled: "2026-11-27"
 - [[Media & Digital Literacy|🟣 Media & Digital Literacy]] (1)
 - [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]] (1)
 - [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Countering Chinese Influence Fund (CCIF) (USD 300M) - Global|💲 Countering Chinese Influence Fund (CCIF)]]: \$300M · Appropriated (created by Congress, FY 2021)

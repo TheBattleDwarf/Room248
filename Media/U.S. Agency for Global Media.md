@@ -13,6 +13,7 @@ domains: ["usagm.gov"]
 tags: ["media", "media/broadcaster", "oig/oes-q2-2026", "oig/oes-q3-2026"]
 generated_by: "add_media"
 oig_reports: ["[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]]"]
+line_items: ["[[Line Item - USAGM Afghanistan budget (USD 25 million) - Afghanistan]]"]
 compiled: "2026-11-28"
 ---
 
@@ -47,3 +48,8 @@ Each entry shows the number of matches and the first matching passage. Matches i
 
 - Jan–Mar 2026 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]] — Lead Inspector General quarterly report to Congress
 - Apr–Jun 2026 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]] — Lead Inspector General quarterly report to Congress
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - USAGM Afghanistan budget (USD 25 million) - Afghanistan|💲 USAGM Afghanistan budget]]: \$25 million (FY 2026); \$3.71 million spent in the quarter; \$6 million spent by Mar 2026 · Budgeted and spent

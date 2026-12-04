@@ -3,6 +3,7 @@ cssclasses: ["type-topic"]
 type: "topic"
 document_count: 17
 tags: ["topic"]
+line_items: ["[[Line Item - Iraq Community Resilience Initiative (ICRI) (USD 93,900,000) - Iraq]]", "[[Line Item - Peace Support Initiative (PSI) (USD 464,368) - Afghanistan]]"]
 compiled: "2026-11-27"
 ---
 
@@ -82,3 +83,9 @@ compiled: "2026-11-27"
 - [[Inauthentic Behavior|🟣 Inauthentic Behavior]] (3)
 - [[Staff & Partner Security|🟣 Staff & Partner Security]] (2)
 - [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (2)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Iraq Community Resilience Initiative (ICRI) (USD 93,900,000) - Iraq|💲 Iraq Community Resilience Initiative (ICRI)]]: \$93,900,000 · Awarded (only part used for information-space work)
+- [[Line Item - Peace Support Initiative (PSI) (USD 464,368) - Afghanistan|💲 Peace Support Initiative (PSI)]]: \$464,368 · Funded (award amount)

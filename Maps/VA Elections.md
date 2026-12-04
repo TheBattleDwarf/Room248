@@ -9,6 +9,7 @@ levels: 7
 nodes_with_notes: 8
 tied_notes: ["[[China]]", "[[Department of Homeland Security]]", "[[National Security Council]]", "[[US Congress]]", "[[GDI Presentation by Daniel Rogers to USAID]]"]
 tags: ["map", "map/va-elections"]
+line_items: ["[[Line Item - Virginia campaign donation (USD 100,000) - United States]]"]
 compiled: "2026-11-27"
 states: ["[[Florida]]", "[[Illinois]]", "[[Louisiana]]", "[[Maryland]]", "[[Virginia]]"]
 media: ["[[Capstone Report]]", "[[The American Independent]]", "[[Virginia Scope]]"]
@@ -61,6 +62,11 @@ These names appear only in incidental text, such as a biography or a list, so th
 
 ## Financial institutions
 [[The Carlyle Group|🏦 The Carlyle Group]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Virginia campaign donation (USD 100,000) - United States|💲 Virginia campaign donation]]: \$100,000 · Claimed (mind map node)
 
 ## Map outline
 Every node in the map, with its attached note shown beneath it. Personal contact details (phone numbers, email addresses, street addresses) are redacted here; they remain in the original file.

@@ -5,6 +5,7 @@ region: "Middle East & North Africa"
 document_count: 2
 tags: ["country", "middle-east-north-africa", "map/hootan-yaghoobzadeh", "oig/oes-q2-2026", "oig/oir-q2-2026", "oig/oes-q3-2026", "oig/oir-q3-2026"]
 oig_reports: ["[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026]]"]
+line_items: ["[[Line Item - False Claims Act settlements over support to designated groups (over USD 2 million) - Multiple countries]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[Hootan Yaghoobzadeh]]"]
 ---
@@ -47,3 +48,8 @@ mind_maps: ["[[Hootan Yaghoobzadeh]]"]
 - Jan–Mar 2026 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]] — Lead Inspector General quarterly report to Congress
 - Apr–Jun 2026 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]] — Lead Inspector General quarterly report to Congress
 - Apr–Jun 2026 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026]] — Lead Inspector General quarterly report to Congress
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - False Claims Act settlements over support to designated groups (over USD 2 million) - Multiple countries|💲 False Claims Act settlements over support to designated groups]]: over \$2 million (Norwegian People's Aid, 2018); \$700,000 (American University of Beirut, 2017) · Settled

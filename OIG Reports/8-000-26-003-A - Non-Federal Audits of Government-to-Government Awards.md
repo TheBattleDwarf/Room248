@@ -17,6 +17,7 @@ source_file: "_Sources/OIG Reports/8-000-26-003-A.pdf"
 pages: 4
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/nfa-g2g"]
+line_items: ["[[Line Item - Government-to-government award audits (USD 182,738,364 audited) - Global]]", "[[Line Item - Non-Federal audit program results (USD 2,921,366,511 audited) - Global]]", "[[Line Item - Zambia G2G audits (BDO Lusaka) (over USD 4 million audited) - Zambia]]", "[[Line Item - Questioned costs by region and country (USD 26.1 million) - Multiple countries]]"]
 compiled: "2026-11-29"
 ---
 
@@ -61,6 +62,14 @@ Each linked note is tagged `#oig/nfa-g2g` and lists this report in its OIG repor
 - Peru, Armenia, Zimbabwe (no vault notes)
 - Dominican Republic, El Salvador, Georgia, Nepal, Philippines (audit-institution assistance that was terminated)
 - Kenya (OIG situation alert on a G2G award, 28 Apr 2026)
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Government-to-government award audits (USD 182,738,364 audited) - Global|💲 Government-to-government award audits]]: \$182,738,364 audited; \$29,064,664 questioned; almost \$21 million allowed; \$8 million still open · Questioned (57% of all non-Federal audit questioned costs)
+- [[Line Item - Non-Federal audit program results (USD 2,921,366,511 audited) - Global|💲 Non-Federal audit program results]]: \$2,921,366,511 audited; \$50,627,731 questioned; about \$2.7 million recovered · Questioned costs (5% recovered)
+- [[Line Item - Zambia G2G audits (BDO Lusaka) (over USD 4 million audited) - Zambia|💲 Zambia G2G audits (BDO Lusaka)]]: over \$4 million audited; almost \$700,000 questioned; \$541,887 (Northern Provincial Health Office) · Questioned (\$154,931 ineligible, \$386,956 unsupported); open
+- [[Line Item - Questioned costs by region and country (USD 26.1 million) - Multiple countries|💲 Questioned costs by region and country]]: \$26.1 million (South and Central Asia); Pakistan \$14,817,898; Egypt \$13,156,227; Afghanistan \$11,205,816; Kenya \$3,882,875; West Bank and Gaza \$1,666,093; Haiti \$938,521 · Questioned
 
 ## Original document
 ![[_Sources/OIG Reports/8-000-26-003-A.pdf#height=700]]

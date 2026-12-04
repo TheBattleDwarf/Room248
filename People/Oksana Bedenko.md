@@ -7,6 +7,7 @@ document_count: 3
 first_seen: "2022-10-04"
 last_seen: "2023-05-08"
 tags: ["person"]
+line_items: ["[[Line Item - Media Program in Ukraine (MPU) (USD 35 million) - Ukraine]]"]
 compiled: "2026-11-27"
 ---
 
@@ -55,3 +56,8 @@ compiled: "2026-11-27"
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (2)
 - [[Independent Media|🟣 Independent Media]] (1)
 - [[Human Rights Defenders & Civic Space|🟣 Human Rights Defenders & Civic Space]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Media Program in Ukraine (MPU) (USD 35 million) - Ukraine|💲 Media Program in Ukraine (MPU)]]: \$35 million; extended by \$40 million (\$75 million) · Awarded, then extended

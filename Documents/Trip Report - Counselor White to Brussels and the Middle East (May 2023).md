@@ -14,6 +14,7 @@ pages: 21
 text_extraction: "PDF text layer"
 tags: ["document", "report", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - USAID-Jordan economic growth campaign ads (USD 2,000) - Jordan]]", "[[Line Item - Jordan cash transfer (USD 845.1 million) - Jordan]]"]
 compiled: "2026-12-03"
 universities: ["[[University of Cambridge]]"]
 states: ["[[Washington, D.C.]]"]
@@ -59,6 +60,12 @@ social_media: ["[[Facebook]]", "[[Twitter]]", "[[El Kul]]", "[[Social Media Use 
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[Twitter|📱 Twitter]]
 **Programs, accounts and uses:** [[El Kul|📱 El Kul]], [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - USAID-Jordan economic growth campaign ads (USD 2,000) - Jordan|💲 USAID/Jordan economic growth campaign ads]]: \$2,000 · Spent (two weeks of digital ads, May 2023)
+- [[Line Item - Jordan cash transfer (USD 845.1 million) - Jordan|💲 Jordan cash transfer]]: \$845.1 million (FY 2022); \$350 million (FY 2023); \$610 million (FY 2024) · Attributed (FY 2022) and requested (FY 2023, FY 2024)
 
 ## Original document
 ![[_Sources/PDFs/c-aid-trip-report-may-2023-redacted-49128cf2ca64.pdf#height=700]]

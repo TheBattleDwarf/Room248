@@ -12,6 +12,7 @@ source_file: "ddi-drg-power-briefing-e2f0f94cde04.pdf"
 pages: 17
 text_extraction: "OCR"
 tags: ["document", "presentation"]
+line_items: ["[[Line Item - USAID countering trafficking in persons (USD 340M since 2001) - Global]]", "[[Line Item - Countering Chinese Influence Fund (CCIF) (USD 300M) - Global]]", "[[Line Item - Other U.S. DRG assistance actors' budgets (USD 300 million) - Global]]", "[[Line Item - U.S. democracy directive and DRG funding (FY 2020) (USD 2.4 billion directive) - Global]]", "[[Line Item - FY 2020 DRG funding by region and program area (USD 1.6 billion total) - Global]]"]
 compiled: "2026-11-27"
 states: ["[[Washington, D.C.]]"]
 ---
@@ -39,6 +40,15 @@ states: ["[[Washington, D.C.]]"]
 
 ## U.S. states
 [[Washington, D.C.|🗽 Washington, D.C.]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - USAID countering trafficking in persons (USD 340M since 2001) - Global|💲 USAID countering trafficking in persons]]: \$340M since 2001; C-TIP directive \$22M/yr; spending \$30–35M · Spent (cumulative) and directive
+- [[Line Item - Countering Chinese Influence Fund (CCIF) (USD 300M) - Global|💲 Countering Chinese Influence Fund (CCIF)]]: \$300M · Appropriated (created by Congress, FY 2021)
+- [[Line Item - Other U.S. DRG assistance actors' budgets (USD 300 million) - Global|💲 Other U.S. DRG assistance actors' budgets]]: \$300 million (NED); \$350 million (INL DRG); \$225 million (DRL) · Budgeted (annual)
+- [[Line Item - U.S. democracy directive and DRG funding (FY 2020) (USD 2.4 billion directive) - Global|💲 U.S. democracy directive and DRG funding (FY 2020)]]: \$2.4 billion directive; \$1.6 billion managed by USAID; \$130 million by the DRG Center · Appropriated directive and managed funds
+- [[Line Item - FY 2020 DRG funding by region and program area (USD 1.6 billion total) - Global|💲 FY 2020 DRG funding by region and program area]]: \$1.6 billion total (\$185–346 million per region; \$150–463 million per program area) · Budgeted (FY 2020)
 
 ## Original document
 ![[_Sources/PDFs/ddi-drg-power-briefing-e2f0f94cde04.pdf#height=700]]

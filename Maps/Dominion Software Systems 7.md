@@ -9,6 +9,7 @@ levels: 5
 nodes_with_notes: 86
 tied_notes: ["[[Election Integrity]]", "[[Philippines]]", "[[Georgia]]", "[[China]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]]", "[[NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)]]"]
 tags: ["map", "map/dominion-software-systems"]
+line_items: ["[[Line Item - Staple Street Capital transfer to UBS Securities (USD 400 million) - Multiple countries]]"]
 compiled: "2026-11-27"
 universities: ["[[Cornell University]]", "[[Graduate Institute Geneva]]", "[[Harvard University]]", "[[Johannes Gutenberg University Mainz]]", "[[National University of Singapore]]", "[[New College of Florida]]", "[[Princeton University]]", "[[Tsinghua University]]", "[[Tufts University]]", "[[United Nations University]]", "[[University College London]]", "[[University of Alberta]]", "[[University of Basel]]", "[[University of California, Berkeley]]", "[[University of Chicago]]", "[[University of Cologne]]", "[[University of Konstanz]]", "[[University of Leeds]]", "[[University of Manchester]]", "[[University of Siegen]]", "[[University of Wisconsin]]", "[[University of Zurich]]"]
 states: ["[[California]]", "[[Colorado]]", "[[Massachusetts]]", "[[Nevada]]", "[[New Jersey]]", "[[New York]]", "[[Washington, D.C.]]"]
@@ -78,6 +79,11 @@ These names appear only in incidental text, such as a biography or a list, so th
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[LinkedIn|📱 LinkedIn]], [[Twitter|📱 Twitter]]
 **Programs, accounts and uses:** [[BlueSky_Report|📱 BlueSky_Report]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Staple Street Capital transfer to UBS Securities (USD 400 million) - Multiple countries|💲 Staple Street Capital transfer to UBS Securities]]: \$400 million (\$400,000,000); \$200,000,000 · Claimed (mind map, citing SEC Form D filings)
 
 ## Map outline
 Every node in the map, with its attached note shown beneath it. Personal contact details (phone numbers, email addresses, street addresses) are redacted here; they remain in the original file.

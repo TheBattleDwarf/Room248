@@ -6,6 +6,7 @@ document_count: 3
 first_seen: "2021-04-21"
 last_seen: "2023-05"
 tags: ["organization", "usaid-unit"]
+line_items: ["[[Line Item - Strengthening Civil Society System (Sawt), Jordan (Approx. USD 1.5 million) - Jordan]]", "[[Line Item - USAID-Jordan economic growth campaign ads (USD 2,000) - Jordan]]", "[[Line Item - Jordan cash transfer (USD 845.1 million) - Jordan]]"]
 compiled: "2026-11-27"
 ---
 
@@ -65,3 +66,10 @@ compiled: "2026-11-27"
 - [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (1)
 - [[Democratic Backsliding & Authoritarianism|🟣 Democratic Backsliding & Authoritarianism]] (1)
 - [[Interagency Coordination|🟣 Interagency Coordination]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Strengthening Civil Society System (Sawt), Jordan (Approx. USD 1.5 million) - Jordan|💲 Strengthening Civil Society System (Sawt), Jordan]]: Approx. \$1.5 million for disinformation related activities · Estimated (disinformation share of a planned award)
+- [[Line Item - USAID-Jordan economic growth campaign ads (USD 2,000) - Jordan|💲 USAID/Jordan economic growth campaign ads]]: \$2,000 · Spent (two weeks of digital ads, May 2023)
+- [[Line Item - Jordan cash transfer (USD 845.1 million) - Jordan|💲 Jordan cash transfer]]: \$845.1 million (FY 2022); \$350 million (FY 2023); \$610 million (FY 2024) · Attributed (FY 2022) and requested (FY 2023, FY 2024)

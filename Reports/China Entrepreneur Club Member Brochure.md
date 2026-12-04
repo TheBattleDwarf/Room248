@@ -16,6 +16,7 @@ source_file: "Reports/China Entrepreneur Club Brochure.pdf"
 pages: 53
 text_extraction: "PDF text layer"
 tags: ["reports", "reports/cec-brochure"]
+line_items: ["[[Line Item - China Entrepreneur Club brochure fund figures (USD 4.2 billion) - China]]"]
 compiled: "2026-11-28"
 states: ["[[California]]", "[[Massachusetts]]", "[[New York]]", "[[Washington, D.C.]]"]
 media: ["[[Ai Feng]]", "[[China Entrepreneur Magazine]]", "[[CNN]]", "[[Forbes]]", "[[Fortune]]", "[[Green Companies]]", "[[Huayi Brothers Media]]", "[[Liu Donghua]]", "[[Maggie Cheng]]", "[[News Corporation]]", "[[SINA]]"]
@@ -137,6 +138,11 @@ Each linked note is tagged `#reports/cec-brochure` and lists this report in its 
 
 ## Social media
 **Platforms:** [[Weibo|📱 Weibo]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - China Entrepreneur Club brochure fund figures (USD 4.2 billion) - China|💲 China Entrepreneur Club brochure fund figures]]: US\$4.2 billion; approximately US\$1 billion; over US \$430 million; 50 billion USD; about USD 1 billion · Reported (member brochure)
 
 ## Original document
 ![[Reports/China Entrepreneur Club Brochure.pdf#height=700]]

@@ -5,6 +5,7 @@ region: "Asia"
 document_count: 15
 tags: ["country", "asia"]
 batch: 2
+line_items: ["[[Line Item - Next-phase reputation campaigns, per-country allocation (up to USD 80,000 per country) - Nepal, Serbia and Solomon Islands]]", "[[Line Item - IRC strategic communications campaigns, front-office total (USD 299,000) - Kenya, Serbia, Nepal and Solomon Islands]]", "[[Line Item - Solomon Islands strategic communications campaign (USD 83,000) - Solomon Islands]]"]
 compiled: "2026-12-03"
 ---
 
@@ -66,3 +67,10 @@ compiled: "2026-12-03"
 - [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (1)
 - [[Platform Engagement|🟣 Platform Engagement]] (1)
 - [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Next-phase reputation campaigns, per-country allocation (up to USD 80,000 per country) - Nepal, Serbia and Solomon Islands|💲 Next-phase reputation campaigns, per-country allocation]]: up to \$80,000 per country · Recommended allocation (FY 2022 DA unallocated reserve, subject to approval)
+- [[Line Item - IRC strategic communications campaigns, front-office total (USD 299,000) - Kenya, Serbia, Nepal and Solomon Islands|💲 IRC strategic communications campaigns, front-office total]]: \$299,000 · Spent (total front-office investment, 2022–2024)
+- [[Line Item - Solomon Islands strategic communications campaign (USD 83,000) - Solomon Islands|💲 Solomon Islands strategic communications campaign]]: \$83,000 · Received (from Washington)

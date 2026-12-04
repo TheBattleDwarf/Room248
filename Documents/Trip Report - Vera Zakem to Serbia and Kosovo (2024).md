@@ -14,6 +14,7 @@ pages: 7
 text_extraction: "PDF text layer"
 tags: ["document", "report", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - USAID investment in Serbia since 2001 (USD 935 million) - Serbia]]", "[[Line Item - USAID support to Kosovo over 25 years (more than USD 1 billion) - Kosovo]]", "[[Line Item - USAID-Kosovo annual budget (approximately USD 30 million) - Kosovo]]", "[[Line Item - Serbia -Connected- campaign (USD 80,000) - Serbia]]"]
 compiled: "2026-12-03"
 media: ["[[International Press Institute]]", "[[RT]]"]
 social_media: ["[[Facebook]]", "[[Instagram]]", "[[Telegram]]", "[[Social Media Use Index]]"]
@@ -51,6 +52,14 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[Telegram]]", "[[Social Media 
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[Instagram|📱 Instagram]], [[Telegram|📱 Telegram]]
 **Programs, accounts and uses:** [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - USAID investment in Serbia since 2001 (USD 935 million) - Serbia|💲 USAID investment in Serbia since 2001]]: \$935 million · Invested (cumulative)
+- [[Line Item - USAID support to Kosovo over 25 years (more than USD 1 billion) - Kosovo|💲 USAID support to Kosovo over 25 years]]: more than \$1 billion · Provided (cumulative)
+- [[Line Item - USAID-Kosovo annual budget (approximately USD 30 million) - Kosovo|💲 USAID/Kosovo annual budget]]: approximately \$30 million · Budgeted (annual)
+- [[Line Item - Serbia -Connected- campaign (USD 80,000) - Serbia|💲 Serbia "Connected" campaign]]: \$80,000 · Spent (from USAID/Washington)
 
 ## Original document
 ![[_Sources/PDFs/cddro-vera-zakem-balkans-trip-report-fbd192f8bf0f.pdf#height=700]]

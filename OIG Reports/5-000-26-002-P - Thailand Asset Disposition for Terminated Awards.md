@@ -18,6 +18,7 @@ source_file: "_Sources/OIG Reports/5-000-26-002-P_1.pdf"
 pages: 15
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/thailand-assets"]
+line_items: ["[[Line Item - Thailand terminated-award assets (USD 215,059.52) - Thailand]]", "[[Line Item - USAID award terminations, 2025 (over USD 76.5 billion of USD 159 billion) - Global]]", "[[Line Item - USAID-RDMA portfolio and Thailand terminations (about USD 666 million) - Thailand]]", "[[Line Item - Asset disposition thresholds (USD 500) - Global]]"]
 compiled: "2026-11-29"
 ---
 
@@ -65,6 +66,14 @@ Each linked note is tagged `#oig/thailand-assets` and lists this report in its O
 
 ## Passing mentions (not tagged)
 - Egypt, El Salvador, Haiti, Pakistan, Southern Africa, Ukraine, Philippines (missions covered by the other audits in the series)
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Thailand terminated-award assets (USD 215,059.52) - Thailand|💲 Thailand terminated-award assets]]: \$215,059.52 (388 items); \$196,542.15 (310 donated); \$18,517.37 (78 sold); \$5,204 (inventory discrepancies) · Donated and sold
+- [[Line Item - USAID award terminations, 2025 (over USD 76.5 billion of USD 159 billion) - Global|💲 USAID award terminations, 2025]]: over \$76.5 billion of \$159 billion · Terminated (as of March 2025)
+- [[Line Item - USAID-RDMA portfolio and Thailand terminations (about USD 666 million) - Thailand|💲 USAID/RDMA portfolio and Thailand terminations]]: about \$666 million (136 awards); \$214 million (17 terminated); \$20 million (3 PIO awards) · Terminated (20 Jan – 26 Feb 2025)
+- [[Line Item - Asset disposition thresholds (USD 500) - Global|💲 Asset disposition thresholds]]: \$500 (contracts); \$10,000 (grants and cooperative agreements); \$1,000 (sale proceeds retained) · Regulatory threshold
 
 ## Original document
 ![[_Sources/OIG Reports/5-000-26-002-P_1.pdf#height=700]]

@@ -6,6 +6,7 @@ document_count: 4
 first_seen: "2022-09-22"
 last_seen: "2023-08-02"
 tags: ["organization", "ngo-implementer"]
+line_items: ["[[Line Item - Georgia Information Integrity Program (GIIP) (USD 7.5 million) - Georgia]]"]
 compiled: "2026-11-27"
 ---
 
@@ -65,3 +66,8 @@ compiled: "2026-11-27"
 - [[Research & Monitoring|🟣 Research & Monitoring]] (1)
 - [[Fact-Checking|🟣 Fact-Checking]] (1)
 - [[Independent Media|🟣 Independent Media]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Georgia Information Integrity Program (GIIP) (USD 7.5 million) - Georgia|💲 Georgia Information Integrity Program (GIIP)]]: \$7.5 million · Awarded

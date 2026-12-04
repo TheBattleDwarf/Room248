@@ -6,6 +6,7 @@ document_count: 1
 first_seen: "2021-06-15"
 last_seen: "2021-06-15"
 tags: ["organization", "other"]
+line_items: ["[[Line Item - Facebook and Merck contribution to the Alliance for Advancing Health Online (USD 40M) - Global]]"]
 compiled: "2026-11-27"
 ---
 
@@ -42,3 +43,8 @@ compiled: "2026-11-27"
 ## Topics
 - [[COVID-19 Information|🟣 COVID-19 Information]] (1)
 - [[Platform Engagement|🟣 Platform Engagement]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Facebook and Merck contribution to the Alliance for Advancing Health Online (USD 40M) - Global|💲 Facebook and Merck contribution to the Alliance for Advancing Health Online]]: \$40M · Contributed

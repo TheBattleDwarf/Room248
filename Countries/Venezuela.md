@@ -5,6 +5,7 @@ region: "Latin America & Caribbean"
 document_count: 2
 tags: ["country", "latin-america-caribbean", "oig/key-lessons"]
 oig_reports: ["[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
+line_items: ["[[Line Item - Assisting Independent News Supply (Venezuela) (USD 19,906,259.00) - Venezuela]]", "[[Line Item - Freedom House media award (Venezuela) (USD 12,798,000.00) - Venezuela]]"]
 compiled: "2026-11-27"
 ---
 
@@ -46,3 +47,9 @@ compiled: "2026-11-27"
 ## OIG reports
 
 - 3 Nov 2026 · [[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards|🔍 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]] — Evaluation
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Assisting Independent News Supply (Venezuela) (USD 19,906,259.00) - Venezuela|💲 Assisting Independent News Supply (Venezuela)]]: \$19,906,259.00 · Awarded
+- [[Line Item - Freedom House media award (Venezuela) (USD 12,798,000.00) - Venezuela|💲 Freedom House media award (Venezuela)]]: \$12,798,000.00 · Awarded

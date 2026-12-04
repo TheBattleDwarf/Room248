@@ -76,6 +76,13 @@
         "a": 1,
         "rgb": 8702998
       }
+    },
+    {
+      "query": "path:\"Line Items\"",
+      "color": {
+        "a": 1,
+        "rgb": 15485081
+      }
     }
   ],
   "collapse-display": true,

@@ -4,6 +4,7 @@ type: "country"
 region: "Europe & Eurasia"
 document_count: 2
 tags: ["country", "europe-eurasia"]
+line_items: ["[[Line Item - Balkan Media Assistance Program Forward (USD 10 million) - Western Balkans]]", "[[Line Item - Investigative Journalism in Bosnia and Herzegovina (USD 2.5 million) - Bosnia and Herzegovina]]", "[[Line Item - Media Engagement Activity (Bosnia and Herzegovina) (USD 10 million) - Bosnia and Herzegovina]]"]
 compiled: "2026-11-27"
 ---
 
@@ -43,3 +44,10 @@ compiled: "2026-11-27"
 - [[Content Moderation|🟣 Content Moderation]] (1)
 - [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (1)
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Balkan Media Assistance Program Forward (USD 10 million) - Western Balkans|💲 Balkan Media Assistance Program Forward]]: \$10 million · Awarded
+- [[Line Item - Investigative Journalism in Bosnia and Herzegovina (USD 2.5 million) - Bosnia and Herzegovina|💲 Investigative Journalism in Bosnia and Herzegovina]]: \$2.5 million · Awarded
+- [[Line Item - Media Engagement Activity (Bosnia and Herzegovina) (USD 10 million) - Bosnia and Herzegovina|💲 Media Engagement Activity (Bosnia and Herzegovina)]]: \$10 million · Awarded

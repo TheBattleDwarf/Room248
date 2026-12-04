@@ -19,7 +19,7 @@ compiled: "2026-11-27"
 - [[Timeline]]: every document in date order.
 
 ## Color key
-- 🟠 Documents · 🔴 People · 🔵 Organizations · 🟢 Countries · 🟣 Topics · ⚪ Maps · 🎓 Universities · 📑 Reports · 🔍 OIG reports · 📰 Media · 🗽 U.S. states · 🏦 Financial institutions · 📱 Social media
+- 🟠 Documents · 🔴 People · 🔵 Organizations · 🟢 Countries · 🟣 Topics · ⚪ Maps · 🎓 Universities · 📑 Reports · 🔍 OIG reports · 💲 Line items · 📰 Media · 🗽 U.S. states · 🏦 Financial institutions · 📱 Social media
 - The `type-colors` CSS snippet (enabled in `.obsidian/appearance.json`) colors headings and file-explorer entries. Graph color groups are set by folder.
 
 ## Maps group
@@ -65,6 +65,29 @@ compiled: "2026-11-27"
 - No people notes were created. None of the people named had a vault note, so each note lists them under "People named".
 - Each tied note has an `oig_reports` property, an `#oig/<slug>` tag and an "OIG reports" section.
 - `_Sources/Scripts/add_oig.py` builds all of this and is safe to re-run. It also updates Home, this section, the color key, the CSS snippet and the graph color group. Run it after the other `add_*.py` scripts, because some of them rewrite the notes it adds sections to.
+
+## Line items group
+- `Line Items/` holds 318 💲 line item notes (pink, `#ec4899`) and the [[Line Items Index]], added on 4 Dec 2026. A line item flags a passage that discusses money and says what that money is. It is a research aid for moving through the collection, not a financial record: amounts are copied as written, never converted or added up.
+- Each note's title gives the subject, the amount (with the currency written as a code, e.g. `USD 15 million`, because Obsidian reads `$...$` as math) and the place. The note gives the amount as written, its **status** (planned, requested, allocated, awarded, obligated, spent, estimated, reported, questioned, claimed and so on), its **kind**, who and where it concerns, the period, a short description, the source passage quoted, and "Also mentioned in" quotes from the other notes that give the same item.
+- Kinds:
+    - USAID program or award (70): USAID activities, awards and initiatives, with their award or estimated value.
+    - USAID budget, request or allocation (34): Money USAID planned, requested, allocated or had available, including internal funding asks.
+    - USAID communications campaign (13): Spending on USAID's own reputation and strategic communications campaigns (mostly Information Resilience Council work).
+    - Tech platform or private-sector funding (13): Money from or through tech platforms and other companies: ad credits, grants, co-funding.
+    - U.S. government appropriation (49): Appropriations, budgets and program values of the U.S. Government as a whole, or of agencies other than USAID.
+    - Other government or donor funding (9): Money from foreign governments, the EU, multilateral funds and other donors.
+    - Oversight finding (37): Amounts in OIG audit, evaluation and advisory findings: assets, questioned costs, unsupported balances, payments.
+    - Fraud, settlement or recovery (19): Fraud losses, diversions, settlements, recoveries, suspensions and rewards.
+    - Table of figures (12): A table of figures in one source, catalogued as a whole. Text extraction often lost the table's labels; check the original.
+    - Cost or price reference (7): Prices, fees and regulatory dollar thresholds.
+    - Context figure (36): Figures that are not spending by USAID or the U.S. Government: economic data, research estimates, foreign-government spending.
+    - Claim in mind map or report (19): Figures in the mind maps and threat reports. These are the authors' claims or copied material; check them independently.
+- Scope: every currency amount (\$, €, £, ¥, ₹, ₽, ₩, ₣/CHF, ₿, and USD/EUR/GBP written out) in the text of Documents, OIG Reports, Maps and Reports was read in context and catalogued. Amounts that the Media, Social Media, States and Financial Institutions notes quote from those sources are covered by the source's line item. Two OCR artifacts that only look like amounts ("\$38 AM", "US£ 6l") are left out.
+- One line item per item, not per mention: where several documents give the same program or budget, they are listed under "Also mentioned in". Repeated amounts that are different items (two separate \$6 million programs, say) get separate line items. Where sources disagree on a figure (a program given as \$6.5 million in one memo and \$7.5 million in another), both are quoted.
+- Large tables (financial statements, asset inventories, award lists by country) are catalogued as one "Table of figures" line item each, because text extraction lost most of their row and column labels. Use the original PDF for those.
+- Statuses and descriptions were written by Claude from the source passages and can contain mistakes; check the quoted passage and the original before relying on one.
+- 139 source notes and 208 people, organization, country, topic, media, platform and institution notes have a `line_items` property and a "Line items" section. On source notes the section sits above the original document.
+- `_Sources/Scripts/add_line_items.py` builds all of this from the catalogue in `_Sources/Scripts/line_items/*.txt` and is safe to re-run. It checks that every quoted passage is still in its source. Run it after the other `add_*.py` scripts, which rewrite notes it adds sections to.
 
 ## Media group
 - `Media/` has one 📰 note (rose, `#fda4af`) for each news or media organization, journalist and media personality referenced in the documents, mind maps or reports: 241 in all. The group's graph path is `path:Media`.

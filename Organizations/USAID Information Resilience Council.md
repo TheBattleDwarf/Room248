@@ -6,6 +6,7 @@ document_count: 168
 first_seen: "2022-06-06"
 last_seen: "2025-01-03"
 tags: ["organization", "usaid-unit"]
+line_items: ["[[Line Item - IRC initial resource ask- OSINT analytics vendor (USD 200,000 DA) - Global]]", "[[Line Item - IRC OE and program funding request, total (USD 10,040,000) - Global]]", "[[Line Item - IRC request- counter-MDM technology development (USD 1 million) - Global]]", "[[Line Item - IRC request- global public opinion polling (USD 3 million) - Global]]", "[[Line Item - IRC request- MDM monitoring pilot subcontract (USD 450,000) - Global]]", "[[Line Item - IRC request- reputation management and crisis communications staffing (USD 4 million) - Global]]", "[[Line Item - IRC request- TDY travel for senior engagement (USD 90,000) - Global]]", "[[Line Item - Mission communications budgets ($25,000 or less) (USD 25,000 or less) - Global]]", "[[Line Item - Next-phase reputation campaigns, per-country allocation (up to USD 80,000 per country) - Nepal, Serbia and Solomon Islands]]", "[[Line Item - IRC strategic communications campaigns, front-office total (USD 299,000) - Kenya, Serbia, Nepal and Solomon Islands]]", "[[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya]]"]
 compiled: "2026-11-27"
 ---
 
@@ -241,3 +242,18 @@ compiled: "2026-11-27"
 - [[Staff & Partner Security|🟣 Staff & Partner Security]] (16)
 - [[Advertising & Demonetization|🟣 Advertising & Demonetization]] (14)
 - [[Platform Engagement|🟣 Platform Engagement]] (12)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - IRC initial resource ask- OSINT analytics vendor (USD 200,000 DA) - Global|💲 IRC initial resource ask: OSINT analytics vendor]]: \$200,000 DA (\$40k/Mo for 6 months) · Requested
+- [[Line Item - IRC OE and program funding request, total (USD 10,040,000) - Global|💲 IRC OE and program funding request, total]]: \$10,040,000 · Requested (total)
+- [[Line Item - IRC request- counter-MDM technology development (USD 1 million) - Global|💲 IRC request: counter-MDM technology development]]: \$1 million · Requested
+- [[Line Item - IRC request- global public opinion polling (USD 3 million) - Global|💲 IRC request: global public opinion polling]]: \$3 million · Requested (preliminary discussion document)
+- [[Line Item - IRC request- MDM monitoring pilot subcontract (USD 450,000) - Global|💲 IRC request: MDM monitoring pilot subcontract]]: \$450,000 · Requested (one-time OE)
+- [[Line Item - IRC request- reputation management and crisis communications staffing (USD 4 million) - Global|💲 IRC request: reputation management and crisis communications staffing]]: \$4 million · Requested
+- [[Line Item - IRC request- TDY travel for senior engagement (USD 90,000) - Global|💲 IRC request: TDY travel for senior engagement]]: \$90,000 · Requested (OE)
+- [[Line Item - Mission communications budgets ($25,000 or less) (USD 25,000 or less) - Global|💲 Mission communications budgets ($25,000 or less)]]: \$25,000 or less · Reported (Mission survey: 59% have \$25,000 or less)
+- [[Line Item - Next-phase reputation campaigns, per-country allocation (up to USD 80,000 per country) - Nepal, Serbia and Solomon Islands|💲 Next-phase reputation campaigns, per-country allocation]]: up to \$80,000 per country · Recommended allocation (FY 2022 DA unallocated reserve, subject to approval)
+- [[Line Item - IRC strategic communications campaigns, front-office total (USD 299,000) - Kenya, Serbia, Nepal and Solomon Islands|💲 IRC strategic communications campaigns, front-office total]]: \$299,000 · Spent (total front-office investment, 2022–2024)
+- [[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya|💲 Kenya food security digital ad pilot, total budget]]: \$50,000 · Spent (total campaign budget, provided by Washington)

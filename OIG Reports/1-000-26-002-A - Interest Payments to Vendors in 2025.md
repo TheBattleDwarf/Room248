@@ -18,6 +18,7 @@ source_file: "_Sources/OIG Reports/USAID OIG Management Advisory - USAID's Inter
 pages: 3
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/interest-payments"]
+line_items: ["[[Line Item - Late-payment interest paid to vendors, 2025 (more than USD 8.9 million) - Global]]"]
 compiled: "2026-11-29"
 ---
 
@@ -55,6 +56,11 @@ Each linked note is tagged `#oig/interest-payments` and lists this report in its
 
 **Organizations:** [[State Department|🔵 State Department]], [[Chemonics|🔵 Chemonics]]  
 **Related OIG reports:** [[0-000-26-001-P - Travel Card Program, FY 2024|🔍 0-000-26-001-P - Travel Card Program, FY 2024]], [[4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards|🔍 4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards]]  
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Late-payment interest paid to vendors, 2025 (more than USD 8.9 million) - Global|💲 Late-payment interest paid to vendors, 2025]]: more than \$8.9 million (2025); \$130,000 a year average and about \$1.3 million total (2015–2024) · Paid (interest penalties)
 
 ## Original document
 ![[_Sources/OIG Reports/USAID OIG Management Advisory - USAID's Interest Payments to Vendors in Calendar Year 2025 (1U100226)_0.pdf#height=700]]

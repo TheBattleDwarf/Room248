@@ -12,6 +12,7 @@ source_file: "drg-ker-ii-mdm-program-review-n088-final-14aug2023-dwj-edits-on-tr
 pages: 147
 text_extraction: "PDF text layer"
 tags: ["document", "report", "map/black-rock", "map/dominion-software-systems", "map/eric", "map/ga-vote-fraud"]
+line_items: ["[[Line Item - Georgia Information Integrity Program (GIIP) (USD 7.5 million) - Georgia]]", "[[Line Item - Media Innovation Activity (Serbia) (USD 14 million) - Serbia]]", "[[Line Item - Media Program in Ukraine (MPU) (USD 35 million) - Ukraine]]", "[[Line Item - Media Strengthening Program (country withheld) (USD 9,400,000) - Withheld]]", "[[Line Item - MPU subgrant to Internews Ukraine (USD 1.6 million) - Ukraine]]", "[[Line Item - MPU subgrant to the National Association of Media (USD 779,000) - Ukraine]]", "[[Line Item - Strengthening Media Systems (Serbia) results (USD 3,438,124) - Serbia]]", "[[Line Item - Tanzania Media and Civil Society Strengthening (Boresha Habari) (USD 9.7 million) - Tanzania]]", "[[Line Item - Voices for All (country withheld) (USD 10,350,000) - Withheld]]", "[[Line Item - Serbia media advertising market (about USD 224 million) - Serbia]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[Black Rock]]", "[[Dominion Software Systems 7]]", "[[ERIC]]", "[[GA VOTE FRAUD Update]]"]
 universities: ["[[Harvard University]]", "[[University of Chicago]]", "[[University of Notre Dame]]", "[[University of Texas]]", "[[University of Westminster]]"]
@@ -62,6 +63,20 @@ social_media: ["[[Facebook]]", "[[Instagram]]", "[[TikTok]]", "[[Twitter]]", "[[
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[Instagram|📱 Instagram]], [[TikTok|📱 TikTok]], [[Twitter|📱 Twitter]], [[WhatsApp|📱 WhatsApp]], [[YouTube|📱 YouTube]]
 **Programs, accounts and uses:** [[Advancing Media Literacy for New Digital Arrivals|📱 Advancing Media Literacy for New Digital Arrivals]], [[El Kul|📱 El Kul]], [[Fruits of Heroism|📱 Fruits of Heroism]], [[Georgia Information Integrity Project|📱 Georgia Information Integrity Project]], [[Internet Research Agency|📱 Internet Research Agency]], [[Media Initiatives and Partnerships Support (MIPS)|📱 Media Initiatives and Partnerships Support (MIPS)]], [[Media Program in Ukraine (MPU)|📱 Media Program in Ukraine (MPU)]], [[Unscammed|📱 Unscammed]], [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Georgia Information Integrity Program (GIIP) (USD 7.5 million) - Georgia|💲 Georgia Information Integrity Program (GIIP)]]: \$7.5 million · Awarded
+- [[Line Item - Media Innovation Activity (Serbia) (USD 14 million) - Serbia|💲 Media Innovation Activity (Serbia)]]: \$14 million · Awarded
+- [[Line Item - Media Program in Ukraine (MPU) (USD 35 million) - Ukraine|💲 Media Program in Ukraine (MPU)]]: \$35 million; extended by \$40 million (\$75 million) · Awarded, then extended
+- [[Line Item - Media Strengthening Program (country withheld) (USD 9,400,000) - Withheld|💲 Media Strengthening Program (country withheld)]]: \$9,400,000 · Awarded
+- [[Line Item - MPU subgrant to Internews Ukraine (USD 1.6 million) - Ukraine|💲 MPU subgrant to Internews Ukraine]]: \$1.6 million · Granted (MPU subgrant)
+- [[Line Item - MPU subgrant to the National Association of Media (USD 779,000) - Ukraine|💲 MPU subgrant to the National Association of Media]]: \$779,000 · Granted (MPU subgrant)
+- [[Line Item - Strengthening Media Systems (Serbia) results (USD 3,438,124) - Serbia|💲 Strengthening Media Systems (Serbia) results]]: \$3,438,124; \$168,467; \$40,000 per partner; \$1.50 per grant dollar · Reported results
+- [[Line Item - Tanzania Media and Civil Society Strengthening (Boresha Habari) (USD 9.7 million) - Tanzania|💲 Tanzania Media and Civil Society Strengthening (Boresha Habari)]]: \$9.7 million · Awarded
+- [[Line Item - Voices for All (country withheld) (USD 10,350,000) - Withheld|💲 Voices for All (country withheld)]]: \$10,350,000 · Awarded
+- [[Line Item - Serbia media advertising market (about USD 224 million) - Serbia|💲 Serbia media advertising market]]: about \$224 million · Estimated market value
 
 ## Original document
 ![[_Sources/PDFs/drg-ker-ii-mdm-program-review-n088-final-14aug2023-dwj-edits-on-trust-and-safety-3-redacted-75677cd163f4.pdf#height=700]]

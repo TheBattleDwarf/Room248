@@ -3,6 +3,7 @@ cssclasses: ["type-topic"]
 type: "topic"
 document_count: 15
 tags: ["topic"]
+line_items: ["[[Line Item - Political Transitions Project (Tunisia) (USD 19M) - Tunisia]]", "[[Line Item - Tigne ni Maya radio campaign (Mali) (USD 1,000,000) - Mali]]", "[[Line Item - Trusts to Unite Societies in Transatlantic Space (TRUSTS) (USD 5.3 million) - Europe and Eurasia]]", "[[Line Item - Central Asia counter-disinformation funding (approximately USD 3.9 million) - Central Asia]]", "[[Line Item - Google misinformation research and fact-checking funding (Ukraine crisis) (USD 10 million) - Ukraine]]"]
 compiled: "2026-11-27"
 ---
 
@@ -80,3 +81,12 @@ compiled: "2026-11-27"
 - [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (4)
 - [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (3)
 - [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]] (2)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Political Transitions Project (Tunisia) (USD 19M) - Tunisia|💲 Political Transitions Project (Tunisia)]]: \$19M (\$2M focusing on Combatting Disinformation activities) · Awarded (part of a larger award)
+- [[Line Item - Tigne ni Maya radio campaign (Mali) (USD 1,000,000) - Mali|💲 Tigne ni Maya radio campaign (Mali)]]: \$1,000,000 · Funded (CCF, part of a larger award)
+- [[Line Item - Trusts to Unite Societies in Transatlantic Space (TRUSTS) (USD 5.3 million) - Europe and Eurasia|💲 Trusts to Unite Societies in Transatlantic Space (TRUSTS)]]: \$5.3 million (disinformation-related share only) · Awarded (part of a larger award)
+- [[Line Item - Central Asia counter-disinformation funding (approximately USD 3.9 million) - Central Asia|💲 Central Asia counter-disinformation funding]]: approximately \$3.9 million · Allocated (as of April 2021)
+- [[Line Item - Google misinformation research and fact-checking funding (Ukraine crisis) (USD 10 million) - Ukraine|💲 Google misinformation research and fact-checking funding (Ukraine crisis)]]: \$10 million (bringing the total to \$45 million) · Announced (Google)

@@ -14,6 +14,7 @@ pages: 10
 text_extraction: "PDF text layer"
 tags: ["document", "briefer", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global]]"]
 compiled: "2026-12-03"
 social_media: ["[[Advancing Media Literacy for New Digital Arrivals]]", "[[Meta University Challenge (Saring Daring)]]", "[[Social Media Use Index]]"]
 ---
@@ -46,6 +47,11 @@ social_media: ["[[Advancing Media Literacy for New Digital Arrivals]]", "[[Meta 
 
 ## Social media
 **Programs, accounts and uses:** [[Advancing Media Literacy for New Digital Arrivals|📱 Advancing Media Literacy for New Digital Arrivals]], [[Meta University Challenge (Saring Daring)|📱 Meta University Challenge (Saring Daring)]], [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global|💲 Pro-Info (Promoting Information Integrity and Resilience) initiative]]: \$16 million · Planned allocation (up to \$16 million of FY 2023 and FY 2024 funds; later described as pledged and as being invested)
 
 ## Original document
 ![[_Sources/PDFs/vera-s4d3-x-iir-and-elections-b780f875673a.pdf#height=700]]

@@ -12,6 +12,7 @@ source_file: "agency-information-integrity-efforts-a434785e6ed2.pdf"
 pages: 18
 text_extraction: "PDF text layer"
 tags: ["document", "presentation"]
+line_items: ["[[Line Item - IIR OKR- communications training OE (additional USD 1.5M of OE) - Global]]", "[[Line Item - IIR OKR- crisis communications funding mechanism (USD 20 Million ceiling) - Global]]", "[[Line Item - IIR OKR- resourcing request of $2 million over two years (USD 2 Million) - Global]]"]
 compiled: "2026-11-27"
 states: ["[[Washington, D.C.]]"]
 ---
@@ -36,6 +37,13 @@ states: ["[[Washington, D.C.]]"]
 
 ## U.S. states
 [[Washington, D.C.|🗽 Washington, D.C.]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - IIR OKR- communications training OE (additional USD 1.5M of OE) - Global|💲 IIR OKR: communications training OE]]: additional \$1.5M of OE · Proposed (future years)
+- [[Line Item - IIR OKR- crisis communications funding mechanism (USD 20 Million ceiling) - Global|💲 IIR OKR: crisis communications funding mechanism]]: \$20 Million ceiling (\$4–5 million a year) · Proposed (not started)
+- [[Line Item - IIR OKR- resourcing request of $2 million over two years (USD 2 Million) - Global|💲 IIR OKR: resourcing request of $2 million over two years]]: \$2 Million for two years (up to \$1 Million per year) · Requested
 
 ## Original document
 ![[_Sources/PDFs/agency-information-integrity-efforts-a434785e6ed2.pdf#height=700]]

@@ -8,6 +8,7 @@ first_seen: "2024-10"
 last_seen: "2024-10"
 tags: ["person"]
 batch: 2
+line_items: ["[[Line Item - Serbia -Connected- campaign (USD 80,000) - Serbia]]"]
 compiled: "2026-12-03"
 ---
 
@@ -36,3 +37,8 @@ compiled: "2026-12-03"
 - [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]] (1)
 - [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]] (1)
 - [[Advertising & Demonetization|🟣 Advertising & Demonetization]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Serbia -Connected- campaign (USD 80,000) - Serbia|💲 Serbia "Connected" campaign]]: \$80,000 · Spent (from USAID/Washington)

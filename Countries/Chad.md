@@ -4,6 +4,7 @@ type: "country"
 region: "Sub-Saharan Africa"
 document_count: 3
 tags: ["country", "sub-saharan-africa"]
+line_items: ["[[Line Item - Chad Civil Society Strengthening Activity (CCSSA) (USD 8,514,730) - Chad]]"]
 compiled: "2026-11-27"
 ---
 
@@ -39,3 +40,8 @@ compiled: "2026-11-27"
 - [[Research & Monitoring|🟣 Research & Monitoring]] (2)
 - [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (2)
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Chad Civil Society Strengthening Activity (CCSSA) (USD 8,514,730) - Chad|💲 Chad Civil Society Strengthening Activity (CCSSA)]]: \$8,514,730 (ceiling) · Ceiling

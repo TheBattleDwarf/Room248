@@ -5,6 +5,7 @@ region: "Middle East & North Africa"
 document_count: 2
 tags: ["country", "middle-east-north-africa"]
 batch: 2
+line_items: ["[[Line Item - Israel loan guarantees (up to USD 9.23 billion in notes) - Israel]]"]
 compiled: "2026-12-03"
 ---
 
@@ -41,3 +42,8 @@ compiled: "2026-12-03"
 - [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (1)
 - [[Election Integrity|🟣 Election Integrity]] (1)
 - [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Israel loan guarantees (up to USD 9.23 billion in notes) - Israel|💲 Israel loan guarantees]]: up to \$9.23 billion in notes; \$4.1 billion additional notes · Guaranteed (U.S. Government)

@@ -3,6 +3,7 @@ cssclasses: ["type-topic"]
 type: "topic"
 document_count: 20
 tags: ["topic"]
+line_items: ["[[Line Item - Facebook donations to partners (as recalled) (USD 250K) - Global]]", "[[Line Item - Facebook trusted partner program funding (as recalled) (USD 1M) - Global]]"]
 compiled: "2026-11-27"
 ---
 
@@ -85,3 +86,9 @@ compiled: "2026-11-27"
 - [[Fact-Checking|🟣 Fact-Checking]] (2)
 - [[Independent Media|🟣 Independent Media]] (2)
 - [[Hate Speech & Harmful Speech|🟣 Hate Speech & Harmful Speech]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Facebook donations to partners (as recalled) (USD 250K) - Global|💲 Facebook donations to partners (as recalled)]]: \$250K · Reported (secondhand, in a chat)
+- [[Line Item - Facebook trusted partner program funding (as recalled) (USD 1M) - Global|💲 Facebook trusted partner program funding (as recalled)]]: \$1M · Reported (secondhand, in a chat)

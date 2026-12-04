@@ -12,6 +12,7 @@ source_file: "fmi-engagement-content-a-aid-e40fd4113259.pdf"
 pages: 25
 text_extraction: "PDF text layer"
 tags: ["document", "talking-points"]
+line_items: ["[[Line Item - EU strategic communications budget (approximately USD 30 million) - European Union]]"]
 compiled: "2026-11-27"
 universities: ["[[National Defense University]]"]
 media: ["[[ABC News]]", "[[ABNA News]]", "[[Afghan Voice Agency]]", "[[Afrique Média]]", "[[China Daily]]", "[[CNN]]", "[[Global Times]]", "[[Islamic Republic News Agency]]", "[[Middle East Monitor]]", "[[Press TV]]", "[[RT]]", "[[Sputnik]]", "[[TASS]]", "[[The New York Times]]", "[[The Wall Street Journal]]", "[[The Washington Post]]", "[[VoxCheck]]", "[[Yemen Press]]"]
@@ -51,6 +52,11 @@ social_media: ["[[Facebook]]", "[[Telegram]]", "[[TikTok]]", "[[Twitter]]", "[[V
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[Telegram|📱 Telegram]], [[TikTok|📱 TikTok]], [[Twitter|📱 Twitter]], [[VKontakte|📱 VKontakte]], [[WhatsApp|📱 WhatsApp]], [[YouTube|📱 YouTube]]
 **Programs, accounts and uses:** [[Bitter Truth (Ачуу чындык)|📱 Bitter Truth (Ачуу чындык)]], [[Media Unlocked|📱 Media Unlocked]], [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - EU strategic communications budget (approximately USD 30 million) - European Union|💲 EU strategic communications budget]]: approximately \$30 million · Budgeted (EU INTPA central communications budget)
 
 ## Original document
 ![[_Sources/PDFs/fmi-engagement-content-a-aid-e40fd4113259.pdf#height=700]]

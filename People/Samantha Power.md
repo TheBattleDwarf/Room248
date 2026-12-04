@@ -7,6 +7,7 @@ document_count: 56
 first_seen: "2021-02"
 last_seen: "2024-11-22"
 tags: ["person", "usaid"]
+line_items: ["[[Line Item - U.S. democracy directive and DRG funding (FY 2020) (USD 2.4 billion directive) - Global]]", "[[Line Item - Ethics cost of a YouTube dinner for the Administrator (USD 220 per person) - United States]]"]
 compiled: "2026-11-27"
 ---
 
@@ -116,3 +117,9 @@ compiled: "2026-11-27"
 - [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]] (6)
 - [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]] (5)
 - [[Summit for Democracy|🟣 Summit for Democracy]] (4)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - U.S. democracy directive and DRG funding (FY 2020) (USD 2.4 billion directive) - Global|💲 U.S. democracy directive and DRG funding (FY 2020)]]: \$2.4 billion directive; \$1.6 billion managed by USAID; \$130 million by the DRG Center · Appropriated directive and managed funds
+- [[Line Item - Ethics cost of a YouTube dinner for the Administrator (USD 220 per person) - United States|💲 Ethics cost of a YouTube dinner for the Administrator]]: \$220 per person · Estimated cost (to be paid by the Administrator under ethics rules)

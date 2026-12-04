@@ -4,6 +4,7 @@ type: "topic"
 document_count: 22
 tags: ["topic", "oig/oar-q3-2026"]
 oig_reports: ["[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
+line_items: ["[[Line Item - Basiki ni Tagne Kunafoni (Information for Peace and Development), Mali (USD 4,500,000) - Mali]]", "[[Line Item - Citizens Empowered (USD 30.5 million) - Latin America and the Caribbean]]", "[[Line Item - CREDIBLE – Voces de la Juventud (USD 5M) - Guatemala, Peru and Dominican Republic]]", "[[Line Item - Digital APEX support (Cambodia) (USD 200,000.00) - Cambodia]]", "[[Line Item - Iraq elections resilience award (IRI and IFES) (USD 25,400,000) - Iraq]]", "[[Line Item - MPU subgrant to Internews Ukraine (USD 1.6 million) - Ukraine]]", "[[Line Item - Political Transitions Project (Tunisia) (USD 19M) - Tunisia]]", "[[Line Item - The Media and Journalism Activity (Azerbaijan) (USD 3.5 million) - Azerbaijan]]", "[[Line Item - Trusts to Unite Societies in Transatlantic Space (TRUSTS) (USD 5.3 million) - Europe and Eurasia]]", "[[Line Item - USAID contribution to We Think Digital Indonesia (USD 250k) - Indonesia]]", "[[Line Item - USAID-Mali two-year information activity (USD 4.5M) - Mali]]", "[[Line Item - YouThink (North Macedonia) (USD 4.4 million) - North Macedonia]]", "[[Line Item - Central Asia counter-disinformation funding (approximately USD 3.9 million) - Central Asia]]", "[[Line Item - Google investment in Moldova cybersecurity and digital literacy (USD 1 million) - Moldova]]", "[[Line Item - Meta contribution to We Think Digital Indonesia (USD 250k per year) - Indonesia]]", "[[Line Item - State public affairs programs in Ukraine (Learn to Discern) (USD 22.3 million) - Ukraine]]"]
 compiled: "2026-11-27"
 ---
 
@@ -92,3 +93,23 @@ compiled: "2026-11-27"
 ## OIG reports
 
 - Apr–Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — Special Inspector General quarterly report to Congress
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Basiki ni Tagne Kunafoni (Information for Peace and Development), Mali (USD 4,500,000) - Mali|💲 Basiki ni Tagne Kunafoni (Information for Peace and Development), Mali]]: \$4,500,000 · Planned (procurement sensitive; 2021 CCF funds)
+- [[Line Item - Citizens Empowered (USD 30.5 million) - Latin America and the Caribbean|💲 Citizens Empowered]]: \$30.5 million · Awarded
+- [[Line Item - CREDIBLE – Voces de la Juventud (USD 5M) - Guatemala, Peru and Dominican Republic|💲 CREDIBLE – Voces de la Juventud]]: \$5M · Awarded
+- [[Line Item - Digital APEX support (Cambodia) (USD 200,000.00) - Cambodia|💲 Digital APEX support (Cambodia)]]: \$200,000.00 · Funded
+- [[Line Item - Iraq elections resilience award (IRI and IFES) (USD 25,400,000) - Iraq|💲 Iraq elections resilience award (IRI and IFES)]]: USD 25,400,000 · Awarded (part of a larger award)
+- [[Line Item - MPU subgrant to Internews Ukraine (USD 1.6 million) - Ukraine|💲 MPU subgrant to Internews Ukraine]]: \$1.6 million · Granted (MPU subgrant)
+- [[Line Item - Political Transitions Project (Tunisia) (USD 19M) - Tunisia|💲 Political Transitions Project (Tunisia)]]: \$19M (\$2M focusing on Combatting Disinformation activities) · Awarded (part of a larger award)
+- [[Line Item - The Media and Journalism Activity (Azerbaijan) (USD 3.5 million) - Azerbaijan|💲 The Media and Journalism Activity (Azerbaijan)]]: \$3.5 million · Awarded
+- [[Line Item - Trusts to Unite Societies in Transatlantic Space (TRUSTS) (USD 5.3 million) - Europe and Eurasia|💲 Trusts to Unite Societies in Transatlantic Space (TRUSTS)]]: \$5.3 million (disinformation-related share only) · Awarded (part of a larger award)
+- [[Line Item - USAID contribution to We Think Digital Indonesia (USD 250k) - Indonesia|💲 USAID contribution to We Think Digital Indonesia]]: \$250k · Planned (cash contribution)
+- [[Line Item - USAID-Mali two-year information activity (USD 4.5M) - Mali|💲 USAID/Mali two-year information activity]]: \$4.5M · Existing (two-year activity)
+- [[Line Item - YouThink (North Macedonia) (USD 4.4 million) - North Macedonia|💲 YouThink (North Macedonia)]]: \$4.4 million · Awarded
+- [[Line Item - Central Asia counter-disinformation funding (approximately USD 3.9 million) - Central Asia|💲 Central Asia counter-disinformation funding]]: approximately \$3.9 million · Allocated (as of April 2021)
+- [[Line Item - Google investment in Moldova cybersecurity and digital literacy (USD 1 million) - Moldova|💲 Google investment in Moldova cybersecurity and digital literacy]]: \$1 million · Invested (after a USAID-facilitated introduction)
+- [[Line Item - Meta contribution to We Think Digital Indonesia (USD 250k per year) - Indonesia|💲 Meta contribution to We Think Digital Indonesia]]: \$250k per year (cash and in-kind) · Planned (exact split TBD)
+- [[Line Item - State public affairs programs in Ukraine (Learn to Discern) (USD 22.3 million) - Ukraine|💲 State public affairs programs in Ukraine (Learn to Discern)]]: \$22.3 million (13 programs); \$7 million (Learn to Discern in Education) · Active programs

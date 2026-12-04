@@ -18,6 +18,7 @@ source_file: "_Sources/OIG Reports/Canales-Rivera MS-13 Arrest Press Release.pdf
 pages: 5
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/doj-ms13-arrest"]
+line_items: ["[[Line Item - Reward for MS-13 fugitives (USD 20,000) - United States and El Salvador]]"]
 compiled: "2026-11-29"
 ---
 
@@ -58,6 +59,11 @@ Each linked note is tagged `#oig/doj-ms13-arrest` and lists this report in its O
 - FBI, Treasury OFAC, DEA, ATF, U.S. Marshals (no vault notes)
 - U.S. Attorney's Offices in other states (members of Joint Task Force Vulcan)
 - Migration & Human Smuggling (MS-13's alleged human smuggling; not tied)
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Reward for MS-13 fugitives (USD 20,000) - United States and El Salvador|💲 Reward for MS-13 fugitives]]: \$20,000 · Offered (FBI and HSI)
 
 ## Original document
 ![[_Sources/OIG Reports/Canales-Rivera MS-13 Arrest Press Release.pdf#height=700]]

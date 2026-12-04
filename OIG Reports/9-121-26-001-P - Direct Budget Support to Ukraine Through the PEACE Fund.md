@@ -19,6 +19,7 @@ source_file: "_Sources/OIG Reports/Audit of Direct Budget Support to Ukraine (9-
 pages: 25
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/ukraine-budget-support"]
+line_items: ["[[Line Item - Direct budget support to Ukraine and the PEACE fund (about USD 30.7 billion) - Ukraine]]", "[[Line Item - Other World Bank channels for Ukraine (USD 2.7 billion) - Ukraine]]", "[[Line Item - Treasury loan to Ukraine and the Financial Intermediary Fund (USD 20 billion loan) - Ukraine]]", "[[Line Item - Duplicate IDP payments in Ukraine (USD 164 each) - Ukraine]]", "[[Line Item - KPMG audit of Ukraine budget support (USD 5 million) - Ukraine]]", "[[Line Item - PEACE fund contributions released before the gap analysis (USD 2.5 billion) - Ukraine]]", "[[Line Item - PEACE fund payments to internally displaced persons (about USD 2.9 billion) - Ukraine]]", "[[Line Item - Savings from revoking IDP status for people abroad (approximately USD 6 million a month) - Ukraine]]", "[[Line Item - World Bank administration fees for Ukraine budget support (USD 5 million) - Ukraine]]"]
 compiled: "2026-11-29"
 ---
 
@@ -69,6 +70,19 @@ Each linked note is tagged `#oig/ukraine-budget-support` and lists this report i
 ## Passing mentions (not tagged)
 - Deloitte, KPMG (oversight contractors; no vault notes)
 - Ukraine's Ministry of Finance and Ministry of Social Policy (no vault notes)
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Direct budget support to Ukraine and the PEACE fund (about USD 30.7 billion) - Ukraine|💲 Direct budget support to Ukraine and the PEACE fund]]: about \$30.7 billion (FY 2022–2024); \$25.9 billion to the PEACE fund · Obligated (Congress appropriated; USAID obligated)
+- [[Line Item - Other World Bank channels for Ukraine (USD 2.7 billion) - Ukraine|💲 Other World Bank channels for Ukraine]]: \$2.7 billion (other trust funds); \$2.1 billion (loan guarantees, unlocking \$18.2 billion) · Contributed
+- [[Line Item - Treasury loan to Ukraine and the Financial Intermediary Fund (USD 20 billion loan) - Ukraine|💲 Treasury loan to Ukraine and the Financial Intermediary Fund]]: \$20 billion loan; \$15 billion to the Financial Intermediary Fund; \$11.4 billion undisbursed · Granted; mostly undisbursed (as of June 2025)
+- [[Line Item - Duplicate IDP payments in Ukraine (USD 164 each) - Ukraine|💲 Duplicate IDP payments in Ukraine]]: \$164 each; \$656 in all · Confirmed duplicate payments (Feb 2023)
+- [[Line Item - KPMG audit of Ukraine budget support (USD 5 million) - Ukraine|💲 KPMG audit of Ukraine budget support]]: \$5 million (first job order); additional \$10 million (planned oversight) · Awarded (Sep 2023); notified to Congress (Nov 2024)
+- [[Line Item - PEACE fund contributions released before the gap analysis (USD 2.5 billion) - Ukraine|💲 PEACE fund contributions released before the gap analysis]]: \$2.5 billion (including about \$500 million for IDP payments) · Released (before the July 2023 analysis arrived)
+- [[Line Item - PEACE fund payments to internally displaced persons (about USD 2.9 billion) - Ukraine|💲 PEACE fund payments to internally displaced persons]]: about \$2.9 billion; \$55 / \$82 per month per person · Reimbursed (Jun 2022 – Dec 2023)
+- [[Line Item - Savings from revoking IDP status for people abroad (approximately USD 6 million a month) - Ukraine|💲 Savings from revoking IDP status for people abroad]]: approximately \$6 million a month · Saved (Government of Ukraine estimate)
+- [[Line Item - World Bank administration fees for Ukraine budget support (USD 5 million) - Ukraine|💲 World Bank administration fees for Ukraine budget support]]: \$5 million (PEACE, 1%); \$10 million (all three trust funds) · Paid
 
 ## Original document
 ![[_Sources/OIG Reports/Audit of Direct Budget Support to Ukraine (9-121-26-001-P)_0.pdf#height=700]]

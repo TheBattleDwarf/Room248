@@ -5,6 +5,7 @@ region: "Europe & Eurasia"
 document_count: 1
 tags: ["country", "europe-eurasia", "oig/inv-psc-misconduct"]
 oig_reports: ["[[Investigative Summary - Sexual Misconduct by a USAID Personal Services Contractor]]"]
+line_items: ["[[Line Item - U.S. Army Europe and Africa costs (USD 364.6 million) - Multiple countries]]"]
 compiled: "2026-11-27"
 ---
 
@@ -33,3 +34,8 @@ compiled: "2026-11-27"
 ## OIG reports
 
 - Undated · [[Investigative Summary - Sexual Misconduct by a USAID Personal Services Contractor|🔍 Investigative Summary - Sexual Misconduct by a USAID Personal Services Contractor]] — Investigative summary
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - U.S. Army Europe and Africa costs (USD 364.6 million) - Multiple countries|💲 U.S. Army Europe and Africa costs]]: \$364.6 million (reprogrammed); approximately \$180 million a year (unfunded V Corps request); approximately \$14 million a year (savings from closures); \$29.1 million (materiel stock for Ukraine) · Reprogrammed / requested / estimated

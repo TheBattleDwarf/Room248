@@ -8,6 +8,7 @@ first_seen: "2023-05"
 last_seen: "2024-01-18"
 tags: ["person", "usaid"]
 batch: 2
+line_items: ["[[Line Item - USAID-Jordan economic growth campaign ads (USD 2,000) - Jordan]]"]
 compiled: "2026-12-03"
 ---
 
@@ -67,3 +68,8 @@ compiled: "2026-12-03"
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
 - [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (1)
 - [[Election Integrity|🟣 Election Integrity]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - USAID-Jordan economic growth campaign ads (USD 2,000) - Jordan|💲 USAID/Jordan economic growth campaign ads]]: \$2,000 · Spent (two weeks of digital ads, May 2023)

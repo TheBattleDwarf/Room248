@@ -1,0 +1,415 @@
+# Line items: USAID programs, awards and initiatives named in the Documents.
+# Format: see README in this folder. One "## <subject>" block per line item.
+
+## Pro-Info (Promoting Information Integrity and Resilience) initiative
+amount: $16 million
+status: Planned allocation (up to $16 million of FY 2023 and FY 2024 funds; later described as pledged and as being invested)
+kind: USAID budget, request or allocation
+where: Global
+who: USAID DRG Bureau; Vera Zakem; State Department
+topics: Information Integrity & Resilience; Summit for Democracy
+when: FY 2023 – FY 2024
+what: USAID's planned contribution to Pro-Info, the information integrity initiative co-led with State under the Presidential Initiative for Democratic Renewal. Later documents call it a pledge and an investment "in three areas of support".
+src: Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023) :: allocate up to $16 million
+also: Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023) :: allocate up to $16 million
+also: Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023) :: pending availability of appropriated funds
+also: Info Memo Draft - Digital Democracy Update (Jun 2023) :: allocate up to $16 million
+also: BCL - Vera Zakem Meeting with GEC Special Envoy Jamie Rubin (Sep 2023) :: pledged $16 million
+also: Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024) :: investing up to $16 million
+also: Fact Sheet Draft - Information Integrity and Resilience (DRG Global Trends and Technology Team) :: providing $16 million
+also: IIR Primer Section - Gender Equity and Inclusion (Gendered Disinformation) :: provide up to $16 million
+also: Talking Points - Vera Zakem for Administrator's Mission Director Meeting (Digital Democracy, 2023) :: around $16 million
+also: Talking Points - Vera Zakem for MDM Webinar (Mar 2023) :: $16M in PIDR
+
+## Advancing Digital Democracy five-year mechanism
+amount: $165 million
+status: Planned (in design, expected to start March 2024)
+kind: USAID program or award
+where: Global
+who: USAID DRG Bureau
+topics: Digital Democracy
+when: Five years from March 2024
+what: A five-year mechanism the DRG Bureau was designing under the Advancing Digital Democracy initiative.
+src: Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023) :: five-year, $165 million mechanism
+also: Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023) :: five-year, $165 million mechanism
+also: Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023) :: five-year, $165 million mechanism
+also: Info Memo Draft - Digital Democracy Update (Jun 2023) :: five-year, $165 million mechanism
+
+## Advancing Digital Democracy field allowances
+amount: $12 million
+status: Planned (to be provided on receipt of FY 2022 funding)
+kind: USAID budget, request or allocation
+place: Nine Missions
+where: Colombia; Dominican Republic; Kenya; North Macedonia; Serbia; Gambia; Zambia; Indonesia
+who: USAID DRG Bureau; USAID RDMA; Vera Zakem
+topics: Digital Democracy
+when: FY 2022 funds
+what: FY 2022 Advancing Digital Democracy funds for field Missions. The briefers name RDMA, Colombia, the Dominican Republic, Kenya, North Macedonia, Serbia, the Gambia and Zambia; the talking points list nine, adding Indonesia and support to the ASEAN Secretariat.
+src: Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023) :: $12 million in field allowances
+also: Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023) :: $12 million in field allowances
+also: Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023) :: $12 million in field allowances
+also: Info Memo Draft - Digital Democracy Update (Jun 2023) :: $12 million in field allowances
+also: Talking Points - Vera Zakem for Administrator's Mission Director Meeting (Digital Democracy, 2023) :: $12 million in FY 22 funding
+
+## Counter PRC Influence Fund support for Zambia telecommunications
+amount: $6 million
+status: Obtained (CPIF funding secured for USAID/Zambia)
+kind: USAID budget, request or allocation
+where: Zambia
+who: USAID DRG Bureau
+topics: Digital Democracy; Foreign Malign Influence
+what: Counter PRC Influence Fund money DRG helped USAID/Zambia obtain to de-risk private telecommunications investment. The stated aim is to attract up to $100 million in private investment (see the separate line item).
+src: Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023) :: $6 million in Counter PRC Influence Fund
+also: Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023) :: $6 million in Counter PRC Influence Fund
+also: Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023) :: $6 million in Counter PRC Influence Fund
+also: Info Memo Draft - Digital Democracy Update (Jun 2023) :: $6 million in Counter PRC Influence Fund
+
+## Targeted private telecommunications investment in Zambia
+amount: $100 million
+status: Target (private investment the CPIF funding "aims to attract")
+kind: Tech platform or private-sector funding
+where: Zambia
+topics: Digital Democracy
+what: The private-sector telecommunications investment that the $6 million CPIF grant was meant to unlock. A goal, not money committed.
+src: Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023) :: up to $100 million of additional private-sector
+also: Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023) :: up to $100 million of additional private-sector
+also: Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023) :: up to $100 million of additional private-sector
+also: Info Memo Draft - Digital Democracy Update (Jun 2023) :: up to $100 million of additional private-sector
+
+## Transform Digital Spaces (TFGBV)
+amount: $6 million
+status: Implementing (begun); the IIR primer says "will invest up to $6 million"
+kind: USAID program or award
+where: Global
+topics: Gendered Disinformation; Digital Democracy
+when: Five years (the IIR primer says three years)
+what: "Transform Digital Spaces to Reflect Feminist Democratic Principles", an activity on technology-facilitated gender-based violence against women in politics and public life. The sources disagree on the period: five years in the briefers, three years in the IIR primer.
+src: Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023) :: a $6 million, five-year activity
+also: Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023) :: a $6 million, five-year activity
+also: Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023) :: a $6 million, five-year activity
+also: Info Memo Draft - Digital Democracy Update (Jun 2023) :: a $6 million, five-year activity
+also: IIR Primer Section - Gender Equity and Inclusion (Gendered Disinformation) :: up to $6 million dollars
+
+## USAID/Kosovo COVID-19 vaccine disinformation programming
+amount: $1,000,000
+status: Planned ("will program")
+kind: USAID program or award
+where: Kosovo
+topics: COVID-19 Information; Health Information
+what: Programming to counter vaccine-related disinformation and encourage vaccination in all 38 municipalities.
+src: Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022) :: USAID/Kosovo will program $1,000,000
+
+## USAID information integrity programs in over 40 countries
+amount: approximately $150 million
+status: Reported (approximate total)
+kind: USAID program or award
+where: Global
+who: Isobel Coleman
+topics: Information Integrity & Resilience
+what: A briefer's approximate total for USAID information integrity programs worldwide.
+src: Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022) :: approximately $150 million
+
+## The Media Activity in Belarus (TMA)
+amount: $14,996,730
+status: Awarded (total estimated cost)
+kind: USAID program or award
+where: Belarus
+who: Freedom House; Internews; Edgar Mason
+topics: Independent Media
+when: 1 Oct 2019 – 30 Sep 2026
+what: Media development award to raise the supply of quality content and demand for accurate information in Belarus. The activity data sheet rounds it to $15 million (award 72011319LA00002).
+src: Briefer - ATA Round Table on Belarusian Media and US Tech Platforms :: $14,996,730
+also: Disinformation Activity Data Sheet (Agency Inventory) :: 72011319LA00002
+
+## UNICEF India COVID-19 risk communication and community engagement
+amount: USD $ 2 million
+status: Awarded (USG funding)
+kind: USAID program or award
+where: India
+who: UNICEF; USAID India
+topics: COVID-19 Information; Health Information
+when: Jun 2021 – Jul 2022
+what: USAID funding for UNICEF's support to India's COVID-19 risk communication strategy: a campaign against myths and misinformation, social listening and frontline training.
+src: One-Pager - UNICEF India COVID-19 Risk Communication and Community Engagement :: USG Funding: USD $ 2 million
+
+## Investing in Youth (India)
+amount: USD 10-15 million
+status: Planned funding (over four years)
+kind: USAID program or award
+where: India
+who: JHPIEGO; USAID India; Facebook
+topics: Health Information
+when: Aug 2021 – 2024
+what: JHPIEGO-implemented adolescent health information and reproductive health activity, presented to Facebook as a partnership opportunity.
+src: USAID India Note for Facebook - Investing in Youth (MCGL) :: Planned Funding: USD 10-15 million
+
+## Initiative for Media Freedom (Philippines)
+amount: $7 million
+status: Awarded (five-year activity)
+kind: USAID program or award
+where: Philippines
+who: USAID Philippines
+topics: Independent Media
+when: Five years
+what: Activity working with local media to improve the environment for a free press, build capacity to address disinformation and strengthen media self-regulation.
+src: IIR Primer Section - Regional Best Practices :: five-year, $7 million activity
+also: Memo - Information Resilience Mission Consultations Read-Out (Final, 2023) :: five-year, $7 million activity
+
+## OTI information integrity funding request
+amount: $10M USD
+status: Requested (internal draft justification)
+kind: USAID budget, request or allocation
+place: Five OTI countries
+where: Moldova; Ukraine; Sri Lanka; Ecuador; Coastal West Africa
+who: USAID OTI
+topics: Information Integrity & Resilience
+what: Draft justification for $10 million, preferably Transition Initiatives funds, split Moldova $2M, Ukraine $5M, Sri Lanka $1M, Coastal West Africa $1M and Ecuador $1M.
+src: Justification Language - OTI Information Integrity and Resilience Funding Request :: The requested funds ($10M USD)
+
+## Sahel Regional Office information integrity programming
+amount: $15M + $6.6 LW over 5 years
+status: Planned (new and planned efforts)
+kind: USAID program or award
+place: Sahel
+where: Mali; Burkina Faso; Niger
+topics: Information Integrity & Resilience
+when: Five years
+what: A planned Sahel Regional Office effort ("nimble and experimental VC model") to strengthen local information systems such as fact-checkers and data scientists. "LW" is not expanded in the deck.
+src: Presentation - IRC Briefing on Information Integrity in the Sahel (Mar 2024) :: $15M + $6.6 LW
+also: Presentation - IRC Briefing on Information Integrity in the Sahel (Mar 2024, Google Slides Export) :: $15M + $6.6 LW
+
+## USAID/Mali two-year information activity
+amount: $4.5M
+status: Existing (two-year activity)
+kind: USAID program or award
+where: Mali
+topics: Media & Digital Literacy; Information Integrity & Resilience
+when: Two years
+what: Mali activity to track inaccurate information, improve media literacy and improve the production of high-quality content. It may be the same award as Basiki ni Tagne Kunafoni ($4,500,000) in the activity data sheet, but neither document says so.
+src: Presentation - IRC Briefing on Information Integrity in the Sahel (Mar 2024) :: 2-year, $4.5M activity
+also: Presentation - IRC Briefing on Information Integrity in the Sahel (Mar 2024, Google Slides Export) :: 2-year, $4.5M activity
+
+## Sahel counter-disinformation learning funding
+amount: $5-10 million
+status: Awarded (to USAID, February 2024)
+kind: USAID budget, request or allocation
+place: Sahel
+where: Mali
+topics: Information Integrity & Resilience; Foreign Malign Influence
+when: Feb 2024
+what: Funding awarded to USAID to prioritize learning and adaptation, drawing on USAID/Mali's work.
+src: Read-Ahead - U.S. Government Approach to Countering Foreign Information Manipulation (Quad Working Group, May 2024) :: USAID was awarded funding of $5-10 million
+
+## USAID seed capital for the International Fund for Public Interest Media (IFPIM)
+amount: $20 million
+status: Committed (announced at the first Summit for Democracy, 2021)
+kind: USAID program or award
+where: Global
+who: Vera Zakem
+topics: Independent Media; Summit for Democracy
+when: 2021
+what: USAID's seed capital to help IFPIM scale up and launch.
+src: Talking Points - Vera Zakem for MDM Webinar (Mar 2023) :: USAID provided $20 million in critical seed capital
+
+## Media Program in Ukraine (MPU)
+amount: $35 million; extended by $40 million ($75 million)
+status: Awarded, then extended
+kind: USAID program or award
+where: Ukraine
+who: Internews; Victoria Marchenko; Oksana Bedenko; USAID Ukraine
+topics: Independent Media
+when: Oct 2018 – Oct 2026 (originally to 2023)
+what: Internews-implemented media program, described as the largest media development activity in Ukraine's history. It began at $35 million and was extended by $40 million; the data sheet lists $75 million and says at least half of the original $35 million would be sub-granted to Ukrainian organizations.
+src: NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023) :: Initially $35 million; extended by $40 million
+also: Disinformation Activity Data Sheet (Agency Inventory) :: 72012118CA00001
+also: Disinformation Activity Data Sheet (Agency Inventory) :: At least 50% of the $35 million
+also: Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022) :: US $3Sm investment
+
+## MPU subgrant to Internews Ukraine
+amount: $1.6 million
+status: Granted (MPU subgrant)
+kind: USAID program or award
+where: Ukraine
+who: Internews
+topics: Media & Digital Literacy
+what: Media Program in Ukraine subgrant to Internews Ukraine to promote "critical media consumption" and support coverage of government reforms.
+src: NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023) :: received $1.6 million
+
+## MPU subgrant to the National Association of Media
+amount: $779,000
+status: Granted (MPU subgrant)
+kind: USAID program or award
+where: Ukraine
+topics: Independent Media
+what: Media Program in Ukraine subgrant to the National Association of Media to improve regional broadcasters' content.
+src: NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023) :: received $779,000
+
+## USAID/Ukraine media-related programs
+amount: $60 million
+status: Reported total
+kind: USAID program or award
+where: Ukraine
+who: USAID Ukraine
+topics: Independent Media
+when: As of Feb 2022
+what: Total of USAID/Ukraine's media programs, which support independent media production and content to address disinformation.
+src: Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022) :: media-related programs total $60 million
+
+## USAID/Ukraine and OTI obligations for existing media activities
+amount: $12 million
+status: Obligated
+kind: USAID program or award
+where: Ukraine
+who: USAID Ukraine; USAID OTI
+topics: Independent Media
+when: Feb 2022
+what: Money obligated for existing media-independence activities as the crisis unfolded.
+src: Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022) :: have obligated $12 million
+
+## OTI Ukraine program funding
+amount: $5.8 M (FY21); $79.8 M (total to date)
+status: Budgeted (FY21 funding and total budget to date)
+kind: USAID program or award
+where: Ukraine
+who: USAID OTI; Chemonics
+topics: Independent Media; Prebunking & Counter-Messaging
+when: Since Jul 2014
+what: Fast facts for USAID/OTI's Ukraine program (partner Chemonics): current FY21 funding and total budget since July 2014.
+src: Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022) :: $79.8 M
+
+## Transformation Communications Activity (Ukraine)
+amount: $24,000,000
+status: Projected total investment
+kind: USAID program or award
+where: Ukraine
+who: Chemonics
+topics: Prebunking & Counter-Messaging
+when: Jul 2020 – Jun 2025
+what: Strategic communications activity supporting Ukrainian government reform communications. The activity data sheet gives $24.7 million.
+src: Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022) :: TOTAL PROJECTED INVESTMENT: $24,000,000
+also: Disinformation Activity Data Sheet (Agency Inventory) :: (SBU) Transformation Communications Activity
+
+## Strengthening Eurasian News (SEN)
+amount: $6,500,000
+status: Awarded
+kind: USAID program or award
+place: Eurasia
+where: Russia; Ukraine; Moldova; Georgia; Armenia; Belarus
+who: Free Press Unlimited; Shannon Maguire
+topics: Independent Media
+when: Mar 2018 – Mar 2023 (data sheet: to Mar 2024)
+what: Support to the Russian Language News Exchange. The info memo gives $6,500,000 to March 2023; the activity data sheet gives $7.5 million to March 2024 (award 7200AA18CA00005).
+src: Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022) :: Amount: $6,500,000
+also: Disinformation Activity Data Sheet (Agency Inventory) :: 7200AA18CA00005
+
+## Other donors to the Russian Language News Exchange
+amount: €1.3 million; €1 million; €330,000; €250,000; €300,000
+status: Contributed (other donors)
+kind: Other government or donor funding
+place: Eurasia
+where: Netherlands; Poland; United Kingdom; Czech Republic
+who: European Commission
+topics: Independent Media
+what: Contributions by the Netherlands (€1.3 million), the European Commission (€1 million), Poland (€330,000), the United Kingdom (€250,000) and the Czech Republic (€300,000 plus in-kind support).
+src: Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022) :: The Netherlands (€1.3 million)
+
+## Central Asia counter-disinformation funding
+amount: approximately $3.9 million
+status: Allocated (as of April 2021)
+kind: USAID budget, request or allocation
+place: Central Asia
+where: Kazakhstan; Kyrgyzstan; Tajikistan; Uzbekistan
+topics: Media & Digital Literacy; Fact-Checking
+when: As of Apr 2021
+what: Amount allocated to countering disinformation within three Central Asian implementing mechanisms (media literacy, anti-trolling and fact-checking).
+src: Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022) :: approximately $3.9 million
+
+## Central Asia Media Program (MediaCAMP)
+amount: $15 million
+status: Awarded (five-year program)
+kind: USAID program or award
+place: Central Asia
+where: Kazakhstan; Kyrgyzstan; Tajikistan; Uzbekistan
+who: Internews
+topics: Independent Media
+when: 1 Oct 2018 – 30 Sep 2023
+what: Multi-country media program implemented by Internews for the USAID/Central Asia Regional Mission.
+src: Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022) :: The five-year, $15 million program
+
+## Georgia Information Integrity Program (GIIP)
+amount: $7.5 million
+status: Awarded
+kind: USAID program or award
+where: Georgia
+who: Zinc Network; USAID Georgia
+topics: Research & Monitoring; Prebunking & Counter-Messaging
+when: Sep 2020 – Sep 2025
+what: Standalone information integrity program run by Zinc Network: research, narrative debunking, alternative narratives and resilience hubs. Mission consultations called it the only standalone program of its kind.
+src: Disinformation Activity Data Sheet (Agency Inventory) :: Georgia Information Integrity Program (GIIP)
+also: NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023) :: 2021 to present (ongoing) $7,500,000
+also: Memo - Information Resilience Mission Consultations Read-Out (Final, 2023) :: $7.5 million program run by Zinc
+also: Memo - Information Resilience Mission Findings Read-Out (Backup Draft, May 2023) :: $7.5 million program run by Zinc
+
+## Media Innovation Activity (Serbia)
+amount: $14 million
+status: Awarded
+kind: USAID program or award
+where: Serbia
+who: IREX
+topics: Independent Media
+when: Feb 2022 – Feb 2027
+what: Five-year IREX media activity; one passage in the data sheet gives $13.9 million.
+src: Disinformation Activity Data Sheet (Agency Inventory) :: Media.Innovation Activity
+also: Disinformation Activity Data Sheet (Agency Inventory) :: $13.9 million activity
+also: NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023) :: IREX 2022-2027 $14 million
+
+## Tanzania Media and Civil Society Strengthening (Boresha Habari)
+amount: $9.7 million
+status: Awarded
+kind: USAID program or award
+where: Tanzania
+who: FHI 360; Internews
+topics: Independent Media
+when: 2017 – Jul 2023
+what: Media development, legal and regulatory and content support, also called the Better News Project.
+src: NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023) :: extended to July 2023 $9.7 million
+
+## Voices for All (country withheld)
+amount: $10,350,000
+status: Awarded
+kind: USAID program or award
+where: Withheld
+topics: Independent Media
+when: Feb 2015 – Feb 2024
+what: Media development program whose country was withheld for security reasons.
+src: NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023) :: $10,350,000
+
+## Media Strengthening Program (country withheld)
+amount: $9,400,000
+status: Awarded
+kind: USAID program or award
+where: Withheld
+topics: Independent Media
+when: 9 Jun 2014 – 1 Apr 2024
+what: Media development program whose country was withheld for security reasons.
+src: NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023) :: $9,400,000
+
+## Strengthening Media Systems (Serbia) results
+amount: $3,438,124; $168,467; $40,000 per partner; $1.50 per grant dollar
+status: Reported results
+kind: USAID program or award
+where: Serbia
+topics: Independent Media
+what: Reported outcomes for Serbia media partners: cohort revenue of $3,438,124 over 15 months (39.5% growth), $168,467 in leveraged investment, about $40,000 in new revenue per partner, and $1.50 in revenue per grant dollar.
+src: NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023) :: earning a total amount of $3,438,124
+also: NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023) :: $168,467 of leveraged investment
+also: Transcript - IRC Programming Committee, NORC Presentation of IIR Program Review (Aug 2023) :: $1.50 increase in revenue
+
+## Serbia media advertising market
+amount: about $224 million
+status: Estimated market value
+kind: Context figure
+where: Serbia
+topics: Independent Media
+what: Estimated advertising market value for Serbia's 2,600-plus media outlets.
+src: NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023) :: about $224 million

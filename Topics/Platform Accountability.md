@@ -3,6 +3,7 @@ cssclasses: ["type-topic"]
 type: "topic"
 document_count: 6
 tags: ["topic"]
+line_items: ["[[Line Item - Political Transitions Project (Tunisia) (USD 19M) - Tunisia]]"]
 compiled: "2026-11-27"
 ---
 
@@ -63,3 +64,8 @@ compiled: "2026-11-27"
 - [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]] (1)
 - [[Research & Monitoring|🟣 Research & Monitoring]] (1)
 - [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Political Transitions Project (Tunisia) (USD 19M) - Tunisia|💲 Political Transitions Project (Tunisia)]]: \$19M (\$2M focusing on Combatting Disinformation activities) · Awarded (part of a larger award)

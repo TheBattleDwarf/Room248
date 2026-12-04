@@ -14,6 +14,7 @@ pages: 5
 text_extraction: "PDF text layer"
 tags: ["document", "policy-draft", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - IRC OE and program funding request, total (USD 10,040,000) - Global]]", "[[Line Item - IRC request- communications training for all staff (USD 1.5 million) - Global]]", "[[Line Item - IRC request- counter-MDM technology development (USD 1 million) - Global]]", "[[Line Item - IRC request- global public opinion polling (USD 3 million) - Global]]", "[[Line Item - IRC request- MDM monitoring pilot subcontract (USD 450,000) - Global]]", "[[Line Item - IRC request- reputation management and crisis communications staffing (USD 4 million) - Global]]", "[[Line Item - IRC request- TDY travel for senior engagement (USD 90,000) - Global]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 social_media: ["[[Social Media Use Index]]"]
@@ -53,6 +54,17 @@ Other files in this batch that share much of this document's text (drafts, copie
 
 ## Social media
 **Programs, accounts and uses:** [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - IRC OE and program funding request, total (USD 10,040,000) - Global|💲 IRC OE and program funding request, total]]: \$10,040,000 · Requested (total)
+- [[Line Item - IRC request- communications training for all staff (USD 1.5 million) - Global|💲 IRC request: communications training for all staff]]: \$1.5 million · Requested
+- [[Line Item - IRC request- counter-MDM technology development (USD 1 million) - Global|💲 IRC request: counter-MDM technology development]]: \$1 million · Requested
+- [[Line Item - IRC request- global public opinion polling (USD 3 million) - Global|💲 IRC request: global public opinion polling]]: \$3 million · Requested (preliminary discussion document)
+- [[Line Item - IRC request- MDM monitoring pilot subcontract (USD 450,000) - Global|💲 IRC request: MDM monitoring pilot subcontract]]: \$450,000 · Requested (one-time OE)
+- [[Line Item - IRC request- reputation management and crisis communications staffing (USD 4 million) - Global|💲 IRC request: reputation management and crisis communications staffing]]: \$4 million · Requested
+- [[Line Item - IRC request- TDY travel for senior engagement (USD 90,000) - Global|💲 IRC request: TDY travel for senior engagement]]: \$90,000 · Requested (OE)
 
 ## Original document
 ![[_Sources/PDFs/irc-oe-program-funding-request-docx-a4ec746c7e29.pdf#height=700]]

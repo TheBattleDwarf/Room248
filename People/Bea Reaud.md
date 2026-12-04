@@ -8,6 +8,7 @@ first_seen: "2022-10-12"
 last_seen: "2024-05-29"
 tags: ["person", "usaid"]
 batch: 2
+line_items: ["[[Line Item - Bea Reaud's past program portfolio (over USD 60 million) - Nigeria]]"]
 compiled: "2026-12-03"
 ---
 
@@ -86,3 +87,8 @@ compiled: "2026-12-03"
 - [[Media & Digital Literacy|🟣 Media & Digital Literacy]] (2)
 - [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (2)
 - [[Disinformation Primer|🟣 Disinformation Primer]] (2)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Bea Reaud's past program portfolio (over USD 60 million) - Nigeria|💲 Bea Reaud's past program portfolio]]: over \$60 million (Nigeria programs); over \$1 billion (budget reviews) · Reported (speaker biography)

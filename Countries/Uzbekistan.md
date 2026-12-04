@@ -5,6 +5,7 @@ region: "Asia"
 document_count: 3
 tags: ["country", "asia"]
 batch: 2
+line_items: ["[[Line Item - Central Asia Media Program (MediaCAMP) (USD 15 million) - Central Asia]]", "[[Line Item - Central Asia counter-disinformation funding (approximately USD 3.9 million) - Central Asia]]"]
 compiled: "2026-12-03"
 ---
 
@@ -45,3 +46,9 @@ compiled: "2026-12-03"
 - [[Staff & Partner Security|🟣 Staff & Partner Security]] (1)
 - [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (1)
 - [[Media & Digital Literacy|🟣 Media & Digital Literacy]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Central Asia Media Program (MediaCAMP) (USD 15 million) - Central Asia|💲 Central Asia Media Program (MediaCAMP)]]: \$15 million · Awarded (five-year program)
+- [[Line Item - Central Asia counter-disinformation funding (approximately USD 3.9 million) - Central Asia|💲 Central Asia counter-disinformation funding]]: approximately \$3.9 million · Allocated (as of April 2021)

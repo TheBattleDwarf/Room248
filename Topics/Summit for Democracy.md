@@ -3,6 +3,7 @@ cssclasses: ["type-topic"]
 type: "topic"
 document_count: 21
 tags: ["topic"]
+line_items: ["[[Line Item - USAID seed capital for the International Fund for Public Interest Media (IFPIM) (USD 20 million) - Global]]", "[[Line Item - Disinformation fund for the Presidential Initiative for Democratic Renewal (~USD 8 to 10M annually) - Global]]", "[[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global]]"]
 compiled: "2026-11-27"
 ---
 
@@ -86,3 +87,10 @@ compiled: "2026-11-27"
 - [[Independent Media|🟣 Independent Media]] (2)
 - [[Gendered Disinformation|🟣 Gendered Disinformation]] (2)
 - [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]] (2)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - USAID seed capital for the International Fund for Public Interest Media (IFPIM) (USD 20 million) - Global|💲 USAID seed capital for the International Fund for Public Interest Media (IFPIM)]]: \$20 million · Committed (announced at the first Summit for Democracy, 2021)
+- [[Line Item - Disinformation fund for the Presidential Initiative for Democratic Renewal (~USD 8 to 10M annually) - Global|💲 Disinformation fund for the Presidential Initiative for Democratic Renewal]]: \~\$8 to 10M annually · Proposed
+- [[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global|💲 Pro-Info (Promoting Information Integrity and Resilience) initiative]]: \$16 million · Planned allocation (up to \$16 million of FY 2023 and FY 2024 funds; later described as pledged and as being invested)

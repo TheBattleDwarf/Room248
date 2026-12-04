@@ -5,6 +5,7 @@ region: "Sub-Saharan Africa"
 document_count: 3
 tags: ["country", "sub-saharan-africa", "oig/sudan", "oig/key-lessons"]
 oig_reports: ["[[E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
+line_items: ["[[Line Item - U.S. humanitarian aid to Sudan, 2024 (USD 880.3 million) - Sudan]]", "[[Line Item - Sudan humanitarian awards and monitoring (USD 1.04 billion) - Sudan]]", "[[Line Item - Looting and diversion losses in Sudan (USD 244,000) - Sudan]]", "[[Line Item - Active former USAID awards by country (table) (USD 785,779,425) - Multiple countries]]"]
 compiled: "2026-11-27"
 ---
 
@@ -44,3 +45,11 @@ compiled: "2026-11-27"
 
 - 1 Jun 2026 · [[E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State|🔍 E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State]] — Evaluation
 - 3 Nov 2026 · [[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards|🔍 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]] — Evaluation
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - U.S. humanitarian aid to Sudan, 2024 (USD 880.3 million) - Sudan|💲 U.S. humanitarian aid to Sudan, 2024]]: \$880.3 million (of \$2.05 billion from all donors) · Provided
+- [[Line Item - Sudan humanitarian awards and monitoring (USD 1.04 billion) - Sudan|💲 Sudan humanitarian awards and monitoring]]: \$1.04 billion (monitored awards); nearly \$853 million (31 active awards); \$202 million (5 sampled) · Active (Jan – Jun 2025)
+- [[Line Item - Looting and diversion losses in Sudan (USD 244,000) - Sudan|💲 Looting and diversion losses in Sudan]]: \$244,000; \$62,438; up to \$250,000 (fuel); \$45,000–\$50,000 (seized fuel) · Loss (alleged)
+- [[Line Item - Active former USAID awards by country (table) (USD 785,779,425) - Multiple countries|💲 Active former USAID awards by country (table)]]: \$785,779,425 (largest country) down to \$0 · Active (obligated)

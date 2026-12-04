@@ -14,6 +14,7 @@ pages: 12
 text_extraction: "PDF text layer"
 tags: ["document", "policy-draft", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - Initiative for Media Freedom (Philippines) (USD 7 million) - Philippines]]"]
 compiled: "2026-12-03"
 universities: ["[[University of Cambridge]]", "[[University of Notre Dame]]"]
 media: ["[[MAFINDO]]", "[[Suspilne (UA-PBC)]]"]
@@ -56,6 +57,11 @@ social_media: ["[[Facebook]]", "[[Snapchat]]", "[[TikTok]]", "[[Twitter]]", "[[W
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]], [[Snapchat|📱 Snapchat]], [[TikTok|📱 TikTok]], [[Twitter|📱 Twitter]], [[WhatsApp|📱 WhatsApp]], [[YouTube|📱 YouTube]]
 **Programs, accounts and uses:** [[Advancing Media Literacy for New Digital Arrivals|📱 Advancing Media Literacy for New Digital Arrivals]], [[El Kul|📱 El Kul]], [[Georgia Information Integrity Project|📱 Georgia Information Integrity Project]], [[Media Program in Ukraine (MPU)|📱 Media Program in Ukraine (MPU)]], [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Initiative for Media Freedom (Philippines) (USD 7 million) - Philippines|💲 Initiative for Media Freedom (Philippines)]]: \$7 million · Awarded (five-year activity)
 
 ## Original document
 ![[_Sources/PDFs/primer-regional-best-practices-4f85c33944e0.pdf#height=700]]

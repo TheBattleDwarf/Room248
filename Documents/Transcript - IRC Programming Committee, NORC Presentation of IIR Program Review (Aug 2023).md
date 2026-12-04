@@ -14,6 +14,7 @@ pages: 21
 text_extraction: "PDF text layer"
 tags: ["document", "meeting-notes", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - Strengthening Media Systems (Serbia) results (USD 3,438,124) - Serbia]]"]
 compiled: "2026-12-03"
 social_media: ["[[Georgia Information Integrity Project]]"]
 ---
@@ -46,6 +47,11 @@ social_media: ["[[Georgia Information Integrity Project]]"]
 
 ## Social media
 **Programs, accounts and uses:** [[Georgia Information Integrity Project|📱 Georgia Information Integrity Project]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Strengthening Media Systems (Serbia) results (USD 3,438,124) - Serbia|💲 Strengthening Media Systems (Serbia) results]]: \$3,438,124; \$168,467; \$40,000 per partner; \$1.50 per grant dollar · Reported results
 
 ## Original document
 ![[_Sources/PDFs/irc-programming-committee-bi-weekly-mtg-2023-08-02-10-50-gmt-6-transcript-2bb9f049df3e.pdf#height=700]]

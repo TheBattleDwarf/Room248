@@ -11,6 +11,7 @@ mind_maps: []
 reports: []
 domains: ["rt.com"]
 tags: ["media", "media/state-affiliated-media"]
+line_items: ["[[Line Item - Russian state spending on RT, Rossiya Segodnya and Sputnik (USD 2.88 billion) - Russia]]"]
 compiled: "2026-11-28"
 moved_from: "Organizations"
 first_seen: "2022-03-31"
@@ -75,3 +76,8 @@ Each entry shows the number of matches and the first matching passage. Matches i
     - *…ign is resonating deeply with diverse segments of the Serbian population and has even caught the attention of Russia Today. Perhaps the most memorable part of my time learning about the campaign, however, was having lunch with sever…*
 - 22 Nov 2024 · [[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID|🟠 FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]] — 1 match
     - *…influence tactics, as Russia considers Venezuela a key ally in Latin America. Russian state media, especially RT in Spanish, and Venezuelan state-run channels like Venezolana de Televisión (VTV), have increasingly amplifie…*
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Russian state spending on RT, Rossiya Segodnya and Sputnik (USD 2.88 billion) - Russia|💲 Russian state spending on RT, Rossiya Segodnya and Sputnik]]: \$2.88 billion (2021–2025); about \$450 million for 2021 · Planned (Russian government)

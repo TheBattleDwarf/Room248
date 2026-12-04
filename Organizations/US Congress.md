@@ -7,6 +7,7 @@ first_seen: "2022-06-06"
 last_seen: "2024-07-23"
 tags: ["organization", "us-government", "map/va-elections", "reports/secular-democrats"]
 reports: ["[[T-REP 002-181220 - Secular Democrats of America and CHICOM Language]]"]
+line_items: ["[[Line Item - Countering Chinese Influence Fund (CCIF) (USD 300M) - Global]]", "[[Line Item - Direct budget support to Ukraine and the PEACE fund (about USD 30.7 billion) - Ukraine]]", "[[Line Item - U.S. funding for the Ukraine response (USD 195.03 billion) - Ukraine]]", "[[Line Item - Ukraine Extraordinary Revenue Acceleration (ERA) loan guarantee (USD 20 billion loan) - Ukraine]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[VA Elections]]"]
 ---
@@ -94,3 +95,11 @@ mind_maps: ["[[VA Elections]]"]
 ## Reports
 
 - 18 Dec 2020 · [[T-REP 002-181220 - Secular Democrats of America and CHICOM Language|📑 T-REP 002-181220 - Secular Democrats of America and CHICOM Language]] — Threat report (T-REP), assessment
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Countering Chinese Influence Fund (CCIF) (USD 300M) - Global|💲 Countering Chinese Influence Fund (CCIF)]]: \$300M · Appropriated (created by Congress, FY 2021)
+- [[Line Item - Direct budget support to Ukraine and the PEACE fund (about USD 30.7 billion) - Ukraine|💲 Direct budget support to Ukraine and the PEACE fund]]: about \$30.7 billion (FY 2022–2024); \$25.9 billion to the PEACE fund · Obligated (Congress appropriated; USAID obligated)
+- [[Line Item - U.S. funding for the Ukraine response (USD 195.03 billion) - Ukraine|💲 U.S. funding for the Ukraine response]]: \$195.03 billion (Mar 2026) / \$196.43 billion (Jun 2026) made available; \$177.76B / \$180.91B obligated; \$116.02B / \$121.16B disbursed · Appropriated, obligated and disbursed (cumulative since Feb 2022)
+- [[Line Item - Ukraine Extraordinary Revenue Acceleration (ERA) loan guarantee (USD 20 billion loan) - Ukraine|💲 Ukraine Extraordinary Revenue Acceleration (ERA) loan guarantee]]: \$20 billion loan; about \$535 million subsidy appropriation (\$535.25 million) · Guaranteed (loan disbursed FY 2025)

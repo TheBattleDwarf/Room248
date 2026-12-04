@@ -4,6 +4,7 @@ type: "country"
 region: "Asia"
 document_count: 2
 tags: ["country", "asia"]
+line_items: ["[[Line Item - Digital APEX support (Cambodia) (USD 200,000.00) - Cambodia]]"]
 compiled: "2026-11-27"
 ---
 
@@ -44,3 +45,8 @@ compiled: "2026-11-27"
 
 ## Media based here
 [[The Phnom Penh Post|📰 The Phnom Penh Post]]
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Digital APEX support (Cambodia) (USD 200,000.00) - Cambodia|💲 Digital APEX support (Cambodia)]]: \$200,000.00 · Funded

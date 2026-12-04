@@ -5,6 +5,7 @@ region: "Latin America & Caribbean"
 document_count: 4
 tags: ["country", "latin-america-caribbean", "oig/key-lessons"]
 oig_reports: ["[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
+line_items: ["[[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions]]"]
 compiled: "2026-11-27"
 ---
 
@@ -61,3 +62,8 @@ compiled: "2026-11-27"
 ## OIG reports
 
 - 3 Nov 2026 · [[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards|🔍 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]] — Evaluation
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions|💲 Advancing Digital Democracy field allowances]]: \$12 million · Planned (to be provided on receipt of FY 2022 funding)

@@ -1,0 +1,726 @@
+# Line items: OIG audits, evaluations, advisories, investigations and DOJ press releases.
+# The Lead IG / Special IG quarterly reports are in 6_oig_quarterly.txt.
+
+## USAID travel card spending, FY 2024
+amount: approximately $83.2 million ($83,181,141)
+status: Spent (FY 2024)
+kind: Oversight finding
+where: Global
+who: USAID Office of the Chief Information Officer
+when: FY 2024
+what: Travel card spending audited under the Charge Card Act: about 9,016 cardholders and 251,179 transactions. OIG rated the program low risk. Average spending was $9,225.95 per card and $331.16 per transaction, against a USAID FY 2024 budget of $45,227,000,000. Inspectors general must audit travel card programs above $10 million.
+src: 0-000-26-001-P - Travel Card Program, FY 2024 :: approximately $83.2 million
+also: 0-000-26-001-P - Travel Card Program, FY 2024 :: $45,227,000,000
+
+## FY 2026 financial statement audit: unsupported balances
+amount: $1.8 billion; $88 million; $1.04 billion; $3 billion; $2 billion; $31 million; $2.7 billion; $101.7 million
+status: Unsupported or unverified (audit findings)
+kind: Oversight finding
+where: Global
+when: FY 2026
+what: Balances USAID could not support: $1.8 billion in Fund Balance with Treasury reconciling items; $88 million in foreign currency trust funds with no bank statements; a $1.04 billion sample of undelivered orders; $3 billion in cash receipts; $2 billion in grant advances without approval evidence; $31 million in property changes; $2.7 billion in abnormal general ledger balances; and $101.7 million posted as credits to USSGL 61000.
+src: 0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements :: totaling $1.8 billion
+also: 0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements :: valued at $2 billion
+
+## Israel loan guarantees
+amount: up to $9.23 billion in notes; $4.1 billion additional notes
+status: Guaranteed (U.S. Government)
+kind: U.S. government appropriation
+where: Israel
+when: As of FY 2026
+what: U.S. guarantees of Israeli government notes. $4.1 billion of additional notes were issued under supplemental authority (P.L. 108-11).
+src: 0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements :: up to $9.23 billion
+
+## Ukraine Extraordinary Revenue Acceleration (ERA) loan guarantee
+amount: $20 billion loan; about $535 million subsidy appropriation ($535.25 million)
+status: Guaranteed (loan disbursed FY 2025)
+kind: U.S. government appropriation
+where: Ukraine
+who: US Congress
+when: 10 Dec 2024 – FY 2026
+what: The U.S. guarantee of a $20 billion G7 ERA loan to Ukraine, secured by earnings on immobilized Russian assets, with about $535 million appropriated for the subsidy cost. USAID booked upward reestimates of $266,555,000 (FY 2025) and $115,683,000 (FY 2026).
+src: 0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements :: guaranteed a $20 billion Extraordinary Revenue Acceleration
+also: 0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements :: upward reestimate of $266,555,000
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: $535.25 million
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: $535.25 million
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: the $20.00 billion Extraordinary
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: The $20.00 billion Extraordinary
+
+## USAID budgetary resources and undelivered orders, FY 2026
+amount: $20.45 billion (budgetary resources); $24.6 billion (undelivered orders); approximately $11 billion (Economic Support Fund)
+status: Reported (as of 30 Sep 2026)
+kind: U.S. government appropriation
+where: Global
+when: 30 Sep 2026
+src: 0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements :: total budgetary resources were $20.45 billion
+also: 0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements :: which was $24.6 billion
+
+## USAID liabilities and contingent losses, FY 2026
+amount: $21.9 million (FECA); $11.9 million–$26.3 million (possible legal losses)
+status: Estimated (liability and contingency)
+kind: Oversight finding
+where: Global
+who: USAID Office of the General Counsel
+when: FY 2026
+what: Workers' compensation (FECA) liability, and the range of reasonably possible losses from legal cases: $1.9–4.3 million in legacy cases and $10–22 million in shutdown-related personnel and contract cases.
+src: 0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements :: total FECA liability was $21.9 million
+also: 0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements :: between $11.9 million and $26.3 million
+
+## FY 2026 financial statements (tables)
+amount: Net cost of operations $7,513,473 thousand; net position $29,587,560 thousand; and other statement lines
+status: Reported (audited statements, in $ thousands)
+kind: Table of figures
+where: Global
+when: FY 2026
+what: Balance sheet, net cost, changes in net position and budgetary resources tables, plus notes: intra-agency receivables of $164 million, foreign currency trust funds of $80 million, and capitalization thresholds of $25,000 for property and $300,000 for software. Loan guarantees that matured in the year cut USAID's risk exposure by about $1 billion. Column labels did not survive text extraction; use the original PDF.
+src: 0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements :: Net Cost of Operations $ 7,513,473
+
+## Late-payment interest paid to vendors, 2025
+amount: more than $8.9 million (2025); $130,000 a year average and about $1.3 million total (2015–2024)
+status: Paid (interest penalties)
+kind: Oversight finding
+where: Global
+when: CY 2025
+what: Prompt Payment Act interest USAID paid in 2025 because of payment delays: more than six times its total for the previous ten years (low $15,000 in 2018, high $465,000 in 2023).
+src: 1-000-26-002-A - Interest Payments to Vendors in 2025 :: exceeding $8.9 million
+also: 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards :: increased sixfold to $8.9 million
+
+## Severance paid to terminated local staff
+amount: approximately $10 million; $17.8 million (148 staff, Mozambique); $7.4 million documented; $10.4 million gap
+status: Paid (records incomplete)
+kind: Oversight finding
+place: Mozambique and Philippines
+where: Mozambique; Philippines
+who: State Department
+when: 2025 – 2026
+what: Severance USAID paid directly to terminated locally employed staff. Records given to OIG and State cover $7.4 million (64 staff) of an estimated $17.8 million (148 staff) in Mozambique, a $10.4 million gap; State lacked documents for 179 of 249 staff.
+src: 1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff :: approximately $10 million in severance payments
+also: 1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff :: $17.8 million (148)
+
+## USAID award terminations, 2025
+amount: over $76.5 billion of $159 billion
+status: Terminated (as of March 2025)
+kind: Oversight finding
+where: Global
+when: 20 Jan – Mar 2025
+what: Foreign assistance awards USAID terminated after Executive Order 14169 paused foreign aid: almost half of all awards by value.
+src: 4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards :: terminated over $76.5 billion out of a total of $159 billion
+also: 5-000-26-001-P - Philippines Asset Disposition for Terminated Awards :: terminated over $76.5 billion out of a total of $159 billion
+also: 5-000-26-002-P - Thailand Asset Disposition for Terminated Awards :: terminated over $76.5 billion out of a total of $159 billion
+
+## Asset disposition thresholds
+amount: $500 (contracts); $10,000 (grants and cooperative agreements); $1,000 (sale proceeds retained)
+status: Regulatory threshold
+kind: Cost or price reference
+where: Global
+what: Per-unit values above which implementers must submit assets for formal disposition (2 CFR 200.313 and the FAR), and the $1,000 of sale proceeds a recipient may keep.
+src: 4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards :: per unit purchase value of $500 or more
+also: 5-000-26-002-P - Thailand Asset Disposition for Terminated Awards :: retain a $1,000 of the proceeds
+
+## USAID Southern Africa terminated-award assets
+amount: $28.7 million (51 awards); $15.1 million (614 high-value assets, 16 awards)
+status: Held for disposition (approval pending for 30 of 51 awards)
+kind: Oversight finding
+place: Southern Africa
+where: Southern Africa
+when: As of 1 May 2025
+what: Assets implementers bought for 51 terminated programmatic awards. In a sample of 16 awards with 614 high-value items (457 vehicles), the mission had approved disposition of only 94.
+src: 4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards :: expedited the disposition of $28.7 million in assets
+also: 4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards :: reported $15.1 million in purchased assets
+
+## USAID Southern Africa award portfolio
+amount: about $2.9 billion
+status: Managed (over 80 programmatic awards)
+kind: USAID program or award
+place: Southern Africa
+where: Southern Africa
+src: 4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards :: worth about $2.9 billion
+
+## Southern Africa asset examples (vehicles and a mobile clinic)
+amount: about $175,000 (8 vehicles sold); $1.55 million (109 vehicles kept); $98,795 (mobile clinic); $14,596; $59,103; $23,929
+status: Sold, retained or idle (asset examples)
+kind: Oversight finding
+place: Southern Africa
+where: Southern Africa
+what: Examples from the audit: an implementer sold eight vehicles for about $175,000 to pay debts; another proposed keeping 109 vehicles worth $1.55 million; a nearly $100,000 mobile health clinic had no recipient; a Toyota Corolla, two Hilux pickups and a Ford Ranger were inspected.
+src: 4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards :: sold eight vehicles for about $175,000
+also: 4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards :: total market value of $1.55 million
+also: 4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards :: purchased for $98,795
+
+## Southern Africa high-value asset tables (appendices)
+amount: 614 assets, purchase prices $10,000–$198,394; totals $12,736,588; $5,879,198; $2,330,669; $1,019,551
+status: Reported (purchase price and market value per asset)
+kind: Table of figures
+place: Southern Africa
+where: Southern Africa
+what: Appendices B and C list every sampled high-value asset with its purchase price and current market value; this accounts for most of the dollar figures in the report. Column order did not survive text extraction; use the original PDF.
+src: 4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards :: Purchase Price $198,394
+
+## USAID Philippines portfolio and terminations
+amount: about $600 million (33 awards); $518 million (30 terminated)
+status: Terminated (20 Jan – 25 Mar 2025)
+kind: Oversight finding
+where: Philippines
+who: USAID Philippines; State Department
+when: Jan – Mar 2025
+src: 5-000-26-001-P - Philippines Asset Disposition for Terminated Awards :: total estimated cost of $518 million
+
+## Philippines terminated-award assets
+amount: about $1.5 million (approved plans); $1.3 million (297 assets reviewed, $1,318,560); $626,444 (32 assets with unclear guidance)
+status: Approved for disposition (253 of 297 for donation)
+kind: Oversight finding
+where: Philippines
+who: USAID Philippines
+when: 2025
+what: Assets under eight sampled terminated awards (IT equipment, vehicles, lab equipment). Three implementers said guidance on 32 high-value or sensitive items worth $626,444 was too vague. The table breaks the assets down by implementer ($1,008,338 for Implementer 1); one item was a $177,000 server. The 32 items with unclear guidance included a vehicle worth $13,793 and one bought for $47,722.
+src: 5-000-26-001-P - Philippines Asset Disposition for Terminated Awards :: valued at approximately $1.5 million
+also: 5-000-26-001-P - Philippines Asset Disposition for Terminated Awards :: 297 $1,318,560 253
+also: 5-000-26-001-P - Philippines Asset Disposition for Terminated Awards :: worth $626,444
+also: 5-000-26-001-P - Philippines Asset Disposition for Terminated Awards :: One vehicle worth $13,793
+
+## USAID/RDMA portfolio and Thailand terminations
+amount: about $666 million (136 awards); $214 million (17 terminated); $20 million (3 PIO awards)
+status: Terminated (20 Jan – 26 Feb 2025)
+kind: Oversight finding
+where: Thailand
+who: USAID RDMA
+when: Jan – Feb 2025
+src: 5-000-26-002-P - Thailand Asset Disposition for Terminated Awards :: estimated at $214 million
+also: 5-000-26-002-P - Thailand Asset Disposition for Terminated Awards :: totaling $20 million
+
+## Thailand terminated-award assets
+amount: $215,059.52 (388 items); $196,542.15 (310 donated); $18,517.37 (78 sold); $5,204 (inventory discrepancies)
+status: Donated and sold
+kind: Oversight finding
+where: Thailand
+who: USAID RDMA
+when: 2025
+what: Assets of seven terminated awards, donated to universities and NGOs or sold. Three inventory lists understated assets by $5,204 in total ($3,905, $1,037 and $260). OIG checked 41 assets worth $64,000. The appendix gives totals by award.
+src: 5-000-26-002-P - Thailand Asset Disposition for Terminated Awards :: totaling $196,542
+also: 5-000-26-002-P - Thailand Asset Disposition for Terminated Awards :: 78 $18,517.37 388 $215,059.52
+also: 5-000-26-002-P - Thailand Asset Disposition for Terminated Awards :: three discrepancies totaling $5,204
+
+## Non-Federal audit program results
+amount: $2,921,366,511 audited; $50,627,731 questioned; about $2.7 million recovered
+status: Questioned costs (5% recovered)
+kind: Oversight finding
+where: Global
+when: Oct 2023 – Mar 2026
+what: 605 non-Federal audits by independent accountants and supreme audit institutions covered nearly $3 billion in USAID award spending and questioned $50.6 million, of which USAID recovered $2.7 million.
+src: 8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs :: identified $50.6 million in ineligible
+also: 8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards :: $2,921,366,511 $50,627,731
+
+## Questioned costs by region and country
+amount: $26.1 million (South and Central Asia); Pakistan $14,817,898; Egypt $13,156,227; Afghanistan $11,205,816; Kenya $3,882,875; West Bank and Gaza $1,666,093; Haiti $938,521
+status: Questioned
+kind: Table of figures
+where: Pakistan; Egypt; Afghanistan; Kenya; West Bank and Gaza; Haiti
+when: Oct 2023 – Mar 2026
+what: Breakdown of non-Federal audit questioned costs by region and by the six countries with the most. Pakistan's figure is 43% of its audited funds. Thirteen audits each questioned $500,000 or more (including in Georgia, Haiti, West Bank and Gaza, and Zambia).
+src: 8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs :: $14,817,898
+also: 8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards :: $14,817,898
+
+## Kenya medical supply chain program
+amount: $549 million
+status: Awarded (2021, five years)
+kind: USAID program or award
+where: Kenya
+topics: Health Information
+when: 2021 – 2026
+what: Program to strengthen Kenya's supply chain for HIV/AIDS, malaria and tuberculosis medicines.
+src: 8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs :: USAID awarded $549 million
+
+## Kenya supply chain program audit findings
+amount: $7.5 million audited; over $167,000 questioned; approximately $83,000 recovered; $2,791 (FY 2025)
+status: Questioned and recovered
+kind: Oversight finding
+where: Kenya
+when: FY 2024 – FY 2025
+what: Non-Federal audit of the Kenya supply chain program; most questioned costs were VAT wrongly charged or not refunded.
+src: 8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs :: over $167,000 in questioned costs
+also: 8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs :: recovered approximately $83,000
+
+## Government-to-government award audits
+amount: $182,738,364 audited; $29,064,664 questioned; almost $21 million allowed; $8 million still open
+status: Questioned (57% of all non-Federal audit questioned costs)
+kind: Oversight finding
+where: Global
+when: Oct 2023 – Mar 2026
+what: 39 audits of G2G awards: 6% of all non-Federal audits but 57% of the questioned costs. G2G awards that spend $750,000 or more in a fiscal year are subject to these audits.
+src: 8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards :: $182,738,364 $29,064,664
+also: 8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards :: allowing almost $21 million
+also: 8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards :: expended $750,000 or more
+
+## Zambia G2G audits (BDO Lusaka)
+amount: over $4 million audited; almost $700,000 questioned; $541,887 (Northern Provincial Health Office)
+status: Questioned ($154,931 ineligible, $386,956 unsupported); open
+kind: Oversight finding
+where: Zambia
+who: World Bank
+when: Oct 2024 – Sep 2025
+what: Audits of four USAID/Zambia awards by BDO Lusaka. The largest finding, at the Ministry of Health Northern Provincial Health Office, remains open and unresolved.
+src: 8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards :: questioned costs of almost $700,000
+also: 8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards :: $541,887 in questioned costs
+
+## West Bank and Gaza humanitarian awards
+amount: $650 million (18 awards); $477,828,953 (4 sampled awards)
+status: Active awards (Jan 2023 – Oct 2024)
+kind: Oversight finding
+where: West Bank and Gaza
+when: Jan 2023 – Oct 2024
+what: Humanitarian awards for food, health and shelter in West Bank and Gaza. OIG sampled four awards worth $478 million (74%), including one of $390,328,953, to test partner vetting.
+src: 8-294-26-003-P - West Bank and Gaza Partner Vetting :: valued at $650 million, in West Bank
+also: 8-294-26-003-P - West Bank and Gaza Partner Vetting :: $477,828,953
+
+## Partner vetting exemption thresholds
+amount: $1,000 (individuals); $2,500 (organizations); $5,000 (micro-enterprise or household); $25,000 (non-U.S. contractors in 12 months)
+status: Regulatory threshold
+kind: Cost or price reference
+where: West Bank and Gaza
+what: Assistance below these amounts was exempt from partner vetting under Mission Order 21. OIG estimated BHA did not vet 106 subcontractors under the $25,000 exemption.
+src: 8-294-26-003-P - West Bank and Gaza Partner Vetting :: less than $25,000 in total USAID funding
+
+## West Bank and Gaza multipurpose cash assistance
+amount: about $36 million ($35,995,614); $29,995,614 obligated; $5,131,460 spent
+status: Awarded FY 2024 (83% obligated, 14% spent by 30 Sep 2024)
+kind: Oversight finding
+where: West Bank and Gaza
+when: FY 2024
+what: BHA cash assistance through four NGOs, paid mostly via the PalPay mobile system (typical payment about $275). OIG found BHA never assessed key fraud risks, including diversion to terrorist groups. The table gives figures per NGO.
+src: 9-000-26-002-P - West Bank and Gaza Cash Assistance and Fraud Risk :: about $30 million of the $36 million
+also: 9-000-26-002-P - West Bank and Gaza Cash Assistance and Fraud Risk :: The typical payment was around $275
+
+## USAID award portfolio status after the 2025 terminations
+amount: $116.1 billion (7,003 awards); $73.3 billion terminated; $2.1 billion expired; $40.7 billion ($40,740,886,536) active; $39.5 million still with USAID
+status: Active, terminated or expired (as of May 2026)
+kind: Oversight finding
+where: Global
+who: State Department
+when: As of 15 May 2026
+what: Of awards USAID used to manage, 1,359 worth $40.7 billion remain active, almost all now run by State; USAID still manages 32 (about $39.5 million), mostly for its own closeout. About 81% ($36.2 billion) end by 2027.
+src: 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards :: obligated value of about $116.1 billion
+also: 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards :: still managed about $39.5 million
+
+## Active former USAID awards by sector
+amount: $23.5 billion health ($18.4 billion HIV/AIDS); $12.6 billion disaster and humanitarian; $4.6 billion other
+status: Active (obligated)
+kind: Oversight finding
+where: Global
+topics: Health Information
+when: As of May 2026
+what: 89% ($36.1 billion) of active former USAID awards are for health and humanitarian programs. Country programs total $22.5 billion and worldwide programs $17.1 billion. The tables give exact figures (for example $18,407,071,755 for HIV/AIDS).
+src: 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards :: Health programs accounted for $23.5 billion
+also: 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards :: Country-specific programs accounted for $22.5 billion
+
+## Active former USAID awards by country (table)
+amount: $785,779,425 (largest country) down to $0
+status: Active (obligated)
+kind: Table of figures
+where: Ukraine; Ethiopia; West Bank and Gaza; Sudan; Democratic Republic of the Congo
+when: As of May 2026
+what: Appendix table of active award values by country. The five largest recipients are Ukraine, Ethiopia, West Bank and Gaza, Sudan and the DRC; country labels did not survive text extraction, so match values to countries in the original PDF.
+src: 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards :: $785,779,425
+
+## DRC Ebola response funding
+amount: $13 million
+status: Mobilized (State, May 2026)
+kind: U.S. government appropriation
+where: Democratic Republic of the Congo
+who: State Department
+topics: Health Information
+when: May 2026
+src: 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards :: initial $13 million
+
+## Ethiopia humanitarian assistance without a monitoring plan
+amount: $1.5 billion
+status: Delivered (OIG 2025 finding)
+kind: Oversight finding
+where: Ethiopia
+what: Humanitarian aid for which USAID had no monitoring plan, which could have caught widespread food diversion sooner.
+src: 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards :: $1.5 billion in humanitarian assistance
+
+## Excess supply inventory
+amount: $4.6 million
+status: Excess (OIG finding)
+kind: Oversight finding
+where: Global
+src: 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards :: $4.6 million in excess inventory
+
+## Family planning commodities stored in Belgium
+amount: $9.7 million ($8 million unusable; $1.7 million nearly expired)
+status: Stored, awaiting disposition (OIG finding)
+kind: Oversight finding
+where: Belgium
+topics: Health Information
+when: Jun 2026
+what: Commodities for which USAID gave no disposition instructions, so storage costs and interest kept accruing (OIG report 1-000-26-003-A).
+src: 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards :: $9.7 million in family planning commodities
+
+## Development Finance Corporation budget
+amount: $205 billion
+status: Budgeted (FY 2026, tripled)
+kind: U.S. government appropriation
+where: Global
+who: U.S. International Development Finance Corporation
+when: FY 2026
+src: 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards :: to $205 billion
+
+## Direct budget support to Ukraine and the PEACE fund
+amount: about $30.7 billion (FY 2022–2024); $25.9 billion to the PEACE fund
+status: Obligated (Congress appropriated; USAID obligated)
+kind: U.S. government appropriation
+where: Ukraine
+who: World Bank; US Congress
+when: FY 2022 – FY 2024
+what: U.S. direct budget support to the Government of Ukraine, 84% of it through the World Bank's PEACE fund, which reimbursed government salaries and social benefits including payments to internally displaced persons (IDPs). OIG found oversight gave only limited assurance. The Jan–Mar 2026 Special IG report gives $30.2 billion.
+src: 9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund :: obligated about $30.7 billion in direct budget support to the Government
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026 :: approximately $30.7 billion in direct budget support
+also: Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026 :: approximately $30.2 billion
+
+## Other World Bank channels for Ukraine
+amount: $2.7 billion (other trust funds); $2.1 billion (loan guarantees, unlocking $18.2 billion)
+status: Contributed
+kind: U.S. government appropriation
+where: Ukraine
+who: World Bank
+src: 9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund :: USAID contributed $2.7 billion
+
+## PEACE fund payments to internally displaced persons
+amount: about $2.9 billion; $55 / $82 per month per person
+status: Reimbursed (Jun 2022 – Dec 2023)
+kind: Oversight finding
+where: Ukraine
+what: Reimbursement for payments to about 1.9 million IDPs a month: $55 (2,000 hryvnia) per adult and $82 (3,000 hryvnia) per child or person with a disability.
+src: 9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund :: about $2.9 billion in payments
+also: 9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund :: listed as $55
+
+## PEACE fund contributions released before the gap analysis
+amount: $2.5 billion (including about $500 million for IDP payments)
+status: Released (before the July 2023 analysis arrived)
+kind: Oversight finding
+where: Ukraine
+when: 2023
+src: 9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund :: released an additional $2.5 billion
+
+## Duplicate IDP payments in Ukraine
+amount: $164 each; $656 in all
+status: Confirmed duplicate payments (Feb 2023)
+kind: Oversight finding
+where: Ukraine
+when: Feb 2023
+what: Four confirmed duplicate payments funded through the PEACE fund; Ukraine had not measured the problem across the whole IDP population.
+src: 9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund :: The total amount of the four duplicate payments was $656
+
+## Savings from revoking IDP status for people abroad
+amount: approximately $6 million a month
+status: Saved (Government of Ukraine estimate)
+kind: Oversight finding
+where: Ukraine
+when: From Jul 2023
+what: Monthly savings after Ukraine revoked IDP status from 109,008 people who had been abroad for more than 30 days.
+src: 9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund :: monthly savings of approximately $6 million
+
+## World Bank administration fees for Ukraine budget support
+amount: $5 million (PEACE, 1%); $10 million (all three trust funds)
+status: Paid
+kind: Oversight finding
+where: Ukraine
+who: World Bank
+src: 9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund :: paid the World Bank $10 million
+
+## KPMG audit of Ukraine budget support
+amount: $5 million (first job order); additional $10 million (planned oversight)
+status: Awarded (Sep 2023); notified to Congress (Nov 2024)
+kind: Oversight finding
+where: Ukraine
+when: 2023 – 2024
+what: Contract to audit direct budget support spending, plus a further $10 million USAID told Congress it planned to spend on oversight. No deliverables had arrived when the further funding was notified.
+src: 9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund :: awarded $5 million to KPMG
+also: 9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund :: an additional $10 million for continued oversight
+
+## Treasury loan to Ukraine and the Financial Intermediary Fund
+amount: $20 billion loan; $15 billion to the Financial Intermediary Fund; $11.4 billion undisbursed
+status: Granted; mostly undisbursed (as of June 2025)
+kind: U.S. government appropriation
+where: Ukraine
+who: World Bank
+when: 2024 – 2025
+src: 9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund :: $11.4 billion of the $15 billion
+
+## Third-party monitoring of State's FY 2026 aid
+amount: $9.4 billion (global health); $5.4 billion (humanitarian)
+status: Appropriated to State (FY 2026)
+kind: U.S. government appropriation
+where: Global
+who: State Department
+when: FY 2026
+src: E-000-27-001-M - Third-Party Monitoring - Lessons for the Future :: $9.4 billion for global health
+
+## Ukraine energy equipment
+amount: $695 million
+status: Delivered (nearly two-thirds verified by monitors)
+kind: Oversight finding
+where: Ukraine
+what: Equipment and materials to sustain and repair Ukraine's energy network, mostly checked around Kyiv by third-party monitors.
+src: E-000-27-001-M - Third-Party Monitoring - Lessons for the Future :: $695 million in energy equipment
+
+## Aid diverted to an al-Qaeda affiliate
+amount: over $9 million
+status: Diverted (charged by DOJ, 2024)
+kind: Fraud, settlement or recovery
+where: Syria
+when: 2024
+src: E-000-27-001-M - Third-Party Monitoring - Lessons for the Future :: diverting over $9 million
+
+## Unused equipment in Pakistan
+amount: $11.4 million
+status: Unused (OIG site visit)
+kind: Oversight finding
+where: Pakistan
+what: USAID-funded equipment at education centers that staff did not know how to operate.
+src: E-000-27-001-M - Third-Party Monitoring - Lessons for the Future :: $11.4 million of USAID-funded equipment
+
+## Sudan humanitarian awards and monitoring
+amount: $1.04 billion (monitored awards); nearly $853 million (31 active awards); $202 million (5 sampled)
+status: Active (Jan – Jun 2025)
+kind: Oversight finding
+where: Sudan
+who: State Department
+when: Jan – Jun 2025
+what: USAID finished only 11 of 21 planned site visits for $1.04 billion in Sudan humanitarian awards before handing them to State.
+src: E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State :: did not complete all 21 planned site visits to monitor $1.04 billion
+also: E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State :: nearly $853 million
+
+## U.S. humanitarian aid to Sudan, 2024
+amount: $880.3 million (of $2.05 billion from all donors)
+status: Provided
+kind: U.S. government appropriation
+where: Sudan
+when: 2024
+src: E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State :: providing $880.3 million in assistance, nearly 43 percent
+
+## Looting and diversion losses in Sudan
+amount: $244,000; $62,438; up to $250,000 (fuel); $45,000–$50,000 (seized fuel)
+status: Loss (alleged)
+kind: Fraud, settlement or recovery
+where: Sudan
+what: Losses alleged in complaints to OIG: three looting cases ($244,000), medical commodities seized by military intelligence ($62,438), and possible fuel diversion and seizure by armed fighters.
+src: E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State :: total associated loss estimated at $244,000
+also: E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State :: resulting in a loss of $62,438
+
+## U.S. humanitarian aid announced for Gaza and the West Bank
+amount: $100 million
+status: Announced (18 Oct 2023)
+kind: U.S. government appropriation
+where: West Bank and Gaza
+when: 18 Oct 2023
+src: Fraud Awareness - Diversion of Gaza Aid to Hamas and Other Terrorist Groups, Nov 2023 :: providing $100 million in humanitarian
+
+## False Claims Act settlements over support to designated groups
+amount: over $2 million (Norwegian People's Aid, 2018); $700,000 (American University of Beirut, 2017)
+status: Settled
+kind: Fraud, settlement or recovery
+where: Lebanon; West Bank and Gaza; Iran
+what: Settlements over false certifications to USAID that concealed support to Iran, Hamas, the PFLP and DFLP (NPA) and to Hezbollah-linked organizations (AUB).
+src: Fraud Awareness - Diversion of Gaza Aid to Hamas and Other Terrorist Groups, Nov 2023 :: paid over $2 million
+also: Fraud Awareness - Diversion of Gaza Aid to Hamas and Other Terrorist Groups, Nov 2023 :: paid $700,000
+
+## USAID project in Africa under investigation (17-0186)
+amount: $4.7M
+status: Awarded (project under investigation)
+kind: Fraud, settlement or recovery
+place: Africa
+where: Africa
+what: Project where a tip alleged bribery, conflicts of interest and procurement fraud, and the NGO's leaders hid the allegations.
+src: Investigative Summary 17-0186 - Falsified Records and Conflicts of Interest at a USAID Implementer in Africa :: $4.7M USAID project
+
+## Currency exchange arbitrage gains
+amount: $461,340 (Yemen); more than $33,000 (Lebanon)
+status: Retained (undeclared or fraudulent gains)
+kind: Fraud, settlement or recovery
+where: Yemen; Lebanon
+when: 2023
+what: A Yemen implementer paid social security at the official rate (about 250 rials per dollar) but converted USAID dollars at about 580, keeping $461,340. A Lebanon subawardee employee restated invoices at the official rate of 1,500 pounds per dollar, exchanged at about 12,500 and kept over $33,000.
+src: Referral Memo - Currency Exchange Arbitrage in Complex Emergencies, Sep 2023 :: $461,340 in realized gains
+also: Referral Memo - Currency Exchange Arbitrage in Complex Emergencies, Sep 2023 :: more than $33K in fraudulent gains
+
+## Carleena Graham fraud against World Learning
+amount: about $425,000 (loss and forfeiture); $419,000 (loss at sentencing); $209,000 + $210,000 (restitution)
+status: Pleaded guilty (Jun 2023); sentenced (Mar 2024)
+kind: Fraud, settlement or recovery
+where: United States
+when: 2016 – 2024
+what: Graham had World Learning, a State- and USAID-funded nonprofit, pay for goods and services for other organizations she was involved with. She agreed to a $425,000 forfeiture judgment, was later sentenced to probation, and paid $210,000 in restitution with $209,000 due within 60 days.
+src: DOJ Press Release - Carleena Graham Pleads Guilty to Defrauding World Learning, Jun 2023 :: fraud loss of approximately $425,000
+also: DOJ Press Release - Carleena Graham Sentenced for Defrauding World Learning, Mar 2024 :: final restitution payment of $209,000
+
+## Souktel CEO False Claims Act settlement
+amount: $100,000 (plus slightly more than $90,000 repaid by Souktel)
+status: Settled (Sep 2022)
+kind: Fraud, settlement or recovery
+where: United States
+when: Sep 2022
+what: Former Souktel CEO Jacob Korenblum settled allegations that he caused staff to submit false claims to USAID. The company had self-disclosed and repaid slightly more than $90,000.
+src: DOJ Press Release - Former Souktel CEO Settles False Claims Act Case, Sep 2022 :: he agreed to pay $100,000
+
+## Project Concern International False Claims Act settlement
+amount: $537,500 ($215,000 mis-charged + $322,500 penalty)
+status: Settled (Mar 2022)
+kind: Fraud, settlement or recovery
+where: United States
+when: Mar 2022
+src: DOJ Press Release - Project Concern International Settles False Claims Act Case, Mar 2022 :: for a total of $537,500
+
+## Stolen USAID ventilators bound for El Salvador
+amount: approximately $3 million
+status: Stolen (192 ventilators)
+kind: Fraud, settlement or recovery
+where: El Salvador; United States
+topics: COVID-19 Information
+when: Feb 2022
+src: DOJ Press Release - Miami Men Sentenced for Stealing USAID Ventilators Bound for El Salvador, Feb 2022 :: worth approximately $3 million
+
+## Oklahoma Paycheck Protection Program fraud
+amount: nearly $1 million
+status: Charged (fraudulently obtained loans)
+kind: Fraud, settlement or recovery
+where: United States
+when: Sep 2023
+src: DOJ Press Release - Six Oklahomans Charged With COVID-19 Loan Fraud, Sep 2023 :: nearly $1 million in Paycheck Protection
+
+## U.S. COVID-19 relief spending
+amount: more than $2 trillion (CARES Act); more than $5 trillion (all COVID-19 spending)
+status: Appropriated
+kind: Context figure
+where: United States
+topics: COVID-19 Information
+src: DOJ Press Release - Six Oklahomans Charged With COVID-19 Loan Fraud, Sep 2023 :: more than $2 trillion in relief
+also: DOJ Press Release - Maryland Sisters Charged With COVID-19 Loan Fraud, Sep 2023 :: more than $5 trillion
+
+## Reward for MS-13 fugitives
+amount: $20,000
+status: Offered (FBI and HSI)
+kind: Fraud, settlement or recovery
+where: United States; El Salvador
+when: Nov 2023
+src: DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023 :: $20,000 reward
+
+## Iraq–Syria investigations: costs avoided
+amount: $180,211,689 (Jun 2018); $184,533,479 (Sep and Dec 2018); $272,473,205 (Mar and Jun 2019)
+status: Costs avoided (cumulative since Jan 2018)
+kind: Oversight finding
+place: Iraq and Syria
+where: Iraq; Syria; Turkey
+when: 2018 – 2019
+what: Headline figure on OIG's Iraq–Syria investigations dashboard; each edition reports the cumulative total to date.
+src: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2018 :: $180,211,689
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Sep 2018 :: $184,533,479
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Dec 2018 :: $184,533,479
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Mar 2019 :: $272,473,205
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2019 :: $272,473,205
+
+## Iraq–Syria investigations: savings and recoveries
+amount: $20,185,161 (2018 – Mar 2019); $20,562,187 (Jun 2019)
+status: Saved or recovered (cumulative)
+kind: Fraud, settlement or recovery
+place: Iraq and Syria
+where: Iraq; Syria; Turkey
+when: 2018 – 2019
+src: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2019 :: $20,562,187
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2018 :: $20,185,161
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Sep 2018 :: $20,185,161
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Dec 2018 :: $20,185,161
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Mar 2019 :: $20,185,161
+
+## Turkish vendor fraud ring: bill of collection
+amount: $610,782
+status: Billed (May 2018)
+kind: Fraud, settlement or recovery
+where: Turkey; Syria
+when: May 2018
+what: Bill to one of four NGOs in southeast Turkey after a bid-rigging and kickback investigation; three people were debarred.
+src: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2018 :: issuing a $610,782 bill
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Sep 2018 :: issuing a $610,782 bill
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Dec 2018 :: issuing a $610,782 bill
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Mar 2019 :: issuing a $610,782 bill
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2019 :: issuing a $610,782 bill
+
+## Program funds suspended among NGOs under investigation
+amount: $239 million
+status: Suspended
+kind: Fraud, settlement or recovery
+place: Iraq and Syria
+where: Syria; Turkey
+src: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2018 :: suspension of $239 million
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Sep 2018 :: suspension of $239 million
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Dec 2018 :: suspension of $239 million
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Mar 2019 :: suspension of $239 million
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2019 :: suspension of $239 million
+
+## Syria food kit program suspended over diversion to HTS
+amount: $44.6 million
+status: Suspended (Feb 2018)
+kind: Fraud, settlement or recovery
+where: Syria
+when: Feb 2018
+what: Program suspended after OIG found staff diverted USAID food kits to Hay'at Tahrir al-Sham and falsified beneficiary lists.
+src: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2018 :: suspended the $44.6 million
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Sep 2018 :: suspended the $44.6 million
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Dec 2018 :: suspended the $44.6 million
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Mar 2019 :: suspended the $44.6 million
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2019 :: suspended the $44.6 million
+
+## Northwest Syria programs suspended and resumed
+amount: $87.9 million (suspended, then resumed); $4.3 million (one implementer suspended)
+status: Suspended (2018 Q3); resumed after an OFAC license (2019)
+kind: Fraud, settlement or recovery
+where: Syria
+when: 2018 – 2019
+what: Programming suspended after terrorist diversion of food aid in northwest Syria, and resumed after systemic changes. Separately, one cross-border implementer's work in HTS-controlled areas (about $4.3 million) was suspended.
+src: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Mar 2019 :: Approximately $87.9 million in programs resumed
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2019 :: Approximately $87.9 million in programs resumed
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Sep 2018 :: affecting approximately $4.3 million
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Dec 2018 :: affecting approximately $4.3 million
+
+## UNDP Iraq stabilization pledge put on hold
+amount: $150 million (nearly $150 million put to better use)
+status: Pledged (Jul 2017), then held over fraud allegations
+kind: Fraud, settlement or recovery
+where: Iraq
+who: UNDP
+when: 2017 – 2018
+src: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2018 :: pledged $150 million to the UNDP
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Sep 2018 :: pledged $150 million to the UNDP
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Dec 2018 :: pledged $150 million to the UNDP
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Mar 2019 :: pledged $150 million to the UNDP
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2019 :: pledged $150 million to the UNDP
+
+## USAID humanitarian response in Iraq, FY 2017
+amount: more than $361 million
+status: Provided (FY 2017)
+kind: U.S. government appropriation
+where: Iraq
+when: FY 2017
+src: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2018 :: more than $361 million
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Sep 2018 :: more than $361 million
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Dec 2018 :: more than $361 million
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Mar 2019 :: more than $361 million
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2019 :: more than $361 million
+
+## Iraq–Syria award reductions and cancellations after OIG findings
+amount: $13.5 million (FFP award delayed); $8 million (cut from $18 million to $10 million); $10.5 million (planned funding cut); $968,319 (procurement cancelled); about $106,000 (vendor fraud)
+status: Delayed, reduced or cancelled
+kind: Fraud, settlement or recovery
+place: Iraq and Syria
+where: Iraq; Syria; Turkey
+when: 2015 – 2017
+what: Results of earlier cases repeated on every dashboard: a delayed Food for Peace award, two Syria cross-border awards cut, partial termination of a pharmaceuticals award, and a vendor who manipulated more than 55,000 food baskets.
+src: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2019 :: from $18 million to $10 million
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2019 :: reduced its overall planned funding by $10.5 million
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2019 :: valued at $968,319
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2019 :: fraudulently profited approximately $106,000
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2019 :: delayed their $13.5 million award
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2018 :: from $18 million to $10 million
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Sep 2018 :: from $18 million to $10 million
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Dec 2018 :: from $18 million to $10 million
+also: USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Mar 2019 :: from $18 million to $10 million

@@ -11,6 +11,7 @@ mind_maps: ["[[China Entrepreneur Club AKA China Inc]]", "[[Solar Winds]]"]
 reports: ["[[SILVER LAKE Outline (Solar Winds Map Export)]]"]
 tags: ["social-media", "social-media/platform", "social-media/messaging-app", "tech-company", "oig/alert-bec"]
 oig_reports: ["[[Fraud Alert - Business Email Compromise Schemes, Sep 2023]]"]
+line_items: ["[[Line Item - Kenya ad pilot, digital ad buys (USD 20,000) - Kenya]]", "[[Line Item - Facebook ad credits for COVID-19 vaccine information (more than USD 30 million) - Global]]"]
 compiled: "2026-11-29"
 moved_from: "Organizations"
 first_seen: "2021"
@@ -179,3 +180,9 @@ Each entry shows the number of matches and the first matching passage.
 ## OIG reports
 
 - Sep 2023 · [[Fraud Alert - Business Email Compromise Schemes, Sep 2023|🔍 Fraud Alert - Business Email Compromise Schemes, Sep 2023]] — Fraud alert
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Kenya ad pilot, digital ad buys (USD 20,000) - Kenya|💲 Kenya ad pilot, digital ad buys]]: \$20,000 · Budgeted, then spent (digital ad buys)
+- [[Line Item - Facebook ad credits for COVID-19 vaccine information (more than USD 30 million) - Global|💲 Facebook ad credits for COVID-19 vaccine information]]: more than \$30 million · Given (ad credits)

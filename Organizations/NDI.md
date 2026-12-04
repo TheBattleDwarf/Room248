@@ -6,6 +6,7 @@ document_count: 6
 first_seen: "2022-07-20"
 last_seen: "2024"
 tags: ["organization", "ngo-implementer"]
+line_items: ["[[Line Item - Increasing Political Participation in Belarus (USD 5 million) - Belarus]]"]
 compiled: "2026-11-27"
 ---
 
@@ -74,3 +75,8 @@ compiled: "2026-11-27"
 - [[Independent Media|🟣 Independent Media]] (1)
 - [[Platform Engagement|🟣 Platform Engagement]] (1)
 - [[Tech Sanctions & Access|🟣 Tech Sanctions & Access]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Increasing Political Participation in Belarus (USD 5 million) - Belarus|💲 Increasing Political Participation in Belarus]]: \$5 million · Awarded (part of a larger award)

@@ -7,6 +7,7 @@ first_seen: "2021-07-08"
 last_seen: "2024-09-30"
 tags: ["organization", "ngo-implementer", "oig/oar-q2-2026"]
 oig_reports: ["[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]"]
+line_items: ["[[Line Item - Balkan Media Assistance Program Forward (USD 10 million) - Western Balkans]]", "[[Line Item - Central Asia Media Program (MediaCAMP) (USD 15 million) - Central Asia]]", "[[Line Item - Media Engagement Activity (Bosnia and Herzegovina) (USD 10 million) - Bosnia and Herzegovina]]", "[[Line Item - Media Program in Ukraine (MPU) (USD 35 million) - Ukraine]]", "[[Line Item - MEDIA-M (Media Enabling Democracy, Inclusion and Accountability in Moldova) (USD 8.3 million) - Moldova]]", "[[Line Item - MPU subgrant to Internews Ukraine (USD 1.6 million) - Ukraine]]", "[[Line Item - Tanzania Media and Civil Society Strengthening (Boresha Habari) (USD 9.7 million) - Tanzania]]", "[[Line Item - The Media Activity in Belarus (TMA) (USD 14,996,730) - Belarus]]", "[[Line Item - The Media Program in Armenia (TMPA) (USD 15 million) - Armenia]]", "[[Line Item - YouTube funding for the Internews-RDMA concept (approximately USD 170K) - Asia]]"]
 compiled: "2026-11-27"
 ---
 
@@ -107,3 +108,17 @@ compiled: "2026-11-27"
 ## OIG reports
 
 - Jan–Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — Special Inspector General quarterly report to Congress
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Balkan Media Assistance Program Forward (USD 10 million) - Western Balkans|💲 Balkan Media Assistance Program Forward]]: \$10 million · Awarded
+- [[Line Item - Central Asia Media Program (MediaCAMP) (USD 15 million) - Central Asia|💲 Central Asia Media Program (MediaCAMP)]]: \$15 million · Awarded (five-year program)
+- [[Line Item - Media Engagement Activity (Bosnia and Herzegovina) (USD 10 million) - Bosnia and Herzegovina|💲 Media Engagement Activity (Bosnia and Herzegovina)]]: \$10 million · Awarded
+- [[Line Item - Media Program in Ukraine (MPU) (USD 35 million) - Ukraine|💲 Media Program in Ukraine (MPU)]]: \$35 million; extended by \$40 million (\$75 million) · Awarded, then extended
+- [[Line Item - MEDIA-M (Media Enabling Democracy, Inclusion and Accountability in Moldova) (USD 8.3 million) - Moldova|💲 MEDIA-M (Media Enabling Democracy, Inclusion and Accountability in Moldova)]]: \$8.3 million · Awarded (cost and time extension under way)
+- [[Line Item - MPU subgrant to Internews Ukraine (USD 1.6 million) - Ukraine|💲 MPU subgrant to Internews Ukraine]]: \$1.6 million · Granted (MPU subgrant)
+- [[Line Item - Tanzania Media and Civil Society Strengthening (Boresha Habari) (USD 9.7 million) - Tanzania|💲 Tanzania Media and Civil Society Strengthening (Boresha Habari)]]: \$9.7 million · Awarded
+- [[Line Item - The Media Activity in Belarus (TMA) (USD 14,996,730) - Belarus|💲 The Media Activity in Belarus (TMA)]]: \$14,996,730 · Awarded (total estimated cost)
+- [[Line Item - The Media Program in Armenia (TMPA) (USD 15 million) - Armenia|💲 The Media Program in Armenia (TMPA)]]: \$15 million · Planned (award number TBD)
+- [[Line Item - YouTube funding for the Internews-RDMA concept (approximately USD 170K) - Asia|💲 YouTube funding for the Internews/RDMA concept]]: approximately \$170K · Agreed in principle (scoped down from about \$1 million)

@@ -12,6 +12,7 @@ mind_maps: ["[[Black Rock]]"]
 reports: []
 tags: ["financial-institution", "finance/asset-manager"]
 generated_by: "add_financial"
+line_items: ["[[Line Item - Yanukovych money laundering demand (USD 7.4BN) - Ukraine]]"]
 compiled: "2026-11-29"
 ---
 
@@ -35,3 +36,8 @@ Each entry shows the number of matches and the first matching passage. Matches u
 
 - [[Black Rock|⚪ Black Rock]] — 22 matches
     - *…Maps BlackRock (CEO Larry Fink, executives, China investments) and its links to Chinese finance officials, the Biden, Obama…*
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Yanukovych money laundering demand (USD 7.4BN) - Ukraine|💲 Yanukovych money laundering demand]]: USD \$7.4BN · Claimed (mind map node)

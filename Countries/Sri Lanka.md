@@ -4,6 +4,7 @@ type: "country"
 region: "Asia"
 document_count: 7
 tags: ["country", "asia"]
+line_items: ["[[Line Item - OTI information integrity funding request (USD 10M USD) - Five OTI countries]]", "[[Line Item - Sri Lanka GDP per capita (about USD 7,455) - Sri Lanka]]"]
 compiled: "2026-11-27"
 ---
 
@@ -57,3 +58,9 @@ compiled: "2026-11-27"
 
 ## Media based here
 [[Groundviews|📰 Groundviews]]
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - OTI information integrity funding request (USD 10M USD) - Five OTI countries|💲 OTI information integrity funding request]]: \$10M USD · Requested (internal draft justification)
+- [[Line Item - Sri Lanka GDP per capita (about USD 7,455) - Sri Lanka|💲 Sri Lanka GDP per capita]]: about US\$7,455 · Reported (down about 32% in a year)

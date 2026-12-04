@@ -14,6 +14,7 @@ pages: 3
 text_extraction: "PDF text layer"
 tags: ["document", "concept-note", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - OTI information integrity funding request (USD 10M USD) - Five OTI countries]]"]
 compiled: "2026-12-03"
 social_media: ["[[Telegram]]", "[[TikTok]]", "[[YouTube]]"]
 ---
@@ -43,6 +44,11 @@ social_media: ["[[Telegram]]", "[[TikTok]]", "[[YouTube]]"]
 
 ## Social media
 **Platforms:** [[Telegram|📱 Telegram]], [[TikTok|📱 TikTok]], [[YouTube|📱 YouTube]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - OTI information integrity funding request (USD 10M USD) - Five OTI countries|💲 OTI information integrity funding request]]: \$10M USD · Requested (internal draft justification)
 
 ## Original document
 ![[_Sources/PDFs/justification-language-for-information-integrity-and-resilience-docx-f02d8802b94a.pdf#height=700]]

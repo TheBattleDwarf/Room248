@@ -18,6 +18,7 @@ source_file: "_Sources/OIG Reports/5-000-26-001-P_0.pdf"
 pages: 15
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/philippines-assets"]
+line_items: ["[[Line Item - Philippines terminated-award assets (about USD 1.5 million) - Philippines]]", "[[Line Item - USAID award terminations, 2025 (over USD 76.5 billion of USD 159 billion) - Global]]", "[[Line Item - USAID Philippines portfolio and terminations (about USD 600 million) - Philippines]]"]
 compiled: "2026-11-29"
 ---
 
@@ -62,6 +63,13 @@ Each linked note is tagged `#oig/philippines-assets` and lists this report in it
 
 ## Passing mentions (not tagged)
 - Egypt, El Salvador, Haiti, Pakistan, Ukraine (missions covered by the other audits in the series)
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Philippines terminated-award assets (about USD 1.5 million) - Philippines|💲 Philippines terminated-award assets]]: about \$1.5 million (approved plans); \$1.3 million (297 assets reviewed, \$1,318,560); \$626,444 (32 assets with unclear guidance) · Approved for disposition (253 of 297 for donation)
+- [[Line Item - USAID award terminations, 2025 (over USD 76.5 billion of USD 159 billion) - Global|💲 USAID award terminations, 2025]]: over \$76.5 billion of \$159 billion · Terminated (as of March 2025)
+- [[Line Item - USAID Philippines portfolio and terminations (about USD 600 million) - Philippines|💲 USAID Philippines portfolio and terminations]]: about \$600 million (33 awards); \$518 million (30 terminated) · Terminated (20 Jan – 25 Mar 2025)
 
 ## Original document
 ![[_Sources/OIG Reports/5-000-26-001-P_0.pdf#height=700]]

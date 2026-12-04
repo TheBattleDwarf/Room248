@@ -4,6 +4,7 @@ type: "country"
 region: "Europe & Eurasia"
 document_count: 25
 tags: ["country", "europe-eurasia"]
+line_items: ["[[Line Item - MEDIA-M (Media Enabling Democracy, Inclusion and Accountability in Moldova) (USD 8.3 million) - Moldova]]", "[[Line Item - Moldova Resilience Initiative (MRI) (USD 2.6M) - Moldova]]", "[[Line Item - Strengthening Eurasian News (SEN) (USD 6,500,000) - Eurasia]]", "[[Line Item - Strengthening Transparency and Accountability through Investigative Reporting (STAIR) (USD 20 million) - Europe and Eurasia]]", "[[Line Item - OTI information integrity funding request (USD 10M USD) - Five OTI countries]]", "[[Line Item - USAID-Moldova public affairs budget (USD 4 million) - Moldova]]", "[[Line Item - Google investment in Moldova cybersecurity and digital literacy (USD 1 million) - Moldova]]"]
 compiled: "2026-11-27"
 ---
 
@@ -80,3 +81,14 @@ compiled: "2026-11-27"
 
 ## Social media
 - **Programs, accounts and influencers here:** [[Anti-Viral Media Squad|📱 Anti-Viral Media Squad]]
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - MEDIA-M (Media Enabling Democracy, Inclusion and Accountability in Moldova) (USD 8.3 million) - Moldova|💲 MEDIA-M (Media Enabling Democracy, Inclusion and Accountability in Moldova)]]: \$8.3 million · Awarded (cost and time extension under way)
+- [[Line Item - Moldova Resilience Initiative (MRI) (USD 2.6M) - Moldova|💲 Moldova Resilience Initiative (MRI)]]: \$2.6M · Funded
+- [[Line Item - Strengthening Eurasian News (SEN) (USD 6,500,000) - Eurasia|💲 Strengthening Eurasian News (SEN)]]: \$6,500,000 · Awarded
+- [[Line Item - Strengthening Transparency and Accountability through Investigative Reporting (STAIR) (USD 20 million) - Europe and Eurasia|💲 Strengthening Transparency and Accountability through Investigative Reporting (STAIR)]]: \$20 million · Awarded
+- [[Line Item - OTI information integrity funding request (USD 10M USD) - Five OTI countries|💲 OTI information integrity funding request]]: \$10M USD · Requested (internal draft justification)
+- [[Line Item - USAID-Moldova public affairs budget (USD 4 million) - Moldova|💲 USAID/Moldova public affairs budget]]: \$4 million · Budgeted (annual)
+- [[Line Item - Google investment in Moldova cybersecurity and digital literacy (USD 1 million) - Moldova|💲 Google investment in Moldova cybersecurity and digital literacy]]: \$1 million · Invested (after a USAID-facilitated introduction)

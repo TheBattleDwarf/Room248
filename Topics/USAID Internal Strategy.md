@@ -3,6 +3,7 @@ cssclasses: ["type-topic"]
 type: "topic"
 document_count: 90
 tags: ["topic"]
+line_items: ["[[Line Item - Other U.S. DRG assistance actors' budgets (USD 300 million) - Global]]", "[[Line Item - U.S. democracy directive and DRG funding (FY 2020) (USD 2.4 billion directive) - Global]]", "[[Line Item - FY 2020 DRG funding by region and program area (USD 1.6 billion total) - Global]]"]
 compiled: "2026-11-27"
 ---
 
@@ -155,3 +156,10 @@ compiled: "2026-11-27"
 - [[Digital Democracy|🟣 Digital Democracy]] (7)
 - [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (5)
 - [[Platform Engagement|🟣 Platform Engagement]] (5)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Other U.S. DRG assistance actors' budgets (USD 300 million) - Global|💲 Other U.S. DRG assistance actors' budgets]]: \$300 million (NED); \$350 million (INL DRG); \$225 million (DRL) · Budgeted (annual)
+- [[Line Item - U.S. democracy directive and DRG funding (FY 2020) (USD 2.4 billion directive) - Global|💲 U.S. democracy directive and DRG funding (FY 2020)]]: \$2.4 billion directive; \$1.6 billion managed by USAID; \$130 million by the DRG Center · Appropriated directive and managed funds
+- [[Line Item - FY 2020 DRG funding by region and program area (USD 1.6 billion total) - Global|💲 FY 2020 DRG funding by region and program area]]: \$1.6 billion total (\$185–346 million per region; \$150–463 million per program area) · Budgeted (FY 2020)

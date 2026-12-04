@@ -5,6 +5,7 @@ region: "Sub-Saharan Africa"
 document_count: 5
 tags: ["country", "sub-saharan-africa"]
 batch: 2
+line_items: ["[[Line Item - Sahel Regional Office information integrity programming (USD 15M + USD 6.6 LW over 5 years) - Sahel]]"]
 compiled: "2026-12-03"
 ---
 
@@ -49,3 +50,8 @@ compiled: "2026-12-03"
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
 - [[Interagency Coordination|🟣 Interagency Coordination]] (1)
 - [[Health Information|🟣 Health Information]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Sahel Regional Office information integrity programming (USD 15M + USD 6.6 LW over 5 years) - Sahel|💲 Sahel Regional Office information integrity programming]]: \$15M + \$6.6 LW over 5 years · Planned (new and planned efforts)

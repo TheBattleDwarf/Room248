@@ -5,6 +5,7 @@ region: "Europe & Eurasia"
 document_count: 2
 tags: ["country", "europe-eurasia", "map/china-entrepreneur-club", "map/solarwinds", "reports/silver-lake"]
 reports: ["[[SILVER LAKE Outline (Solar Winds Map Export)]]"]
+line_items: ["[[Line Item - NATO contributions through PURL and JUMPSTART (USD 4.15B - USD 4.80B transferred) - Multiple countries]]", "[[Line Item - Other donors to the Russian Language News Exchange (EUR 1.3 million) - Eurasia]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[China Entrepreneur Club AKA China Inc]]", "[[Solar Winds]]"]
 ---
@@ -48,3 +49,9 @@ mind_maps: ["[[China Entrepreneur Club AKA China Inc]]", "[[Solar Winds]]"]
 
 ## Financial institutions based here
 [[Euronext|🏦 Euronext]]
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - NATO contributions through PURL and JUMPSTART (USD 4.15B - USD 4.80B transferred) - Multiple countries|💲 NATO contributions through PURL and JUMPSTART]]: \$4.15B / \$4.80B transferred; \$6.3B pledged (PURL); \$2.8B (JUMPSTART) · Pledged and transferred
+- [[Line Item - Other donors to the Russian Language News Exchange (EUR 1.3 million) - Eurasia|💲 Other donors to the Russian Language News Exchange]]: €1.3 million; €1 million; €330,000; €250,000; €300,000 · Contributed (other donors)

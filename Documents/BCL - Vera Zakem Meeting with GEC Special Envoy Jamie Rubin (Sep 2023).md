@@ -14,6 +14,7 @@ pages: 8
 text_extraction: "PDF text layer"
 tags: ["document", "briefer", "batch-2"]
 batch: 2
+line_items: ["[[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global]]"]
 compiled: "2026-12-03"
 universities: ["[[Columbia University]]", "[[London School of Economics]]"]
 states: ["[[New York]]", "[[Washington, D.C.]]"]
@@ -56,6 +57,11 @@ social_media: ["[[Facebook]]", "[[Social Media Use Index]]"]
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]]
 **Programs, accounts and uses:** [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global|💲 Pro-Info (Promoting Information Integrity and Resilience) initiative]]: \$16 million · Planned allocation (up to \$16 million of FY 2023 and FY 2024 funds; later described as pledged and as being invested)
 
 ## Original document
 ![[_Sources/PDFs/bcl-vera-zakem-meeting-with-se-rubin-gec-6311b69e6c88.pdf#height=700]]

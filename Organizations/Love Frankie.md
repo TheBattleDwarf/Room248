@@ -6,6 +6,7 @@ document_count: 3
 first_seen: "2022-02-17"
 last_seen: "2022-06-23"
 tags: ["organization", "other"]
+line_items: ["[[Line Item - USAID contribution to We Think Digital Indonesia (USD 250k) - Indonesia]]", "[[Line Item - Meta contribution to We Think Digital Indonesia (USD 250k per year) - Indonesia]]"]
 compiled: "2026-11-27"
 ---
 
@@ -41,3 +42,9 @@ compiled: "2026-11-27"
 - [[Media & Digital Literacy|🟣 Media & Digital Literacy]] (3)
 - [[Platform Engagement|🟣 Platform Engagement]] (3)
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - USAID contribution to We Think Digital Indonesia (USD 250k) - Indonesia|💲 USAID contribution to We Think Digital Indonesia]]: \$250k · Planned (cash contribution)
+- [[Line Item - Meta contribution to We Think Digital Indonesia (USD 250k per year) - Indonesia|💲 Meta contribution to We Think Digital Indonesia]]: \$250k per year (cash and in-kind) · Planned (exact split TBD)

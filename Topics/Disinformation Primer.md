@@ -3,6 +3,7 @@ cssclasses: ["type-topic"]
 type: "topic"
 document_count: 18
 tags: ["topic"]
+line_items: ["[[Line Item - Cost of -fake news- (CHEQ - University of Baltimore, 2019) (USD 78 billion) - Global]]", "[[Line Item - Global economic cost of disinformation (Prevency) (USD 78 billion per year) - Global]]"]
 compiled: "2026-11-27"
 ---
 
@@ -81,3 +82,9 @@ compiled: "2026-11-27"
 - [[Gendered Disinformation|🟣 Gendered Disinformation]] (3)
 - [[Platform Engagement|🟣 Platform Engagement]] (2)
 - [[Staff & Partner Security|🟣 Staff & Partner Security]] (2)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Cost of -fake news- (CHEQ - University of Baltimore, 2019) (USD 78 billion) - Global|💲 Cost of "fake news" (CHEQ / University of Baltimore, 2019)]]: \$78 billion (\$39B; \$17B; \$9.54B; \$9B; \$3B; \$400M; \$250M) · Estimated (research)
+- [[Line Item - Global economic cost of disinformation (Prevency) (USD 78 billion per year) - Global|💲 Global economic cost of disinformation (Prevency)]]: \$78 billion per year · Estimated (research)

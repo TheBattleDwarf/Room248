@@ -4,6 +4,7 @@ type: "country"
 region: "Europe & Eurasia"
 document_count: 5
 tags: ["country", "europe-eurasia"]
+line_items: ["[[Line Item - Balkan Media Assistance Program Forward (USD 10 million) - Western Balkans]]", "[[Line Item - YouThink (North Macedonia) (USD 4.4 million) - North Macedonia]]", "[[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions]]"]
 compiled: "2026-11-27"
 ---
 
@@ -52,3 +53,10 @@ compiled: "2026-11-27"
 
 ## Media based here
 [[Media Development Centre Skopje|📰 Media Development Centre Skopje]]
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Balkan Media Assistance Program Forward (USD 10 million) - Western Balkans|💲 Balkan Media Assistance Program Forward]]: \$10 million · Awarded
+- [[Line Item - YouThink (North Macedonia) (USD 4.4 million) - North Macedonia|💲 YouThink (North Macedonia)]]: \$4.4 million · Awarded
+- [[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions|💲 Advancing Digital Democracy field allowances]]: \$12 million · Planned (to be provided on receipt of FY 2022 funding)

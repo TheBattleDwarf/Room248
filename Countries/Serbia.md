@@ -5,6 +5,7 @@ region: "Europe & Eurasia"
 document_count: 32
 tags: ["country", "europe-eurasia"]
 batch: 2
+line_items: ["[[Line Item - Balkan Media Assistance Program Forward (USD 10 million) - Western Balkans]]", "[[Line Item - Media Initiatives and Partnerships Support (MIPS), Serbia (USD 3 million) - Serbia]]", "[[Line Item - Media Innovation Activity (Serbia) (USD 14 million) - Serbia]]", "[[Line Item - Media Investment Fund Serbia (USD 8 million) - Serbia]]", "[[Line Item - Strengthening Media Systems (Serbia) results (USD 3,438,124) - Serbia]]", "[[Line Item - USAID investment in Serbia since 2001 (USD 935 million) - Serbia]]", "[[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions]]", "[[Line Item - Next-phase reputation campaigns, per-country allocation (up to USD 80,000 per country) - Nepal, Serbia and Solomon Islands]]", "[[Line Item - USAID-Serbia media monitoring budget (USD 6,000 per year) - Serbia]]", "[[Line Item - IRC strategic communications campaigns, front-office total (USD 299,000) - Kenya, Serbia, Nepal and Solomon Islands]]", "[[Line Item - Serbia -Connected- campaign (USD 80,000) - Serbia]]", "[[Line Item - Serbia media advertising market (about USD 224 million) - Serbia]]"]
 compiled: "2026-12-03"
 ---
 
@@ -85,3 +86,19 @@ compiled: "2026-12-03"
 - [[Staff & Partner Security|🟣 Staff & Partner Security]] (4)
 - [[Digital Democracy|🟣 Digital Democracy]] (4)
 - [[Independent Media|🟣 Independent Media]] (4)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Balkan Media Assistance Program Forward (USD 10 million) - Western Balkans|💲 Balkan Media Assistance Program Forward]]: \$10 million · Awarded
+- [[Line Item - Media Initiatives and Partnerships Support (MIPS), Serbia (USD 3 million) - Serbia|💲 Media Initiatives and Partnerships Support (MIPS), Serbia]]: \$3 million · Awarded
+- [[Line Item - Media Innovation Activity (Serbia) (USD 14 million) - Serbia|💲 Media Innovation Activity (Serbia)]]: \$14 million · Awarded
+- [[Line Item - Media Investment Fund Serbia (USD 8 million) - Serbia|💲 Media Investment Fund Serbia]]: \$8 million · Planned (implementer TBD)
+- [[Line Item - Strengthening Media Systems (Serbia) results (USD 3,438,124) - Serbia|💲 Strengthening Media Systems (Serbia) results]]: \$3,438,124; \$168,467; \$40,000 per partner; \$1.50 per grant dollar · Reported results
+- [[Line Item - USAID investment in Serbia since 2001 (USD 935 million) - Serbia|💲 USAID investment in Serbia since 2001]]: \$935 million · Invested (cumulative)
+- [[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions|💲 Advancing Digital Democracy field allowances]]: \$12 million · Planned (to be provided on receipt of FY 2022 funding)
+- [[Line Item - Next-phase reputation campaigns, per-country allocation (up to USD 80,000 per country) - Nepal, Serbia and Solomon Islands|💲 Next-phase reputation campaigns, per-country allocation]]: up to \$80,000 per country · Recommended allocation (FY 2022 DA unallocated reserve, subject to approval)
+- [[Line Item - USAID-Serbia media monitoring budget (USD 6,000 per year) - Serbia|💲 USAID/Serbia media monitoring budget]]: \$6,000 per year · Budgeted (annual)
+- [[Line Item - IRC strategic communications campaigns, front-office total (USD 299,000) - Kenya, Serbia, Nepal and Solomon Islands|💲 IRC strategic communications campaigns, front-office total]]: \$299,000 · Spent (total front-office investment, 2022–2024)
+- [[Line Item - Serbia -Connected- campaign (USD 80,000) - Serbia|💲 Serbia "Connected" campaign]]: \$80,000 · Spent (from USAID/Washington)
+- [[Line Item - Serbia media advertising market (about USD 224 million) - Serbia|💲 Serbia media advertising market]]: about \$224 million · Estimated market value

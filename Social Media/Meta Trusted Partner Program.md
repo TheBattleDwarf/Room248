@@ -11,6 +11,7 @@ mind_maps: []
 reports: []
 tags: ["social-media", "social-media/program", "social-media/platform-program"]
 generated_by: "add_social"
+line_items: ["[[Line Item - Facebook trusted partner program funding (as recalled) (USD 1M) - Global]]"]
 compiled: "2026-11-29"
 ---
 
@@ -65,3 +66,8 @@ Each entry shows the number of matches and the first matching passage.
     - *…Internal thread on Meta's response to Internews' critical report 'Safety at Stake: How to Save Meta's Trusted Partner Program', including the invite to an August 2023 USAID meeting with its authors. Ulvi Ismayil says Meta cut t…*
 - 3 May 2024 · [[Email - Re- TPP Response (No Further Meta Engagement, May 2024)|🟠 Email - Re- TPP Response (No Further Meta Engagement, May 2024)]] — 13 matches
     - *…Daniella Burgi-Palomino tells DAA Mileydi Guilarte that DRG has not followed up with Meta on its Trusted Partner Program because of GC guidance (FAQ #​16): repeated questions about one program could be seen as coercive. This holds…*
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Facebook trusted partner program funding (as recalled) (USD 1M) - Global|💲 Facebook trusted partner program funding (as recalled)]]: \$1M · Reported (secondhand, in a chat)

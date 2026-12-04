@@ -7,6 +7,7 @@ document_count: 39
 first_seen: "2021-01-24"
 last_seen: "2023-10-21"
 tags: ["person", "usaid"]
+line_items: ["[[Line Item - Facebook donations to partners (as recalled) (USD 250K) - Global]]", "[[Line Item - Facebook trusted partner program funding (as recalled) (USD 1M) - Global]]", "[[Line Item - Google misinformation research and fact-checking funding (Ukraine crisis) (USD 10 million) - Ukraine]]", "[[Line Item - YouTube funding for the Internews-RDMA concept (approximately USD 170K) - Asia]]"]
 compiled: "2026-11-27"
 ---
 
@@ -99,3 +100,11 @@ compiled: "2026-11-27"
 - [[Platform Accountability|🟣 Platform Accountability]] (4)
 - [[Disinformation Primer|🟣 Disinformation Primer]] (4)
 - [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (4)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Facebook donations to partners (as recalled) (USD 250K) - Global|💲 Facebook donations to partners (as recalled)]]: \$250K · Reported (secondhand, in a chat)
+- [[Line Item - Facebook trusted partner program funding (as recalled) (USD 1M) - Global|💲 Facebook trusted partner program funding (as recalled)]]: \$1M · Reported (secondhand, in a chat)
+- [[Line Item - Google misinformation research and fact-checking funding (Ukraine crisis) (USD 10 million) - Ukraine|💲 Google misinformation research and fact-checking funding (Ukraine crisis)]]: \$10 million (bringing the total to \$45 million) · Announced (Google)
+- [[Line Item - YouTube funding for the Internews-RDMA concept (approximately USD 170K) - Asia|💲 YouTube funding for the Internews/RDMA concept]]: approximately \$170K · Agreed in principle (scoped down from about \$1 million)

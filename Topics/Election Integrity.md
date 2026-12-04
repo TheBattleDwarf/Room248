@@ -3,6 +3,7 @@ cssclasses: ["type-topic"]
 type: "topic"
 document_count: 35
 tags: ["topic", "map/dominion-software-systems", "map/eric", "map/ga-vote-fraud", "map/hootan-yaghoobzadeh"]
+line_items: ["[[Line Item - Iraq elections resilience award (IRI and IFES) (USD 25,400,000) - Iraq]]", "[[Line Item - Bea Reaud's past program portfolio (over USD 60 million) - Nigeria]]", "[[Line Item - Chan Zuckerberg Initiative funding to CEIR (more than USD 70 million) - United States]]", "[[Line Item - ERIC membership fees and budget (USD 25,000) - United States]]", "[[Line Item - Orlando Bravo and Thoma Bravo (more than USD 79 billion) - United States]]", "[[Line Item - Staple Street Capital transfer to UBS Securities (USD 400 million) - Multiple countries]]", "[[Line Item - Virginia campaign donation (USD 100,000) - United States]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[Dominion Software Systems 7]]", "[[ERIC]]", "[[GA VOTE FRAUD Update]]", "[[Hootan Yaghoobzadeh]]"]
 ---
@@ -107,3 +108,14 @@ mind_maps: ["[[Dominion Software Systems 7]]", "[[ERIC]]", "[[GA VOTE FRAUD Upda
 - [[ERIC|⚪ ERIC]]
 - [[GA VOTE FRAUD Update|⚪ GA VOTE FRAUD Update]]
 - [[Hootan Yaghoobzadeh|⚪ Hootan Yaghoobzadeh]]
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Iraq elections resilience award (IRI and IFES) (USD 25,400,000) - Iraq|💲 Iraq elections resilience award (IRI and IFES)]]: USD 25,400,000 · Awarded (part of a larger award)
+- [[Line Item - Bea Reaud's past program portfolio (over USD 60 million) - Nigeria|💲 Bea Reaud's past program portfolio]]: over \$60 million (Nigeria programs); over \$1 billion (budget reviews) · Reported (speaker biography)
+- [[Line Item - Chan Zuckerberg Initiative funding to CEIR (more than USD 70 million) - United States|💲 Chan Zuckerberg Initiative funding to CEIR]]: more than \$70 million; \$13 million (Pennsylvania); nearly \$12 million (Michigan) · Claimed (mind map, citing The Federalist)
+- [[Line Item - ERIC membership fees and budget (USD 25,000) - United States|💲 ERIC membership fees and budget]]: \$25,000 (joining fee); about \$26,000–\$116,000 (annual dues); approximately \$1,538,000 (FY 2022–23 budget) · Published (ERIC)
+- [[Line Item - Orlando Bravo and Thoma Bravo (more than USD 79 billion) - United States|💲 Orlando Bravo and Thoma Bravo]]: more than \$79 billion (acquisitions); \$100 million (Puerto Rico pledge); \$250K and \$125,000 (political donations); approximately \$45 billion (private credit AUM) · Reported (map, citing the firm and campaign-finance records)
+- [[Line Item - Staple Street Capital transfer to UBS Securities (USD 400 million) - Multiple countries|💲 Staple Street Capital transfer to UBS Securities]]: \$400 million (\$400,000,000); \$200,000,000 · Claimed (mind map, citing SEC Form D filings)
+- [[Line Item - Virginia campaign donation (USD 100,000) - United States|💲 Virginia campaign donation]]: \$100,000 · Claimed (mind map node)

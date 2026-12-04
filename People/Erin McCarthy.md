@@ -8,6 +8,7 @@ first_seen: "2024-09-30"
 last_seen: "2024-09-30"
 tags: ["person"]
 batch: 2
+line_items: ["[[Line Item - Trusts to Unite Societies in Transatlantic Space (TRUSTS) (USD 5.3 million) - Europe and Eurasia]]"]
 compiled: "2026-12-03"
 ---
 
@@ -44,3 +45,8 @@ compiled: "2026-12-03"
 - [[Research & Monitoring|🟣 Research & Monitoring]] (1)
 - [[Independent Media|🟣 Independent Media]] (1)
 - [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Trusts to Unite Societies in Transatlantic Space (TRUSTS) (USD 5.3 million) - Europe and Eurasia|💲 Trusts to Unite Societies in Transatlantic Space (TRUSTS)]]: \$5.3 million (disinformation-related share only) · Awarded (part of a larger award)

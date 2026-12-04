@@ -18,6 +18,7 @@ source_file: "_Sources/OIG Reports/Lead_IG_OES_Q3_Final_Report_0.pdf"
 pages: 26
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/oes-q3-2026"]
+line_items: ["[[Line Item - Afghan education programs (USD 50 million) - Afghanistan and Oman]]", "[[Line Item - Afghan relocation wind-down funds and repatriation payments (USD 490 million - USD 462 million) - Afghanistan and Qatar]]", "[[Line Item - Operation Enduring Sentinel funding (more than USD 4.2 billion) - Afghanistan]]", "[[Line Item - USAGM Afghanistan budget (USD 25 million) - Afghanistan]]", "[[Line Item - Fund for the Afghan People (more than USD 4.1 billion) - Afghanistan and Switzerland]]", "[[Line Item - Lead IG oversight sunset threshold (USD 100,000,000) - Global]]", "[[Line Item - Rewards for kidnapped U.S. citizen Paul Overby (USD 1 million) - Afghanistan]]"]
 compiled: "2026-11-29"
 ---
 
@@ -62,6 +63,17 @@ Each linked note is tagged `#oig/oes-q3-2026` and lists this report in its OIG r
 ## Passing mentions (not tagged)
 - Qatar (no vault note)
 - Mis/Dis/Malinformation (USAGM's Afghan service countering disinformation)
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - Afghan education programs (USD 50 million) - Afghanistan and Oman|💲 Afghan education programs]]: \$50 million (Women's Scholarship Endowment); nearly \$20 million (Supporting Student Success in Afghanistan); \$3 million (one-time obligation, \$4.72 million short) · Funded (the two programs kept after the April 2025 freeze)
+- [[Line Item - Afghan relocation wind-down funds and repatriation payments (USD 490 million - USD 462 million) - Afghanistan and Qatar|💲 Afghan relocation wind-down funds and repatriation payments]]: \$490 million / \$462 million (unobligated balance); \$4,575 per main applicant; \$1,145 per extra household member; \$381 per member above nine · Unobligated balance; payments offered
+- [[Line Item - Operation Enduring Sentinel funding (more than USD 4.2 billion) - Afghanistan|💲 Operation Enduring Sentinel funding]]: more than \$4.2 billion (FY 2025 obligations as first reported); \$218.4 million (FY 2026 request); nearly \$5.4 billion (obligations reported as of Jul 2026) · Requested and obligated (DoW)
+- [[Line Item - USAGM Afghanistan budget (USD 25 million) - Afghanistan|💲 USAGM Afghanistan budget]]: \$25 million (FY 2026); \$3.71 million spent in the quarter; \$6 million spent by Mar 2026 · Budgeted and spent
+- [[Line Item - Fund for the Afghan People (more than USD 4.1 billion) - Afghanistan and Switzerland|💲 Fund for the Afghan People]]: more than \$4.1 billion (\$4.146 billion); \$3.5 billion (original central bank reserves) · Held (assets as of 31 Mar 2026)
+- [[Line Item - Lead IG oversight sunset threshold (USD 100,000,000) - Global|💲 Lead IG oversight sunset threshold]]: \$100,000,000 · Statutory threshold
+- [[Line Item - Rewards for kidnapped U.S. citizen Paul Overby (USD 1 million) - Afghanistan|💲 Rewards for kidnapped U.S. citizen Paul Overby]]: \$1 million (DOJ); \$5 million (Rewards for Justice) · Offered
 
 ## Original document
 ![[_Sources/OIG Reports/Lead_IG_OES_Q3_Final_Report_0.pdf#height=700]]

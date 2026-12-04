@@ -12,6 +12,7 @@ source_file: "gdi-d-rogers-usaid-1ea6d0865e8a.pdf"
 pages: 17
 text_extraction: "PDF text layer + OCR (15 pages)"
 tags: ["document", "presentation", "map/va-elections"]
+line_items: ["[[Line Item - GDI ad revenue redirected (nearly USD 100M) - Global]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[VA Elections]]"]
 states: ["[[California]]", "[[Florida]]", "[[Michigan]]", "[[Texas]]"]
@@ -55,6 +56,11 @@ social_media: ["[[Facebook]]", "[[Social Media Use Index]]"]
 ## Social media
 **Platforms:** [[Facebook|📱 Facebook]]
 **Programs, accounts and uses:** [[Social Media Use Index|📱 Social Media Use Index]]
+
+## Line items
+Amounts of money in this note, each catalogued as a line item.
+
+- [[Line Item - GDI ad revenue redirected (nearly USD 100M) - Global|💲 GDI ad revenue redirected]]: nearly \$100M · Reported (GDI claim)
 
 ## Original document
 ![[_Sources/PDFs/gdi-d-rogers-usaid-1ea6d0865e8a.pdf#height=700]]

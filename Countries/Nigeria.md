@@ -4,6 +4,7 @@ type: "country"
 region: "Sub-Saharan Africa"
 document_count: 5
 tags: ["country", "sub-saharan-africa"]
+line_items: ["[[Line Item - EU vs USAID communications budget comparison (EUR 2.5 million) - Nigeria and Kenya]]", "[[Line Item - Bea Reaud's past program portfolio (over USD 60 million) - Nigeria]]", "[[Line Item - Chinese loans to Nigeria (USD 3.121 billion) - Nigeria and China]]", "[[Line Item - Nigeria poverty (less than USD 2 per day) - Nigeria]]"]
 compiled: "2026-11-27"
 ---
 
@@ -60,3 +61,11 @@ compiled: "2026-11-27"
 
 ## Universities located here
 [[Lagos State University|🎓 Lagos State University]]
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - EU vs USAID communications budget comparison (EUR 2.5 million) - Nigeria and Kenya|💲 EU vs USAID communications budget comparison]]: €2.5 million; €30 million; €8 million; €100 million (EU) / \$0; \$299K; \~\$1 million; \$1 million; \$470 million (USAID) · Budgeted (comparison table)
+- [[Line Item - Bea Reaud's past program portfolio (over USD 60 million) - Nigeria|💲 Bea Reaud's past program portfolio]]: over \$60 million (Nigeria programs); over \$1 billion (budget reviews) · Reported (speaker biography)
+- [[Line Item - Chinese loans to Nigeria (USD 3.121 billion) - Nigeria and China|💲 Chinese loans to Nigeria]]: US\$3.121 billion (of US\$27.67 billion external debt) · Reported (as of 31 Mar 2020)
+- [[Line Item - Nigeria poverty (less than USD 2 per day) - Nigeria|💲 Nigeria poverty]]: less than \$2 per day · Reported (estimated 60% of Nigerians)

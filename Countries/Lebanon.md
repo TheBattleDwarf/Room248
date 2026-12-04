@@ -5,6 +5,7 @@ region: "Middle East & North Africa"
 document_count: 2
 tags: ["country", "middle-east-north-africa"]
 batch: 2
+line_items: ["[[Line Item - Currency exchange arbitrage gains (USD 461,340) - Yemen and Lebanon]]", "[[Line Item - False Claims Act settlements over support to designated groups (over USD 2 million) - Multiple countries]]"]
 compiled: "2026-12-03"
 ---
 
@@ -39,3 +40,9 @@ compiled: "2026-12-03"
 - [[Media & Digital Literacy|🟣 Media & Digital Literacy]] (1)
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
 - [[Advertising & Demonetization|🟣 Advertising & Demonetization]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Currency exchange arbitrage gains (USD 461,340) - Yemen and Lebanon|💲 Currency exchange arbitrage gains]]: \$461,340 (Yemen); more than \$33,000 (Lebanon) · Retained (undeclared or fraudulent gains)
+- [[Line Item - False Claims Act settlements over support to designated groups (over USD 2 million) - Multiple countries|💲 False Claims Act settlements over support to designated groups]]: over \$2 million (Norwegian People's Aid, 2018); \$700,000 (American University of Beirut, 2017) · Settled

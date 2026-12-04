@@ -3,6 +3,7 @@ cssclasses: ["type-topic"]
 type: "topic"
 document_count: 14
 tags: ["topic"]
+line_items: ["[[Line Item - UNICEF India COVID-19 risk communication and community engagement (USD 2 million) - India]]", "[[Line Item - USAID-Kosovo COVID-19 vaccine disinformation programming (USD 1,000,000) - Kosovo]]", "[[Line Item - Facebook ad credits for COVID-19 vaccine information (more than USD 30 million) - Global]]", "[[Line Item - Stolen USAID ventilators bound for El Salvador (approximately USD 3 million) - El Salvador and United States]]", "[[Line Item - U.S. COVID-19 relief spending (more than USD 2 trillion) - United States]]", "[[Line Item - Fosun Pharma deal with BioNTech (USD 85 million upfront) - China and Germany]]"]
 compiled: "2026-11-27"
 ---
 
@@ -67,3 +68,13 @@ compiled: "2026-11-27"
 - [[Fact-Checking|🟣 Fact-Checking]] (1)
 - [[Interagency Coordination|🟣 Interagency Coordination]] (1)
 - [[Health Information|🟣 Health Information]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - UNICEF India COVID-19 risk communication and community engagement (USD 2 million) - India|💲 UNICEF India COVID-19 risk communication and community engagement]]: USD \$ 2 million · Awarded (USG funding)
+- [[Line Item - USAID-Kosovo COVID-19 vaccine disinformation programming (USD 1,000,000) - Kosovo|💲 USAID/Kosovo COVID-19 vaccine disinformation programming]]: \$1,000,000 · Planned ("will program")
+- [[Line Item - Facebook ad credits for COVID-19 vaccine information (more than USD 30 million) - Global|💲 Facebook ad credits for COVID-19 vaccine information]]: more than \$30 million · Given (ad credits)
+- [[Line Item - Stolen USAID ventilators bound for El Salvador (approximately USD 3 million) - El Salvador and United States|💲 Stolen USAID ventilators bound for El Salvador]]: approximately \$3 million · Stolen (192 ventilators)
+- [[Line Item - U.S. COVID-19 relief spending (more than USD 2 trillion) - United States|💲 U.S. COVID-19 relief spending]]: more than \$2 trillion (CARES Act); more than \$5 trillion (all COVID-19 spending) · Appropriated
+- [[Line Item - Fosun Pharma deal with BioNTech (USD 85 million upfront) - China and Germany|💲 Fosun Pharma deal with BioNTech]]: \$85 million upfront; \$50 million (0.7% stake) · Reported (corporate deal)

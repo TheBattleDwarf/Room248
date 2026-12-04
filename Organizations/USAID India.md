@@ -6,6 +6,7 @@ document_count: 3
 first_seen: "2021"
 last_seen: "2021-06-09"
 tags: ["organization", "usaid-unit"]
+line_items: ["[[Line Item - Investing in Youth (India) (USD 10-15 million) - India]]", "[[Line Item - UNICEF India COVID-19 risk communication and community engagement (USD 2 million) - India]]"]
 compiled: "2026-11-27"
 ---
 
@@ -47,3 +48,9 @@ compiled: "2026-11-27"
 - [[COVID-19 Information|🟣 COVID-19 Information]] (2)
 - [[Health Information|🟣 Health Information]] (1)
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
+
+## Line items
+Line items (amounts of money in the collection) that concern this note.
+
+- [[Line Item - Investing in Youth (India) (USD 10-15 million) - India|💲 Investing in Youth (India)]]: USD 10-15 million · Planned funding (over four years)
+- [[Line Item - UNICEF India COVID-19 risk communication and community engagement (USD 2 million) - India|💲 UNICEF India COVID-19 risk communication and community engagement]]: USD \$ 2 million · Awarded (USG funding)
