@@ -209,6 +209,13 @@ compiled: "2026-11-27"
 - `add_reports.py` had stopped with "Missing notes: Twitter, Facebook" since `add_social.py` moved those notes to `Social Media/`. It now looks in `Media/` and `Social Media/` too.
 - `_Sources/Scripts/add_batch2.py` builds all of this from `_Sources/Scripts/batch2_data.json` (metadata, cached OCR text and new-note details) and is safe to re-run. Run it before the `add_*.py` scripts, in this order: `add_batch2`, `add_reports`, `add_states`, `add_media`, `add_financial`, `add_social`, `add_oig`.
 
+## Bill Gates (added 6 Dec 2026)
+- [[Bill Gates]] has a person note. No source in the collection describes him, so its Background section is general knowledge and is marked that way. Verify it before quoting.
+- His note links every note that names him (2 documents cite a podcast on disinformation about him). It also links every note that names the foundation ("Gates Foundation", "Bill & Melinda Gates Foundation", "Bill and Melinda Gates Foundation") or tags it in a property: 3 documents, 5 USAID-group sources and the Rajiv Shah biography.
+- [[Gates Foundation]] now has `founders` and `aliases` properties, a Founders row and section, and an "Also named in" section. That section lists notes that name the foundation without tagging it: the FMI talking points, the DRI Tuesday Group run of show and Rajiv Shah. Thanks to the aliases, Obsidian's unlinked-mentions pane also finds the foundation's full names.
+- `_Sources/Scripts/add_bill_gates.py` builds all of this and is safe to re-run. Run it last, after `add_line_items.py`.
+- `add_usaid.py` now also removes the list items under `usaid_notes` when Obsidian has rewritten that property as a block list. Before this fix, a re-run left those items behind.
+
 ## How the text was extracted
 - Text-layer PDFs: `pdftotext` (Poppler).
 - Scanned and image-only pages: the Windows 11 built-in OCR engine (`Windows.Media.Ocr`) on pages rendered with `Windows.Data.Pdf`. 120 documents contain some OCR text, and each one has an `OCR` note and per-page `· OCR` markers.

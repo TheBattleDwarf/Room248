@@ -602,7 +602,17 @@ def tie_existing(folder, name, tied):
     path = os.path.join(VAULT, folder, name + ".md")
     text = open(path, encoding="utf-8").read()
     fm, body = ac.split_note(text)
-    fm = [l for l in fm if not l.startswith("usaid_notes:")]
+    # drop the key and, if Obsidian rewrote it as a block list, its "  - " item lines
+    keep, skip = [], False
+    for l in fm:
+        if l.startswith("usaid_notes:"):
+            skip = True
+            continue
+        if skip and l.startswith("  - "):
+            continue
+        skip = False
+        keep.append(l)
+    fm = keep
     body = re.sub(r"\n## USAID group\n.*?(?=\n## |\Z)", "", body, flags=re.S)
     if tied:
         i = next((k for k, l in enumerate(fm) if l.startswith("compiled:")), len(fm))
