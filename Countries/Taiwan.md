@@ -4,8 +4,8 @@ type: "country"
 region: "Asia"
 document_count: 0
 subject_count: 0
-mention_count: 10
-mentioned_in: ["[[T-REP 001-221220 - Chinese Companies and US Power Grid Equipment]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Concept Note - Disinformation Pilot Campaigns (Mar 2023)]]", "[[Info Memo - Next Phase of Reputational Communications Campaigns (Nepal, Serbia, Solomon Islands, May 2023)]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]", "[[China Entrepreneur Club AKA China Inc]]"]
+mention_count: 14
+mentioned_in: ["[[Lead IG Report - Operation Pacific Eagle (Philippines), Apr-Jun 2020]]", "[[T-REP 001-221220 - Chinese Companies and US Power Grid Equipment]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2020]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Concept Note - Disinformation Pilot Campaigns (Mar 2023)]]", "[[Info Memo - Next Phase of Reputational Communications Campaigns (Nepal, Serbia, Solomon Islands, May 2023)]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]", "[[China Entrepreneur Club AKA China Inc]]"]
 tags: ["country", "asia"]
 added: "2026-12-04"
 compiled: "2026-12-04"
@@ -13,7 +13,7 @@ compiled: "2026-12-04"
 
 # 🟢 Taiwan
 
-> Asia. Subject of 0 notes; mentioned in 10 others.
+> Asia. Subject of 0 notes; mentioned in 14 others.
 
 ## Subject of
 Notes that are about Taiwan: tagged with it when they were compiled, or named in the title.
@@ -38,8 +38,16 @@ Notes that name Taiwan in their text but are not about it. Each quotes the first
 - 8 May 2023 · [[Info Memo - Next Phase of Reputational Communications Campaigns (Nepal, Serbia, Solomon Islands, May 2023)|🟠 Info Memo - Next Phase of Reputational Communications Campaigns (Nepal, Serbia, Solomon Islands, May 2023)]] — *Memo* · 1 mention
     - …IndoPacific engagement and has served as a geopolitical flashpoint since Solomon Islands switched recognition from **Taiwan** to the PRC in 2019. USAID, particularly USAID’s Strengthening Competitiveness, Agriculture, Livelihoods, and Environment…
 
-**OIG reports (2)**
+**OIG reports (6)**
 
+- 30 Jun 2020 · [[Lead IG Report - Operation Pacific Eagle (Philippines), Apr-Jun 2020|🔍 Lead IG Report - Operation Pacific Eagle (Philippines), Apr-Jun 2020]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …destroyers and two guided missile frigates, conducted sea trials in the South China Sea and off the east coast of **Taiwan**, north of the Philippines. Additionally, a Chinese survey ship conducted oil exploration activity inside the internationally…
+- 10 Feb 2021 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2020|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2020]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …supplies to screen for COVID-19 and mitigate risk at crossings, In addition, facilitated by the American Institute in **Taiwan**, the Taipei Economic and Cultural Representative Office in the United States contributed \$500,000 to support education…
+- 8 Nov 2021 · [[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022|🔍 Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]] — *Comprehensive oversight plan* · 1 mention
+    - …Panama United States ASIA PACIFIC Australia Fiji Japan Malaysia New Zealand Philippines Singapore South Korea **Taiwan** EUROPE Albania Austria Belgium Bosnia and Herzegovina Bulgaria Croatia Cyprus Czech Republic Denmark Estonia Finland…
+- 15 Aug 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]] — *Special Inspector General quarterly report to Congress* · 2 mentions
+    - …Ukraine.47 Most of the remainder was obligated to countries in Europe, though two countries outside the region, **Taiwan** and Zambia, received some funding for helicopters and unmanned aerial systems (UAS).48 PERSONNEL During the quarter,…
 - 31 Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — *Special Inspector General quarterly report to Congress* · 1 mention
     - …a \$60 million FMF grant loan subsidy for Romania for a \$920 million FMF loan but excludes \$80 million FMF for **Taiwan** as unrelated to Ukraine. Loan subsidies for Poland and Romania will not show up as disbursed on this chart as…
 - 30 Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — *Special Inspector General quarterly report to Congress* · 1 mention

@@ -5,8 +5,9 @@ category: "Other"
 document_count: 1
 first_seen: "2024"
 last_seen: "2024"
-tags: ["organization", "other"]
+tags: ["organization", "other", "oig/lig-operation-inherent-resolve-iraq-and-syria-jul-sep-2020", "oig/9-266-21-003-p"]
 batch: 2
+oig_reports: ["[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2020]]", "[[9-266-21-003-P - Iraq Humanitarian Transition Planning and Third-Party Monitoring]]"]
 line_items: ["[[Line Item - UNDP Iraq stabilization pledge put on hold (USD 150 million) - Iraq]]"]
 compiled: "2026-12-03"
 ---
@@ -39,6 +40,11 @@ compiled: "2026-12-03"
 - [[Disinformation Primer|🟣 Disinformation Primer]] (1)
 - [[Artificial Intelligence|🟣 Artificial Intelligence]] (1)
 - [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (1)
+
+## OIG reports
+
+- 30 Oct 2020 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2020|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2020]] — Lead Inspector General quarterly report to Congress
+- 19 Feb 2021 · [[9-266-21-003-P - Iraq Humanitarian Transition Planning and Third-Party Monitoring|🔍 9-266-21-003-P - Iraq Humanitarian Transition Planning and Third-Party Monitoring]] — Audit
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

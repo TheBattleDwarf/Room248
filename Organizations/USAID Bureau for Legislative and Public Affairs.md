@@ -5,7 +5,8 @@ category: "USAID unit"
 document_count: 43
 first_seen: "2022-04-28"
 last_seen: "2024-12-16"
-tags: ["organization", "usaid-unit"]
+tags: ["organization", "usaid-unit", "oig/9-000-21-008-p", "oig/a-000-21-001-p", "oig/8-000-22-001-p"]
+oig_reports: ["[[9-000-21-008-P - Branding and Marking Policies and Waivers]]", "[[A-000-21-001-P - Privacy Program and Personally Identifiable Information]]", "[[8-000-22-001-P - Water, Sanitation and Hygiene (WASH) High-Priority Countries]]"]
 line_items: ["[[Line Item - IIR OKR- communications training OE (additional USD 1.5M of OE) - Global]]", "[[Line Item - IIR OKR- crisis communications funding mechanism (USD 20 Million ceiling) - Global]]", "[[Line Item - IRC request- communications training for all staff (USD 1.5 million) - Global]]", "[[Line Item - IRC request- global public opinion polling (USD 3 million) - Global]]", "[[Line Item - IRC request- reputation management and crisis communications staffing (USD 4 million) - Global]]", "[[Line Item - IRC strategic communications campaigns, front-office total (USD 299,000) - Kenya, Serbia, Nepal and Solomon Islands]]", "[[Line Item - EU vs USAID communications budget comparison (EUR 2.5 million) - Nigeria and Kenya]]"]
 compiled: "2026-11-27"
 ---
@@ -117,6 +118,12 @@ compiled: "2026-11-27"
 - [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]] (5)
 - [[Platform Engagement|🟣 Platform Engagement]] (4)
 - [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (3)
+
+## OIG reports
+
+- 23 Jul 2021 · [[9-000-21-008-P - Branding and Marking Policies and Waivers|🔍 9-000-21-008-P - Branding and Marking Policies and Waivers]] — Audit
+- 11 Aug 2021 · [[A-000-21-001-P - Privacy Program and Personally Identifiable Information|🔍 A-000-21-001-P - Privacy Program and Personally Identifiable Information]] — Audit
+- 3 Jan 2022 · [[8-000-22-001-P - Water, Sanitation and Hygiene (WASH) High-Priority Countries|🔍 8-000-22-001-P - Water, Sanitation and Hygiene (WASH) High-Priority Countries]] — Audit
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

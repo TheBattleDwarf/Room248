@@ -5,8 +5,8 @@ category: "USAID unit"
 document_count: 4
 first_seen: "2021-04-26"
 last_seen: "2023-01-13"
-tags: ["organization", "usaid-unit", "oig/fisma-2025", "oig/fisma-2026"]
-oig_reports: ["[[A-000-26-004-M - FISMA Evaluation of USAID Information Security, FY 2025]]", "[[A-000-27-001-M - FISMA Evaluation of USAID Information Security, FY 2026]]"]
+tags: ["organization", "usaid-unit", "oig/a-000-20-005-c", "oig/a-000-20-006-p", "oig/a-000-21-004-c", "oig/a-000-21-001-u", "oig/a-000-21-001-p", "oig/a-000-22-005-c", "oig/0-000-23-001-c", "oig/a-000-24-004-p", "oig/a-000-24-005-c", "oig/fisma-2025", "oig/fisma-2026"]
+oig_reports: ["[[A-000-20-005-C - Information Security Program (FISMA), FY 2019]]", "[[A-000-20-006-P - Protecting Information on Personal Devices]]", "[[A-000-21-004-C - Information Security Program (FISMA), FY 2020]]", "[[A-000-21-001-U - Development Information Solution (DIS) System]]", "[[A-000-21-001-P - Privacy Program and Personally Identifiable Information]]", "[[A-000-22-005-C - Information Security Program (FISMA), FY 2021]]", "[[0-000-23-001-C - Financial Statements, FY 2022 and 2021]]", "[[A-000-24-004-P - Cloud Computing Controls]]", "[[A-000-24-005-C - Information Security Program (FISMA), FY 2024]]", "[[A-000-26-004-M - FISMA Evaluation of USAID Information Security, FY 2025]]", "[[A-000-27-001-M - FISMA Evaluation of USAID Information Security, FY 2026]]"]
 line_items: ["[[Line Item - USAID travel card spending, FY 2024 (approximately USD 83.2 million) - Global]]"]
 compiled: "2026-11-27"
 ---
@@ -70,6 +70,15 @@ compiled: "2026-11-27"
 
 ## OIG reports
 
+- 7 Feb 2020 · [[A-000-20-005-C - Information Security Program (FISMA), FY 2019|🔍 A-000-20-005-C - Information Security Program (FISMA), FY 2019]] — Audit (FISMA)
+- 19 Jun 2020 · [[A-000-20-006-P - Protecting Information on Personal Devices|🔍 A-000-20-006-P - Protecting Information on Personal Devices]] — Audit
+- 7 Jan 2021 · [[A-000-21-004-C - Information Security Program (FISMA), FY 2020|🔍 A-000-21-004-C - Information Security Program (FISMA), FY 2020]] — Audit (FISMA)
+- 6 May 2021 · [[A-000-21-001-U - Development Information Solution (DIS) System|🔍 A-000-21-001-U - Development Information Solution (DIS) System]] — Audit
+- 11 Aug 2021 · [[A-000-21-001-P - Privacy Program and Personally Identifiable Information|🔍 A-000-21-001-P - Privacy Program and Personally Identifiable Information]] — Audit
+- 7 Dec 2021 · [[A-000-22-005-C - Information Security Program (FISMA), FY 2021|🔍 A-000-22-005-C - Information Security Program (FISMA), FY 2021]] — Audit (FISMA)
+- 12 Nov 2022 · [[0-000-23-001-C - Financial Statements, FY 2022 and 2021|🔍 0-000-23-001-C - Financial Statements, FY 2022 and 2021]] — Audit (financial statements)
+- 16 Sep 2024 · [[A-000-24-004-P - Cloud Computing Controls|🔍 A-000-24-004-P - Cloud Computing Controls]] — Audit
+- 19 Sep 2024 · [[A-000-24-005-C - Information Security Program (FISMA), FY 2024|🔍 A-000-24-005-C - Information Security Program (FISMA), FY 2024]] — Audit (FISMA)
 - 4 Mar 2026 · [[A-000-26-004-M - FISMA Evaluation of USAID Information Security, FY 2025|🔍 A-000-26-004-M - FISMA Evaluation of USAID Information Security, FY 2025]] — Evaluation (FISMA)
 - 23 Nov 2026 · [[A-000-27-001-M - FISMA Evaluation of USAID Information Security, FY 2026|🔍 A-000-27-001-M - FISMA Evaluation of USAID Information Security, FY 2026]] — Evaluation (FISMA)
 

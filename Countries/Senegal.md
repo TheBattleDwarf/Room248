@@ -3,17 +3,18 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Sub-Saharan Africa"
 document_count: 6
-subject_count: 6
-mention_count: 4
-mentioned_in: ["[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[GDI Call for Country Partners - Media Market Risk Assessments]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State]]"]
-tags: ["country", "sub-saharan-africa"]
+subject_count: 7
+mention_count: 18
+mentioned_in: ["[[4-936-20-001-P - Health Systems Strengthening Guidance and Tracking]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[4-000-21-001-P - Lake Chad Region Humanitarian Assistance]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jul-Sep 2020]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[A-000-22-005-C - Information Security Program (FISMA), FY 2021]]", "[[8-000-22-001-P - Water, Sanitation and Hygiene (WASH) High-Priority Countries]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[GDI Call for Country Partners - Media Market Risk Assessments]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2023]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-003-U - PEPFAR Funds Adapted for COVID-19]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[3-000-24-004-U - COVID-19 Costs Incurred by FHI 360]]", "[[E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State]]"]
+tags: ["country", "sub-saharan-africa", "oig/4-000-21-003-p"]
 batch: 2
+oig_reports: ["[[4-000-21-003-P - RISE Resilience Program in the Sahel]]"]
 compiled: "2026-12-03"
 ---
 
 # 🟢 Senegal
 
-> Sub-Saharan Africa. Subject of 6 notes; mentioned in 4 others.
+> Sub-Saharan Africa. Subject of 7 notes; mentioned in 18 others.
 
 ## Subject of
 Notes that are about Senegal: tagged with it when they were compiled, or named in the title.
@@ -27,6 +28,10 @@ Notes that are about Senegal: tagged with it when they were compiled, or named i
 - Mar 2024 · [[Presentation - IRC Briefing on Information Integrity in the Sahel (Mar 2024)|🟠 Presentation - IRC Briefing on Information Integrity in the Sahel (Mar 2024)]] — *Presentation*
 - Mar 2024 · [[Presentation - IRC Briefing on Information Integrity in the Sahel (Mar 2024, Google Slides Export)|🟠 Presentation - IRC Briefing on Information Integrity in the Sahel (Mar 2024, Google Slides Export)]] — *Presentation*
 
+**OIG reports (1)**
+
+- 25 Sep 2021 · [[4-000-21-003-P - RISE Resilience Program in the Sahel|🔍 4-000-21-003-P - RISE Resilience Program in the Sahel]] — *Audit*
+
 ## Mentioned in
 Notes that name Senegal in their text but are not about it. Each quotes the first mention.
 
@@ -39,8 +44,36 @@ Notes that name Senegal in their text but are not about it. Each quotes the firs
 - 10 Jan 2023 · [[Democratic Openings FY23 Country List (SEGA Work Order 3)|🟠 Democratic Openings FY23 Country List (SEGA Work Order 3)]] — *Report* · 5 mentions
     - …2022 – 2023 V-DEM LIBERAL DEMOCRACY SCORE IN 2021 (“v2x_libdem”) Namibia 0.023 0.514 South Africa 0.019 0.593 **Senegal** 0.020 0.552 Solomon Islands 0.022 0.473 Rwanda 0.084 0.123 Cape Verde 0.016 0.648 Panama 0.018 0.560 Laos 0.103…
 
-**OIG reports (1)**
+**OIG reports (15)**
 
+- 21 Oct 2019 · [[4-936-20-001-P - Health Systems Strengthening Guidance and Tracking|🔍 4-936-20-001-P - Health Systems Strengthening Guidance and Tracking]] — *Audit* · 1 mention
+    - …Various health risks (HIV/AIDS, malaria, Ebola, Zika, avian flu) We performed desk reviews in OIG offices in Dakar, **Senegal**; San Salvador, El Salvador; Port-au-Prince, Haiti; Pretoria, South Africa; and Washington, DC. The desk reviews…
+- 16 Jul 2020 · [[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020|🔍 Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]] — *Lead Inspector General quarterly report to Congress* · 5 mentions
+    - …appendix this quarter. On the Cover A Burkinabe soldier simulates conducting a patrol during Flintlock 2020 in Thies, **Senegal** (U.S. Army photo); the World Food Programme (WFP) takes precautionary measures to prevent the transmission of…
+- 1 Oct 2020 · [[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021|🔍 Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]] — *Comprehensive oversight plan* · 1 mention
+    - …criminal investigators are stationed in Afghanistan, Bahrain, Germany, Iraq, Israel, Kuwait, the Philippines, Qatar, **Senegal**, South Africa, Thailand, and Uganda. Ix FY 2021 COMPREHENSIVE OVERSIGHT PLAN—OVERSEAS CONTINGENCY OPERATIONS **—…
+- 15 Oct 2020 · [[4-000-21-001-P - Lake Chad Region Humanitarian Assistance|🔍 4-000-21-001-P - Lake Chad Region Humanitarian Assistance]] — *Audit* · 2 mentions
+    - …Agency’s oversight of humanitarian assistance activities in the Lake Chad region. We conducted work in South Africa, **Senegal**, Nigeria, and Washington, DC, and interviewed staff and officials from USAID, the State Department, implementers,…
+- 24 Nov 2020 · [[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jul-Sep 2020|🔍 Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jul-Sep 2020]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …NGO organized under the French Association statutes of 1901. ALIMA’s principal headquarters is located in Dakar, **Senegal**. ALIMA’s principal mission is to unite initiatives by individuals and groups who will, by their action, improve…
+- 21 May 2021 · [[9-000-21-007-P - Program Monitoring During COVID-19|🔍 9-000-21-007-P - Program Monitoring During COVID-19]] — *Audit* · 1 mention
+    - …Africa Kyrgyz Republic Liberia Malawi Mali Mauritania Morocco Mozambique Namibia Nepal Nigeria Pakistan Peru Rwanda **Senegal** Sierra Leone South Sudan Sri Lanka Sudan Syria Tunisia West Bank/Gaza Yemen Zambia Zimbabwe Source: USAID Mission…
+- 7 Dec 2021 · [[A-000-22-005-C - Information Security Program (FISMA), FY 2021|🔍 A-000-22-005-C - Information Security Program (FISMA), FY 2021]] — *Audit (FISMA)* · 2 mentions
+    - …samples: Bangladesh, Ghana, Haiti, Kenya, Madagascar, Mozambique, Nicaragua, Nigeria, Republic of Guatemala, Rwanda, **Senegal**, Sri Lanka, South Africa, Thailand, and Uganda. Fieldwork was conducted from April 9, 2021, to September 2, 2021.…
+- 3 Jan 2022 · [[8-000-22-001-P - Water, Sanitation and Hygiene (WASH) High-Priority Countries|🔍 8-000-22-001-P - Water, Sanitation and Hygiene (WASH) High-Priority Countries]] — *Audit* · 1 mention
+    - …Eswatini ✕ ✕ Guatemala ✕ ✓ ✕ Jordan ✓ ✓ ✕ ✕ Lebanon ✓ ✓ ✓ ✓ Malawi ✓ ✕ Peru ✕ The Philippines ✓ ✕ ✕ ✓ Rwanda ✕ ✕ **Senegal** ✓ ✕ ✕ ✓ South Africa ✕ ✕ ✕ ✕ Tajikistan ✕ ✕ ✓ West Bank and Gaza ✓ ✕ Yemen ✕ ✕ Note: Gray blanks mean the country…
+- 8 Feb 2024 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2023|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2023]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …vetting comment, 1/22/2024. 365. State, vetting comment, 1/22/2024. 366. Reuters, “Iraq Becomes EBRD Shareholder, **Senegal** and Ghana Apply to Join,” 11/16/2023; Aliya Shibli, “Diversification Away from Fossil Fuels a Priority for Iraq…
+- 3 Apr 2024 · [[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness|🔍 4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]] — *Audit (American Rescue Plan Act funds)* · 13 mentions
+    - …recipient locations in 12 countries: Bangladesh, Eswatini, Ghana, Indonesia, Lesotho, Malawi, Mozambique, Philippines, **Senegal**, South Africa, Tanzania, and Vietnam. We determined the COVID-19 funding was allocated and expended consistent…
+- 3 Apr 2024 · [[4-936-24-002-U - ARPA Global Health COVID-19 Response|🔍 4-936-24-002-U - ARPA Global Health COVID-19 Response]] — *Audit (American Rescue Plan Act funds)* · 10 mentions
+    - …Brazil, Dominican Republic, Eswatini, Georgia, Ghana, Indonesia, Jordan, Lesotho, Malawi, Mozambique, Philippines, **Senegal**, South Africa, Tanzania, and Vietnam. We determined the COVID-19 funding was allocated consistently with CN \#164…
+- 3 Apr 2024 · [[4-936-24-003-U - PEPFAR Funds Adapted for COVID-19|🔍 4-936-24-003-U - PEPFAR Funds Adapted for COVID-19]] — *Audit (American Rescue Plan Act funds)* · 1 mention
+    - …Notes Eswatini South Africa Indonesia Phillipinnes Malawi Vietnam Dominican Republic Mozambique Lesotho Ghana **Senegal** Tanzania No Yes Yes No No No No No answer referred us to S/GAC Yes No No Yes 7,193,650 150,000 - 93,000 - 762,350…
+- 3 Apr 2024 · [[4-936-24-005-U - ARPA Funds for PEPFAR|🔍 4-936-24-005-U - ARPA Funds for PEPFAR]] — *Audit (American Rescue Plan Act funds)* · 2 mentions
+    - …In-Person Nigeria Africa \$8,308,250 Document Review Virtual Philippines Asia \$500,000 Interview Only In-Peron **Senegal** Africa \$322,000 Interview Only In-Person South Africa Africa \$11,250,000 Document Review & Interview In-Person…
+- 13 Jun 2024 · [[3-000-24-004-U - COVID-19 Costs Incurred by FHI 360|🔍 3-000-24-004-U - COVID-19 Costs Incurred by FHI 360]] — *Audit (incurred costs)* · 1 mention
+    - …Zimbabwe, Uganda, Mozambique, Dominican Republic of the Congo, Panama, Nepal, Nigeria, Jamaica, Paraguay, Kenya, Mali, **Senegal**, Vietnam, and Sri Lanka. Limitation: See the Limitations or Uncertainties with the Reliability or Validity of…
 - 1 Jun 2026 · [[E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State|🔍 E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State]] — *Evaluation* · 1 mention
     - …Office of Inspector General 11 **— Page 15 —** Appendix A. Scope and Methodology We conducted our work in Dakar, **Senegal**, and Pretoria, South Africa, from April 2025 through April 2026 in accordance with the Council of the Inspectors…
 

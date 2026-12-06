@@ -3,18 +3,18 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Asia"
 document_count: 20
-subject_count: 21
-mention_count: 18
-mentioned_in: ["[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[Email - Disinformation (Raising MDM to the Administrator)]]", "[[Email - Great Talking to You (GDI and USAID, July 2022)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[Email - Meeting Request- Ayesha Hashem, Head of Meta's Afghanistan Policy]]", "[[Email - Re- ACTION- Strategic Comms for Bright Spots (Zambia, Nov 2022)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Information Integrity and Resilience OKRs (Jan 2023)]]", "[[BCL - Vera Zakem Meeting with GEC Special Envoy Jamie Rubin (Sep 2023)]]", "[[Talking Points - Agency Information Integrity and Resilience OKRs Session (Sep 2023)]]", "[[Talking Points - Vera Zakem at the Policy Advisory Council on IIR Position Paper]]", "[[IIR Primer Draft - Information Integrity and Resilience in Electoral Processes]]", "[[IIR Primer Section - Regional Best Practices]]", "[[Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024)]]", "[[Briefer - Administrator Power Remarks at IRC Senior-Level Meeting (Final, Jul 2024)]]", "[[Briefer - Administrator Power at IRC Senior-Level Meeting and IIR Guidance Launch (Jul 2024)]]", "[[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]]"]
-tags: ["country", "asia", "oig/third-party-monitoring"]
-oig_reports: ["[[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]]"]
+subject_count: 23
+mention_count: 27
+mentioned_in: ["[[A-000-21-004-C - Information Security Program (FISMA), FY 2020]]", "[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[A-000-21-001-U - Development Information Solution (DIS) System]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[Email - Disinformation (Raising MDM to the Administrator)]]", "[[Email - Great Talking to You (GDI and USAID, July 2022)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[Email - Meeting Request- Ayesha Hashem, Head of Meta's Afghanistan Policy]]", "[[Email - Re- ACTION- Strategic Comms for Bright Spots (Zambia, Nov 2022)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Information Integrity and Resilience OKRs (Jan 2023)]]", "[[BCL - Vera Zakem Meeting with GEC Special Envoy Jamie Rubin (Sep 2023)]]", "[[Talking Points - Agency Information Integrity and Resilience OKRs Session (Sep 2023)]]", "[[Talking Points - Vera Zakem at the Policy Advisory Council on IIR Position Paper]]", "[[IIR Primer Draft - Information Integrity and Resilience in Electoral Processes]]", "[[IIR Primer Section - Regional Best Practices]]", "[[Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024)]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[3-000-24-004-U - COVID-19 Costs Incurred by FHI 360]]", "[[3-000-24-008-U - COVID-19 Costs Incurred by Abt Associates]]", "[[Briefer - Administrator Power Remarks at IRC Senior-Level Meeting (Final, Jul 2024)]]", "[[Briefer - Administrator Power at IRC Senior-Level Meeting and IIR Guidance Launch (Jul 2024)]]", "[[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]]"]
+tags: ["country", "asia", "oig/5-000-22-001-p", "oig/5-000-22-002-p", "oig/third-party-monitoring"]
+oig_reports: ["[[5-000-22-001-P - Third-Party Monitoring in Bangladesh, Nepal and Pakistan]]", "[[5-000-22-002-P - Cost Sharing in Asia]]", "[[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]]"]
 line_items: ["[[Line Item - Nepal Hydropower Development Project investment (more than USD 1.7 billion) - Nepal]]", "[[Line Item - Next-phase reputation campaigns, per-country allocation (up to USD 80,000 per country) - Nepal, Serbia and Solomon Islands]]", "[[Line Item - IRC strategic communications campaigns, front-office total (USD 299,000) - Kenya, Serbia, Nepal and Solomon Islands]]", "[[Line Item - Nepal strategic communications campaign (USD 207,638) - Nepal]]", "[[Line Item - USAID-Nepal boosted Facebook posts (USD 3,725) - Nepal]]", "[[Line Item - MCC Nepal Compact (USD 500 million) - Nepal]]", "[[Line Item - Government of Nepal contribution to the MCC compact (USD 130 million) - Nepal]]"]
 compiled: "2026-11-27"
 ---
 
 # 🟢 Nepal
 
-> Asia. Subject of 21 notes; mentioned in 18 others.
+> Asia. Subject of 23 notes; mentioned in 27 others.
 
 ## Subject of
 Notes that are about Nepal: tagged with it when they were compiled, or named in the title.
@@ -42,8 +42,10 @@ Notes that are about Nepal: tagged with it when they were compiled, or named in 
 - 15 Nov 2024 · [[Email - IIR Campaign Report (Final IRC Comms Campaign Report, Nov 2024)|🟠 Email - IIR Campaign Report (Final IRC Comms Campaign Report, Nov 2024)]] — *Email thread*
 - 3 Jan 2025 · [[Email - IRC Strategic Communications Report to CPS (Vera Zakem's Departure, Jan 2025)|🟠 Email - IRC Strategic Communications Report to CPS (Vera Zakem's Departure, Jan 2025)]] — *Email thread*
 
-**OIG reports (1)**
+**OIG reports (3)**
 
+- 17 Nov 2021 · [[5-000-22-001-P - Third-Party Monitoring in Bangladesh, Nepal and Pakistan|🔍 5-000-22-001-P - Third-Party Monitoring in Bangladesh, Nepal and Pakistan]] — *Audit*
+- 26 Nov 2021 · [[5-000-22-002-P - Cost Sharing in Asia|🔍 5-000-22-002-P - Cost Sharing in Asia]] — *Audit*
 - 29 Oct 2026 · [[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future|🔍 E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]] — *Information brief (lessons learned)*
 
 ## Mentioned in
@@ -86,8 +88,26 @@ Notes that name Nepal in their text but are not about it. Each quotes the first 
 - 23 Jul 2024 · [[Briefer - Administrator Power at IRC Senior-Level Meeting and IIR Guidance Launch (Jul 2024)|🟠 Briefer - Administrator Power at IRC Senior-Level Meeting and IIR Guidance Launch (Jul 2024)]] — *Briefer* · 8 mentions
     - …carrying out successful strategic communications campaigns in Kenya and Serbia — and with ongoing campaigns in **Nepal** and the Solomon Islands — to elevating USAID’s leadership on this topic at the NSC and the interagency … From…
 
-**OIG reports (1)**
+**OIG reports (10)**
 
+- 7 Jan 2021 · [[A-000-21-004-C - Information Security Program (FISMA), FY 2020|🔍 A-000-21-004-C - Information Security Program (FISMA), FY 2020]] — *Audit (FISMA)* · 2 mentions
+    - …following overseas missions were included in two of our samples: Ethiopia, Liberia, Malawi, Morocco, Mozambique, **Nepal**, Nicaragua, Nigeria, Peru, Rwanda, Tanzania, and Thailand. Fieldwork was conducted from April 9, 2020 to September…
+- 24 Feb 2021 · [[4-936-21-002-P - COVID-19 Ventilator Donations|🔍 4-936-21-002-P - COVID-19 Ventilator Donations]] — *Audit* · 2 mentions
+    - …approach to its COVID-19 response. 10 The 10 countries were Bangladesh, Burma, Cambodia, Ethiopia, Indonesia, Laos, **Nepal**, Philippines, Thailand, and Vietnam. 11 The Global Health Security index is “a measure of the sufficiency and…
+- 6 May 2021 · [[A-000-21-001-U - Development Information Solution (DIS) System|🔍 A-000-21-001-U - Development Information Solution (DIS) System]] — *Audit* · 3 mentions
+    - …following overseas missions had DIS deployed as of May 2020 and were included in CLA’s samples: El Salvador, Ethiopia, **Nepal**, Peru, Rwanda, South Africa, and Vietnam. Fieldwork was conducted and covered the period from October 17, 2019…
+- 21 May 2021 · [[9-000-21-007-P - Program Monitoring During COVID-19|🔍 9-000-21-007-P - Program Monitoring During COVID-19]] — *Audit* · 1 mention
+    - …Haiti Honduras Iraq Kenya East Africa Kyrgyz Republic Liberia Malawi Mali Mauritania Morocco Mozambique Namibia **Nepal** Nigeria Pakistan Peru Rwanda Senegal Sierra Leone South Sudan Sri Lanka Sudan Syria Tunisia West Bank/Gaza Yemen…
+- 3 Apr 2024 · [[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness|🔍 4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]] — *Audit (American Rescue Plan Act funds)* · 1 mention
+    - …Allocation information provided by Global Health Country/Region \33. Malawi 34. Mali 35. Mozambique 36. Namibia 37. **Nepal** 38. Niger 39. Nigeria 40. Pakistan 41. Papua New Guinea and Pacific Islands7 42. Philippines \43. Senegal 44.…
+- 3 Apr 2024 · [[4-936-24-002-U - ARPA Global Health COVID-19 Response|🔍 4-936-24-002-U - ARPA Global Health COVID-19 Response]] — *Audit (American Rescue Plan Act funds)* · 1 mention
+    - …Rwanda \$1,700,000 \85. Albania \$1,500,000 \86. Central African Republic \$1,500,000 \87. Mauritania \$1,500,000 \88. **Nepal** \$1,500,000 \89. Somalia \$1,500,000 \90. Djibouti \$1,400,000 \91. Southern Africa Regional14 \$1,200,000 \92. Costa…
+- 3 Apr 2024 · [[4-936-24-005-U - ARPA Funds for PEPFAR|🔍 4-936-24-005-U - ARPA Funds for PEPFAR]] — *Audit (American Rescue Plan Act funds)* · 1 mention
+    - …12 **— Page 19 —** APPENDIX 3: ARPA PEPFAR COUNTRY ALLOCATIONS Country Liberia Malawi Mali Mozambique Namibia **Nepal** Nigeria Papua New Guinea Philippines Rwanda Senegal South Africa South Sudan Tajikistan Tanzania Thailand Togo…
+- 13 Jun 2024 · [[3-000-24-004-U - COVID-19 Costs Incurred by FHI 360|🔍 3-000-24-004-U - COVID-19 Costs Incurred by FHI 360]] — *Audit (incurred costs)* · 1 mention
+    - …India, Maldives, Dominican Republic, Malawi, Zimbabwe, Uganda, Mozambique, Dominican Republic of the Congo, Panama, **Nepal**, Nigeria, Jamaica, Paraguay, Kenya, Mali, Senegal, Vietnam, and Sri Lanka. Limitation: See the Limitations or…
+- 5 Jul 2024 · [[3-000-24-008-U - COVID-19 Costs Incurred by Abt Associates|🔍 3-000-24-008-U - COVID-19 Costs Incurred by Abt Associates]] — *Audit (incurred costs)* · 2 mentions
+    - …Abt Abt works and operates globally in several countries, including Afghanistan, Tajikistan, Turkmenistan, Laos, **Nepal**, Cambodia, and Mozambique. Abt’s mission is to improve the quality of life and economic well-being of people around…
 - 17 Sep 2026 · [[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards|🔍 8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]] — *Information brief* · 2 mentions
     - …GAO's Center for Audit Excellence. It ended the awards for Armenia, the Dominican Republic, El Salvador, Georgia, **Nepal**, the Philippines and Zimbabwe after the January 2025 foreign-assistance pause. \#\# Considerations for the State…
 

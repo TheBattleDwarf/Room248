@@ -4,15 +4,15 @@ type: "country"
 region: "Latin America & Caribbean"
 document_count: 1
 subject_count: 1
-mention_count: 7
-mentioned_in: ["[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[SILVER LAKE Outline (Solar Winds Map Export)]]", "[[Responding to Social Media Targeting - Systematic Harmful Content (LAC, Mar 2022)]]", "[[Email - Re- Summit of Americas (Meta Meeting Request)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[China Entrepreneur Club AKA China Inc]]", "[[Solar Winds]]"]
+mention_count: 12
+mentioned_in: ["[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[SILVER LAKE Outline (Solar Winds Map Export)]]", "[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[Responding to Social Media Targeting - Systematic Harmful Content (LAC, Mar 2022)]]", "[[Email - Re- Summit of Americas (Meta Meeting Request)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[3-000-24-004-U - COVID-19 Costs Incurred by FHI 360]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[China Entrepreneur Club AKA China Inc]]", "[[Solar Winds]]"]
 tags: ["country", "latin-america-caribbean"]
 compiled: "2026-11-27"
 ---
 
 # 🟢 Panama
 
-> Latin America & Caribbean. Subject of 1 note; mentioned in 7 others.
+> Latin America & Caribbean. Subject of 1 note; mentioned in 12 others.
 
 ## Subject of
 Notes that are about Panama: tagged with it when they were compiled, or named in the title.
@@ -34,6 +34,19 @@ Notes that name Panama in their text but are not about it. Each quotes the first
     - …owners in El Salvador, Guatemala, and Honduras, as well as another 100,000 in Costa Rica, Dominican Republic, and **Panama**, by July 2025. The training includes digital skills for micro and small businesses to connect with their customers…
 - 10 Jan 2023 · [[Democratic Openings FY23 Country List (SEGA Work Order 3)|🟠 Democratic Openings FY23 Country List (SEGA Work Order 3)]] — *Report* · 1 mention
     - …South Africa 0.019 0.593 Senegal 0.020 0.552 Solomon Islands 0.022 0.473 Rwanda 0.084 0.123 Cape Verde 0.016 0.648 **Panama** 0.018 0.560 Laos 0.103 0.097 Czech Republic 0.014 0.709 Djibouti 0.078 0.124 Cuba 0.115 0.077 Canada 0.011 0.755…
+
+**OIG reports (5)**
+
+- 24 Feb 2021 · [[4-936-21-002-P - COVID-19 Ventilator Donations|🔍 4-936-21-002-P - COVID-19 Ventilator Donations]] — *Audit* · 1 mention
+    - …Italy 100 Kenya 200 Kiribati 10 Country Kosovo Maldives Mongolia Mozambique NATO Nauru Nepal Nigeria Pakistan **Panama** Papua New Guinea Paraguay Peru Philippines Russia Rwanda South Africa Sri Lanka St. Kitts & Nevis Uzbekistan Vietnam…
+- 8 Nov 2021 · [[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022|🔍 Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]] — *Comprehensive oversight plan* · 1 mention
+    - …Egypt Ethiopia Kenya Libya Mauritania Morocco Niger Nigeria Republic of Guinea Somalia Tunisia AMERICAS Canada **Panama** United States ASIA PACIFIC Australia Fiji Japan Malaysia New Zealand Philippines Singapore South Korea Taiwan…
+- 3 Apr 2024 · [[4-936-24-002-U - ARPA Global Health COVID-19 Response|🔍 4-936-24-002-U - ARPA Global Health COVID-19 Response]] — *Audit (American Rescue Plan Act funds)* · 1 mention
+    - …\$2,500,000 \69. Uganda \$2,500,000 \70. Uzbekistan \$2,500,000 \71. Kazakhstan \$2,400,000 \72. Laos \$2,400,000 \73. **Panama** \$2,250,000 \74. Armenia \$2,100,000 \75. Algeria \$2,000,000 \76. Benin \$2,000,000 \77. Burma \$2,000,000 \78. El…
+- 13 Jun 2024 · [[3-000-24-004-U - COVID-19 Costs Incurred by FHI 360|🔍 3-000-24-004-U - COVID-19 Costs Incurred by FHI 360]] — *Audit (incurred costs)* · 1 mention
+    - …Fiji, India, Maldives, Dominican Republic, Malawi, Zimbabwe, Uganda, Mozambique, Dominican Republic of the Congo, **Panama**, Nepal, Nigeria, Jamaica, Paraguay, Kenya, Mali, Senegal, Vietnam, and Sri Lanka. Limitation: See the Limitations…
+- 15 Aug 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]] — *Special Inspector General quarterly report to Congress* · 1 mention
+    - …implementing partners, a series of country-specific training programs for public-sector audiences in the Kyrgyz Republic, **Panama**, and Türkiye, according to State.786 In particular, trainees had access to the Dedicated Online Financial Integrity…
 
 **Reports (1)**
 

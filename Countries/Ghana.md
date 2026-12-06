@@ -3,17 +3,18 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Sub-Saharan Africa"
 document_count: 1
-subject_count: 1
-mention_count: 10
-mentioned_in: ["[[Consolidated Q&A - Confirmation Hot Topics (DRG Input)]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Draft - USAID-Meta Engagement Reset (Categories of Asks)]]", "[[GDI Call for Country Partners - Media Market Risk Assessments]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Transcript - IRC Programming Committee, Information Ecosystems Infographic (TAI, Aug 2023)]]", "[[Justification Language - OTI Information Integrity and Resilience Funding Request]]"]
-tags: ["country", "sub-saharan-africa"]
+subject_count: 5
+mention_count: 23
+mentioned_in: ["[[0-000-20-006-C - Financial Statements, FY 2019 and 2018]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Apr-Jun 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jul-Sep 2020]]", "[[Consolidated Q&A - Confirmation Hot Topics (DRG Input)]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[A-000-22-005-C - Information Security Program (FISMA), FY 2021]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[4-936-22-002-P - PEPFAR in Africa – Data Quality Controls]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Draft - USAID-Meta Engagement Reset (Categories of Asks)]]", "[[GDI Call for Country Partners - Media Market Risk Assessments]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Transcript - IRC Programming Committee, Information Ecosystems Infographic (TAI, Aug 2023)]]", "[[Justification Language - OTI Information Integrity and Resilience Funding Request]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2023]]", "[[4-936-24-003-U - PEPFAR Funds Adapted for COVID-19]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[3-000-24-009-U - COVID-19 Costs Incurred by Chemonics]]", "[[3-000-24-011-U - COVID-19 Costs Incurred by JSI Research & Training]]"]
+tags: ["country", "sub-saharan-africa", "oig/4-936-20-001-p", "oig/4-936-24-001-u", "oig/4-936-24-002-u", "oig/4-936-24-006-u"]
 batch: 2
+oig_reports: ["[[4-936-20-001-P - Health Systems Strengthening Guidance and Tracking]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-006-U - ARPA COVID-19 Oxygen Ecosystem Program]]"]
 compiled: "2026-12-03"
 ---
 
 # 🟢 Ghana
 
-> Sub-Saharan Africa. Subject of 1 note; mentioned in 10 others.
+> Sub-Saharan Africa. Subject of 5 notes; mentioned in 23 others.
 
 ## Subject of
 Notes that are about Ghana: tagged with it when they were compiled, or named in the title.
@@ -21,6 +22,13 @@ Notes that are about Ghana: tagged with it when they were compiled, or named in 
 **Documents (1)**
 
 - Jan 2024 · [[Annotated Draft Agenda - Information Integrity in West Africa Workshop (Dakar, Jan 2024)|🟠 Annotated Draft Agenda - Information Integrity in West Africa Workshop (Dakar, Jan 2024)]] — *Briefer*
+
+**OIG reports (4)**
+
+- 21 Oct 2019 · [[4-936-20-001-P - Health Systems Strengthening Guidance and Tracking|🔍 4-936-20-001-P - Health Systems Strengthening Guidance and Tracking]] — *Audit*
+- 3 Apr 2024 · [[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness|🔍 4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]] — *Audit (American Rescue Plan Act funds)*
+- 3 Apr 2024 · [[4-936-24-002-U - ARPA Global Health COVID-19 Response|🔍 4-936-24-002-U - ARPA Global Health COVID-19 Response]] — *Audit (American Rescue Plan Act funds)*
+- 3 Apr 2024 · [[4-936-24-006-U - ARPA COVID-19 Oxygen Ecosystem Program|🔍 4-936-24-006-U - ARPA COVID-19 Oxygen Ecosystem Program]] — *Audit (American Rescue Plan Act funds)*
 
 ## Mentioned in
 Notes that name Ghana in their text but are not about it. Each quotes the first mention.
@@ -47,6 +55,35 @@ Notes that name Ghana in their text but are not about it. Each quotes the first 
     - …on the call? I think you are. Susan Abbott: I can't tell. Christopher Runyan: Very shaky connection from Kumasi **Ghana**. And I've,… Susan Abbott: Christopher Runyan: I was late joining and I've had some spotty audio, but this is really…
 - 2024 · [[Justification Language - OTI Information Integrity and Resilience Funding Request|🟠 Justification Language - OTI Information Integrity and Resilience Funding Request]] — *Concept note* · 5 mentions
     - …promote social cohesion and resolve conflict. Training and networking media professionals to do fact-checking in **Ghana** In July 2023, OTI partnered with FactSpace West Africa to train 40 journalists from media organizations in the…
+
+**OIG reports (13)**
+
+- 19 Nov 2019 · [[0-000-20-006-C - Financial Statements, FY 2019 and 2018|🔍 0-000-20-006-C - Financial Statements, FY 2019 and 2018]] — *Audit (financial statements)* · 2 mentions
+    - …recertification did not include 18 out of the 25 users assigned access to the Mission;  There were 17 individuals at the **Ghana** Mission that were assigned roles that were not recertified on their system user access request list form;  The…
+- 16 Jul 2020 · [[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020|🔍 Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]] — *Lead Inspector General quarterly report to Congress* · 2 mentions
+    - …planning and operations of bilateral forces.60 In addition to AMISOM troops, approximately 1,000 personnel from **Ghana**, Kenya, Nigeria, Sierra Leone, Uganda, Zambia, Chad, and Zimbabwe serve in AMISOM’s police force.61 The AMISOM…
+- 1 Sep 2020 · [[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Apr-Jun 2020|🔍 Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Apr-Jun 2020]] — *Lead Inspector General quarterly report to Congress* · 2 mentions
+    - …CONGRESS 7 **— Page 14 —** **— Page 15 —** Pallets of food are loaded onto a C-17 in England for distribution in **Ghana** as part of the COVID-19 response. (NATO photo) THE QUARTER IN REVIEW OVERVIEW....................................................10…
+- 24 Nov 2020 · [[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jul-Sep 2020|🔍 Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jul-Sep 2020]] — *Lead Inspector General quarterly report to Congress* · 3 mentions
+    - …and logistics.86 This quarter, USAFRICOM provided an update on its intelligence and logistics infrastructure in **Ghana** and Niger. USAFRICOM inaugurated the West Africa Logistics Network, a logistics hub in Ghana intended to be a…
+- 24 Feb 2021 · [[4-936-21-002-P - COVID-19 Ventilator Donations|🔍 4-936-21-002-P - COVID-19 Ventilator Donations]] — *Audit* · 2 mentions
+    - …Uganda. 17 The 12 countries proposed by the Bureau for Global Health that received ventilators were DRC, Ethiopia, **Ghana**, Guatemala, Haiti, Kenya, Mozambique, Nigeria, Papua New Guinea, Rwanda, South Africa, and Zimbabwe. Office of…
+- 21 May 2021 · [[9-000-21-007-P - Program Monitoring During COVID-19|🔍 9-000-21-007-P - Program Monitoring During COVID-19]] — *Audit* · 1 mention
+    - …Burkina Faso Burma Burundi Central Asia Regional Democratic Republic of Congo Djibouti Dominican Republic Egypt **Ghana** Guatemala Haiti Honduras Iraq Kenya East Africa Kyrgyz Republic Liberia Malawi Mali Mauritania Morocco Mozambique…
+- 7 Dec 2021 · [[A-000-22-005-C - Information Security Program (FISMA), FY 2021|🔍 A-000-22-005-C - Information Security Program (FISMA), FY 2021]] — *Audit (FISMA)* · 2 mentions
+    - …Washington, DC. In addition, the following overseas missions were included in two of our samples: Bangladesh, **Ghana**, Haiti, Kenya, Madagascar, Mozambique, Nicaragua, Nigeria, Republic of Guatemala, Rwanda, Senegal, Sri Lanka,…
+- 14 Sep 2022 · [[4-936-22-002-P - PEPFAR in Africa – Data Quality Controls|🔍 4-936-22-002-P - PEPFAR in Africa – Data Quality Controls]] — *Audit* · 1 mention
+    - …Tajikistan, Eswatini, Burundi, Lesotho, Zimbabwe, Liberia, Haiti, Botswana, Democratic Republic of the Congo, **Ghana**, Kenya, and South Sudan) on recommended and required DQA and QI practices, and trained staff in innovative methods…
+- 8 Feb 2024 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2023|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2023]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …comment, 1/22/2024. 365. State, vetting comment, 1/22/2024. 366. Reuters, “Iraq Becomes EBRD Shareholder, Senegal and **Ghana** Apply to Join,” 11/16/2023; Aliya Shibli, “Diversification Away from Fossil Fuels a Priority for Iraq as it Joins…
+- 3 Apr 2024 · [[4-936-24-003-U - PEPFAR Funds Adapted for COVID-19|🔍 4-936-24-003-U - PEPFAR Funds Adapted for COVID-19]] — *Audit (American Rescue Plan Act funds)* · 1 mention
+    - …Difference Notes Eswatini South Africa Indonesia Phillipinnes Malawi Vietnam Dominican Republic Mozambique Lesotho **Ghana** Senegal Tanzania No Yes Yes No No No No No answer referred us to S/GAC Yes No No Yes 7,193,650 150,000 - 93,000…
+- 3 Apr 2024 · [[4-936-24-005-U - ARPA Funds for PEPFAR|🔍 4-936-24-005-U - ARPA Funds for PEPFAR]] — *Audit (American Rescue Plan Act funds)* · 2 mentions
+    - …D’Ivoire Africa \$4,993,846 Document Review Virtual Dominican Republic Latin America \$625,000 Interview Only In-Person **Ghana** Africa \$539,750 Interview Only In-Person Kenya Africa \$7,447,149 Document Review Virtual Lesotho (Country Office)…
+- 5 Jul 2024 · [[3-000-24-009-U - COVID-19 Costs Incurred by Chemonics|🔍 3-000-24-009-U - COVID-19 Costs Incurred by Chemonics]] — *Audit (incurred costs)* · 1 mention
+    - …were included in our samples: Ukraine, Philippines, Pakistan, Cote d'lvoire, Dominican Republic of the Congo, **Ghana**, Guinea, and Benin. Limitation See the Limitations or Uncertainties with the Reliability or Validity of Evidence…
+- 5 Jul 2024 · [[3-000-24-011-U - COVID-19 Costs Incurred by JSI Research & Training|🔍 3-000-24-011-U - COVID-19 Costs Incurred by JSI Research & Training]] — *Audit (incurred costs)* · 2 mentions
+    - …organizations, and governments to improve health systems worldwide, primarily within Zambia, Pakistan, Madagascar, and **Ghana**. JSI is helping countries and facilities meet people’s needs and help ensure they are resilient enough to withstand…
 
 ## Organizations
 - [[USAID Africa Bureau|🔵 USAID Africa Bureau]] (1)

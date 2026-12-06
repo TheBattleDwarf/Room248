@@ -2,9 +2,9 @@
 cssclasses: ["type-topic"]
 type: "topic"
 document_count: 8
-tags: ["topic", "map/solarwinds", "reports/botnets", "reports/silver-lake", "reports/cec-report", "oig/alert-bec", "oig/inv-liberia-email", "oig/fisma-2025", "oig/oar-q2-2026", "oig/fisma-2026"]
+tags: ["topic", "map/solarwinds", "reports/botnets", "reports/silver-lake", "reports/cec-report", "oig/a-000-20-005-c", "oig/a-000-20-006-p", "oig/a-000-21-004-c", "oig/a-000-21-001-u", "oig/a-000-21-001-p", "oig/a-000-22-005-c", "oig/a-000-22-009-c", "oig/alert-bec", "oig/a-000-23-004-c", "oig/inv-liberia-email", "oig/a-000-24-004-p", "oig/a-000-24-005-c", "oig/fisma-2025", "oig/oar-q2-2026", "oig/fisma-2026"]
 reports: ["[[Cyber Espionage Through Botnets (Security Journal)]]", "[[SILVER LAKE Outline (Solar Winds Map Export)]]", "[[Report 291220 - China Entrepreneur Club]]"]
-oig_reports: ["[[Fraud Alert - Business Email Compromise Schemes, Sep 2023]]", "[[Investigative Summary - Improper Use of Nonofficial Email by USAID Liberia, Jan 2024]]", "[[A-000-26-004-M - FISMA Evaluation of USAID Information Security, FY 2025]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[A-000-27-001-M - FISMA Evaluation of USAID Information Security, FY 2026]]"]
+oig_reports: ["[[A-000-20-005-C - Information Security Program (FISMA), FY 2019]]", "[[A-000-20-006-P - Protecting Information on Personal Devices]]", "[[A-000-21-004-C - Information Security Program (FISMA), FY 2020]]", "[[A-000-21-001-U - Development Information Solution (DIS) System]]", "[[A-000-21-001-P - Privacy Program and Personally Identifiable Information]]", "[[A-000-22-005-C - Information Security Program (FISMA), FY 2021]]", "[[A-000-22-009-C - Information Security Program (FISMA), FY 2022]]", "[[Fraud Alert - Business Email Compromise Schemes, Sep 2023]]", "[[A-000-23-004-C - Information Security Program (FISMA), FY 2023]]", "[[Investigative Summary - Improper Use of Nonofficial Email by USAID Liberia, Jan 2024]]", "[[A-000-24-004-P - Cloud Computing Controls]]", "[[A-000-24-005-C - Information Security Program (FISMA), FY 2024]]", "[[A-000-26-004-M - FISMA Evaluation of USAID Information Security, FY 2025]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[A-000-27-001-M - FISMA Evaluation of USAID Information Security, FY 2026]]"]
 line_items: ["[[Line Item - Digital APEX support (Cambodia) (USD 200,000.00) - Cambodia]]", "[[Line Item - Digital APEX support (Kyrgyz Republic) (USD 60,750.00) - Kyrgyzstan]]", "[[Line Item - Digital APEX support (Latin America and the Caribbean) (USD 38,180.00) - Latin America and the Caribbean]]", "[[Line Item - Google investment in Moldova cybersecurity and digital literacy (USD 1 million) - Moldova]]", "[[Line Item - Cybercrime service prices (USD 0.50–USD 2.000) - Global]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[Solar Winds]]"]
@@ -78,8 +78,18 @@ mind_maps: ["[[Solar Winds]]"]
 
 ## OIG reports
 
+- 7 Feb 2020 · [[A-000-20-005-C - Information Security Program (FISMA), FY 2019|🔍 A-000-20-005-C - Information Security Program (FISMA), FY 2019]] — Audit (FISMA)
+- 19 Jun 2020 · [[A-000-20-006-P - Protecting Information on Personal Devices|🔍 A-000-20-006-P - Protecting Information on Personal Devices]] — Audit
+- 7 Jan 2021 · [[A-000-21-004-C - Information Security Program (FISMA), FY 2020|🔍 A-000-21-004-C - Information Security Program (FISMA), FY 2020]] — Audit (FISMA)
+- 6 May 2021 · [[A-000-21-001-U - Development Information Solution (DIS) System|🔍 A-000-21-001-U - Development Information Solution (DIS) System]] — Audit
+- 11 Aug 2021 · [[A-000-21-001-P - Privacy Program and Personally Identifiable Information|🔍 A-000-21-001-P - Privacy Program and Personally Identifiable Information]] — Audit
+- 7 Dec 2021 · [[A-000-22-005-C - Information Security Program (FISMA), FY 2021|🔍 A-000-22-005-C - Information Security Program (FISMA), FY 2021]] — Audit (FISMA)
+- 14 Sep 2022 · [[A-000-22-009-C - Information Security Program (FISMA), FY 2022|🔍 A-000-22-009-C - Information Security Program (FISMA), FY 2022]] — Evaluation (FISMA)
 - Sep 2023 · [[Fraud Alert - Business Email Compromise Schemes, Sep 2023|🔍 Fraud Alert - Business Email Compromise Schemes, Sep 2023]] — Fraud alert
+- 8 Sep 2023 · [[A-000-23-004-C - Information Security Program (FISMA), FY 2023|🔍 A-000-23-004-C - Information Security Program (FISMA), FY 2023]] — Audit (FISMA)
 - 3 Jan 2024 · [[Investigative Summary - Improper Use of Nonofficial Email by USAID Liberia, Jan 2024|🔍 Investigative Summary - Improper Use of Nonofficial Email by USAID Liberia, Jan 2024]] — Investigative summary
+- 16 Sep 2024 · [[A-000-24-004-P - Cloud Computing Controls|🔍 A-000-24-004-P - Cloud Computing Controls]] — Audit
+- 19 Sep 2024 · [[A-000-24-005-C - Information Security Program (FISMA), FY 2024|🔍 A-000-24-005-C - Information Security Program (FISMA), FY 2024]] — Audit (FISMA)
 - 4 Mar 2026 · [[A-000-26-004-M - FISMA Evaluation of USAID Information Security, FY 2025|🔍 A-000-26-004-M - FISMA Evaluation of USAID Information Security, FY 2025]] — Evaluation (FISMA)
 - Jan–Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — Special Inspector General quarterly report to Congress
 - 23 Nov 2026 · [[A-000-27-001-M - FISMA Evaluation of USAID Information Security, FY 2026|🔍 A-000-27-001-M - FISMA Evaluation of USAID Information Security, FY 2026]] — Evaluation (FISMA)

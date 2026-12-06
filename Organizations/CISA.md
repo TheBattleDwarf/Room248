@@ -5,8 +5,9 @@ category: "US Government"
 document_count: 1
 first_seen: "2022-10-07"
 last_seen: "2022-10-07"
-tags: ["organization", "us-government", "map/solarwinds", "reports/silver-lake"]
+tags: ["organization", "us-government", "map/solarwinds", "reports/silver-lake", "oig/a-000-22-009-c", "oig/a-000-23-004-c"]
 reports: ["[[SILVER LAKE Outline (Solar Winds Map Export)]]"]
+oig_reports: ["[[A-000-22-009-C - Information Security Program (FISMA), FY 2022]]", "[[A-000-23-004-C - Information Security Program (FISMA), FY 2023]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[Solar Winds]]"]
 ---
@@ -56,3 +57,8 @@ mind_maps: ["[[Solar Winds]]"]
 ## Reports
 
 - Dec 2020 · [[SILVER LAKE Outline (Solar Winds Map Export)|📑 SILVER LAKE Outline (Solar Winds Map Export)]] — Mind map outline (PDF export)
+
+## OIG reports
+
+- 14 Sep 2022 · [[A-000-22-009-C - Information Security Program (FISMA), FY 2022|🔍 A-000-22-009-C - Information Security Program (FISMA), FY 2022]] — Evaluation (FISMA)
+- 8 Sep 2023 · [[A-000-23-004-C - Information Security Program (FISMA), FY 2023|🔍 A-000-23-004-C - Information Security Program (FISMA), FY 2023]] — Audit (FISMA)

@@ -4,8 +4,8 @@ type: "country"
 region: "Europe & Eurasia"
 document_count: 2
 subject_count: 2
-mention_count: 8
-mentioned_in: ["[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Concept Note - Disinformation Pilot Campaigns (Mar 2023)]]", "[[Planning and Run of Show - DRI Tuesday Group Talk on IIR Stocktaking Review (Nov 2023)]]"]
+mention_count: 17
+mentioned_in: ["[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[5-000-21-001-P - Private Sector Engagement]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2020]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Concept Note - Disinformation Pilot Campaigns (Mar 2023)]]", "[[Planning and Run of Show - DRI Tuesday Group Talk on IIR Stocktaking Review (Nov 2023)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2023]]", "[[9-000-24-002-P - Fixed Amount Awards Risk Assessments]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]"]
 tags: ["country", "europe-eurasia"]
 line_items: ["[[Line Item - Balkan Media Assistance Program Forward (USD 10 million) - Western Balkans]]", "[[Line Item - Investigative Journalism in Bosnia and Herzegovina (USD 2.5 million) - Bosnia and Herzegovina]]", "[[Line Item - Media Engagement Activity (Bosnia and Herzegovina) (USD 10 million) - Bosnia and Herzegovina]]"]
 compiled: "2026-11-27"
@@ -13,7 +13,7 @@ compiled: "2026-11-27"
 
 # 🟢 Bosnia and Herzegovina
 
-> Europe & Eurasia. Subject of 2 notes; mentioned in 8 others.
+> Europe & Eurasia. Subject of 2 notes; mentioned in 17 others.
 
 ## Subject of
 Notes that are about Bosnia and Herzegovina: tagged with it when they were compiled, or named in the title.
@@ -44,6 +44,27 @@ Notes that name Bosnia and Herzegovina in their text but are not about it. Each 
     - …campaign to each country. COUNTRY SELECTION Below is a list of 17 countries/regions for your consideration: Armenia, **Bosnia and Herzegovina**, Georgia, Guatemala, Honduras, Iraq, Kazakhstan, Kyrgyz Republic, Malawi, Moldova, Peru, Serbia, Solomon Islands,…
 - Nov 2023 · [[Planning and Run of Show - DRI Tuesday Group Talk on IIR Stocktaking Review (Nov 2023)|🟠 Planning and Run of Show - DRI Tuesday Group Talk on IIR Stocktaking Review (Nov 2023)]] — *Briefer* · 1 mention
     - …Evaluators: Measures of Press Freedom and Media Contributions to Development. Abbott has work experience in Bangladesh, **Bosnia and Herzegovina**, Hungary, Jordan, Mozambique, North Macedonia, Serbia, Somalia, Ukraine, and Zimbabwe as well on many global/international…
+
+**OIG reports (9)**
+
+- 1 Oct 2020 · [[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021|🔍 Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]] — *Comprehensive oversight plan* · 1 mention
+    - …Troop-Contributing Nations I Albania 99 Armenia 121 ■ Australia 200 - - Austria 11 I.Iii Azerbaijan 120 I Belgium 92 It,.. **Bosnia-Herzegovina** 66 •I•Bulgaria Czech Republic Denmark 160 91 108 Estonia 45 Finland 65 Georgia 860 Germany 1,300 Greece 11 Hungary…
+- 9 Dec 2020 · [[5-000-21-001-P - Private Sector Engagement|🔍 5-000-21-001-P - Private Sector Engagement]] — *Audit* · 1 mention
+    - …DFC’s Mission Transaction Unit (MTU) closed its first two USAID-funded transactions—a \$23 million co-guarantee in **Bosnia and Herzegovina** and a \$15 million co-guarantee in Georgia, both of which encourage access to finance and lending to micro, small,…
+- 10 Feb 2021 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2020|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2020]] — *Lead Inspector General quarterly report to Congress* · 2 mentions
+    - …not acting on these requests. of citizens of Germany, Finland, Canada, Uzbekistan, Russia, Albania, Ukraine, and **Bosnia** were reported in the media this quarter.536 Some Iraqi residents of the al-Hol camp have registered for repatriation…
+- 21 May 2021 · [[9-000-21-007-P - Program Monitoring During COVID-19|🔍 9-000-21-007-P - Program Monitoring During COVID-19]] — *Audit* · 1 mention
+    - …Angola Azerbaijan Cambodia Philippines Regional Development Mission for Asia Somalia Reduced Afghanistan Armenia **Bosnia-Herzegovina** Botswana Brazil Cameroon Caucasus Colombia Cote D'Ivoire El Salvador Eastern and Southern Caribbean (Barbados)…
+- 8 Nov 2021 · [[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022|🔍 Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]] — *Comprehensive oversight plan* · 1 mention
+    - …Australia Fiji Japan Malaysia New Zealand Philippines Singapore South Korea Taiwan EUROPE Albania Austria Belgium **Bosnia and Herzegovina** Bulgaria Croatia Cyprus Czech Republic Denmark Estonia Finland France Georgia Germany Greece Hungary Iceland Ireland…
+- 8 Feb 2024 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2023|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2023]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …The DOJ’s Office of Overseas Prosecutorial Development, Assistance, and Training continued to provide support to **Bosnia and Herzegovina**, Montenegro, Serbia, Albania, Kosovo, and North Macedonia in their efforts to prosecute ISIS suspects repatriated…
+- 22 Mar 2024 · [[9-000-24-002-P - Fixed Amount Awards Risk Assessments|🔍 9-000-24-002-P - Fixed Amount Awards Risk Assessments]] — *Audit* · 1 mention
+    - …during this engagement. 5 **— Page 6 —** Appendix A. Fixed-Amount Awards in Audit Sample Awarding Mission USAID / **Bosnia and Herzegovina** USAID / Cambodia Program Area Conflict Mitigation and Stabilization Program Design and Learning Obligated Award…
+- 3 Apr 2024 · [[4-936-24-002-U - ARPA Global Health COVID-19 Response|🔍 4-936-24-002-U - ARPA Global Health COVID-19 Response]] — *Audit (American Rescue Plan Act funds)* · 1 mention
+    - …Tajikistan \$2,800,000 \28. Burkina Faso \$4,500,000 \61. Tunisia \$2,800,000 \29. Dominican Republic \$4,500,000 \62. **Bosnia** \$2,700,000 \30. Paraguay \$4,500,000 \63. Guinea \$2,700,000 \31. Vietnam \$4,500,000 \64. North Macedonia \$2,700,000…
+- 15 Aug 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]] — *Special Inspector General quarterly report to Congress* · 1 mention
+    - …disinformation and promoting pro-Western narratives. USEUCOM contributed to these information operation efforts in **Bosnia and Herzegovina**, Bulgaria, Latvia, Georgia, Moldova, Poland, Romania, and Ukraine.626 In many cases, these NATO-attributed multimedia…
 
 ## Organizations
 - [[USAID OTI|🔵 USAID OTI]] (1)

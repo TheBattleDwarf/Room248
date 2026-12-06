@@ -4,8 +4,8 @@ type: "country"
 region: "Sub-Saharan Africa"
 document_count: 3
 subject_count: 5
-mention_count: 10
-mentioned_in: ["[[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]]", "[[Email - Proposed Libyan Training Participants (Facebook Training)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Referral Memo - Currency Exchange Arbitrage in Complex Emergencies, Sep 2023]]", "[[Info Memo - Strategic Communications Campaign Outcomes in Kenya, Nepal, Serbia and Solomon Islands (DAPP Queries, Oct 2024)]]", "[[Report - IRC Strategic Communications Campaigns Summary Report (Oct 2024, Final Layout)]]", "[[Report - Information Resilience Council Strategic Communications Campaigns Summary (Oct 2024)]]", "[[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]]"]
+mention_count: 24
+mentioned_in: ["[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jul-Sep 2020]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]]", "[[Email - Proposed Libyan Training Participants (Facebook Training)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2023]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2023]]", "[[Referral Memo - Currency Exchange Arbitrage in Complex Emergencies, Sep 2023]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2024]]", "[[Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2024]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jul-Sep 2023]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[3-000-24-002-U - COVID-19 Costs Incurred by International Medical Corps]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2024]]", "[[3-000-24-007-U - COVID-19 Costs Incurred by Catholic Relief Services]]", "[[3-000-24-010-U - COVID-19 Costs Incurred by Save the Children]]", "[[3-000-24-013-U - COVID-19 Costs Incurred by the International Rescue Committee]]", "[[Info Memo - Strategic Communications Campaign Outcomes in Kenya, Nepal, Serbia and Solomon Islands (DAPP Queries, Oct 2024)]]", "[[Report - IRC Strategic Communications Campaigns Summary Report (Oct 2024, Final Layout)]]", "[[Report - Information Resilience Council Strategic Communications Campaigns Summary (Oct 2024)]]", "[[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]]"]
 tags: ["country", "sub-saharan-africa", "oig/sudan", "oig/key-lessons"]
 oig_reports: ["[[E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
 line_items: ["[[Line Item - U.S. humanitarian aid to Sudan, 2024 (USD 880.3 million) - Sudan]]", "[[Line Item - Sudan humanitarian awards and monitoring (USD 1.04 billion) - Sudan]]", "[[Line Item - Looting and diversion losses in Sudan (USD 244,000) - Sudan]]", "[[Line Item - Active former USAID awards by country (table) (USD 785,779,425) - Multiple countries]]"]
@@ -14,7 +14,7 @@ compiled: "2026-11-27"
 
 # 🟢 Sudan
 
-> Sub-Saharan Africa. Subject of 5 notes; mentioned in 10 others.
+> Sub-Saharan Africa. Subject of 5 notes; mentioned in 24 others.
 
 ## Subject of
 Notes that are about Sudan: tagged with it when they were compiled, or named in the title.
@@ -52,10 +52,38 @@ Notes that name Sudan in their text but are not about it. Each quotes the first 
 - 22 Nov 2024 · [[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID|🟠 FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]] — *Talking points* · 3 mentions
     - …Accusations against USAID and CNN News ○ Analytical Report on PRC Messaging Concerning USAID's Humanitarian Efforts in **Sudan** ● Risks: The reports highlight how accusations of political interference could threaten USAID’s reputation and…
 
-**OIG reports (2)**
+**OIG reports (16)**
 
+- 24 Nov 2020 · [[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jul-Sep 2020|🔍 Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jul-Sep 2020]] — *Lead Inspector General quarterly report to Congress* · 5 mentions
+    - …DIA reported that ongoing and upcoming political transitions or elections in Djibouti, Ethiopia, Kenya, Somalia, **Sudan**, and Tanzania, and ethnic tensions or violence in Ethiopia and Kenya also represent potential instability triggers…
+- 21 May 2021 · [[9-000-21-007-P - Program Monitoring During COVID-19|🔍 9-000-21-007-P - Program Monitoring During COVID-19]] — *Audit* · 1 mention
+    - …Mauritania Morocco Mozambique Namibia Nepal Nigeria Pakistan Peru Rwanda Senegal Sierra Leone South Sudan Sri Lanka **Sudan** Syria Tunisia West Bank/Gaza Yemen Zambia Zimbabwe Source: USAID Mission Overview Dashboard. Office of Inspector…
+- 31 Mar 2023 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2023|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2023]] — *Lead Inspector General quarterly report to Congress* · 2 mentions
+    - …women and 41 children) Slovakia: 3 (1 woman and 2 children) March Russia: 49 Norway: 5 (2 women and 3 children) **Sudan**: 5 (2 women and 3 children) Sources: State, press release, “U.S. Welcomes Kyrgyzstan’s Repatriation of Nationals…
+- 30 Jun 2023 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2023|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2023]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …including climate change, the war in Ukraine, earthquakes in Türkiye and Syria, and the worsening conflict in **Sudan**, according to State.136 Locust Swarms Threaten Wheat Production A quarter of this year’s wheat harvest in Afghanistan…
 - 27 Sep 2023 · [[Referral Memo - Currency Exchange Arbitrage in Complex Emergencies, Sep 2023|🔍 Referral Memo - Currency Exchange Arbitrage in Complex Emergencies, Sep 2023]] — *Referral memorandum (situation alert)* · 1 mention
     - …Republic of Congo, Ethiopia, Horn of Africa, Iraq, Lake Chad Basin, Libya, Mali, Pakistan, Philippines, South Sudan, **Sudan**, Syria, Ukraine, and Yemen. 3 **— Page 4 —** Conclusion The allowance of currency arbitrage without transparency…
+- 28 Sep 2023 · [[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2024|🔍 Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2024]] — *Comprehensive oversight plan* · 1 mention
+    - …preparation of the evacuation of U.S. Embassy Kabul, Afghanistan; U.S. Embassy Kyiv, Ukraine; and U.S. Embassy Khartoum, **Sudan**. REF NO. PROJECT NO. SOA OES 0019 22AUD012.00 2 Review of the Department of State Afghan Special Immigrant Visa…
+- 26 Oct 2023 · [[Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2024|🔍 Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2024]] — *Joint strategic oversight plan* · 1 mention
+    - …preparation of the evacuation of U.S. Embassy Kabul, Afghanistan; U.S. Embassy Kyiv, Ukraine; and U.S. Embassy Khartoum, **Sudan**. I I OPERATION ATLANTIC RESOLVE FY 2024 JOINT STRATEGIC OVERSIGHT PLAN 35 **— Page 40 —** OPERATION ATLANTIC RESOLVE…
+- 21 Nov 2023 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jul-Sep 2023|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jul-Sep 2023]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …preparation of the evacuation of U.S. Embassy Kabul, Afghanistan; U.S. Embassy Kyiv, Ukraine; and U.S. Embassy Khartoum, **Sudan**. Table 8. Planned Oversight Projects Related to OES by Lead IG Partner Agencies, as of September 30, 2023 SPECIAL…
+- 3 Apr 2024 · [[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness|🔍 4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]] — *Audit (American Rescue Plan Act funds)* · 1 mention
+    - …Pacific Islands7 42. Philippines \43. Senegal 44. Sierra Leone \45. Somalia 46. South Africa 47. South Sudan 48. **Sudan** 49. Syria 50. Tajikistan 51. Tanzania 52. Uganda 53. Ukraine 54. Uzbekistan 55. Vietnam 56. Yemen 57. Zambia 58.…
+- 3 Apr 2024 · [[4-936-24-002-U - ARPA Global Health COVID-19 Response|🔍 4-936-24-002-U - ARPA Global Health COVID-19 Response]] — *Audit (American Rescue Plan Act funds)* · 1 mention
+    - …\$5,050,000 \53. Kenya \$3,000,000 \21. Ecuador \$5,000,000 \54. Namibia \$3,000,000 \22. Guatemala \$5,000,000 \55. **Sudan** \$3,000,000 \23. Mali \$5,000,000 \56. Cameroon \$2,900,000 \24. Nigeria \$5,000,000 \57. Kyrgyz Republic \$2,800,000…
+- 29 May 2024 · [[3-000-24-002-U - COVID-19 Costs Incurred by International Medical Corps|🔍 3-000-24-002-U - COVID-19 Costs Incurred by International Medical Corps]] — *Audit (incurred costs)* · 2 mentions
+    - …emergency relief to those struck by conflict, disaster, and disease in a number of countries, including Gaza, **Sudan**, Syria, Zimbabwe, Democratic Republic of the Congo, Iraq, Libya, Ukraine, Somalia, Nigeria, Ethiopia, and Central…
+- 29 May 2024 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2024|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2024]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …the United States from Afghanistan or Pakistan was probably at its lowest point since the group relocated from **Sudan** in 1996, State said.85 Less than a dozen al-Qaeda core members with historical ties to the group remain in Afghanistan.86…
+- 5 Jul 2024 · [[3-000-24-007-U - COVID-19 Costs Incurred by Catholic Relief Services|🔍 3-000-24-007-U - COVID-19 Costs Incurred by Catholic Relief Services]] — *Audit (incurred costs)* · 1 mention
+    - …working with local organizations around the world in places such as Cameroon, El Salvador, Ethiopia, Guatemala, **Sudan**, South Sudan, and Italy. During the emergency, CRS-USCCB aids the survivors, and after the emergency is over,…
+- 5 Jul 2024 · [[3-000-24-010-U - COVID-19 Costs Incurred by Save the Children|🔍 3-000-24-010-U - COVID-19 Costs Incurred by Save the Children]] — *Audit (incurred costs)* · 1 mention
+    - …samples: Bangladesh, Niger, Cambodia, Ethiopia, South Sudan, Guatemala, Kenya, Democratic Republic of the Congo, **Sudan**, Zimbabwe, Mozambique, Peru, Nicaragua, Yemen, Somalia, El Salvador, Haiti, Honduras, Bangladesh, and Afghanistan.…
+- 5 Jul 2024 · [[3-000-24-013-U - COVID-19 Costs Incurred by the International Rescue Committee|🔍 3-000-24-013-U - COVID-19 Costs Incurred by the International Rescue Committee]] — *Audit (incurred costs)* · 2 mentions
+    - …IRC IRC is headquartered in New York City, New York and operates internationally in over 40 countries, including **Sudan**, Libya, Democratic Republic of the Congo, Mali, Syria, and Niger. IRC helps restore the health, safety, education,…
 - 31 Mar 2026 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]] — *Lead Inspector General quarterly report to Congress* · 1 mention
     - …information, 4/6/2026. 252. U.S. Mission to the UN in Rome, cable, “WFP Hotspots Update: Ukraine, Gaza, South Sudan, **Sudan**, Yemen, Syria, Madagascar, DRC, Haiti, Burkina Faso, and Kenya,” 26 UN ROME 44, 2/20/2026. 253. State, response…
 

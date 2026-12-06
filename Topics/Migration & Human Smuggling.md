@@ -2,7 +2,8 @@
 cssclasses: ["type-topic"]
 type: "topic"
 document_count: 9
-tags: ["topic"]
+tags: ["topic", "oig/9-000-23-001-p", "oig/5-000-23-001-p"]
+oig_reports: ["[[9-000-23-001-P - Northern Central America Humanitarian Response and Sanctioned Groups]]", "[[5-000-23-001-P - Counter-Trafficking in Persons in Asia]]"]
 line_items: ["[[Line Item - USAID countering trafficking in persons (USD 340M since 2001) - Global]]", "[[Line Item - Private-sector commitments for Central America (USD 1 billion) - Central America]]", "[[Line Item - Northern Triangle assistance, FY 2013–2018 (about USD 2.4 billion) - Northern Triangle]]"]
 compiled: "2026-11-27"
 ---
@@ -69,6 +70,11 @@ compiled: "2026-11-27"
 - [[Gendered Disinformation|🟣 Gendered Disinformation]] (1)
 - [[Staff & Partner Security|🟣 Staff & Partner Security]] (1)
 - [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]] (1)
+
+## OIG reports
+
+- 22 May 2023 · [[9-000-23-001-P - Northern Central America Humanitarian Response and Sanctioned Groups|🔍 9-000-23-001-P - Northern Central America Humanitarian Response and Sanctioned Groups]] — Audit
+- 11 Sep 2023 · [[5-000-23-001-P - Counter-Trafficking in Persons in Asia|🔍 5-000-23-001-P - Counter-Trafficking in Persons in Asia]] — Audit
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

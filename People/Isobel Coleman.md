@@ -6,7 +6,8 @@ role: "USAID Deputy Administrator; chaired the Information Resilience Council ki
 document_count: 52
 first_seen: "2021-11-19"
 last_seen: "2024-12-20"
-tags: ["person", "usaid"]
+tags: ["person", "usaid", "oig/5-000-23-001-p", "oig/5-000-24-001-p", "oig/9-000-24-004-p"]
+oig_reports: ["[[5-000-23-001-P - Counter-Trafficking in Persons in Asia]]", "[[5-000-24-001-P - Rohingya Crisis – Humanitarian to Development Transition]]", "[[9-000-24-004-P - Pre-Award Risk Management of Local Entities in Latin America]]"]
 usaid_notes: ["[[Administrators of USAID]]", "[[USAID - A Meta History (Dec 2026)]]"]
 line_items: ["[[Line Item - USAID information integrity programs in over 40 countries (approximately USD 150 million) - Global]]", "[[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya]]"]
 compiled: "2026-11-27"
@@ -120,6 +121,12 @@ Notes in the 🏛️ USAID group that concern Isobel Coleman.
 
 - [[Administrators of USAID|🏛️ Administrators of USAID]] — *Administrators, deputies and inspectors general*
 - [[USAID - A Meta History (Dec 2026)|🏛️ USAID - A Meta History (Dec 2026)]] — *Compiled history (PDF)*
+
+## OIG reports
+
+- 11 Sep 2023 · [[5-000-23-001-P - Counter-Trafficking in Persons in Asia|🔍 5-000-23-001-P - Counter-Trafficking in Persons in Asia]] — Audit
+- 19 Jan 2024 · [[5-000-24-001-P - Rohingya Crisis – Humanitarian to Development Transition|🔍 5-000-24-001-P - Rohingya Crisis – Humanitarian to Development Transition]] — Audit
+- 30 May 2024 · [[9-000-24-004-P - Pre-Award Risk Management of Local Entities in Latin America|🔍 9-000-24-004-P - Pre-Award Risk Management of Local Entities in Latin America]] — Audit
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

@@ -6,8 +6,9 @@ role: "Mission Director, USAID/Nepal."
 document_count: 1
 first_seen: "2023-06-09"
 last_seen: "2023-06-09"
-tags: ["person", "usaid"]
+tags: ["person", "usaid", "oig/5-000-22-001-p", "oig/a-000-24-005-c"]
 batch: 2
+oig_reports: ["[[5-000-22-001-P - Third-Party Monitoring in Bangladesh, Nepal and Pakistan]]", "[[A-000-24-005-C - Information Security Program (FISMA), FY 2024]]"]
 compiled: "2026-12-03"
 ---
 
@@ -50,3 +51,8 @@ compiled: "2026-12-03"
 - [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (1)
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
 - [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (1)
+
+## OIG reports
+
+- 17 Nov 2021 · [[5-000-22-001-P - Third-Party Monitoring in Bangladesh, Nepal and Pakistan|🔍 5-000-22-001-P - Third-Party Monitoring in Bangladesh, Nepal and Pakistan]] — Audit
+- 19 Sep 2024 · [[A-000-24-005-C - Information Security Program (FISMA), FY 2024|🔍 A-000-24-005-C - Information Security Program (FISMA), FY 2024]] — Audit (FISMA)

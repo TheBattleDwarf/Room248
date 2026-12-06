@@ -6,7 +6,8 @@ role: "Senior Advisor to the Administrator and Executive Director, Northern Tria
 document_count: 8
 first_seen: "2021-09-29"
 last_seen: "2024-06-11"
-tags: ["person", "usaid"]
+tags: ["person", "usaid", "oig/9-000-24-004-p"]
+oig_reports: ["[[9-000-24-004-P - Pre-Award Risk Management of Local Entities in Latin America]]"]
 compiled: "2026-11-27"
 ---
 
@@ -67,3 +68,7 @@ compiled: "2026-11-27"
 - [[Independent Media|🟣 Independent Media]] (1)
 - [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (1)
 - [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]] (1)
+
+## OIG reports
+
+- 30 May 2024 · [[9-000-24-004-P - Pre-Award Risk Management of Local Entities in Latin America|🔍 9-000-24-004-P - Pre-Award Risk Management of Local Entities in Latin America]] — Audit

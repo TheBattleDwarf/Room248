@@ -3,18 +3,18 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Sub-Saharan Africa"
 document_count: 7
-subject_count: 9
-mention_count: 17
-mentioned_in: ["[[Draft White Paper - USAID's Approach to Addressing MDM, Current Gaps and Recommendations]]", "[[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]]", "[[Email - Introduction at USAID on Democracy (GDI)]]", "[[Email - Great Talking to You (GDI and USAID, July 2022)]]", "[[GDI Concept Note for USAID (Aug 2022)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[GDI Call for Country Partners - Media Market Risk Assessments]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Presentation - Digital Democracy and MDM Winter 2023 Portfolio Review (Jan 2023)]]", "[[Concept Note - Disinformation Pilot Campaigns (Mar 2023)]]", "[[Talking Points - Vera Zakem for MDM Webinar (Mar 2023)]]", "[[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]]", "[[Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023)]]", "[[Email - Re- Mis-Dis-Malinformation Risk on the Agency Risk Profile (Sep 2023)]]", "[[Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024)]]", "[[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]"]
-tags: ["country", "sub-saharan-africa", "oig/nfa-questioned-costs", "oig/nfa-g2g"]
-oig_reports: ["[[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]]", "[[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]]"]
+subject_count: 11
+mention_count: 31
+mentioned_in: ["[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Apr-Jun 2020]]", "[[5-000-21-001-P - Private Sector Engagement]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[Draft White Paper - USAID's Approach to Addressing MDM, Current Gaps and Recommendations]]", "[[8-000-22-001-P - Water, Sanitation and Hygiene (WASH) High-Priority Countries]]", "[[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]]", "[[Email - Introduction at USAID on Democracy (GDI)]]", "[[Email - Great Talking to You (GDI and USAID, July 2022)]]", "[[GDI Concept Note for USAID (Aug 2022)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[GDI Call for Country Partners - Media Market Risk Assessments]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Presentation - Digital Democracy and MDM Winter 2023 Portfolio Review (Jan 2023)]]", "[[Concept Note - Disinformation Pilot Campaigns (Mar 2023)]]", "[[Talking Points - Vera Zakem for MDM Webinar (Mar 2023)]]", "[[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]]", "[[Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023)]]", "[[Email - Re- Mis-Dis-Malinformation Risk on the Agency Risk Profile (Sep 2023)]]", "[[Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024)]]", "[[9-000-24-002-P - Fixed Amount Awards Risk Assessments]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-004-U - ARPA COVID-19 Rapid Response Commodities]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[4-936-24-006-U - ARPA COVID-19 Oxygen Ecosystem Program]]", "[[3-000-24-011-U - COVID-19 Costs Incurred by JSI Research & Training]]", "[[3-000-24-012-U - COVID-19 Costs Incurred by Right to Care]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]"]
+tags: ["country", "sub-saharan-africa", "oig/9-000-21-002-p", "oig/4-936-22-001-p", "oig/nfa-questioned-costs", "oig/nfa-g2g"]
+oig_reports: ["[[9-000-21-002-P - Journey to Self-Reliance Metrics and Mission Budgets]]", "[[4-936-22-001-P - PEPFAR in Africa – Local Partners]]", "[[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]]", "[[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]]"]
 line_items: ["[[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions]]", "[[Line Item - Counter PRC Influence Fund support for Zambia telecommunications (USD 6 million) - Zambia]]", "[[Line Item - Targeted private telecommunications investment in Zambia (USD 100 million) - Zambia]]", "[[Line Item - Zambia G2G audits (BDO Lusaka) (over USD 4 million audited) - Zambia]]", "[[Line Item - Zambia economy and debt (GDP per capita USD 1,120.60) - Zambia and China]]"]
 compiled: "2026-11-27"
 ---
 
 # 🟢 Zambia
 
-> Sub-Saharan Africa. Subject of 9 notes; mentioned in 17 others.
+> Sub-Saharan Africa. Subject of 11 notes; mentioned in 31 others.
 
 ## Subject of
 Notes that are about Zambia: tagged with it when they were compiled, or named in the title.
@@ -29,8 +29,10 @@ Notes that are about Zambia: tagged with it when they were compiled, or named in
 - 8 Jun 2023 · [[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)|🟠 Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]] — *Memo*
 - 8 Jun 2023 · [[Info Memo Draft - Digital Democracy Update (Jun 2023)|🟠 Info Memo Draft - Digital Democracy Update (Jun 2023)]] — *Memo*
 
-**OIG reports (2)**
+**OIG reports (4)**
 
+- 23 Dec 2020 · [[9-000-21-002-P - Journey to Self-Reliance Metrics and Mission Budgets|🔍 9-000-21-002-P - Journey to Self-Reliance Metrics and Mission Budgets]] — *Audit*
+- 13 Dec 2021 · [[4-936-22-001-P - PEPFAR in Africa – Local Partners|🔍 4-936-22-001-P - PEPFAR in Africa – Local Partners]] — *Audit*
 - 24 Aug 2026 · [[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs|🔍 8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]] — *Information brief*
 - 17 Sep 2026 · [[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards|🔍 8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]] — *Information brief*
 
@@ -72,8 +74,36 @@ Notes that name Zambia in their text but are not about it. Each quotes the first
 - 22 Nov 2024 · [[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID|🟠 FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]] — *Talking points* · 1 mention
     - …the PRC are investing in media and technology companies in developing countries around the world — including in **Zambia**, Peru, and Nigeria — which puts freedom of speech, citizens’ data, and U.S. national security at risk. The PRC…
 
-**OIG reports (1)**
+**OIG reports (15)**
 
+- 16 Jul 2020 · [[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020|🔍 Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …In addition to AMISOM troops, approximately 1,000 personnel from Ghana, Kenya, Nigeria, Sierra Leone, Uganda, **Zambia**, Chad, and Zimbabwe serve in AMISOM’s police force.61 The AMISOM police component has the mandate to train, mentor,…
+- 1 Sep 2020 · [[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Apr-Jun 2020|🔍 Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Apr-Jun 2020]] — *Lead Inspector General quarterly report to Congress* · 2 mentions
+    - …the violent extremist threat, but the Mozambican government has also turned to long-time security partner Russia **Zambia** Malawi CABO DELGADO for assistance.64 In 2019, the Mozambican government hired the Wagner Group, the Zimbabwe…
+- 9 Dec 2020 · [[5-000-21-001-P - Private Sector Engagement|🔍 5-000-21-001-P - Private Sector Engagement]] — *Audit* · 1 mention
+    - …solar panel manufacturer with business interests in Africa, along with funding from OPIC and a finance entity in **Zambia**. According to a company official, Power Africa helped First Solar manage relationships with government entities…
+- 21 May 2021 · [[9-000-21-007-P - Program Monitoring During COVID-19|🔍 9-000-21-007-P - Program Monitoring During COVID-19]] — *Audit* · 1 mention
+    - …Nigeria Pakistan Peru Rwanda Senegal Sierra Leone South Sudan Sri Lanka Sudan Syria Tunisia West Bank/Gaza Yemen **Zambia** Zimbabwe Source: USAID Mission Overview Dashboard. Office of Inspector General, U.S. Agency for International…
+- 3 Jan 2022 · [[8-000-22-001-P - Water, Sanitation and Hygiene (WASH) High-Priority Countries|🔍 8-000-22-001-P - Water, Sanitation and Hygiene (WASH) High-Priority Countries]] — *Audit* · 1 mention
+    - …21 22 22 Mozambique 12 Nigeria 1 1 6 6 South Sudan 6 6 10 10 Uganda 26 26 14 14 West Bank and Gaza 179 179 80 **Zambia** 30 Note: The numerically lower the Index ranking, the higher the need of WASH programming. Gray blanks mean the…
+- 22 Mar 2024 · [[9-000-24-002-P - Fixed Amount Awards Risk Assessments|🔍 9-000-24-002-P - Fixed Amount Awards Risk Assessments]] — *Audit* · 1 mention
+    - …South Africa Conflict Mitigation and \$376,376 15 Stabilization USAID / Tanzania Civil Society \$1,499,307 9 USAID / **Zambia** Environment \$1,151,390 31 Source: OIG analysis of sample of USAID FAAs issued between FY 2018 and FY 2021. 6 **—…
+- 3 Apr 2024 · [[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness|🔍 4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]] — *Audit (American Rescue Plan Act funds)* · 4 mentions
+    - …48. Sudan 49. Syria 50. Tajikistan 51. Tanzania 52. Uganda 53. Ukraine 54. Uzbekistan 55. Vietnam 56. Yemen 57. **Zambia** 58. Zimbabwe Total Allocation \$3,150,000 \$1,715,000 \$4,800,000 \$2,555,000 \$1,000,000 \$750,000 \$10,600,000 \$1,500,000…
+- 3 Apr 2024 · [[4-936-24-002-U - ARPA Global Health COVID-19 Response|🔍 4-936-24-002-U - ARPA Global Health COVID-19 Response]] — *Audit (American Rescue Plan Act funds)* · 1 mention
+    - …\$2,000,000 \79. Gambia \$2,000,000 \80. Ghana \$2,000,000 \81. Maldives \$2,000,000 \82. Morocco \$2,000,000 \83. **Zambia** \$2,000,000 \84. Rwanda \$1,700,000 \85. Albania \$1,500,000 \86. Central African Republic \$1,500,000 \87. Mauritania…
+- 3 Apr 2024 · [[4-936-24-004-U - ARPA COVID-19 Rapid Response Commodities|🔍 4-936-24-004-U - ARPA COVID-19 Rapid Response Commodities]] — *Audit (American Rescue Plan Act funds)* · 2 mentions
+    - …Partners RTI International Save The Children The Luke Commission Swaziland Center for Infectious Diseases Research in **Zambia** (CIDRZ) United Nations Children’s Fund (UNICEF) United Nations Children’s Fund (UNICEF) Promoting the Quality…
+- 3 Apr 2024 · [[4-936-24-005-U - ARPA Funds for PEPFAR|🔍 4-936-24-005-U - ARPA Funds for PEPFAR]] — *Audit (American Rescue Plan Act funds)* · 1 mention
+    - …Philippines Rwanda Senegal South Africa South Sudan Tajikistan Tanzania Thailand Togo Uganda Venezuela Vietnam **Zambia** Zimbabwe Total: Amount \$400,000 \$4,461,139 \$500,000 \$11,136,904 \$3,500,000 \$520,000 \$8,308,250 \$317,500 \$500,000…
+- 3 Apr 2024 · [[4-936-24-006-U - ARPA COVID-19 Oxygen Ecosystem Program|🔍 4-936-24-006-U - ARPA COVID-19 Oxygen Ecosystem Program]] — *Audit (American Rescue Plan Act funds)* · 5 mentions
+    - …FHI 360 \$5,210,000 Papua New Guinea FHI 360 \$4,000,000 Tanzania FHI 360 \$5,000,000 Vietnam FHI 360 \$2,200,000 **Zambia** Right to Care, ASCO Zambia \$4,430,0005 Ghana JHPIEGO \$5,830,000 Lesotho Right to Care \$1,820,0006 Total Assistance…
+- 5 Jul 2024 · [[3-000-24-011-U - COVID-19 Costs Incurred by JSI Research & Training|🔍 3-000-24-011-U - COVID-19 Costs Incurred by JSI Research & Training]] — *Audit (incurred costs)* · 2 mentions
+    - …with host country experts, organizations, and governments to improve health systems worldwide, primarily within **Zambia**, Pakistan, Madagascar, and Ghana. JSI is helping countries and facilities meet people’s needs and help ensure…
+- 5 Jul 2024 · [[3-000-24-012-U - COVID-19 Costs Incurred by Right to Care|🔍 3-000-24-012-U - COVID-19 Costs Incurred by Right to Care]] — *Audit (incurred costs)* · 1 mention
+    - …from Grants, including USAID. RTC employs over 4,500 staff across four countries, including Lesotho, Malawi, and **Zambia**. (https://www.righttocare.org/resources/) About USAID USAID is an independent Federal agency headquartered in…
+- 15 Aug 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]] — *Special Inspector General quarterly report to Congress* · 2 mentions
+    - …Most of the remainder was obligated to countries in Europe, though two countries outside the region, Taiwan and **Zambia**, received some funding for helicopters and unmanned aerial systems (UAS).48 PERSONNEL During the quarter, approximately…
 - 31 Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — *Special Inspector General quarterly report to Congress* · 1 mention
     - …engines. Countries include Romania, Poland, and Czechia. Non-European Countries 79,969 Bell 412 Helicopters for **Zambia**, the only non-European country. GRAND TOTAL \$4,201,113 Notes: Ukraine total includes supplemental FMF funds obligated…
 

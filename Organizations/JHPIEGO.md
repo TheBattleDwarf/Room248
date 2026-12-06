@@ -5,7 +5,8 @@ category: "Other"
 document_count: 1
 first_seen: "2021"
 last_seen: "2021"
-tags: ["organization", "other"]
+tags: ["organization", "other", "oig/4-936-24-002-u", "oig/3-000-24-003-u"]
+oig_reports: ["[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[3-000-24-003-U - COVID-19 Costs Incurred by Jhpiego]]"]
 line_items: ["[[Line Item - Investing in Youth (India) (USD 10-15 million) - India]]"]
 compiled: "2026-11-27"
 ---
@@ -36,6 +37,11 @@ compiled: "2026-11-27"
 ## Topics
 - [[Platform Engagement|🟣 Platform Engagement]] (1)
 - [[Health Information|🟣 Health Information]] (1)
+
+## OIG reports
+
+- 3 Apr 2024 · [[4-936-24-002-U - ARPA Global Health COVID-19 Response|🔍 4-936-24-002-U - ARPA Global Health COVID-19 Response]] — Audit (American Rescue Plan Act funds)
+- 13 Jun 2024 · [[3-000-24-003-U - COVID-19 Costs Incurred by Jhpiego|🔍 3-000-24-003-U - COVID-19 Costs Incurred by Jhpiego]] — Audit (incurred costs)
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

@@ -9,6 +9,8 @@ last_seen: 2021-06-18
 tags:
   - organization
   - other
+  - oig/5-000-21-001-p
+oig_reports: ["[[5-000-21-001-P - Private Sector Engagement]]"]
 usaid_notes: ["[[Web - Rajiv J. Shah (Rockefeller Foundation profile)]]", "[[Web - Rajiv J. Shah (Federal Reserve Bank of New York profile)]]", "[[Web - Rajiv J. Shah (American Academy of Arts and Sciences profile)]]", "[[Web - Rajiv Shah (National Geographic Society trustee profile)]]", "[[Web - Q and A with Outgoing USAID Administrator Rajiv Shah (Fogarty, Mar-Apr 2015)]]"]
 aliases:
   - "Bill & Melinda Gates Foundation"
@@ -52,6 +54,10 @@ compiled: 2026-11-27
 ## Topics
 - [[COVID-19 Information|🟣 COVID-19 Information]] (1)
 - [[Platform Engagement|🟣 Platform Engagement]] (1)
+
+## OIG reports
+
+- 9 Dec 2020 · [[5-000-21-001-P - Private Sector Engagement|🔍 5-000-21-001-P - Private Sector Engagement]] — Audit
 
 ## USAID group
 Notes in the 🏛️ USAID group that concern Gates Foundation.

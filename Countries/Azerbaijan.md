@@ -3,18 +3,19 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Europe & Eurasia"
 document_count: 5
-subject_count: 5
-mention_count: 15
-mentioned_in: ["[[Presentation - Digital Threats to Civic Space]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[GDI Concept Note for USAID (Aug 2022)]]", "[[Session Design - Democracy and Anticorruption- Backsliding and Opportunities (MD Conference)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]]", "[[NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)]]", "[[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]]", "[[Presentation - Lessons from a Stocktaking of USAID-Funded IIR Programs (Tuesday Group, Nov 2023)]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
-tags: ["country", "europe-eurasia"]
+subject_count: 6
+mention_count: 24
+mentioned_in: ["[[Presentation - Digital Threats to Civic Space]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[5-000-22-002-P - Cost Sharing in Asia]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2021]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[GDI Concept Note for USAID (Aug 2022)]]", "[[Session Design - Democracy and Anticorruption- Backsliding and Opportunities (MD Conference)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2023]]", "[[NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)]]", "[[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]]", "[[Presentation - Lessons from a Stocktaking of USAID-Funded IIR Programs (Tuesday Group, Nov 2023)]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2024]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
+tags: ["country", "europe-eurasia", "oig/8-199-22-002-p"]
 batch: 2
+oig_reports: ["[[8-199-22-002-P - Countering Malign Kremlin Influence (CMKI) Framework]]"]
 line_items: ["[[Line Item - Strengthening Transparency and Accountability through Investigative Reporting (STAIR) (USD 20 million) - Europe and Eurasia]]", "[[Line Item - The Media and Journalism Activity (Azerbaijan) (USD 3.5 million) - Azerbaijan]]"]
 compiled: "2026-12-03"
 ---
 
 # 🟢 Azerbaijan
 
-> Europe & Eurasia. Subject of 5 notes; mentioned in 15 others.
+> Europe & Eurasia. Subject of 6 notes; mentioned in 24 others.
 
 ## Subject of
 Notes that are about Azerbaijan: tagged with it when they were compiled, or named in the title.
@@ -26,6 +27,10 @@ Notes that are about Azerbaijan: tagged with it when they were compiled, or name
 - Mar 2023 · [[Presentation - Mission Consultation PPT (Information Resilience Findings)|🟠 Presentation - Mission Consultation PPT (Information Resilience Findings)]] — *Presentation*
 - May 2023 · [[Memo - Information Resilience Mission Consultations Read-Out (Final, 2023)|🟠 Memo - Information Resilience Mission Consultations Read-Out (Final, 2023)]] — *Report*
 - May 2023 · [[Memo - Information Resilience Mission Findings Read-Out (Backup Draft, May 2023)|🟠 Memo - Information Resilience Mission Findings Read-Out (Backup Draft, May 2023)]] — *Report*
+
+**OIG reports (1)**
+
+- 26 Jan 2022 · [[8-199-22-002-P - Countering Malign Kremlin Influence (CMKI) Framework|🔍 8-199-22-002-P - Countering Malign Kremlin Influence (CMKI) Framework]] — *Audit*
 
 ## Mentioned in
 Notes that name Azerbaijan in their text but are not about it. Each quotes the first mention.
@@ -59,8 +64,26 @@ Notes that name Azerbaijan in their text but are not about it. Each quotes the f
 - 28 Nov 2023 · [[Presentation - Lessons from a Stocktaking of USAID-Funded IIR Programs (Tuesday Group, Nov 2023)|🟠 Presentation - Lessons from a Stocktaking of USAID-Funded IIR Programs (Tuesday Group, Nov 2023)]] — *Presentation* · 1 mention
     - …Addressing issues related to gender and marginalized groups Good Examples of IIR Programming & GESI Incorporation: 1. **Azerbaijan** Media and Journalism Activity 2. CSM-STAND 3. DRC Media Sector Development Activity 4. Ecuador Verifica 5. Indonesia…
 
-**OIG reports (2)**
+**OIG reports (11)**
 
+- 3 Feb 2020 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …**— Page 47 —** EVENTS IN SYRIA Pakistan, Somalia, East Asia, Central Africa, West Africa, Tunisia, Yemen, and **Azerbaijan** have each pledged allegiance to the new caliph.226 Additional information about ISIS leadership changes is contained…
+- 1 Oct 2020 · [[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021|🔍 Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]] — *Comprehensive oversight plan* · 1 mention
+    - …Resolute Support Mission Troop-Contributing Nations I Albania 99 Armenia 121 ■ Australia 200 - - Austria 11 I.Iii **Azerbaijan** 120 I Belgium 92 It,.. Bosnia-Herzegovina 66 •I•Bulgaria Czech Republic Denmark 160 91 108 Estonia 45 Finland…
+- 21 May 2021 · [[9-000-21-007-P - Program Monitoring During COVID-19|🔍 9-000-21-007-P - Program Monitoring During COVID-19]] — *Audit* · 1 mention
+    - …2020 The following information is presented as reported in the USAID Mission Overview Dashboard. Routine Angola **Azerbaijan** Cambodia Philippines Regional Development Mission for Asia Somalia Reduced Afghanistan Armenia Bosnia-Herzegovina…
+- 26 Nov 2021 · [[5-000-22-002-P - Cost Sharing in Asia|🔍 5-000-22-002-P - Cost Sharing in Asia]] — *Audit* · 1 mention
+    - …repository to track cost- sharing contributions. 3 One example of a prior USAID OIG report on cost sharing is “USAID/**Azerbaijan**, Belarus, Ukraine, and Other Offices Would Benefit From Additional Guidance and Training on Using Cost Sharing”…
+- 7 Feb 2022 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2021|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2021]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …two attacks against Turkish forces in Iraq this quarter. The DIA said that these attacks came after Turkey and **Azerbaijan** conducted joint military exercises near the Iranian border in early October. In mid-November, Turkey’s Foreign…
+- 30 Jun 2023 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2023|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2023]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …Voice of America, 4/13/2023. 105. State SCA, response to State OIG request for information 6/30/2023. 106. Apa **Azerbaijan**, “Kazakhstan to Receive Taliban Diplomats,” 4/17/2023. 107. Kabul Times, Mohammad Haroon Sayedi Appointed as Afghanistan…
+- 3 Apr 2024 · [[4-936-24-002-U - ARPA Global Health COVID-19 Response|🔍 4-936-24-002-U - ARPA Global Health COVID-19 Response]] — *Audit (American Rescue Plan Act funds)* · 1 mention
+    - …\44. Western Africa Regional13 \$3,550,000 \12. Haiti \$6,000,000 \45. Angola \$3,500,000 \13. Syria \$6,000,000 \46. **Azerbaijan** \$3,500,000 \14. Honduras \$5,700,000 \47. Pacific Islands Regional \$3,500,000 \15. Yemen \$5,599,245 \48. South…
+- 29 May 2024 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2024|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2024]] — *Lead Inspector General quarterly report to Congress* · 3 mentions
+    - …ENDURING SENTINEL Table 7. Regional Country Acknowledgement of Taliban Authorities in Afghanistan During the Quarter **Azerbaijan**: In January, Azerbaijan’s ambassador to Afghanistan presented Taliban Foreign Minister Muttaqi with an official…
+- 31 Jul 2024 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2024|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2024]] — *Lead Inspector General quarterly report to Congress* · 5 mentions
+    - …the Tajikistanis to a delegation headed by the Tajikistani ambassador to Kuwait, according to a media report.339 **Azerbaijan**: On June 5, Azerbaijan repatriated six citizens (one woman and five children), according to a news media outlet.340…
 - 31 Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — *Special Inspector General quarterly report to Congress* · 1 mention
     - …defined to include countries to the west of the Urals and north of the Caucasus including Georgia but not Armenia, **Azerbaijan** or Kazakhstan. Sources: See endnote on page 74. The Federal agencies allocated a majority of funding for OAR and…
 - 30 Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — *Special Inspector General quarterly report to Congress* · 2 mentions

@@ -4,8 +4,8 @@ type: "country"
 region: "Asia"
 document_count: 2
 subject_count: 2
-mention_count: 12
-mentioned_in: ["[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[Presentation - Digital Threats to Civic Space]]", "[[SILVER LAKE Outline (Solar Winds Map Export)]]", "[[Report 211220 - Possible CHICOM Intentions in the USA]]", "[[GDI Presentation by Daniel Rogers to USAID]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]", "[[Appen Company HQ NSW AU]]", "[[China Entrepreneur Club AKA China Inc]]", "[[GA VOTE FRAUD Update]]", "[[Solar Winds]]"]
+mention_count: 24
+mentioned_in: ["[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[Presentation - Digital Threats to Civic Space]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]]", "[[Lead IG Report - Operation Pacific Eagle (Philippines), Jan-Mar 2020]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2020]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[SILVER LAKE Outline (Solar Winds Map Export)]]", "[[Report 211220 - Possible CHICOM Intentions in the USA]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2020]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[GDI Presentation by Daniel Rogers to USAID]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2023]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2022]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2023]]", "[[3-000-24-006-U - COVID-19 Costs Incurred by CARE USA]]", "[[5-000-24-002-P - Climate Strategy Information Quality]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]", "[[Appen Company HQ NSW AU]]", "[[China Entrepreneur Club AKA China Inc]]", "[[GA VOTE FRAUD Update]]", "[[Solar Winds]]"]
 tags: ["country", "asia"]
 batch: 2
 line_items: ["[[Line Item - Appen acquisition of Leapforce (U.S. USD 80M) - Australia]]"]
@@ -14,7 +14,7 @@ compiled: "2026-12-03"
 
 # 🟢 Australia
 
-> Asia. Subject of 2 notes; mentioned in 12 others.
+> Asia. Subject of 2 notes; mentioned in 24 others.
 
 ## Subject of
 Notes that are about Australia: tagged with it when they were compiled, or named in the title.
@@ -40,8 +40,32 @@ Notes that name Australia in their text but are not about it. Each quotes the fi
 - 10 Jan 2023 · [[Democratic Openings FY23 Country List (SEGA Work Order 3)|🟠 Democratic Openings FY23 Country List (SEGA Work Order 3)]] — *Report* · 1 mention
     - …SCORE IN 2021 (“v2x_libdem”) Iceland 0.006 0.752 South Korea 0.005 0.789 Tajikistan 0.084 0.047 Qatar 0.043 0.089 **Australia** 0.005 0.808 China 0.074 0.044 Lithuania 0.004 0.736 Barbados 0.005 0.683 Trinidad and Tobago 0.005 0.655 Latvia…
 
-**OIG reports (1)**
+**OIG reports (13)**
 
+- 3 Feb 2020 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …countries such as Morocco and Tunisia, as well as Western governments—particularly EU member states, Canada, and **Australia**—have lagged in this effort. As of October 2019, Western governments had brought home only roughly 180 (110 of…
+- 31 Mar 2020 · [[Lead IG Report - Operation Pacific Eagle (Philippines), Jan-Mar 2020|🔍 Lead IG Report - Operation Pacific Eagle (Philippines), Jan-Mar 2020]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …Secretary Locsin stated that pulling out of the VFA would negatively affect the Philippines’ defense relations with **Australia**, Japan, South Korea, and other U.S. allies, as U.S. training and interoperability are I I JANUARY 1, 2020‒MARCH…
+- 12 May 2020 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2020|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2020]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …release from late March, Coalition members were redeploying select training personnel to their home countries.7 **Australia**, Canada, the Czech Republic, Denmark, Estonia, France, Germany, Italy, Lithuania, the Netherlands, Portugal, Spain,…
+- 1 Oct 2020 · [[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021|🔍 Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]] — *Comprehensive oversight plan* · 1 mention
+    - …PLAN 45 **— Page 62 —** Table 1. Resolute Support Mission Troop-Contributing Nations I Albania 99 Armenia 121 ■ **Australia** 200 - - Austria 11 I.Iii Azerbaijan 120 I Belgium 92 It,.. Bosnia-Herzegovina 66 •I•Bulgaria Czech Republic Denmark…
+- 10 Feb 2021 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2020|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2020]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …including closing its land borders (except for trade) and banning travel to or from the United Kingdom, South Africa, **Australia**, Denmark, the Netherlands, Belgium, Iran, and Japan.390 In addition, the Iraqi government ordered that restaurants…
+- 8 Nov 2021 · [[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022|🔍 Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]] — *Comprehensive oversight plan* · 2 mentions
+    - …Mauritania Morocco Niger Nigeria Republic of Guinea Somalia Tunisia AMERICAS Canada Panama United States ASIA PACIFIC **Australia** Fiji Japan Malaysia New Zealand Philippines Singapore South Korea Taiwan EUROPE Albania Austria Belgium Bosnia…
+- 30 Sep 2022 · [[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2023|🔍 Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2023]] — *Comprehensive oversight plan* · 1 mention
+    - …their country, fight terrorism, and prevent the return of ISIS.44 Thirty NATO members and three partner nations (**Australia**, Finland, and Sweden) contribute to NMI.45 The current mission consists of several hundred military and civilian…
+- 31 Dec 2022 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2022|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2022]] — *Lead Inspector General quarterly report to Congress* · 2 mentions
+    - …left in October and 128 third-country nationals were repatriated to Germany, France, the United Kingdom, Russia, **Australia**, Canada, and Netherlands.25 In November 2022, the Iraqi government temporarily suspended repatriations from the…
+- 31 Mar 2023 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2023|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2023]] — *Lead Inspector General quarterly report to Congress* · 2 mentions
+    - …Canada agreed to accept up to 1,000 Afghans, most of whom fell under the “no path to the United States” category. **Australia** also reportedly planned to accept up to 400 Afghans through its immigration pipeline.74 The UAE also offered to…
+- 5 Jul 2024 · [[3-000-24-006-U - COVID-19 Costs Incurred by CARE USA|🔍 3-000-24-006-U - COVID-19 Costs Incurred by CARE USA]] — *Audit (incurred costs)* · 1 mention
+    - …overseas locations had transactions that were included in our samples: Yemen, Guatemala, Syria, Zimbabwe, Mozambique, **Australia**, Ethiopia, and Cameroon. Limitation: See the Limitations or Uncertainties with the Reliability or Validity of…
+- 17 Jul 2024 · [[5-000-24-002-P - Climate Strategy Information Quality|🔍 5-000-24-002-P - Climate Strategy Information Quality]] — *Audit* · 1 mention
+    - …19% 14 Japan, Iran, Canada, Saudi Arabia, Germany, Democratic Republic of Congo (DRC),* Mexico,* South Korea, **Australia**, South Africa,* Turkey, Pakistan,* Vietnam,* Thailand* *Countries under the purview of USAID operating units receiving…
+- 15 Aug 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]] — *Special Inspector General quarterly report to Congress* · 1 mention
+    - …European Union (Sanctions List of EU), United Nations (UN Security Council Sanctions) and national sanctions lists of **Australia**, Canada, Japan, the United Kingdom, and the United States.463 USAID reported that implementers have not found…
 - 30 Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — *Special Inspector General quarterly report to Congress* · 2 mentions
     - …Slovakia, Spain, Sweden, Switzerland, Tunisia, Türkiye, United Kingdom, Ukraine, and the EU; additional observers from **Australia**, Egypt, Kazakhstan, Morocco, Pakistan, and South Korea Tested NATO ally and partner digital interoperability,…
 

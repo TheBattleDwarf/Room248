@@ -5,8 +5,9 @@ category: "US Government"
 document_count: 12
 first_seen: "2022-06-06"
 last_seen: "2024-07-23"
-tags: ["organization", "us-government", "map/va-elections", "reports/secular-democrats"]
+tags: ["organization", "us-government", "map/va-elections", "reports/secular-democrats", "oig/8-306-21-002-p", "oig/8-000-22-001-p", "oig/9-000-22-001-p"]
 reports: ["[[T-REP 002-181220 - Secular Democrats of America and CHICOM Language]]"]
+oig_reports: ["[[8-306-21-002-P - Afghanistan Posture Adjustment Risk Management]]", "[[8-000-22-001-P - Water, Sanitation and Hygiene (WASH) High-Priority Countries]]", "[[9-000-22-001-P - Strategic Workforce Planning]]"]
 usaid_notes: ["[[USAID]]", "[[USAID - A Meta History (Dec 2026)]]", "[[Web - Q and A with Outgoing USAID Administrator Rajiv Shah (Fogarty, Mar-Apr 2015)]]"]
 line_items: ["[[Line Item - Countering Chinese Influence Fund (CCIF) (USD 300M) - Global]]", "[[Line Item - Direct budget support to Ukraine and the PEACE fund (about USD 30.7 billion) - Ukraine]]", "[[Line Item - FY2026 foreign operations appropriations (P.L. 119-75) (USD 50.0B total) - Global]]", "[[Line Item - July 2025 rescission of foreign aid funds (USD 7.9B) - Global]]", "[[Line Item - Oversight funding for foreign assistance now at State, FY2026 (USD 62.5M) - Global]]", "[[Line Item - U.S. funding for the Ukraine response (USD 195.03 billion) - Ukraine]]", "[[Line Item - Ukraine Extraordinary Revenue Acceleration (ERA) loan guarantee (USD 20 billion loan) - Ukraine]]"]
 compiled: "2026-11-27"
@@ -103,6 +104,12 @@ Notes in the 🏛️ USAID group that concern US Congress.
 - [[USAID|🏛️ USAID]] — *Hub note*
 - [[USAID - A Meta History (Dec 2026)|🏛️ USAID - A Meta History (Dec 2026)]] — *Compiled history (PDF)*
 - [[Web - Q and A with Outgoing USAID Administrator Rajiv Shah (Fogarty, Mar-Apr 2015)|🏛️ Web - Q and A with Outgoing USAID Administrator Rajiv Shah (Fogarty, Mar-Apr 2015)]] — *Web page (saved .mhtml)*
+
+## OIG reports
+
+- 19 Mar 2021 · [[8-306-21-002-P - Afghanistan Posture Adjustment Risk Management|🔍 8-306-21-002-P - Afghanistan Posture Adjustment Risk Management]] — Audit
+- 3 Jan 2022 · [[8-000-22-001-P - Water, Sanitation and Hygiene (WASH) High-Priority Countries|🔍 8-000-22-001-P - Water, Sanitation and Hygiene (WASH) High-Priority Countries]] — Audit
+- 25 May 2022 · [[9-000-22-001-P - Strategic Workforce Planning|🔍 9-000-22-001-P - Strategic Workforce Planning]] — Audit
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

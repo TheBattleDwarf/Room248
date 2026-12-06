@@ -5,9 +5,9 @@ category: "Other"
 document_count: 2
 first_seen: "2022-07-22"
 last_seen: "2023-05"
-tags: ["organization", "other", "reports/botnets", "oig/oir-q2-2026", "oig/oar-q2-2026", "oig/oar-q3-2026"]
+tags: ["organization", "other", "reports/botnets", "oig/lig-operation-freedom-s-sentinel-afghanistan-jul-sep-2020", "oig/lig-operation-freedom-s-sentinel-afghanistan-apr-jun-2021", "oig/sig-operation-atlantic-resolve-ukraine-apr-jun-2024", "oig/oir-q2-2026", "oig/oar-q2-2026", "oig/oar-q3-2026"]
 reports: ["[[Cyber Espionage Through Botnets (Security Journal)]]"]
-oig_reports: ["[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
+oig_reports: ["[[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Jul-Sep 2020]]", "[[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Apr-Jun 2021]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
 line_items: ["[[Line Item - U.S. and allied security assistance commitments to Ukraine (USD 67.8 billion - more than USD 68.2 billion) - Ukraine]]", "[[Line Item - NATO contributions through PURL and JUMPSTART (USD 4.15B - USD 4.80B transferred) - Multiple countries]]"]
 compiled: "2026-11-27"
 ---
@@ -65,6 +65,9 @@ compiled: "2026-11-27"
 
 ## OIG reports
 
+- 30 Sep 2020 · [[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Jul-Sep 2020|🔍 Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Jul-Sep 2020]] — Lead Inspector General quarterly report to Congress
+- 17 Aug 2021 · [[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Apr-Jun 2021|🔍 Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Apr-Jun 2021]] — Lead Inspector General quarterly report to Congress
+- 15 Aug 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]] — Special Inspector General quarterly report to Congress
 - Jan–Mar 2026 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]] — Lead Inspector General quarterly report to Congress
 - Jan–Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — Special Inspector General quarterly report to Congress
 - Apr–Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — Special Inspector General quarterly report to Congress

@@ -10,8 +10,8 @@ report_count: 1
 documents: ["[[Email - Alliance for Advancing Health Online (Facebook, June 15)]]", "[[Email - Alliance for Advancing Health Online (Global Health, June 18)]]", "[[DDI Digital Development Topic Brief]]", "[[Talking Points and Asks for Google and YouTube (Ukraine Crisis, 2022)]]", "[[Email - Meeting Request- Ayesha Hashem, Head of Meta's Afghanistan Policy]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]"]
 mind_maps: ["[[China Entrepreneur Club AKA China Inc]]", "[[Dominion Software Systems 7]]", "[[GA VOTE FRAUD Update]]"]
 reports: ["[[China Entrepreneur Club Member Brochure]]"]
-tags: ["financial-institution", "finance/multilateral-or-development-finance-institution", "map/china-entrepreneur-club", "oig/ukraine-budget-support", "oig/oar-q2-2026", "oig/oar-q3-2026"]
-oig_reports: ["[[9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
+tags: ["financial-institution", "finance/multilateral-or-development-finance-institution", "map/china-entrepreneur-club", "oig/4-936-20-001-p", "oig/4-936-20-002-p", "oig/9-000-21-002-p", "oig/ukraine-budget-support", "oig/oar-q2-2026", "oig/oar-q3-2026"]
+oig_reports: ["[[4-936-20-001-P - Health Systems Strengthening Guidance and Tracking]]", "[[4-936-20-002-P - Global Health Supply Chain Risk Management]]", "[[9-000-21-002-P - Journey to Self-Reliance Metrics and Mission Budgets]]", "[[9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
 line_items: ["[[Line Item - Direct budget support to Ukraine and the PEACE fund (about USD 30.7 billion) - Ukraine]]", "[[Line Item - Other World Bank channels for Ukraine (USD 2.7 billion) - Ukraine]]", "[[Line Item - Treasury loan to Ukraine and the Financial Intermediary Fund (USD 20 billion loan) - Ukraine]]", "[[Line Item - World Bank administration fees for Ukraine budget support (USD 5 million) - Ukraine]]", "[[Line Item - Zambia G2G audits (BDO Lusaka) (over USD 4 million audited) - Zambia]]", "[[Line Item - Broadband financing gap in Africa (over USD 100 billion) - Africa]]"]
 compiled: "2026-11-29"
 moved_from: "Organizations"
@@ -105,6 +105,9 @@ Each entry shows the number of matches and the first matching passage. Matches u
 
 ## OIG reports
 
+- 21 Oct 2019 · [[4-936-20-001-P - Health Systems Strengthening Guidance and Tracking|🔍 4-936-20-001-P - Health Systems Strengthening Guidance and Tracking]] — Audit
+- 10 Jul 2020 · [[4-936-20-002-P - Global Health Supply Chain Risk Management|🔍 4-936-20-002-P - Global Health Supply Chain Risk Management]] — Audit
+- 23 Dec 2020 · [[9-000-21-002-P - Journey to Self-Reliance Metrics and Mission Budgets|🔍 9-000-21-002-P - Journey to Self-Reliance Metrics and Mission Budgets]] — Audit
 - 3 Mar 2026 · [[9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund|🔍 9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund]] — Audit (performance)
 - Jan–Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — Special Inspector General quarterly report to Congress
 - Apr–Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — Special Inspector General quarterly report to Congress

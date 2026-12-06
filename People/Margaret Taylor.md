@@ -6,8 +6,9 @@ role: "General Counsel."
 document_count: 1
 first_seen: "2022-08-26"
 last_seen: "2022-08-26"
-tags: ["person", "usaid"]
+tags: ["person", "usaid", "oig/9-000-21-008-p"]
 batch: 2
+oig_reports: ["[[9-000-21-008-P - Branding and Marking Policies and Waivers]]"]
 compiled: "2026-12-03"
 ---
 
@@ -40,3 +41,7 @@ compiled: "2026-12-03"
 - [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (1)
 - [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]] (1)
 - [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (1)
+
+## OIG reports
+
+- 23 Jul 2021 · [[9-000-21-008-P - Branding and Marking Policies and Waivers|🔍 9-000-21-008-P - Branding and Marking Policies and Waivers]] — Audit

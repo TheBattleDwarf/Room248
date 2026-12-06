@@ -4,8 +4,8 @@ type: "country"
 region: "Asia"
 document_count: 0
 subject_count: 0
-mention_count: 6
-mentioned_in: ["[[SILVER LAKE Outline (Solar Winds Map Export)]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[China Entrepreneur Club AKA China Inc]]", "[[Dominion Software Systems 7]]", "[[Solar Winds]]"]
+mention_count: 7
+mentioned_in: ["[[SILVER LAKE Outline (Solar Winds Map Export)]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[China Entrepreneur Club AKA China Inc]]", "[[Dominion Software Systems 7]]", "[[Solar Winds]]"]
 tags: ["country", "asia"]
 added: "2026-12-04"
 compiled: "2026-12-04"
@@ -13,7 +13,7 @@ compiled: "2026-12-04"
 
 # 🟢 North Korea
 
-> Asia. Subject of 0 notes; mentioned in 6 others.
+> Asia. Subject of 0 notes; mentioned in 7 others.
 
 ## Subject of
 Notes that are about North Korea: tagged with it when they were compiled, or named in the title.
@@ -29,6 +29,11 @@ Notes that name North Korea in their text but are not about it. Each quotes the 
     - …democratic and, later, electoral systems, therefore posing a considerable threat to public trust. China, Iran, and **North Korea** all have sophisticated offensive cyber operations that leverage APT level tools, tactics, techniques, and procedures.121…
 - 10 Jan 2023 · [[Democratic Openings FY23 Country List (SEGA Work Order 3)|🟠 Democratic Openings FY23 Country List (SEGA Work Order 3)]] — *Report* · 2 mentions
     - …SCORE IN 2021 (“v2x_libdem”) Denmark 0.001 0.877 Costa Rica 0.001 0.850 Estonia 0.001 0.837 Luxembourg 0.001 0.797 **North Korea** 0.040 0.015 Saudi Arabia 0.013 0.044 Eritrea 0.053 0.010 Germany 0.002 NA Cambodia 0.106 NA Kyrgyzstan 0.155 NA…
+
+**OIG reports (1)**
+
+- 15 Aug 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]] — *Special Inspector General quarterly report to Congress* · 6 mentions
+    - …Continue Military Aid to Russia During the quarter, several U.S. adversary nations, including Belarus, Iran, and **North Korea**, continued to provide direct military aid to Russia’s war in Ukraine, while China continued its more general support…
 
 **Reports (1)**
 

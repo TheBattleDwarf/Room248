@@ -5,8 +5,8 @@ category: "Other"
 document_count: 4
 first_seen: "2021-04-26"
 last_seen: "2021-11-16"
-tags: ["organization", "other", "oig/oes-q2-2026", "oig/oir-q2-2026", "oig/oar-q2-2026", "oig/oes-q3-2026", "oig/oir-q3-2026", "oig/oar-q3-2026"]
-oig_reports: ["[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
+tags: ["organization", "other", "oig/8-000-22-001-p", "oig/4-936-24-001-u", "oig/4-936-24-004-u", "oig/oes-q2-2026", "oig/oir-q2-2026", "oig/oar-q2-2026", "oig/oes-q3-2026", "oig/oir-q3-2026", "oig/oar-q3-2026"]
+oig_reports: ["[[8-000-22-001-P - Water, Sanitation and Hygiene (WASH) High-Priority Countries]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-004-U - ARPA COVID-19 Rapid Response Commodities]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
 line_items: ["[[Line Item - UNICEF India COVID-19 risk communication and community engagement (USD 2 million) - India]]"]
 compiled: "2026-11-27"
 ---
@@ -64,6 +64,9 @@ compiled: "2026-11-27"
 
 ## OIG reports
 
+- 3 Jan 2022 · [[8-000-22-001-P - Water, Sanitation and Hygiene (WASH) High-Priority Countries|🔍 8-000-22-001-P - Water, Sanitation and Hygiene (WASH) High-Priority Countries]] — Audit
+- 3 Apr 2024 · [[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness|🔍 4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]] — Audit (American Rescue Plan Act funds)
+- 3 Apr 2024 · [[4-936-24-004-U - ARPA COVID-19 Rapid Response Commodities|🔍 4-936-24-004-U - ARPA COVID-19 Rapid Response Commodities]] — Audit (American Rescue Plan Act funds)
 - Jan–Mar 2026 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]] — Lead Inspector General quarterly report to Congress
 - Jan–Mar 2026 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]] — Lead Inspector General quarterly report to Congress
 - Jan–Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — Special Inspector General quarterly report to Congress

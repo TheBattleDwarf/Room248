@@ -5,7 +5,8 @@ category: "USAID unit"
 document_count: 6
 first_seen: "2022-09-19"
 last_seen: "2024-08-16"
-tags: ["organization", "usaid-unit"]
+tags: ["organization", "usaid-unit", "oig/8-000-20-001-p", "oig/8-199-22-002-p"]
+oig_reports: ["[[8-000-20-001-P - Democracy, Human Rights and Governance Programs]]", "[[8-199-22-002-P - Countering Malign Kremlin Influence (CMKI) Framework]]"]
 line_items: ["[[Line Item - Georgia Information Integrity Program (GIIP) (USD 7.5 million) - Georgia]]"]
 compiled: "2026-11-27"
 ---
@@ -71,6 +72,11 @@ compiled: "2026-11-27"
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
 - [[Inauthentic Behavior|🟣 Inauthentic Behavior]] (1)
 - [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (1)
+
+## OIG reports
+
+- 26 Nov 2019 · [[8-000-20-001-P - Democracy, Human Rights and Governance Programs|🔍 8-000-20-001-P - Democracy, Human Rights and Governance Programs]] — Audit
+- 26 Jan 2022 · [[8-199-22-002-P - Countering Malign Kremlin Influence (CMKI) Framework|🔍 8-199-22-002-P - Countering Malign Kremlin Influence (CMKI) Framework]] — Audit
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

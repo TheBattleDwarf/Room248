@@ -8,8 +8,8 @@ organizations: ["[[Gates Foundation]]"]
 document_count: 0
 mention_count: 2
 mentioned_in: ["[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]"]
-foundation_reference_count: 9
-foundation_references: ["[[Email - Alliance for Advancing Health Online (Global Health, June 18)]]", "[[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]]", "[[Planning and Run of Show - DRI Tuesday Group Talk on IIR Stocktaking Review (Nov 2023)]]", "[[Web - Q and A with Outgoing USAID Administrator Rajiv Shah (Fogarty, Mar-Apr 2015)]]", "[[Web - Rajiv J. Shah (American Academy of Arts and Sciences profile)]]", "[[Web - Rajiv J. Shah (Federal Reserve Bank of New York profile)]]", "[[Web - Rajiv J. Shah (Rockefeller Foundation profile)]]", "[[Web - Rajiv Shah (National Geographic Society trustee profile)]]", "[[Rajiv Shah]]"]
+foundation_reference_count: 10
+foundation_references: ["[[Email - Alliance for Advancing Health Online (Global Health, June 18)]]", "[[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]]", "[[Planning and Run of Show - DRI Tuesday Group Talk on IIR Stocktaking Review (Nov 2023)]]", "[[5-000-21-001-P - Private Sector Engagement]]", "[[Web - Q and A with Outgoing USAID Administrator Rajiv Shah (Fogarty, Mar-Apr 2015)]]", "[[Web - Rajiv J. Shah (American Academy of Arts and Sciences profile)]]", "[[Web - Rajiv J. Shah (Federal Reserve Bank of New York profile)]]", "[[Web - Rajiv J. Shah (Rockefeller Foundation profile)]]", "[[Web - Rajiv Shah (National Geographic Society trustee profile)]]", "[[Rajiv Shah]]"]
 tags: ["person", "philanthropy"]
 generated_by: "add_bill_gates"
 added: "2026-12-06"
@@ -18,7 +18,7 @@ compiled: "2026-12-06"
 
 # 🔴 Bill Gates
 
-> Co-founder of Microsoft and co-founder and chair of the [[Gates Foundation|🔵 Gates Foundation]], called the Bill & Melinda Gates Foundation until 2025. The collection names him directly in 2 notes and names or tags his foundation in 9.
+> Co-founder of Microsoft and co-founder and chair of the [[Gates Foundation|🔵 Gates Foundation]], called the Bill & Melinda Gates Foundation until 2025. The collection names him directly in 2 notes and names or tags his foundation in 10.
 
 | Field | Value |
 |---|---|
@@ -27,7 +27,7 @@ compiled: "2026-12-06"
 | Known for | Co-founding Microsoft (1975, with Paul Allen) |
 | Foundation | [[Gates Foundation\|🔵 Gates Foundation]], co-founded in 2000 with Melinda French Gates |
 | Named in | 2 notes |
-| Foundation named or tagged in | 9 notes |
+| Foundation named or tagged in | 10 notes |
 
 ## Background
 > [!note] General knowledge, not from the collection
@@ -61,6 +61,10 @@ Notes that name the foundation (as "Gates Foundation", "Bill & Melinda Gates Fou
     - …funded by FCDO, SIDA, EU, USAID, US Department of State, and a variety of private foundation donors, including **Gates Foundation** and Open Society Foundations. She works closely with media outlets and civil society organizations on developing…
 - 22 Nov 2024 · [[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID|🟠 FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]] — *Talking points* (1 mention)
     - …continent. But in the pro-Russian propaganda telling of their work, the scientists, helped by funding from the **Bill & Melinda Gates Foundation**, were not protecting local people against malaria, they were infecting them.” The impact: African government reactions…
+
+**🔍 OIG reports (1)**
+- 9 Dec 2020 · [[5-000-21-001-P - Private Sector Engagement|🔍 5-000-21-001-P - Private Sector Engagement]] — *Audit* (tags the foundation, 1 mention)
+    - …had direct engagement with at least five other organizations—which included Coca-Cola, the Global Fund, and the **Bill and Melinda Gates Foundation**—that resulted in Project Last Mile to improve the effectiveness and efficiency of health commodity supply chains…
 
 **🏛️ USAID group (5)**
 - Mar 2015 · [[Web - Q and A with Outgoing USAID Administrator Rajiv Shah (Fogarty, Mar-Apr 2015)|🏛️ Web - Q and A with Outgoing USAID Administrator Rajiv Shah (Fogarty, Mar-Apr 2015)]] — *Web page (saved .mhtml)* (tags the foundation, 2 mentions)

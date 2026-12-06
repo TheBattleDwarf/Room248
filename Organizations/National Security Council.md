@@ -5,8 +5,8 @@ category: "US Government"
 document_count: 47
 first_seen: "2021-05-12"
 last_seen: "2024-10-23"
-tags: ["organization", "us-government", "map/va-elections", "oig/dashboard-1809", "oig/dashboard-1812", "oig/dashboard-1903", "oig/dashboard-1906", "oig/key-lessons"]
-oig_reports: ["[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Sep 2018]]", "[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Dec 2018]]", "[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Mar 2019]]", "[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2019]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
+tags: ["organization", "us-government", "map/va-elections", "oig/dashboard-1809", "oig/dashboard-1812", "oig/dashboard-1903", "oig/dashboard-1906", "oig/4-936-21-002-p", "oig/9-000-21-005-p", "oig/8-199-22-002-p", "oig/key-lessons"]
+oig_reports: ["[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Sep 2018]]", "[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Dec 2018]]", "[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Mar 2019]]", "[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2019]]", "[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[9-000-21-005-P - Venezuela Regional Crisis Response]]", "[[8-199-22-002-P - Countering Malign Kremlin Influence (CMKI) Framework]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
 usaid_notes: ["[[USAID - A Meta History (Dec 2026)]]", "[[Web - Rajiv J. Shah (Rockefeller Foundation profile)]]", "[[Web - Rajiv J. Shah (Federal Reserve Bank of New York profile)]]", "[[Web - Rajiv J. Shah (American Academy of Arts and Sciences profile)]]", "[[Web - Rajiv Shah (National Geographic Society trustee profile)]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[VA Elections]]"]
@@ -133,6 +133,9 @@ mind_maps: ["[[VA Elections]]"]
 - 1 Jan 2019 · [[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Dec 2018|🔍 USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Dec 2018]] — Investigations dashboard (Iraq–Syria)
 - 31 Mar 2019 · [[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Mar 2019|🔍 USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Mar 2019]] — Investigations dashboard (Iraq–Syria)
 - 30 Jun 2019 · [[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2019|🔍 USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2019]] — Investigations dashboard (Iraq–Syria)
+- 24 Feb 2021 · [[4-936-21-002-P - COVID-19 Ventilator Donations|🔍 4-936-21-002-P - COVID-19 Ventilator Donations]] — Audit
+- 16 Apr 2021 · [[9-000-21-005-P - Venezuela Regional Crisis Response|🔍 9-000-21-005-P - Venezuela Regional Crisis Response]] — Audit
+- 26 Jan 2022 · [[8-199-22-002-P - Countering Malign Kremlin Influence (CMKI) Framework|🔍 8-199-22-002-P - Countering Malign Kremlin Influence (CMKI) Framework]] — Audit
 - 3 Nov 2026 · [[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards|🔍 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]] — Evaluation
 
 ## USAID group

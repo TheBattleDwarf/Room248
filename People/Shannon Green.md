@@ -6,7 +6,8 @@ role: "Assistant to the Administrator (DRG)."
 document_count: 18
 first_seen: "2022-10-05"
 last_seen: "2024-12-06"
-tags: ["person", "usaid"]
+tags: ["person", "usaid", "oig/9-000-24-001-p"]
+oig_reports: ["[[9-000-24-001-P - Democratic Backsliding in Latin America and the Caribbean]]"]
 compiled: "2026-11-27"
 ---
 
@@ -78,3 +79,7 @@ compiled: "2026-11-27"
 - [[Summit for Democracy|🟣 Summit for Democracy]] (2)
 - [[Research & Monitoring|🟣 Research & Monitoring]] (2)
 - [[Independent Media|🟣 Independent Media]] (2)
+
+## OIG reports
+
+- 23 Jan 2024 · [[9-000-24-001-P - Democratic Backsliding in Latin America and the Caribbean|🔍 9-000-24-001-P - Democratic Backsliding in Latin America and the Caribbean]] — Audit

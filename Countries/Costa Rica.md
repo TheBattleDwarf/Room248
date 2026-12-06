@@ -4,15 +4,15 @@ type: "country"
 region: "Latin America & Caribbean"
 document_count: 2
 subject_count: 2
-mention_count: 8
-mentioned_in: ["[[Meta Northern Triangle Deep Dive Follow-Up]]", "[[Email - Re- Summit of Americas (Meta Meeting Request)]]", "[[Email - META-FB Points of Contact and Trainings (Nicaragua)]]", "[[Draft - USAID-Meta Engagement Reset (Categories of Asks)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Email - Meta Invitations around Cities Summit of the Americas (LAC)]]", "[[Briefer - DAA Guilarte Meeting with Meta (Central America)]]", "[[Email - Re- TPP Response (No Further Meta Engagement, May 2024)]]"]
+mention_count: 10
+mentioned_in: ["[[Meta Northern Triangle Deep Dive Follow-Up]]", "[[9-000-21-005-P - Venezuela Regional Crisis Response]]", "[[Email - Re- Summit of Americas (Meta Meeting Request)]]", "[[Email - META-FB Points of Contact and Trainings (Nicaragua)]]", "[[Draft - USAID-Meta Engagement Reset (Categories of Asks)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Email - Meta Invitations around Cities Summit of the Americas (LAC)]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[Briefer - DAA Guilarte Meeting with Meta (Central America)]]", "[[Email - Re- TPP Response (No Further Meta Engagement, May 2024)]]"]
 tags: ["country", "latin-america-caribbean"]
 compiled: "2026-11-27"
 ---
 
 # 🟢 Costa Rica
 
-> Latin America & Caribbean. Subject of 2 notes; mentioned in 8 others.
+> Latin America & Caribbean. Subject of 2 notes; mentioned in 10 others.
 
 ## Subject of
 Notes that are about Costa Rica: tagged with it when they were compiled, or named in the title.
@@ -43,6 +43,13 @@ Notes that name Costa Rica in their text but are not about it. Each quotes the f
     - …previous iterations of the Central America Donors Forum and at our side event at 2 **— Page 3 —** RightsCon in **Costa Rica** last year. I know civil society organizations greatly valued your remarks and willingness to engage in frank conversations.…
 - 3 May 2024 · [[Email - Re- TPP Response (No Further Meta Engagement, May 2024)|🟠 Email - Re: TPP Response (No Further Meta Engagement, May 2024)]] — *Email thread* · 1 mention
     - …are continuously working on improving and adding new organizations. Best, Sandy Argentina Brazil Chile Colombia **Costa Rica** Dominican Republic Guatemala Haiti Jamaica Honduras **— Page 3 —** Mexico Nicaragua Paraguay Peru Venezuela -Democracy,…
+
+**OIG reports (2)**
+
+- 16 Apr 2021 · [[9-000-21-005-P - Venezuela Regional Crisis Response|🔍 9-000-21-005-P - Venezuela Regional Crisis Response]] — *Audit* · 4 mentions
+    - …interviewed USAID and implementer officials. We visited USAID and implementer offices in Washington, DC, Colombia, **Costa Rica**, and Peru. We conducted our work in accordance with generally accepted government auditing standards. Appendix…
+- 3 Apr 2024 · [[4-936-24-002-U - ARPA Global Health COVID-19 Response|🔍 4-936-24-002-U - ARPA Global Health COVID-19 Response]] — *Audit (American Rescue Plan Act funds)* · 1 mention
+    - …Nepal \$1,500,000 \89. Somalia \$1,500,000 \90. Djibouti \$1,400,000 \91. Southern Africa Regional14 \$1,200,000 \92. **Costa Rica** \$1,000,000 \93. Eswatini \$1,000,000 \94. Liberia \$1,000,000 \95. Nicaragua \$1,000,000 \96. Sierra Leone \$1,000,000…
 
 ## Organizations
 - [[USAID DRG Bureau|🔵 USAID DRG Bureau]] (1)

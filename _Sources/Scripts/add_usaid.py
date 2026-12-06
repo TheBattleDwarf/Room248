@@ -593,6 +593,11 @@ def merge_new_note(path, fm_new, body_new):
                 extra.append(m.group(1).rstrip("\n"))
         i = next((k for k, l in enumerate(fm_new) if l.startswith("generated_by:")), len(fm_new))
         fm_new = fm_new[:i] + keep_fm + fm_new[i:]
+        # keep the #oig/... tags add_oig.py puts on tied notes
+        otags = [t for t in (ac.fm_get(ofm, "tags") or []) if isinstance(t, str) and t.startswith("oig/")]
+        if otags:
+            fm_new = [("tags: " + q([t for t in json.loads(l[5:]) if not t.startswith("oig/")] + otags)) if l.startswith("tags:") else l
+                      for l in fm_new]
         if extra:
             body_new = body_new.rstrip("\n") + "\n\n" + "\n\n".join(extra) + "\n"
     return "---\n" + "\n".join(fm_new) + "\n---\n\n" + body_new

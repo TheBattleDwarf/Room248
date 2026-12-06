@@ -4,8 +4,8 @@ type: "country"
 region: "Asia"
 document_count: 7
 subject_count: 7
-mention_count: 8
-mentioned_in: ["[[Draft Outline - Disinformation Primer ('Disinformation for Dummies')]]", "[[IFES Presentation - Countering Disinformation, Hate Speech and Incitement During Elections (Asia, Feb 2020)]]", "[[Consolidated Q&A - Confirmation Hot Topics (DRG Input)]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]"]
+mention_count: 14
+mentioned_in: ["[[Draft Outline - Disinformation Primer ('Disinformation for Dummies')]]", "[[IFES Presentation - Countering Disinformation, Hate Speech and Incitement During Elections (Asia, Feb 2020)]]", "[[Consolidated Q&A - Confirmation Hot Topics (DRG Input)]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[5-000-22-002-P - Cost Sharing in Asia]]", "[[A-000-22-005-C - Information Security Program (FISMA), FY 2021]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[3-000-24-004-U - COVID-19 Costs Incurred by FHI 360]]"]
 tags: ["country", "asia"]
 line_items: ["[[Line Item - OTI information integrity funding request (USD 10M USD) - Five OTI countries]]", "[[Line Item - Sri Lanka GDP per capita (about USD 7,455) - Sri Lanka]]"]
 compiled: "2026-11-27"
@@ -13,7 +13,7 @@ compiled: "2026-11-27"
 
 # 🟢 Sri Lanka
 
-> Asia. Subject of 7 notes; mentioned in 8 others.
+> Asia. Subject of 7 notes; mentioned in 14 others.
 
 ## Subject of
 Notes that are about Sri Lanka: tagged with it when they were compiled, or named in the title.
@@ -49,6 +49,21 @@ Notes that name Sri Lanka in their text but are not about it. Each quotes the fi
     - …geopolitical/geostrategic tool of the PRC government is inaccurate and overblown. Through examining the cases of Chinese investment in **Sri Lanka** and Malaysia, provides evidence that the recipient countries actively sought Chinese investment, Western financial…
 - 10 Jan 2023 · [[Democratic Openings FY23 Country List (SEGA Work Order 3)|🟠 Democratic Openings FY23 Country List (SEGA Work Order 3)]] — *Report* · 23 mentions
     - …0.556 0.262 Malaysia Dominican Republic Unlikely The Gambia Mexico Thailand Montenegro Zambia Bolivia Maldives **Sri Lanka** Ecuador 0.227 0.102 0.152 0.159 0.315 0.157 0.274 0.194 0.140 0.229 0.098 0.293 0.472 0.406 0.387 0.169 0.389…
+
+**OIG reports (6)**
+
+- 24 Feb 2021 · [[4-936-21-002-P - COVID-19 Ventilator Donations|🔍 4-936-21-002-P - COVID-19 Ventilator Donations]] — *Audit* · 1 mention
+    - …NATO Nauru Nepal Nigeria Pakistan Panama Papua New Guinea Paraguay Peru Philippines Russia Rwanda South Africa **Sri Lanka** St. Kitts & Nevis Uzbekistan Vietnam Zimbabwe Ventilators Donated 50 60 50 50 200 10 100 200 200 100 40 280 500…
+- 21 May 2021 · [[9-000-21-007-P - Program Monitoring During COVID-19|🔍 9-000-21-007-P - Program Monitoring During COVID-19]] — *Audit* · 1 mention
+    - …Mali Mauritania Morocco Mozambique Namibia Nepal Nigeria Pakistan Peru Rwanda Senegal Sierra Leone South Sudan **Sri Lanka** Sudan Syria Tunisia West Bank/Gaza Yemen Zambia Zimbabwe Source: USAID Mission Overview Dashboard. Office of Inspector…
+- 26 Nov 2021 · [[5-000-22-002-P - Cost Sharing in Asia|🔍 5-000-22-002-P - Cost Sharing in Asia]] — *Audit* · 1 mention
+    - …India, Indonesia, Kyrgyz Republic, Mongolia, Pakistan, Philippines, Nepal, Regional Development Mission for Asia, **Sri Lanka**, Timor-Leste, and Vietnam. • At the mission level, project managers are responsible for ensuring prudent management…
+- 7 Dec 2021 · [[A-000-22-005-C - Information Security Program (FISMA), FY 2021|🔍 A-000-22-005-C - Information Security Program (FISMA), FY 2021]] — *Audit (FISMA)* · 2 mentions
+    - …Bangladesh, Ghana, Haiti, Kenya, Madagascar, Mozambique, Nicaragua, Nigeria, Republic of Guatemala, Rwanda, Senegal, **Sri Lanka**, South Africa, Thailand, and Uganda. Fieldwork was conducted from April 9, 2021, to September 2, 2021. It covered…
+- 3 Apr 2024 · [[4-936-24-002-U - ARPA Global Health COVID-19 Response|🔍 4-936-24-002-U - ARPA Global Health COVID-19 Response]] — *Audit (American Rescue Plan Act funds)* · 1 mention
+    - …Global Health Response to COVID-19 **— Page 25 —** APPENDIX 4: FUNDING ALLOCATION BY COUNTRY Countries 67-99 67. **Sri Lanka** 68. Timor-Leste Total Obligation \$2,500,000 \$2,500,000 \69. Uganda \$2,500,000 \70. Uzbekistan \$2,500,000 \71.…
+- 13 Jun 2024 · [[3-000-24-004-U - COVID-19 Costs Incurred by FHI 360|🔍 3-000-24-004-U - COVID-19 Costs Incurred by FHI 360]] — *Audit (incurred costs)* · 1 mention
+    - …Dominican Republic of the Congo, Panama, Nepal, Nigeria, Jamaica, Paraguay, Kenya, Mali, Senegal, Vietnam, and **Sri Lanka**. Limitation: See the Limitations or Uncertainties with the Reliability or Validity of Evidence section of this…
 
 ## Organizations
 - [[USAID OTI|🔵 USAID OTI]] (5)

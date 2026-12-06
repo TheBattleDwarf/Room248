@@ -5,7 +5,8 @@ category: "USAID unit"
 document_count: 9
 first_seen: "2020-02-25"
 last_seen: "2023-03-27"
-tags: ["organization", "usaid-unit"]
+tags: ["organization", "usaid-unit", "oig/lig-operation-pacific-eagle-philippines-apr-jun-2020", "oig/lig-operation-pacific-eagle-philippines-jul-sep-2020", "oig/5-000-22-001-p", "oig/5-000-22-002-p", "oig/5-000-24-001-p"]
+oig_reports: ["[[Lead IG Report - Operation Pacific Eagle (Philippines), Apr-Jun 2020]]", "[[Lead IG Report - Operation Pacific Eagle (Philippines), Jul-Sep 2020]]", "[[5-000-22-001-P - Third-Party Monitoring in Bangladesh, Nepal and Pakistan]]", "[[5-000-22-002-P - Cost Sharing in Asia]]", "[[5-000-24-001-P - Rohingya Crisis – Humanitarian to Development Transition]]"]
 compiled: "2026-11-27"
 ---
 
@@ -82,3 +83,11 @@ compiled: "2026-11-27"
 - [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]] (1)
 - [[COVID-19 Information|🟣 COVID-19 Information]] (1)
 - [[Disinformation Primer|🟣 Disinformation Primer]] (1)
+
+## OIG reports
+
+- 30 Jun 2020 · [[Lead IG Report - Operation Pacific Eagle (Philippines), Apr-Jun 2020|🔍 Lead IG Report - Operation Pacific Eagle (Philippines), Apr-Jun 2020]] — Lead Inspector General quarterly report to Congress
+- 6 Nov 2020 · [[Lead IG Report - Operation Pacific Eagle (Philippines), Jul-Sep 2020|🔍 Lead IG Report - Operation Pacific Eagle (Philippines), Jul-Sep 2020]] — Lead Inspector General quarterly report to Congress
+- 17 Nov 2021 · [[5-000-22-001-P - Third-Party Monitoring in Bangladesh, Nepal and Pakistan|🔍 5-000-22-001-P - Third-Party Monitoring in Bangladesh, Nepal and Pakistan]] — Audit
+- 26 Nov 2021 · [[5-000-22-002-P - Cost Sharing in Asia|🔍 5-000-22-002-P - Cost Sharing in Asia]] — Audit
+- 19 Jan 2024 · [[5-000-24-001-P - Rohingya Crisis – Humanitarian to Development Transition|🔍 5-000-24-001-P - Rohingya Crisis – Humanitarian to Development Transition]] — Audit

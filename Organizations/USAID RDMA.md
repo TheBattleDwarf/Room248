@@ -5,8 +5,8 @@ category: "USAID unit"
 document_count: 8
 first_seen: "2022"
 last_seen: "2022-09-23"
-tags: ["organization", "usaid-unit", "oig/thailand-assets"]
-oig_reports: ["[[5-000-26-002-P - Thailand Asset Disposition for Terminated Awards]]"]
+tags: ["organization", "usaid-unit", "oig/5-000-23-001-p", "oig/thailand-assets"]
+oig_reports: ["[[5-000-23-001-P - Counter-Trafficking in Persons in Asia]]", "[[5-000-26-002-P - Thailand Asset Disposition for Terminated Awards]]"]
 line_items: ["[[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions]]", "[[Line Item - YouTube funding for the Internews-RDMA concept (approximately USD 170K) - Asia]]", "[[Line Item - Thailand terminated-award assets (USD 215,059.52) - Thailand]]", "[[Line Item - USAID-RDMA portfolio and Thailand terminations (about USD 666 million) - Thailand]]"]
 compiled: "2026-11-27"
 ---
@@ -79,6 +79,7 @@ compiled: "2026-11-27"
 
 ## OIG reports
 
+- 11 Sep 2023 · [[5-000-23-001-P - Counter-Trafficking in Persons in Asia|🔍 5-000-23-001-P - Counter-Trafficking in Persons in Asia]] — Audit
 - 11 Mar 2026 · [[5-000-26-002-P - Thailand Asset Disposition for Terminated Awards|🔍 5-000-26-002-P - Thailand Asset Disposition for Terminated Awards]] — Audit (performance)
 
 ## Line items

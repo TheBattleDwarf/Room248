@@ -6,7 +6,8 @@ role: "USAID Administrator (confirmed 2021)."
 document_count: 56
 first_seen: "2021-02"
 last_seen: "2024-11-22"
-tags: ["person", "usaid"]
+tags: ["person", "usaid", "oig/9-000-21-006-p", "oig/lig-operation-inherent-resolve-iraq-and-syria-jul-sep-2023", "oig/9-000-24-003-p"]
+oig_reports: ["[[9-000-21-006-P - Preventing Sexual Exploitation and Abuse of Beneficiaries]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2023]]", "[[9-000-24-003-P - New Partnerships Initiative]]"]
 usaid_notes: ["[[USAID]]", "[[Administrators of USAID]]", "[[USAID - A Meta History (Dec 2026)]]"]
 line_items: ["[[Line Item - U.S. democracy directive and DRG funding (FY 2020) (USD 2.4 billion directive) - Global]]", "[[Line Item - Ethics cost of a YouTube dinner for the Administrator (USD 220 per person) - United States]]"]
 compiled: "2026-11-27"
@@ -125,6 +126,12 @@ Notes in the 🏛️ USAID group that concern Samantha Power.
 - [[USAID|🏛️ USAID]] — *Hub note*
 - [[Administrators of USAID|🏛️ Administrators of USAID]] — *Administrators, deputies and inspectors general*
 - [[USAID - A Meta History (Dec 2026)|🏛️ USAID - A Meta History (Dec 2026)]] — *Compiled history (PDF)*
+
+## OIG reports
+
+- 12 May 2021 · [[9-000-21-006-P - Preventing Sexual Exploitation and Abuse of Beneficiaries|🔍 9-000-21-006-P - Preventing Sexual Exploitation and Abuse of Beneficiaries]] — Audit
+- 8 Nov 2023 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2023|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2023]] — Lead Inspector General quarterly report to Congress
+- 25 Mar 2024 · [[9-000-24-003-P - New Partnerships Initiative|🔍 9-000-24-003-P - New Partnerships Initiative]] — Audit
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

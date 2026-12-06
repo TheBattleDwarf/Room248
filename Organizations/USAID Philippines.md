@@ -5,8 +5,8 @@ category: "USAID unit"
 document_count: 8
 first_seen: "2021-07-08"
 last_seen: "2023"
-tags: ["organization", "usaid-unit", "oig/philippines-assets", "oig/severance"]
-oig_reports: ["[[5-000-26-001-P - Philippines Asset Disposition for Terminated Awards]]", "[[1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff]]"]
+tags: ["organization", "usaid-unit", "oig/5-000-23-001-p", "oig/philippines-assets", "oig/severance"]
+oig_reports: ["[[5-000-23-001-P - Counter-Trafficking in Persons in Asia]]", "[[5-000-26-001-P - Philippines Asset Disposition for Terminated Awards]]", "[[1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff]]"]
 line_items: ["[[Line Item - Initiative for Media Freedom (Philippines) (USD 7 million) - Philippines]]", "[[Line Item - Philippines terminated-award assets (about USD 1.5 million) - Philippines]]", "[[Line Item - USAID Philippines portfolio and terminations (about USD 600 million) - Philippines]]"]
 compiled: "2026-11-27"
 ---
@@ -81,6 +81,7 @@ compiled: "2026-11-27"
 
 ## OIG reports
 
+- 11 Sep 2023 · [[5-000-23-001-P - Counter-Trafficking in Persons in Asia|🔍 5-000-23-001-P - Counter-Trafficking in Persons in Asia]] — Audit
 - 9 Mar 2026 · [[5-000-26-001-P - Philippines Asset Disposition for Terminated Awards|🔍 5-000-26-001-P - Philippines Asset Disposition for Terminated Awards]] — Audit (performance)
 - 22 Sep 2026 · [[1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff|🔍 1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff]] — Management advisory
 

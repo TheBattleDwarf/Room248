@@ -2,9 +2,9 @@
 cssclasses: ["type-topic"]
 type: "topic"
 document_count: 42
-tags: ["topic", "reports/secular-democrats", "reports/chicom-intentions", "reports/cec-report", "reports/biden-cec", "reports/indiana-governor", "oig/oar-q2-2026"]
+tags: ["topic", "reports/secular-democrats", "reports/chicom-intentions", "reports/cec-report", "reports/biden-cec", "reports/indiana-governor", "oig/8-199-22-002-p", "oig/4-000-24-002-p", "oig/oar-q2-2026"]
 reports: ["[[T-REP 002-181220 - Secular Democrats of America and CHICOM Language]]", "[[Report 211220 - Possible CHICOM Intentions in the USA]]", "[[Report 291220 - China Entrepreneur Club]]", "[[T-REP 001-301220 - Biden Family and China Entrepreneur Club Ties]]", "[[T-REP 001-010121 - Indiana Governor, CCP-Tied Donations and China Trip]]"]
-oig_reports: ["[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]"]
+oig_reports: ["[[8-199-22-002-P - Countering Malign Kremlin Influence (CMKI) Framework]]", "[[4-000-24-002-P - PRC Influence Programming in Africa (Memorandum)]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]"]
 line_items: ["[[Line Item - Iraq elections resilience award (IRI and IFES) (USD 25,400,000) - Iraq]]", "[[Line Item - Counter PRC Influence Fund support for Zambia telecommunications (USD 6 million) - Zambia]]", "[[Line Item - Sahel counter-disinformation learning funding (USD 5-10 million) - Sahel]]", "[[Line Item - IRC strategic communications campaigns, front-office total (USD 299,000) - Kenya, Serbia, Nepal and Solomon Islands]]", "[[Line Item - Countering Chinese Influence Fund (CCIF) (USD 300M) - Global]]", "[[Line Item - MCC Nepal Compact (USD 500 million) - Nepal]]", "[[Line Item - State Global Engagement Center budget (USD 12 million) - United States]]", "[[Line Item - EU strategic communications budget (approximately USD 30 million) - European Union]]", "[[Line Item - Kremlin media operations spending (State estimate) (USD 1.4 billion annually) - Russia]]", "[[Line Item - Russian budget outlays for state media (2022) (USD 1.5 billion) - Russia]]", "[[Line Item - Russian state spending on RT, Rossiya Segodnya and Sputnik (USD 2.88 billion) - Russia]]", "[[Line Item - Alleged donation to the Indiana governor's campaign (USD 5 million) - United States]]"]
 compiled: "2026-11-27"
 ---
@@ -121,6 +121,8 @@ compiled: "2026-11-27"
 
 ## OIG reports
 
+- 26 Jan 2022 · [[8-199-22-002-P - Countering Malign Kremlin Influence (CMKI) Framework|🔍 8-199-22-002-P - Countering Malign Kremlin Influence (CMKI) Framework]] — Audit
+- 15 Jul 2024 · [[4-000-24-002-P - PRC Influence Programming in Africa (Memorandum)|🔍 4-000-24-002-P - PRC Influence Programming in Africa (Memorandum)]] — Memorandum (audit report withheld as SBU)
 - Jan–Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — Special Inspector General quarterly report to Congress
 
 ## Line items

@@ -3,17 +3,17 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Latin America & Caribbean"
 document_count: 5
-subject_count: 6
-mention_count: 20
-mentioned_in: ["[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[Presentation - Digital Threats to Civic Space]]", "[[Meta Northern Triangle Deep Dive Follow-Up]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[GDI Presentation by Daniel Rogers to USAID]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Email - Follow Up Qs (YouTube Creative Cohorts, Aug 2022)]]", "[[Letter - Meta to US Ambassador in Guatemala (Digital Skills Event)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Email - Making a Connection- MIC and Meta (Caribbean)]]", "[[Draft - USAID-Meta Engagement Reset (Categories of Asks)]]", "[[Talking Points - Injunction and Content Moderation (for Committee Staff)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Email - Elections Coordination, Meta and USAID Guatemala (Feb 2023)]]", "[[Email - Meta Invitations around Cities Summit of the Americas (LAC)]]", "[[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]]", "[[Email - Follow-Up on Meta TPP Internews Report (GC Caution)]]", "[[Email - Re- TPP Response (No Further Meta Engagement, May 2024)]]"]
-tags: ["country", "latin-america-caribbean", "oig/doj-ms13-arrest"]
-oig_reports: ["[[DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023]]"]
+subject_count: 7
+mention_count: 25
+mentioned_in: ["[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[Presentation - Digital Threats to Civic Space]]", "[[9-598-21-001-P - El Salvador Crime and Violence Prevention]]", "[[Meta Northern Triangle Deep Dive Follow-Up]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[GDI Presentation by Daniel Rogers to USAID]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Email - Follow Up Qs (YouTube Creative Cohorts, Aug 2022)]]", "[[Letter - Meta to US Ambassador in Guatemala (Digital Skills Event)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Email - Making a Connection- MIC and Meta (Caribbean)]]", "[[Draft - USAID-Meta Engagement Reset (Categories of Asks)]]", "[[Talking Points - Injunction and Content Moderation (for Committee Staff)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Email - Elections Coordination, Meta and USAID Guatemala (Feb 2023)]]", "[[Email - Meta Invitations around Cities Summit of the Americas (LAC)]]", "[[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]]", "[[9-000-24-002-P - Fixed Amount Awards Risk Assessments]]", "[[4-936-24-004-U - ARPA COVID-19 Rapid Response Commodities]]", "[[Email - Follow-Up on Meta TPP Internews Report (GC Caution)]]", "[[Email - Re- TPP Response (No Further Meta Engagement, May 2024)]]", "[[5-000-24-002-P - Climate Strategy Information Quality]]"]
+tags: ["country", "latin-america-caribbean", "oig/doj-ms13-arrest", "oig/9-000-24-004-p"]
+oig_reports: ["[[DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023]]", "[[9-000-24-004-P - Pre-Award Risk Management of Local Entities in Latin America]]"]
 compiled: "2026-11-27"
 ---
 
 # 🟢 Mexico
 
-> Latin America & Caribbean. Subject of 6 notes; mentioned in 20 others.
+> Latin America & Caribbean. Subject of 7 notes; mentioned in 25 others.
 
 ## Subject of
 Notes that are about Mexico: tagged with it when they were compiled, or named in the title.
@@ -26,9 +26,10 @@ Notes that are about Mexico: tagged with it when they were compiled, or named in
 - 9 Apr 2024 · [[Briefer - DAA Guilarte Meeting with Meta (Central America)|🟠 Briefer - DAA Guilarte Meeting with Meta (Central America)]] — *Briefer*
 - 9 Apr 2024 · [[Readout - DAA Guilarte Meeting with Meta (Apr 2024)|🟠 Readout - DAA Guilarte Meeting with Meta (Apr 2024)]] — *Meeting notes*
 
-**OIG reports (1)**
+**OIG reports (2)**
 
 - 15 Nov 2023 · [[DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023|🔍 DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023]] — *DOJ press release (arrest)*
+- 30 May 2024 · [[9-000-24-004-P - Pre-Award Risk Management of Local Entities in Latin America|🔍 9-000-24-004-P - Pre-Award Risk Management of Local Entities in Latin America]] — *Audit*
 
 ## Mentioned in
 Notes that name Mexico in their text but are not about it. Each quotes the first mention.
@@ -75,6 +76,19 @@ Notes that name Mexico in their text but are not about it. Each quotes the first
     - …LAC and Vera had a meeting with Meta's Sandra Luff, and Public Policy Managers for South and Central America/ **Mexico** on April 9th (notes here). We asked them about how they responded to the challenges identified in the Internews…
 - 3 May 2024 · [[Email - Re- TPP Response (No Further Meta Engagement, May 2024)|🟠 Email - Re: TPP Response (No Further Meta Engagement, May 2024)]] — *Email thread* · 1 mention
     - …Argentina Brazil Chile Colombia Costa Rica Dominican Republic Guatemala Haiti Jamaica Honduras **— Page 3 —** **Mexico** Nicaragua Paraguay Peru Venezuela -Democracy, Human Rights and Governance Specialist Bureau for Latin America…
+
+**OIG reports (5)**
+
+- 30 Nov 2020 · [[9-598-21-001-P - El Salvador Crime and Violence Prevention|🔍 9-598-21-001-P - El Salvador Crime and Violence Prevention]] — *Audit* · 1 mention
+    - …Initiative. This initiative was a security cooperation agreement between the governments of the United States, **Mexico**, and Central American countries. The focus of this assistance was (1) counternarcotics, border security, and counterterrorism;…
+- 21 May 2021 · [[9-000-21-007-P - Program Monitoring During COVID-19|🔍 9-000-21-007-P - Program Monitoring During COVID-19]] — *Audit* · 1 mention
+    - …(Barbados) Ethiopia Guinea India Indonesia Jamaica Jordan Kosovo Lebanon Libya Madagascar Middle East Regional Platform **Mexico** Moldovia Mongolia Nicaragua Niger North Macedonia Paraguay Serbia Southern Africa Tanzania Timor Leste Uganda…
+- 22 Mar 2024 · [[9-000-24-002-P - Fixed Amount Awards Risk Assessments|🔍 9-000-24-002-P - Fixed Amount Awards Risk Assessments]] — *Audit* · 1 mention
+    - …Mitigation and \$851,771 25 Stabilization USAID / Liberia Conflict Mitigation and \$798,666 35 Stabilization USAID / **Mexico** Good Governance \$300,000 35 USAID / Peru Migration Management \$440,000 14 USAID / Peru Pandemic Influenza and…
+- 3 Apr 2024 · [[4-936-24-004-U - ARPA COVID-19 Rapid Response Commodities|🔍 4-936-24-004-U - ARPA COVID-19 Rapid Response Commodities]] — *Audit (American Rescue Plan Act funds)* · 2 mentions
+    - …\$350,000 was transferred to the Department of State to procure COVID-19 test kits for donation to the Government of **Mexico**. USAID funds were allotted to the Regional Bureaus for programming through Missions and allocated from the pre-positioned…
+- 17 Jul 2024 · [[5-000-24-002-P - Climate Strategy Information Quality|🔍 5-000-24-002-P - Climate Strategy Information Quality]] — *Audit* · 6 mentions
+    - …funding, (2) priority areas, and (3) regional diversity: Brazil, Central Africa (regional), India, Indonesia, **Mexico**, Power Africa (regional), South Africa, Southern Africa (regional), and Vietnam. Further, to better understand…
 
 ## Organizations
 - [[Meta|🔵 Meta]] (3)

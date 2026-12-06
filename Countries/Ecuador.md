@@ -3,11 +3,12 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Latin America & Caribbean"
 document_count: 4
-subject_count: 7
-mention_count: 13
-mentioned_in: ["[[Presentation - Digital Threats to Civic Space]]", "[[Meta Northern Triangle Deep Dive Follow-Up]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[Email - Great Talking to You (GDI and USAID, July 2022)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[Email - Re- ACTION- Strategic Comms for Bright Spots (Zambia, Nov 2022)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)]]", "[[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]]", "[[Presentation - Lessons from a Stocktaking of USAID-Funded IIR Programs (Tuesday Group, Nov 2023)]]", "[[IIR Primer Section - Regional Best Practices]]", "[[Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024)]]"]
-tags: ["country", "latin-america-caribbean", "map/china-entrepreneur-club", "map/solarwinds", "reports/silver-lake"]
+subject_count: 8
+mention_count: 17
+mentioned_in: ["[[Presentation - Digital Threats to Civic Space]]", "[[Meta Northern Triangle Deep Dive Follow-Up]]", "[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[Email - Great Talking to You (GDI and USAID, July 2022)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[Email - Re- ACTION- Strategic Comms for Bright Spots (Zambia, Nov 2022)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)]]", "[[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]]", "[[Presentation - Lessons from a Stocktaking of USAID-Funded IIR Programs (Tuesday Group, Nov 2023)]]", "[[IIR Primer Section - Regional Best Practices]]", "[[Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024)]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[3-000-24-005-U - COVID-19 Costs Incurred by World Vision]]", "[[5-000-24-002-P - Climate Strategy Information Quality]]"]
+tags: ["country", "latin-america-caribbean", "map/china-entrepreneur-club", "map/solarwinds", "reports/silver-lake", "oig/9-000-21-005-p"]
 reports: ["[[SILVER LAKE Outline (Solar Winds Map Export)]]"]
+oig_reports: ["[[9-000-21-005-P - Venezuela Regional Crisis Response]]"]
 line_items: ["[[Line Item - OTI information integrity funding request (USD 10M USD) - Five OTI countries]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[China Entrepreneur Club AKA China Inc]]", "[[Solar Winds]]"]
@@ -15,7 +16,7 @@ mind_maps: ["[[China Entrepreneur Club AKA China Inc]]", "[[Solar Winds]]"]
 
 # 🟢 Ecuador
 
-> Latin America & Caribbean. Subject of 7 notes; mentioned in 13 others.
+> Latin America & Caribbean. Subject of 8 notes; mentioned in 17 others.
 
 ## Subject of
 Notes that are about Ecuador: tagged with it when they were compiled, or named in the title.
@@ -26,6 +27,10 @@ Notes that are about Ecuador: tagged with it when they were compiled, or named i
 - 25 Oct 2022 · [[Email - Escobari-Meta Follow-Up (Guatemala Event and LAC POC List)|🟠 Email - Escobari-Meta Follow-Up (Guatemala Event and LAC POC List)]] — *Contact list*
 - 13 Sep 2023 · [[Summary of Conclusions - CDDRO Zakem Meeting with GEC Special Envoy Rubin (Sep 2023)|🟠 Summary of Conclusions - CDDRO Zakem Meeting with GEC Special Envoy Rubin (Sep 2023)]] — *Meeting notes*
 - 2024 · [[Justification Language - OTI Information Integrity and Resilience Funding Request|🟠 Justification Language - OTI Information Integrity and Resilience Funding Request]] — *Concept note*
+
+**OIG reports (1)**
+
+- 16 Apr 2021 · [[9-000-21-005-P - Venezuela Regional Crisis Response|🔍 9-000-21-005-P - Venezuela Regional Crisis Response]] — *Audit*
 
 **Reports (1)**
 
@@ -67,6 +72,17 @@ Notes that name Ecuador in their text but are not about it. Each quotes the firs
     - …businesses. The project provides training in fact-checking and verification to media outlets.14 Two projects (**Ecuador** Verifica and CREDIBLE VOICES de la Juventud) use networks of civil society partners to provide media literacy…
 - 19 Mar 2024 · [[Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024)|🟠 Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024)]] — *Briefer* · 1 mention
     - …emocracydelivers@usaid.gov on materials related to Democracy Delivers (formerly “Bright Spot”) countries: Armenia, Dominican Republic, **Ecuador**, Malawi, Maldives, Moldova, Nepal, Tanzania, and Zambia. Global Relationship Managers: Seek clearance from the…
+
+**OIG reports (4)**
+
+- 24 Feb 2021 · [[4-936-21-002-P - COVID-19 Ventilator Donations|🔍 4-936-21-002-P - COVID-19 Ventilator Donations]] — *Audit* · 1 mention
+    - …Ventilators Donated 100 Bangladesh 100 Bhutan 15 Bolivia 200 Brazil 1000 Colombia 200 Dominican Republic 50 DRC 50 **Ecuador** 250 Egypt 250 El Salvador 600 Ethiopia 250 Fiji 30 Ghana 50 Guatemala 50 Haiti 37 Honduras 210 India 200 Indonesia…
+- 3 Apr 2024 · [[4-936-24-002-U - ARPA Global Health COVID-19 Response|🔍 4-936-24-002-U - ARPA Global Health COVID-19 Response]] — *Audit (American Rescue Plan Act funds)* · 1 mention
+    - …D'Ivoire \$3,000,000 \19. Madagascar \$5,100,000 \52. Iraq \$3,000,000 \20. Egypt \$5,050,000 \53. Kenya \$3,000,000 \21. **Ecuador** \$5,000,000 \54. Namibia \$3,000,000 \22. Guatemala \$5,000,000 \55. Sudan \$3,000,000 \23. Mali \$5,000,000 \56. Cameroon…
+- 10 Jul 2024 · [[3-000-24-005-U - COVID-19 Costs Incurred by World Vision|🔍 3-000-24-005-U - COVID-19 Costs Incurred by World Vision]] — *Audit (incurred costs)* · 1 mention
+    - …Guatemala, El Salvador, Brazil, South Sudan, Syria, Democratic Republic of the Congo, Afghanistan, Mozambique, **Ecuador**, Ethiopia, El Salvador, Brazil, Solomon Islands, Lebanon, Burundi, Ethiopia, India, and Nigeria. A-1 **— Page…
+- 17 Jul 2024 · [[5-000-24-002-P - Climate Strategy Information Quality|🔍 5-000-24-002-P - Climate Strategy Information Quality]] — *Audit* · 3 mentions
+    - …and FY 2022 were in countries that were not among the top 20 global GHG emitters. • Additionally, missions in **Ecuador** received \$4.2 million in clean energy funding; Jordan received \$5 million and India \$8.8 million.28 However, data…
 
 ## Organizations
 - [[USAID LAC Bureau|🔵 USAID LAC Bureau]] (2)

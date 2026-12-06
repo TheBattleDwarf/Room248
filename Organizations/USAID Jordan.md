@@ -5,7 +5,8 @@ category: "USAID unit"
 document_count: 3
 first_seen: "2021-04-21"
 last_seen: "2023-05"
-tags: ["organization", "usaid-unit"]
+tags: ["organization", "usaid-unit", "oig/8-278-23-001-p"]
+oig_reports: ["[[8-278-23-001-P - Jordan Cash Transfer Program]]"]
 line_items: ["[[Line Item - Strengthening Civil Society System (Sawt), Jordan (Approx. USD 1.5 million) - Jordan]]", "[[Line Item - USAID-Jordan economic growth campaign ads (USD 2,000) - Jordan]]", "[[Line Item - Jordan cash transfer (USD 845.1 million) - Jordan]]"]
 compiled: "2026-11-27"
 ---
@@ -66,6 +67,10 @@ compiled: "2026-11-27"
 - [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (1)
 - [[Democratic Backsliding & Authoritarianism|🟣 Democratic Backsliding & Authoritarianism]] (1)
 - [[Interagency Coordination|🟣 Interagency Coordination]] (1)
+
+## OIG reports
+
+- 17 Nov 2022 · [[8-278-23-001-P - Jordan Cash Transfer Program|🔍 8-278-23-001-P - Jordan Cash Transfer Program]] — Audit
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

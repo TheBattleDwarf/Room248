@@ -6,8 +6,9 @@ role: ""
 document_count: 1
 first_seen: "2024-09-30"
 last_seen: "2024-09-30"
-tags: ["person", "usaid"]
+tags: ["person", "usaid", "oig/8-199-22-002-p"]
 batch: 2
+oig_reports: ["[[8-199-22-002-P - Countering Malign Kremlin Influence (CMKI) Framework]]"]
 compiled: "2026-12-03"
 ---
 
@@ -44,3 +45,7 @@ compiled: "2026-12-03"
 - [[Research & Monitoring|🟣 Research & Monitoring]] (1)
 - [[Independent Media|🟣 Independent Media]] (1)
 - [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (1)
+
+## OIG reports
+
+- 26 Jan 2022 · [[8-199-22-002-P - Countering Malign Kremlin Influence (CMKI) Framework|🔍 8-199-22-002-P - Countering Malign Kremlin Influence (CMKI) Framework]] — Audit

@@ -6,8 +6,9 @@ role: "Deputy Administrator for Management and Resources."
 document_count: 1
 first_seen: "2023-06-16"
 last_seen: "2023-06-16"
-tags: ["person", "usaid"]
+tags: ["person", "usaid", "oig/5-000-23-001-p"]
 batch: 2
+oig_reports: ["[[5-000-23-001-P - Counter-Trafficking in Persons in Asia]]"]
 usaid_notes: ["[[Administrators of USAID]]", "[[USAID - A Meta History (Dec 2026)]]"]
 compiled: "2026-12-03"
 ---
@@ -46,6 +47,10 @@ compiled: "2026-12-03"
 - [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (1)
 - [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (1)
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
+
+## OIG reports
+
+- 11 Sep 2023 · [[5-000-23-001-P - Counter-Trafficking in Persons in Asia|🔍 5-000-23-001-P - Counter-Trafficking in Persons in Asia]] — Audit
 
 ## USAID group
 Notes in the 🏛️ USAID group that concern Paloma Adams-Allen.

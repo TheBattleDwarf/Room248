@@ -6,7 +6,8 @@ role: ""
 document_count: 1
 first_seen: "2022-04-20"
 last_seen: "2022-04-20"
-tags: ["person"]
+tags: ["person", "oig/9-000-22-001-p"]
+oig_reports: ["[[9-000-22-001-P - Strategic Workforce Planning]]"]
 compiled: "2026-11-27"
 ---
 
@@ -37,3 +38,7 @@ compiled: "2026-11-27"
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
 - [[Interagency Coordination|🟣 Interagency Coordination]] (1)
 - [[Summit for Democracy|🟣 Summit for Democracy]] (1)
+
+## OIG reports
+
+- 25 May 2022 · [[9-000-22-001-P - Strategic Workforce Planning|🔍 9-000-22-001-P - Strategic Workforce Planning]] — Audit

@@ -4,8 +4,8 @@ type: "country"
 region: "Asia"
 document_count: 0
 subject_count: 0
-mention_count: 14
-mentioned_in: ["[[China Entrepreneur Club Member Brochure]]", "[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[SILVER LAKE Outline (Solar Winds Map Export)]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Email - Panel Discussion (Facebook at Asia Pacific DRG Conference)]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Letter - Meta University Challenge 'We Think Digital' Indonesia (Love Frankie)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Notes - USG Meeting with YouTube on Violence and Atrocity Prevention Pilot (Apr 2023)]]", "[[China Entrepreneur Club AKA China Inc]]", "[[Dominion Software Systems 7]]", "[[GA VOTE FRAUD Update]]", "[[Solar Winds]]"]
+mention_count: 16
+mentioned_in: ["[[China Entrepreneur Club Member Brochure]]", "[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[SILVER LAKE Outline (Solar Winds Map Export)]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Email - Panel Discussion (Facebook at Asia Pacific DRG Conference)]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Letter - Meta University Challenge 'We Think Digital' Indonesia (Love Frankie)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Notes - USG Meeting with YouTube on Violence and Atrocity Prevention Pilot (Apr 2023)]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[China Entrepreneur Club AKA China Inc]]", "[[Dominion Software Systems 7]]", "[[GA VOTE FRAUD Update]]", "[[Solar Winds]]"]
 tags: ["country", "asia"]
 added: "2026-12-04"
 compiled: "2026-12-04"
@@ -13,7 +13,7 @@ compiled: "2026-12-04"
 
 # 🟢 Singapore
 
-> Asia. Subject of 0 notes; mentioned in 14 others.
+> Asia. Subject of 0 notes; mentioned in 16 others.
 
 ## Subject of
 Notes that are about Singapore: tagged with it when they were compiled, or named in the title.
@@ -41,6 +41,13 @@ Notes that name Singapore in their text but are not about it. Each quotes the fi
     - …Myanmar 0.361 0.083 Bosnia-Herzegovina 0.083 0.353 Somalia 0.311 0.093 Honduras 0.119 0.239 Congo 0.260 0.109 **Singapore** 0.085 0.332 Angola 0.146 0.190 Paraguay 0.065 0.426 Nepal 0.060 0.464 DR Congo 0.167 0.160 Argentina 0.037 0.658…
 - 20 Apr 2023 · [[Notes - USG Meeting with YouTube on Violence and Atrocity Prevention Pilot (Apr 2023)|🟠 Notes - USG Meeting with YouTube on Violence and Atrocity Prevention Pilot (Apr 2023)]] — *Meeting notes* · 1 mention
     - …people are connected on-the-ground? ○ Talk to YouTube’s local counterparts who cover Burma and Bangladesh - sit in **Singapore** and cover Asia Pacific - welcome a follow-up conversation ○ Work through Ria / Josh (as “traffic cops”) to set-up…
+
+**OIG reports (2)**
+
+- 8 Nov 2021 · [[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022|🔍 Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]] — *Comprehensive oversight plan* · 1 mention
+    - …Tunisia AMERICAS Canada Panama United States ASIA PACIFIC Australia Fiji Japan Malaysia New Zealand Philippines **Singapore** South Korea Taiwan EUROPE Albania Austria Belgium Bosnia and Herzegovina Bulgaria Croatia Cyprus Czech Republic…
+- 15 Aug 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]] — *Special Inspector General quarterly report to Congress* · 2 mentions
+    - …President Volodymyr Zelenskyy addresses the International Institute for Strategic Studies’ 21st Shangri-La Dialogue in **Singapore**, on June 2. (DoD photo) HUMAN RIGHTS AND SANCTIONS 88 War Crimes and Human Rights 92 Sanctions and Use of Russia’s…
 
 **Reports (2)**
 

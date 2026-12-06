@@ -2,7 +2,8 @@
 cssclasses: ["type-topic"]
 type: "topic"
 document_count: 30
-tags: ["topic"]
+tags: ["topic", "oig/9-000-21-008-p"]
+oig_reports: ["[[9-000-21-008-P - Branding and Marking Policies and Waivers]]"]
 line_items: ["[[Line Item - Cleared staffing for monitoring hubs (USD 500,000) - Global]]"]
 compiled: "2026-11-27"
 ---
@@ -96,6 +97,10 @@ compiled: "2026-11-27"
 - [[Platform Engagement|🟣 Platform Engagement]] (5)
 - [[Research & Monitoring|🟣 Research & Monitoring]] (5)
 - [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (4)
+
+## OIG reports
+
+- 23 Jul 2021 · [[9-000-21-008-P - Branding and Marking Policies and Waivers|🔍 9-000-21-008-P - Branding and Marking Policies and Waivers]] — Audit
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

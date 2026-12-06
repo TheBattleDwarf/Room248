@@ -5,7 +5,8 @@ category: "USAID unit"
 document_count: 3
 first_seen: "2021"
 last_seen: "2021-06-09"
-tags: ["organization", "usaid-unit"]
+tags: ["organization", "usaid-unit", "oig/5-000-21-001-p", "oig/5-000-24-002-p"]
+oig_reports: ["[[5-000-21-001-P - Private Sector Engagement]]", "[[5-000-24-002-P - Climate Strategy Information Quality]]"]
 line_items: ["[[Line Item - Investing in Youth (India) (USD 10-15 million) - India]]", "[[Line Item - UNICEF India COVID-19 risk communication and community engagement (USD 2 million) - India]]"]
 compiled: "2026-11-27"
 ---
@@ -48,6 +49,11 @@ compiled: "2026-11-27"
 - [[COVID-19 Information|🟣 COVID-19 Information]] (2)
 - [[Health Information|🟣 Health Information]] (1)
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
+
+## OIG reports
+
+- 9 Dec 2020 · [[5-000-21-001-P - Private Sector Engagement|🔍 5-000-21-001-P - Private Sector Engagement]] — Audit
+- 17 Jul 2024 · [[5-000-24-002-P - Climate Strategy Information Quality|🔍 5-000-24-002-P - Climate Strategy Information Quality]] — Audit
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

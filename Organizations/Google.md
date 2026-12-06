@@ -5,7 +5,8 @@ category: "Tech company"
 document_count: 34
 first_seen: "2022-01-05"
 last_seen: "2024-01-21"
-tags: ["organization", "tech-company", "map/appen", "map/eric", "map/ga-vote-fraud"]
+tags: ["organization", "tech-company", "map/appen", "map/eric", "map/ga-vote-fraud", "oig/a-000-21-001-p"]
+oig_reports: ["[[A-000-21-001-P - Privacy Program and Personally Identifiable Information]]"]
 line_items: ["[[Line Item - Google for Startups Ukraine Support Fund (USD 5 million) - Ukraine]]", "[[Line Item - Google investment in Moldova cybersecurity and digital literacy (USD 1 million) - Moldova]]", "[[Line Item - Google misinformation research and fact-checking funding (Ukraine crisis) (USD 10 million) - Ukraine]]", "[[Line Item - Ethics cost of a YouTube dinner for the Administrator (USD 220 per person) - United States]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[Appen Company HQ NSW AU]]", "[[ERIC]]", "[[GA VOTE FRAUD Update]]"]
@@ -114,6 +115,10 @@ mind_maps: ["[[Appen Company HQ NSW AU]]", "[[ERIC]]", "[[GA VOTE FRAUD Update]]
 - [[Appen Company HQ NSW AU|⚪ Appen Company HQ NSW AU]]
 - [[ERIC|⚪ ERIC]]
 - [[GA VOTE FRAUD Update|⚪ GA VOTE FRAUD Update]]
+
+## OIG reports
+
+- 11 Aug 2021 · [[A-000-21-001-P - Privacy Program and Personally Identifiable Information|🔍 A-000-21-001-P - Privacy Program and Personally Identifiable Information]] — Audit
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

@@ -5,7 +5,8 @@ category: "Other"
 document_count: 1
 first_seen: "2023-01-10"
 last_seen: "2023-01-10"
-tags: ["organization", "other"]
+tags: ["organization", "other", "oig/9-000-24-001-p"]
+oig_reports: ["[[9-000-24-001-P - Democratic Backsliding in Latin America and the Caribbean]]"]
 compiled: "2026-11-27"
 ---
 
@@ -37,3 +38,7 @@ compiled: "2026-11-27"
 - [[Democratic Openings & Bright Spots|🟣 Democratic Openings & Bright Spots]] (1)
 - [[Democratic Backsliding & Authoritarianism|🟣 Democratic Backsliding & Authoritarianism]] (1)
 - [[Research & Monitoring|🟣 Research & Monitoring]] (1)
+
+## OIG reports
+
+- 23 Jan 2024 · [[9-000-24-001-P - Democratic Backsliding in Latin America and the Caribbean|🔍 9-000-24-001-P - Democratic Backsliding in Latin America and the Caribbean]] — Audit

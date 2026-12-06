@@ -5,7 +5,8 @@ category: "USAID unit"
 document_count: 24
 first_seen: "2021-06-07"
 last_seen: "2024-11-22"
-tags: ["organization", "usaid-unit"]
+tags: ["organization", "usaid-unit", "oig/9-000-21-005-p"]
+oig_reports: ["[[9-000-21-005-P - Venezuela Regional Crisis Response]]"]
 usaid_notes: ["[[USAID - A Meta History (Dec 2026)]]"]
 line_items: ["[[Line Item - IRC strategic communications campaigns, front-office total (USD 299,000) - Kenya, Serbia, Nepal and Solomon Islands]]"]
 compiled: "2026-11-27"
@@ -104,6 +105,10 @@ compiled: "2026-11-27"
 Notes in the 🏛️ USAID group that concern USAID Office of the Administrator.
 
 - [[USAID - A Meta History (Dec 2026)|🏛️ USAID - A Meta History (Dec 2026)]] — *Compiled history (PDF)*
+
+## OIG reports
+
+- 16 Apr 2021 · [[9-000-21-005-P - Venezuela Regional Crisis Response|🔍 9-000-21-005-P - Venezuela Regional Crisis Response]] — Audit
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

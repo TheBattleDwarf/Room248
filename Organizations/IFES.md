@@ -5,7 +5,8 @@ category: "NGO / implementer"
 document_count: 8
 first_seen: "2019-08"
 last_seen: "2024-01-04"
-tags: ["organization", "ngo-implementer"]
+tags: ["organization", "ngo-implementer", "oig/8-000-20-001-p"]
+oig_reports: ["[[8-000-20-001-P - Democracy, Human Rights and Governance Programs]]"]
 line_items: ["[[Line Item - Iraq elections resilience award (IRI and IFES) (USD 25,400,000) - Iraq]]", "[[Line Item - Hate speech fines and political ad disclosure threshold (EUR 50 million) - Germany and United States]]"]
 compiled: "2026-11-27"
 ---
@@ -66,6 +67,10 @@ compiled: "2026-11-27"
 - [[Hate Speech & Harmful Speech|🟣 Hate Speech & Harmful Speech]] (1)
 - [[Trusted Partner & Flagger Programs|🟣 Trusted Partner & Flagger Programs]] (1)
 - [[Gendered Disinformation|🟣 Gendered Disinformation]] (1)
+
+## OIG reports
+
+- 26 Nov 2019 · [[8-000-20-001-P - Democracy, Human Rights and Governance Programs|🔍 8-000-20-001-P - Democracy, Human Rights and Governance Programs]] — Audit
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

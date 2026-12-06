@@ -121,7 +121,7 @@ EXCLUDE = {
     "South Korea": [r"North Korea", r"Democratic People[’']s Republic of Korea"],
     "China": [r"(?<!People[’']s )Republic of China"],
     "Democratic Republic of the Congo": [r"(?<!Democratic )Republic of (?:the )?Congo", r"Congo-Brazzaville"],
-    "Republic of the Congo": [r"Democratic Republic of (?:the )?Congo"],
+    "Republic of the Congo": [r"Democratic Republic of (?:the )?Congo", r"Dominican Republic of (?:the )?Congo"],  # "Dominican Republic of the Congo" in three cost audits is ambiguous
     "Micronesia": [],
     "Jordan": [r"Jim Jordan", r"(?:Congressman|Chairman|Rep\.|Representative) Jordan", r"Brett Jordan", r"Jordan, J\.",
                r"Jordan Fuchs", r"Jordan, Elizabeth"],

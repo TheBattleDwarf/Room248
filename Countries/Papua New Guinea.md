@@ -4,15 +4,15 @@ type: "country"
 region: "Asia"
 document_count: 2
 subject_count: 2
-mention_count: 13
-mentioned_in: ["[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Draft - USAID-Meta Engagement Reset (Categories of Asks)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Concept Note - Disinformation Pilot Campaigns (Mar 2023)]]", "[[Briefer - Administrator Power Remarks at IRC Senior-Level Meeting (Final, Jul 2024)]]", "[[Briefer - Administrator Power at IRC Senior-Level Meeting and IIR Guidance Launch (Jul 2024)]]", "[[Presentation - IRC Strategic Communication Successes (Jul 2024)]]", "[[Presentation - Strategic Communication Campaigns Report (IRC Senior Level Meeting, Oct 2024)]]", "[[Info Memo - Strategic Communications Campaign Outcomes in Kenya, Nepal, Serbia and Solomon Islands (DAPP Queries, Oct 2024)]]", "[[Report - IRC Strategic Communications Campaigns Summary Report (Oct 2024, Final Layout)]]", "[[Report - Information Resilience Council Strategic Communications Campaigns Summary (Oct 2024)]]", "[[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]]"]
+mention_count: 20
+mentioned_in: ["[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Draft - USAID-Meta Engagement Reset (Categories of Asks)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Concept Note - Disinformation Pilot Campaigns (Mar 2023)]]", "[[5-000-23-001-P - Counter-Trafficking in Persons in Asia]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[4-936-24-006-U - ARPA COVID-19 Oxygen Ecosystem Program]]", "[[3-000-24-004-U - COVID-19 Costs Incurred by FHI 360]]", "[[Briefer - Administrator Power Remarks at IRC Senior-Level Meeting (Final, Jul 2024)]]", "[[Briefer - Administrator Power at IRC Senior-Level Meeting and IIR Guidance Launch (Jul 2024)]]", "[[Presentation - IRC Strategic Communication Successes (Jul 2024)]]", "[[Presentation - Strategic Communication Campaigns Report (IRC Senior Level Meeting, Oct 2024)]]", "[[Info Memo - Strategic Communications Campaign Outcomes in Kenya, Nepal, Serbia and Solomon Islands (DAPP Queries, Oct 2024)]]", "[[Report - IRC Strategic Communications Campaigns Summary Report (Oct 2024, Final Layout)]]", "[[Report - Information Resilience Council Strategic Communications Campaigns Summary (Oct 2024)]]", "[[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]]"]
 tags: ["country", "asia"]
 compiled: "2026-11-27"
 ---
 
 # 🟢 Papua New Guinea
 
-> Asia. Subject of 2 notes; mentioned in 13 others.
+> Asia. Subject of 2 notes; mentioned in 20 others.
 
 ## Subject of
 Notes that are about Papua New Guinea: tagged with it when they were compiled, or named in the title.
@@ -53,6 +53,23 @@ Notes that name Papua New Guinea in their text but are not about it. Each quotes
     - …and airing radio PSAs through the Solomon Islands Broadcasting Corporation in the coming months. (SBU) The USAID/**Papua New Guinea**, Solomon Islands and Vanuatu created a Facebook page for the Country Office in June, in part to support this campaign.…
 - 22 Nov 2024 · [[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID|🟠 FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]] — *Talking points* · 1 mention
     - …of the project. It was discovered that they were also working with the PRC. The response: The U.S. Embassy to **Papua New Guinea**, Solomon Islands, and Vanuatu released a public statement refuting the false claims. (SBU) Please also see here.…
+
+**OIG reports (7)**
+
+- 24 Feb 2021 · [[4-936-21-002-P - COVID-19 Ventilator Donations|🔍 4-936-21-002-P - COVID-19 Ventilator Donations]] — *Audit* · 4 mentions
+    - …Global Health that received ventilators were DRC, Ethiopia, Ghana, Guatemala, Haiti, Kenya, Mozambique, Nigeria, **Papua New Guinea**, Rwanda, South Africa, and Zimbabwe. Office of Inspector General, U.S. Agency for International Development 14…
+- 11 Sep 2023 · [[5-000-23-001-P - Counter-Trafficking in Persons in Asia|🔍 5-000-23-001-P - Counter-Trafficking in Persons in Asia]] — *Audit* · 2 mentions
+    - …Tier 2 or downgrade them to Tier 3. Kazakhstan (2019-2020) Kyrgyz Republic (2019-2020) Marshall Islands (2021) **Papua New Guinea** (2021) Thailand (2021) Uzbekistan (2019-2020) Tier 2 Countries that do not fully comply with the TVPA’s minimum…
+- 3 Apr 2024 · [[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness|🔍 4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]] — *Audit (American Rescue Plan Act funds)* · 1 mention
+    - …Country/Region \33. Malawi 34. Mali 35. Mozambique 36. Namibia 37. Nepal 38. Niger 39. Nigeria 40. Pakistan 41. **Papua New Guinea** and Pacific Islands7 42. Philippines \43. Senegal 44. Sierra Leone \45. Somalia 46. South Africa 47. South Sudan…
+- 3 Apr 2024 · [[4-936-24-002-U - ARPA Global Health COVID-19 Response|🔍 4-936-24-002-U - ARPA Global Health COVID-19 Response]] — *Audit (American Rescue Plan Act funds)* · 1 mention
+    - …Niger \$4,000,000 \5. Columbia \$11,000,000 \38. Zimbabwe \$4,000,000 \6. Europe & Eurasia Regional11 \$9,900,000 \39. **Papua New Guinea** \$3,800,000 \7. South Africa \$9,000,000 \40. Senegal \$3,750,000 \8. Brazil \$7,500,000 \41. Mongolia \$3,700,000…
+- 3 Apr 2024 · [[4-936-24-005-U - ARPA Funds for PEPFAR|🔍 4-936-24-005-U - ARPA Funds for PEPFAR]] — *Audit (American Rescue Plan Act funds)* · 1 mention
+    - …19 —** APPENDIX 3: ARPA PEPFAR COUNTRY ALLOCATIONS Country Liberia Malawi Mali Mozambique Namibia Nepal Nigeria **Papua New Guinea** Philippines Rwanda Senegal South Africa South Sudan Tajikistan Tanzania Thailand Togo Uganda Venezuela Vietnam…
+- 3 Apr 2024 · [[4-936-24-006-U - ARPA COVID-19 Oxygen Ecosystem Program|🔍 4-936-24-006-U - ARPA COVID-19 Oxygen Ecosystem Program]] — *Audit (American Rescue Plan Act funds)* · 1 mention
+    - …Jamaica FHI 360 \$2,000,000 Malawi FHI 360 \$5,370,000 Mozambique FHI 360 \$2,250,000 Nigeria FHI 360 \$5,210,000 **Papua New Guinea** FHI 360 \$4,000,000 Tanzania FHI 360 \$5,000,000 Vietnam FHI 360 \$2,200,000 Zambia Right to Care, ASCO Zambia \$4,430,0005…
+- 13 Jun 2024 · [[3-000-24-004-U - COVID-19 Costs Incurred by FHI 360|🔍 3-000-24-004-U - COVID-19 Costs Incurred by FHI 360]] — *Audit (incurred costs)* · 1 mention
+    - …program of research, education, and services. It operates in a number of countries, including Jordan, Cambodia, **Papua New Guinea**, Malawi, Zimbabwe, Dominican Republic of the Congo, Mozambique, and Jamaica. FHI uses data-driven strategies and…
 
 ## Organizations
 - [[Integra Government Services International|🔵 Integra Government Services International]] (1)

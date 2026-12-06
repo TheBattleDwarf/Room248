@@ -5,7 +5,8 @@ category: "USAID unit"
 document_count: 13
 first_seen: "2022-06-14"
 last_seen: "2024-12-20"
-tags: ["organization", "usaid-unit"]
+tags: ["organization", "usaid-unit", "oig/9-000-21-002-p", "oig/9-000-21-007-p"]
+oig_reports: ["[[9-000-21-002-P - Journey to Self-Reliance Metrics and Mission Budgets]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]"]
 compiled: "2026-11-27"
 ---
 
@@ -79,3 +80,8 @@ compiled: "2026-11-27"
 - [[Advertising & Demonetization|🟣 Advertising & Demonetization]] (1)
 - [[Summit for Democracy|🟣 Summit for Democracy]] (1)
 - [[Artificial Intelligence|🟣 Artificial Intelligence]] (1)
+
+## OIG reports
+
+- 23 Dec 2020 · [[9-000-21-002-P - Journey to Self-Reliance Metrics and Mission Budgets|🔍 9-000-21-002-P - Journey to Self-Reliance Metrics and Mission Budgets]] — Audit
+- 21 May 2021 · [[9-000-21-007-P - Program Monitoring During COVID-19|🔍 9-000-21-007-P - Program Monitoring During COVID-19]] — Audit

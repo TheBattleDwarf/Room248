@@ -4,8 +4,8 @@ type: "country"
 region: "Europe & Eurasia"
 document_count: 0
 subject_count: 0
-mention_count: 10
-mentioned_in: ["[[China Entrepreneur Club Member Brochure]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Harmful Speech Monitoring and Tracking Methodology (GIF Pilot)]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]", "[[China Entrepreneur Club AKA China Inc]]", "[[Dominion Software Systems 7]]", "[[GA VOTE FRAUD Update]]"]
+mention_count: 14
+mentioned_in: ["[[China Entrepreneur Club Member Brochure]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2021]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[Harmful Speech Monitoring and Tracking Methodology (GIF Pilot)]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]", "[[China Entrepreneur Club AKA China Inc]]", "[[Dominion Software Systems 7]]", "[[GA VOTE FRAUD Update]]"]
 tags: ["country", "europe-eurasia"]
 added: "2026-12-04"
 compiled: "2026-12-04"
@@ -13,7 +13,7 @@ compiled: "2026-12-04"
 
 # 🟢 Greece
 
-> Europe & Eurasia. Subject of 0 notes; mentioned in 10 others.
+> Europe & Eurasia. Subject of 0 notes; mentioned in 14 others.
 
 ## Subject of
 Notes that are about Greece: tagged with it when they were compiled, or named in the title.
@@ -36,8 +36,16 @@ Notes that name Greece in their text but are not about it. Each quotes the first
 - 10 Jan 2023 · [[Democratic Openings FY23 Country List (SEGA Work Order 3)|🟠 Democratic Openings FY23 Country List (SEGA Work Order 3)]] — *Report* · 1 mention
     - …0.076 0.241 South Sudan 0.306 0.059 East Timor 0.034 0.487 Nicaragua 0.300 0.055 Papua New Guinea 0.049 0.336 **Greece** 0.023 0.668 Bangladesh 0.122 0.120 Egypt 0.117 0.123 Cameroon 0.113 0.126 Burundi 0.185 0.076 Austria 0.018 0.749…
 
-**OIG reports (1)**
+**OIG reports (5)**
 
+- 1 Oct 2020 · [[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021|🔍 Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]] — *Comprehensive oversight plan* · 1 mention
+    - …Bosnia-Herzegovina 66 •I•Bulgaria Czech Republic Denmark 160 91 108 Estonia 45 Finland 65 Georgia 860 Germany 1,300 **Greece** 11 Hungary 89 Iceland 3 Latvia 40 Lithuania 25 Luxembourg 2 Mongolia 233 Montenegro 32 Netherlands 160 New Zealand…
+- 3 Nov 2021 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2021|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2021]] — *Lead Inspector General quarterly report to Congress* · 5 mentions
+    - …than 14.7 million Iraqis.430 On September 29, the Greek government made its first contribution to the FFS, making **Greece** the 29th donor. Greece’s EUR 50,000 (\$59,400) contribution will support for projects in ISIS-impacted areas that…
+- 8 Nov 2021 · [[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022|🔍 Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]] — *Comprehensive oversight plan* · 1 mention
+    - …Belgium Bosnia and Herzegovina Bulgaria Croatia Cyprus Czech Republic Denmark Estonia Finland France Georgia Germany **Greece** Hungary Iceland Ireland Italy Kosovo Latvia Lithuania Luxembourg Republic of North Macedonia Moldova Montenegro…
+- 15 Aug 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]] — *Special Inspector General quarterly report to Congress* · 1 mention
+    - …with Intended Procurements, as of June 30, 2024, in \$ Thousands Country Albania Bulgaria Croatia Czechia Estonia **Greece** Latvia Lithuania Moldova Montenegro North Macedonia Poland Romania Slovakia Taiwan Zambia Program Value l \$17,000…
 - 30 Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — *Special Inspector General quarterly report to Congress* · 5 mentions
     - …staff processes, procedures, and readiness TROJAN FOOTPRINT 26 May 11–21 Bulgaria, Croatia, Estonia, Georgia, **Greece**, Hungary, Lithuania, Latvia, North Macedonia, Poland, and Romania Led by U.S. Special Operations Command Europe…
 

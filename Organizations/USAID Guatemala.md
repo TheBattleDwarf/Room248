@@ -5,7 +5,8 @@ category: "USAID unit"
 document_count: 6
 first_seen: "2021-03-20"
 last_seen: "2024-04-08"
-tags: ["organization", "usaid-unit"]
+tags: ["organization", "usaid-unit", "oig/9-000-24-001-p"]
+oig_reports: ["[[9-000-24-001-P - Democratic Backsliding in Latin America and the Caribbean]]"]
 compiled: "2026-11-27"
 ---
 
@@ -65,3 +66,7 @@ compiled: "2026-11-27"
 - [[Migration & Human Smuggling|🟣 Migration & Human Smuggling]] (2)
 - [[Content Moderation|🟣 Content Moderation]] (2)
 - [[Election Integrity|🟣 Election Integrity]] (2)
+
+## OIG reports
+
+- 23 Jan 2024 · [[9-000-24-001-P - Democratic Backsliding in Latin America and the Caribbean|🔍 9-000-24-001-P - Democratic Backsliding in Latin America and the Caribbean]] — Audit

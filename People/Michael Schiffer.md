@@ -6,8 +6,9 @@ role: "Assistant Administrator, Bureau for Asia."
 document_count: 4
 first_seen: "2022-12-01"
 last_seen: "2024-11-15"
-tags: ["person", "usaid"]
+tags: ["person", "usaid", "oig/5-000-24-001-p"]
 batch: 2
+oig_reports: ["[[5-000-24-001-P - Rohingya Crisis – Humanitarian to Development Transition]]"]
 compiled: "2026-12-03"
 ---
 
@@ -58,3 +59,7 @@ compiled: "2026-12-03"
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
 - [[Media & Digital Literacy|🟣 Media & Digital Literacy]] (1)
 - [[Advertising & Demonetization|🟣 Advertising & Demonetization]] (1)
+
+## OIG reports
+
+- 19 Jan 2024 · [[5-000-24-001-P - Rohingya Crisis – Humanitarian to Development Transition|🔍 5-000-24-001-P - Rohingya Crisis – Humanitarian to Development Transition]] — Audit

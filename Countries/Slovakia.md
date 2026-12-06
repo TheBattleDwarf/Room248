@@ -4,8 +4,8 @@ type: "country"
 region: "Europe & Eurasia"
 document_count: 3
 subject_count: 3
-mention_count: 13
-mentioned_in: ["[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Email - Re- Summit of Americas (Meta Meeting Request)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Draft - USAID-Meta Engagement Reset (Categories of Asks)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[Info Memo Draft - Digital Democracy Update (Jun 2023)]]", "[[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]]", "[[Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023)]]", "[[Primer - AI, Information Integrity, and Threats to Global Development]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
+mention_count: 20
+mentioned_in: ["[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[Lead IG Report - Operation Freedom's Sentinel and Enduring Sentinel (Afghanistan), Oct-Dec 2021]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Email - Re- Summit of Americas (Meta Meeting Request)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Draft - USAID-Meta Engagement Reset (Categories of Asks)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2023]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[Info Memo Draft - Digital Democracy Update (Jun 2023)]]", "[[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]]", "[[Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023)]]", "[[Primer - AI, Information Integrity, and Threats to Global Development]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2025]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
 tags: ["country", "europe-eurasia"]
 line_items: ["[[Line Item - U.S. Army Europe and Africa costs (USD 364.6 million) - Multiple countries]]"]
 compiled: "2026-11-27"
@@ -13,7 +13,7 @@ compiled: "2026-11-27"
 
 # 🟢 Slovakia
 
-> Europe & Eurasia. Subject of 3 notes; mentioned in 13 others.
+> Europe & Eurasia. Subject of 3 notes; mentioned in 20 others.
 
 ## Subject of
 Notes that are about Slovakia: tagged with it when they were compiled, or named in the title.
@@ -52,8 +52,22 @@ Notes that name Slovakia in their text but are not about it. Each quotes the fir
 - 2024 · [[Primer - AI, Information Integrity, and Threats to Global Development|🟠 Primer - AI, Information Integrity, and Threats to Global Development]] — *Report* · 1 mention
     - …Facebook, and was seen by more than one million users. Finally, in the days before the Presidential election in **Slovakia**, AI-generated audio was released that purportedly showed one of the candidates describing how he would rig the…
 
-**OIG reports (2)**
+**OIG reports (9)**
 
+- 3 Feb 2020 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …deployed to Iraq The DoD announces a “pause” in operations against ISIS in Iraq JANUARY 7 NATO, Germany, Canada, **Slovakia**, and Croatia among countries shifting troops out of Iraq over security concerns; some say the shift is temporary…
+- 1 Oct 2020 · [[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021|🔍 Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]] — *Comprehensive oversight plan* · 1 mention
+    - …233 Montenegro 32 Netherlands 160 New Zealand 9 North Macedonia 42 Norway 61 Poland 360 Portugal 188 Romania 738 **Slovakia** 20 Slovenia 6 Spain 36 Sweden 13 Turkey 600 Ukraine 13 United Kingdom 950 United States 8,000 TOTAL 15,861 Source:…
+- 8 Nov 2021 · [[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022|🔍 Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]] — *Comprehensive oversight plan* · 1 mention
+    - …Poland Source: The Global Coalition, website, “82 Partners,” 8/31/2021. EUROPE (continued) Portugal Romania Serbia **Slovakia** Slovenia Spain Sweden Turkey Ukraine United Kingdom INSTITUTIONS Arab League Community of Sahel-Saharan States…
+- 11 Feb 2022 · [[Lead IG Report - Operation Freedom's Sentinel and Enduring Sentinel (Afghanistan), Oct-Dec 2021|🔍 Lead IG Report - Operation Freedom's Sentinel and Enduring Sentinel (Afghanistan), Oct-Dec 2021]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …United States.67 (U) Separately, when the Afghan government fell, 85 Afghan pilots and aircraft maintainers were in **Slovakia** and 77 were in the United Arab Emirates for ASFF-funded training. The DoS facilitated the relocation of both groups…
+- 31 Mar 2023 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2023|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2023]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …January Iraq: 580 France: 47 Spain: 15 Barbados: 3 February Iraq: 581 Kyrgyzstan: 59 (18 women and 41 children) **Slovakia**: 3 (1 woman and 2 children) March Russia: 49 Norway: 5 (2 women and 3 children) Sudan: 5 (2 women and 3 children)…
+- 15 Aug 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]] — *Special Inspector General quarterly report to Congress* · 10 mentions
+    - …Leopard tanks, French Leclerc tanks, U.S. Army Abrams tanks, as well as other military vehicles from Türkiye and **Slovakia**, line up in a covered area in Poland. (NATO photo) I I 4 SPECIAL IG REPORT TO THE U.S. CONGRESS APRIL 1, 2024–JUNE…
+- 1 Oct 2024 · [[Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2025|🔍 Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2025]] — *Joint strategic oversight plan* · 4 mentions
+    - …Projects Related to SOA 1, FY 2025 defense articles transferred to Ukraine through European countries such as **Slovakia** and Romania.68 State OIG is planning to conduct a review of the Bureau of International Narcotics and Law Enforcement…
 - 31 Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — *Special Inspector General quarterly report to Congress* · 9 mentions
     - …European Union Budget Support to Ukraine State reported that European Union (EU) member states—excluding Hungary, **Slovakia**, and Czechia—had committed to financing a €90 billion (approximately \$105 billion) support loan for Ukraine. The…
 - 30 Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — *Special Inspector General quarterly report to Congress* · 6 mentions

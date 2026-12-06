@@ -3,22 +3,25 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Sub-Saharan Africa"
 document_count: 0
-subject_count: 0
-mention_count: 16
-mentioned_in: ["[[China Entrepreneur Club Member Brochure]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Email - Sub-IPC on Tech, Atrocity Prevention and Key Events (Full Thread)]]", "[[Email - Sub-IPC on Tech, Atrocity Prevention and Key Events (Clearances)]]", "[[Presentation - Information Resilience Mission Consultations Findings, Recommendations and Next Steps]]", "[[Presentation - Mission Consultation PPT (Information Resilience Findings)]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]]", "[[Planning and Run of Show - DRI Tuesday Group Talk on IIR Stocktaking Review (Nov 2023)]]", "[[Draft Outline - Information Integrity and Resilience Technical Update (Disinformation Primer Update, 2024)]]", "[[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]]", "[[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]]", "[[China Entrepreneur Club AKA China Inc]]"]
-tags: ["country", "sub-saharan-africa"]
+subject_count: 1
+mention_count: 31
+mentioned_in: ["[[China Entrepreneur Club Member Brochure]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Apr-Jun 2020]]", "[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[4-936-22-002-P - PEPFAR in Africa – Data Quality Controls]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Email - Sub-IPC on Tech, Atrocity Prevention and Key Events (Full Thread)]]", "[[Email - Sub-IPC on Tech, Atrocity Prevention and Key Events (Clearances)]]", "[[Presentation - Information Resilience Mission Consultations Findings, Recommendations and Next Steps]]", "[[Presentation - Mission Consultation PPT (Information Resilience Findings)]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]]", "[[Planning and Run of Show - DRI Tuesday Group Talk on IIR Stocktaking Review (Nov 2023)]]", "[[Draft Outline - Information Integrity and Resilience Technical Update (Disinformation Primer Update, 2024)]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-004-U - ARPA COVID-19 Rapid Response Commodities]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[3-000-24-002-U - COVID-19 Costs Incurred by International Medical Corps]]", "[[3-000-24-004-U - COVID-19 Costs Incurred by FHI 360]]", "[[3-000-24-006-U - COVID-19 Costs Incurred by CARE USA]]", "[[3-000-24-007-U - COVID-19 Costs Incurred by Catholic Relief Services]]", "[[3-000-24-010-U - COVID-19 Costs Incurred by Save the Children]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2024]]", "[[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]]", "[[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]]", "[[China Entrepreneur Club AKA China Inc]]"]
+tags: ["country", "sub-saharan-africa", "oig/4-936-22-001-p"]
 added: "2026-12-04"
+oig_reports: ["[[4-936-22-001-P - PEPFAR in Africa – Local Partners]]"]
 compiled: "2026-12-04"
 ---
 
 # 🟢 Zimbabwe
 
-> Sub-Saharan Africa. Subject of 0 notes; mentioned in 16 others.
+> Sub-Saharan Africa. Subject of 1 note; mentioned in 31 others.
 
 ## Subject of
 Notes that are about Zimbabwe: tagged with it when they were compiled, or named in the title.
 
-None. No note in the collection is about Zimbabwe; it is only mentioned.
+**OIG reports (1)**
+
+- 13 Dec 2021 · [[4-936-22-001-P - PEPFAR in Africa – Local Partners|🔍 4-936-22-001-P - PEPFAR in Africa – Local Partners]] — *Audit*
 
 ## Mentioned in
 Notes that name Zimbabwe in their text but are not about it. Each quotes the first mention.
@@ -52,8 +55,38 @@ Notes that name Zimbabwe in their text but are not about it. Each quotes the fir
 - 22 Nov 2024 · [[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID|🟠 FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]] — *Talking points* · 17 mentions
     - …this article on dozens of social media and messaging accounts globally. → Content examples: Chinese Embassy in **Zimbabwe** on Twitter; op-ed in the Global Times The impact: Information Manipulation such as the article will corrode trust…
 
-**OIG reports (1)**
+**OIG reports (16)**
 
+- 16 Jul 2020 · [[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020|🔍 Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …AMISOM troops, approximately 1,000 personnel from Ghana, Kenya, Nigeria, Sierra Leone, Uganda, Zambia, Chad, and **Zimbabwe** serve in AMISOM’s police force.61 The AMISOM police component has the mandate to train, mentor, monitor, and advise…
+- 1 Sep 2020 · [[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Apr-Jun 2020|🔍 Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Apr-Jun 2020]] — *Lead Inspector General quarterly report to Congress* · 2 mentions
+    - …Russia Zambia Malawi CABO DELGADO for assistance.64 In 2019, the Mozambican government hired the Wagner Group, the **Zimbabwe** Mozambique Russian private military contractor that is active in Libya, to suppress the ISIS-linked insurgency…
+- 24 Feb 2021 · [[4-936-21-002-P - COVID-19 Ventilator Donations|🔍 4-936-21-002-P - COVID-19 Ventilator Donations]] — *Audit* · 2 mentions
+    - …DRC, Ethiopia, Ghana, Guatemala, Haiti, Kenya, Mozambique, Nigeria, Papua New Guinea, Rwanda, South Africa, and **Zimbabwe**. Office of Inspector General, U.S. Agency for International Development 14 **— Page 19 —** Source: OIG analysis…
+- 21 May 2021 · [[9-000-21-007-P - Program Monitoring During COVID-19|🔍 9-000-21-007-P - Program Monitoring During COVID-19]] — *Audit* · 1 mention
+    - …Pakistan Peru Rwanda Senegal Sierra Leone South Sudan Sri Lanka Sudan Syria Tunisia West Bank/Gaza Yemen Zambia **Zimbabwe** Source: USAID Mission Overview Dashboard. Office of Inspector General, U.S. Agency for International Development…
+- 14 Sep 2022 · [[4-936-22-002-P - PEPFAR in Africa – Data Quality Controls|🔍 4-936-22-002-P - PEPFAR in Africa – Data Quality Controls]] — *Audit* · 1 mention
+    - …Uganda, Ethiopia, Jamaica, Indonesia, Angola, Mozambique, Kyrgyzstan, Tajikistan, Eswatini, Burundi, Lesotho, **Zimbabwe**, Liberia, Haiti, Botswana, Democratic Republic of the Congo, Ghana, Kenya, and South Sudan) on recommended and…
+- 3 Apr 2024 · [[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness|🔍 4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]] — *Audit (American Rescue Plan Act funds)* · 1 mention
+    - …49. Syria 50. Tajikistan 51. Tanzania 52. Uganda 53. Ukraine 54. Uzbekistan 55. Vietnam 56. Yemen 57. Zambia 58. **Zimbabwe** Total Allocation \$3,150,000 \$1,715,000 \$4,800,000 \$2,555,000 \$1,000,000 \$750,000 \$10,600,000 \$1,500,000 \$900,000…
+- 3 Apr 2024 · [[4-936-24-002-U - ARPA Global Health COVID-19 Response|🔍 4-936-24-002-U - ARPA Global Health COVID-19 Response]] — *Audit (American Rescue Plan Act funds)* · 1 mention
+    - …\$11,400,000 \36. Libya \$4,000,000 \4. Philippines \$11,300,000 \37. Niger \$4,000,000 \5. Columbia \$11,000,000 \38. **Zimbabwe** \$4,000,000 \6. Europe & Eurasia Regional11 \$9,900,000 \39. Papua New Guinea \$3,800,000 \7. South Africa \$9,000,000…
+- 3 Apr 2024 · [[4-936-24-004-U - ARPA COVID-19 Rapid Response Commodities|🔍 4-936-24-004-U - ARPA COVID-19 Rapid Response Commodities]] — *Audit (American Rescue Plan Act funds)* · 1 mention
+    - …Africa–including Botswana, Eswatini, Lesotho, Madagascar, Malawi, Mozambique, Namibia, South Africa, Zambia, and **Zimbabwe**–to strengthen oxygen systems, improve testing, train health care workers, hire additional staff, improve case…
+- 3 Apr 2024 · [[4-936-24-005-U - ARPA Funds for PEPFAR|🔍 4-936-24-005-U - ARPA Funds for PEPFAR]] — *Audit (American Rescue Plan Act funds)* · 5 mentions
+    - …overseas Mission locations in the following six countries: Cote D’Ivoire, Kenya, Nigeria, South Africa, Tanzania, and **Zimbabwe**. Our audit objectives were to describe the amount of, and basis for, ARPA allocations by country and the associated…
+- 29 May 2024 · [[3-000-24-002-U - COVID-19 Costs Incurred by International Medical Corps|🔍 3-000-24-002-U - COVID-19 Costs Incurred by International Medical Corps]] — *Audit (incurred costs)* · 2 mentions
+    - …relief to those struck by conflict, disaster, and disease in a number of countries, including Gaza, Sudan, Syria, **Zimbabwe**, Democratic Republic of the Congo, Iraq, Libya, Ukraine, Somalia, Nigeria, Ethiopia, and Central African Republic.…
+- 13 Jun 2024 · [[3-000-24-004-U - COVID-19 Costs Incurred by FHI 360|🔍 3-000-24-004-U - COVID-19 Costs Incurred by FHI 360]] — *Audit (incurred costs)* · 2 mentions
+    - …education, and services. It operates in a number of countries, including Jordan, Cambodia, Papua New Guinea, Malawi, **Zimbabwe**, Dominican Republic of the Congo, Mozambique, and Jamaica. FHI uses data-driven strategies and implementation…
+- 5 Jul 2024 · [[3-000-24-006-U - COVID-19 Costs Incurred by CARE USA|🔍 3-000-24-006-U - COVID-19 Costs Incurred by CARE USA]] — *Audit (incurred costs)* · 2 mentions
+    - …and employs approximately 8,000 employees globally in a number of countries including Yemen, Guatemala, Syria, **Zimbabwe**, Mozambique, Ethiopia, Cameroon and more. For Fiscal Year (FY) 2022, CARE had annual revenue of \$889 million,…
+- 5 Jul 2024 · [[3-000-24-007-U - COVID-19 Costs Incurred by Catholic Relief Services|🔍 3-000-24-007-U - COVID-19 Costs Incurred by Catholic Relief Services]] — *Audit (incurred costs)* · 1 mention
+    - …Guatemala, Haiti, Honduras, Italy, Gaza, Liberia, Micronesia, Nigeria, Philippines, South Sudan, Sierra Leone, and **Zimbabwe**. A-1 **— Page 29 —** Office of Inspector General United States Agency of International Development Catholic Relief…
+- 5 Jul 2024 · [[3-000-24-010-U - COVID-19 Costs Incurred by Save the Children|🔍 3-000-24-010-U - COVID-19 Costs Incurred by Save the Children]] — *Audit (incurred costs)* · 1 mention
+    - …Bangladesh, Niger, Cambodia, Ethiopia, South Sudan, Guatemala, Kenya, Democratic Republic of the Congo, Sudan, **Zimbabwe**, Mozambique, Peru, Nicaragua, Yemen, Somalia, El Salvador, Haiti, Honduras, Bangladesh, and Afghanistan. Limitation:…
+- 31 Jul 2024 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2024|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2024]] — *Lead Inspector General quarterly report to Congress* · 2 mentions
+    - …request for information, 6/21/2024. \553. OCHA, “Today’s Top News: Occupied Palestinian Territory, Haiti, Chad, **Zimbabwe**, Kuwait, Syria,” 5/10/2024; USAID BHA, response to USAID OIG request for information, 6/21/2024. 554. USAID BHA,…
 - 17 Sep 2026 · [[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards|🔍 8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]] — *Information brief* · 2 mentions
     - …Excellence. It ended the awards for Armenia, the Dominican Republic, El Salvador, Georgia, Nepal, the Philippines and **Zimbabwe** after the January 2025 foreign-assistance pause. \#\# Considerations for the State Department - Address open G2G…
 

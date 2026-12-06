@@ -5,7 +5,8 @@ category: "USAID unit"
 document_count: 3
 first_seen: "2022-05-11"
 last_seen: "2025-01-03"
-tags: ["organization", "usaid-unit"]
+tags: ["organization", "usaid-unit", "oig/9-598-21-001-p", "oig/9-266-21-003-p"]
+oig_reports: ["[[9-598-21-001-P - El Salvador Crime and Violence Prevention]]", "[[9-266-21-003-P - Iraq Humanitarian Transition Planning and Third-Party Monitoring]]"]
 compiled: "2026-11-27"
 ---
 
@@ -59,3 +60,8 @@ compiled: "2026-11-27"
 - [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (1)
 - [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]] (1)
 - [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (1)
+
+## OIG reports
+
+- 30 Nov 2020 · [[9-598-21-001-P - El Salvador Crime and Violence Prevention|🔍 9-598-21-001-P - El Salvador Crime and Violence Prevention]] — Audit
+- 19 Feb 2021 · [[9-266-21-003-P - Iraq Humanitarian Transition Planning and Third-Party Monitoring|🔍 9-266-21-003-P - Iraq Humanitarian Transition Planning and Third-Party Monitoring]] — Audit

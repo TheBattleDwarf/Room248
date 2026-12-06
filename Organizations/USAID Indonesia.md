@@ -5,7 +5,8 @@ category: "USAID unit"
 document_count: 4
 first_seen: "2022-02-17"
 last_seen: "2024-10-23"
-tags: ["organization", "usaid-unit"]
+tags: ["organization", "usaid-unit", "oig/5-000-24-002-p"]
+oig_reports: ["[[5-000-24-002-P - Climate Strategy Information Quality]]"]
 line_items: ["[[Line Item - USAID contribution to We Think Digital Indonesia (USD 250k) - Indonesia]]"]
 compiled: "2026-11-27"
 ---
@@ -56,6 +57,10 @@ compiled: "2026-11-27"
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
 - [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (1)
 - [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]] (1)
+
+## OIG reports
+
+- 17 Jul 2024 · [[5-000-24-002-P - Climate Strategy Information Quality|🔍 5-000-24-002-P - Climate Strategy Information Quality]] — Audit
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

@@ -6,8 +6,9 @@ role: ""
 document_count: 1
 first_seen: "2023-03"
 last_seen: "2023-03"
-tags: ["person", "map/black-rock", "map/china-entrepreneur-club", "map/solarwinds", "reports/cec-brochure", "reports/silver-lake", "reports/cec-report", "reports/biden-cec"]
+tags: ["person", "map/black-rock", "map/china-entrepreneur-club", "map/solarwinds", "reports/cec-brochure", "reports/silver-lake", "reports/cec-report", "reports/biden-cec", "oig/lig-operation-freedom-s-sentinel-afghanistan-apr-jun-2021", "oig/lig-operation-freedom-s-sentinel-afghanistan-jul-sep-2021", "oig/lig-operation-freedom-s-sentinel-and-enduring-sentinel-afghanistan-oct-dec-2021", "oig/lig-operation-enduring-sentinel-afghanistan-jul-sep-2022", "oig/sig-operation-atlantic-resolve-ukraine-apr-jun-2024"]
 reports: ["[[China Entrepreneur Club Member Brochure]]", "[[SILVER LAKE Outline (Solar Winds Map Export)]]", "[[Report 291220 - China Entrepreneur Club]]", "[[T-REP 001-301220 - Biden Family and China Entrepreneur Club Ties]]"]
+oig_reports: ["[[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Apr-Jun 2021]]", "[[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Jul-Sep 2021]]", "[[Lead IG Report - Operation Freedom's Sentinel and Enduring Sentinel (Afghanistan), Oct-Dec 2021]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jul-Sep 2022]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]"]
 usaid_notes: ["[[USAID - A Meta History (Dec 2026)]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[Black Rock]]", "[[China Entrepreneur Club AKA China Inc]]", "[[Solar Winds]]"]
@@ -48,6 +49,14 @@ mind_maps: ["[[Black Rock]]", "[[China Entrepreneur Club AKA China Inc]]", "[[So
 - Dec 2020 · [[SILVER LAKE Outline (Solar Winds Map Export)|📑 SILVER LAKE Outline (Solar Winds Map Export)]] — Mind map outline (PDF export)
 - 29 Dec 2020 · [[Report 291220 - China Entrepreneur Club|📑 Report 291220 - China Entrepreneur Club]] — Threat report
 - 30 Dec 2020 · [[T-REP 001-301220 - Biden Family and China Entrepreneur Club Ties|📑 T-REP 001-301220 - Biden Family and China Entrepreneur Club Ties]] — Threat report (T-REP)
+
+## OIG reports
+
+- 17 Aug 2021 · [[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Apr-Jun 2021|🔍 Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Apr-Jun 2021]] — Lead Inspector General quarterly report to Congress
+- 16 Nov 2021 · [[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Jul-Sep 2021|🔍 Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Jul-Sep 2021]] — Lead Inspector General quarterly report to Congress
+- 11 Feb 2022 · [[Lead IG Report - Operation Freedom's Sentinel and Enduring Sentinel (Afghanistan), Oct-Dec 2021|🔍 Lead IG Report - Operation Freedom's Sentinel and Enduring Sentinel (Afghanistan), Oct-Dec 2021]] — Lead Inspector General quarterly report to Congress
+- 14 Nov 2022 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jul-Sep 2022|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jul-Sep 2022]] — Lead Inspector General quarterly report to Congress
+- 15 Aug 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]] — Special Inspector General quarterly report to Congress
 
 ## USAID group
 Notes in the 🏛️ USAID group that concern Joe Biden.

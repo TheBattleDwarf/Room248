@@ -3,18 +3,18 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Latin America & Caribbean"
 document_count: 25
-subject_count: 26
-mention_count: 14
-mentioned_in: ["[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[Email - Re- Summit of Americas (Meta Meeting Request)]]", "[[Email - Follow Up Qs (YouTube Creative Cohorts, Aug 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Concept Note - Disinformation Pilot Campaigns (Mar 2023)]]", "[[Email - Meta Invitations around Cities Summit of the Americas (LAC)]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[Info Memo Draft - Digital Democracy Update (Jun 2023)]]", "[[Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023)]]", "[[NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)]]", "[[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]]", "[[IIR Primer Section - Gender Equity and Inclusion (Gendered Disinformation)]]", "[[Draft Outline - IIR Field Guidance (Pre-Decisional)]]", "[[Email - Re- TPP Response (No Further Meta Engagement, May 2024)]]"]
-tags: ["country", "latin-america-caribbean", "oig/doj-ms13-arrest"]
-oig_reports: ["[[DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023]]"]
+subject_count: 29
+mention_count: 29
+mentioned_in: ["[[4-936-20-001-P - Health Systems Strengthening Guidance and Tracking]]", "[[9-598-21-001-P - El Salvador Crime and Violence Prevention]]", "[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[A-000-22-005-C - Information Security Program (FISMA), FY 2021]]", "[[8-000-22-001-P - Water, Sanitation and Hygiene (WASH) High-Priority Countries]]", "[[Email - Re- Summit of Americas (Meta Meeting Request)]]", "[[Email - Follow Up Qs (YouTube Creative Cohorts, Aug 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Concept Note - Disinformation Pilot Campaigns (Mar 2023)]]", "[[Email - Meta Invitations around Cities Summit of the Americas (LAC)]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[Info Memo Draft - Digital Democracy Update (Jun 2023)]]", "[[Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023)]]", "[[NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)]]", "[[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]]", "[[IIR Primer Section - Gender Equity and Inclusion (Gendered Disinformation)]]", "[[Draft Outline - IIR Field Guidance (Pre-Decisional)]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[Email - Re- TPP Response (No Further Meta Engagement, May 2024)]]", "[[9-000-24-004-P - Pre-Award Risk Management of Local Entities in Latin America]]", "[[3-000-24-006-U - COVID-19 Costs Incurred by CARE USA]]", "[[3-000-24-007-U - COVID-19 Costs Incurred by Catholic Relief Services]]", "[[3-000-24-010-U - COVID-19 Costs Incurred by Save the Children]]", "[[3-000-24-005-U - COVID-19 Costs Incurred by World Vision]]", "[[A-000-24-005-C - Information Security Program (FISMA), FY 2024]]"]
+tags: ["country", "latin-america-caribbean", "oig/9-000-21-008-p", "oig/9-000-23-001-p", "oig/doj-ms13-arrest", "oig/9-000-24-001-p"]
+oig_reports: ["[[9-000-21-008-P - Branding and Marking Policies and Waivers]]", "[[9-000-23-001-P - Northern Central America Humanitarian Response and Sanctioned Groups]]", "[[DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023]]", "[[9-000-24-001-P - Democratic Backsliding in Latin America and the Caribbean]]"]
 line_items: ["[[Line Item - CREDIBLE – Voces de la Juventud (USD 5M) - Guatemala, Peru and Dominican Republic]]", "[[Line Item - Private-sector commitments for Central America (USD 1 billion) - Central America]]", "[[Line Item - Northern Triangle assistance, FY 2013–2018 (about USD 2.4 billion) - Northern Triangle]]"]
 compiled: "2026-11-27"
 ---
 
 # 🟢 Guatemala
 
-> Latin America & Caribbean. Subject of 26 notes; mentioned in 14 others.
+> Latin America & Caribbean. Subject of 29 notes; mentioned in 29 others.
 
 ## Subject of
 Notes that are about Guatemala: tagged with it when they were compiled, or named in the title.
@@ -47,9 +47,12 @@ Notes that are about Guatemala: tagged with it when they were compiled, or named
 - 9 Apr 2024 · [[Readout - DAA Guilarte Meeting with Meta (Apr 2024)|🟠 Readout - DAA Guilarte Meeting with Meta (Apr 2024)]] — *Meeting notes*
 - [[Asks for Meta from USAID-Guatemala DGO and MO|🟠 Asks for Meta from USAID-Guatemala DGO and MO]] — *Talking points*
 
-**OIG reports (1)**
+**OIG reports (4)**
 
+- 23 Jul 2021 · [[9-000-21-008-P - Branding and Marking Policies and Waivers|🔍 9-000-21-008-P - Branding and Marking Policies and Waivers]] — *Audit*
+- 22 May 2023 · [[9-000-23-001-P - Northern Central America Humanitarian Response and Sanctioned Groups|🔍 9-000-23-001-P - Northern Central America Humanitarian Response and Sanctioned Groups]] — *Audit*
 - 15 Nov 2023 · [[DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023|🔍 DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023]] — *DOJ press release (arrest)*
+- 23 Jan 2024 · [[9-000-24-001-P - Democratic Backsliding in Latin America and the Caribbean|🔍 9-000-24-001-P - Democratic Backsliding in Latin America and the Caribbean]] — *Audit*
 
 ## Mentioned in
 Notes that name Guatemala in their text but are not about it. Each quotes the first mention.
@@ -84,6 +87,39 @@ Notes that name Guatemala in their text but are not about it. Each quotes the fi
     - …effort to support indigenous groups in “overthrowing” his government, and indicated he would tell USAID to leave **Guatemala**. In response, USAID successfully mounted a coordinated 10-day strategic communication campaign highlighting USAID’s…
 - 3 May 2024 · [[Email - Re- TPP Response (No Further Meta Engagement, May 2024)|🟠 Email - Re: TPP Response (No Further Meta Engagement, May 2024)]] — *Email thread* · 1 mention
     - …improving and adding new organizations. Best, Sandy Argentina Brazil Chile Colombia Costa Rica Dominican Republic **Guatemala** Haiti Jamaica Honduras **— Page 3 —** Mexico Nicaragua Paraguay Peru Venezuela -Democracy, Human Rights and Governance…
+
+**OIG reports (15)**
+
+- 21 Oct 2019 · [[4-936-20-001-P - Health Systems Strengthening Guidance and Tracking|🔍 4-936-20-001-P - Health Systems Strengthening Guidance and Tracking]] — *Audit* · 2 mentions
+    - …activities carried out by the USAID missions in Bangladesh, Democratic Republic of the Congo, Ethiopia, Ghana, **Guatemala**, Haiti, Jordan, Kenya, Liberia, Nigeria, and Tanzania. Office of Inspector General, U.S. Agency for International…
+- 30 Nov 2020 · [[9-598-21-001-P - El Salvador Crime and Violence Prevention|🔍 9-598-21-001-P - El Salvador Crime and Violence Prevention]] — *Audit* · 3 mentions
+    - …documents. In 2008, the United States began allocating funds to Central American countries including El Salvador, **Guatemala**, Honduras, and Nicaragua to combat organized crime and narcotrafficking through the Merida Initiative. This initiative…
+- 24 Feb 2021 · [[4-936-21-002-P - COVID-19 Ventilator Donations|🔍 4-936-21-002-P - COVID-19 Ventilator Donations]] — *Audit* · 2 mentions
+    - …The 12 countries proposed by the Bureau for Global Health that received ventilators were DRC, Ethiopia, Ghana, **Guatemala**, Haiti, Kenya, Mozambique, Nigeria, Papua New Guinea, Rwanda, South Africa, and Zimbabwe. Office of Inspector…
+- 21 May 2021 · [[9-000-21-007-P - Program Monitoring During COVID-19|🔍 9-000-21-007-P - Program Monitoring During COVID-19]] — *Audit* · 1 mention
+    - …Faso Burma Burundi Central Asia Regional Democratic Republic of Congo Djibouti Dominican Republic Egypt Ghana **Guatemala** Haiti Honduras Iraq Kenya East Africa Kyrgyz Republic Liberia Malawi Mali Mauritania Morocco Mozambique Namibia…
+- 7 Dec 2021 · [[A-000-22-005-C - Information Security Program (FISMA), FY 2021|🔍 A-000-22-005-C - Information Security Program (FISMA), FY 2021]] — *Audit (FISMA)* · 2 mentions
+    - …in two of our samples: Bangladesh, Ghana, Haiti, Kenya, Madagascar, Mozambique, Nicaragua, Nigeria, Republic of **Guatemala**, Rwanda, Senegal, Sri Lanka, South Africa, Thailand, and Uganda. Fieldwork was conducted from April 9, 2021, to…
+- 3 Jan 2022 · [[8-000-22-001-P - Water, Sanitation and Hygiene (WASH) High-Priority Countries|🔍 8-000-22-001-P - Water, Sanitation and Hygiene (WASH) High-Priority Countries]] — *Audit* · 1 mention
+    - …13 —** Country FY 2016 FY 2017 FY 2018 FY 2019 Botswana ✕ ✕ ✕ ✕ Dominican Republic ✓ ✓ ✕ Egypt ✕ Eswatini ✕ ✕ **Guatemala** ✕ ✓ ✕ Jordan ✓ ✓ ✕ ✕ Lebanon ✓ ✓ ✓ ✓ Malawi ✓ ✕ Peru ✕ The Philippines ✓ ✕ ✕ ✓ Rwanda ✕ ✕ Senegal ✓ ✕ ✕ ✓ South…
+- 3 Apr 2024 · [[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness|🔍 4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]] — *Audit (American Rescue Plan Act funds)* · 1 mention
+    - …\$7,300,000 \17. El Salvador \$200,000 \18. Eswatini \$2,500,000 \19. Ethiopia \$2,850,000 \20. Ghana \$11,200,000 \21. **Guatemala** \$500,000 \22. Guinea \$4,000,000 \23. Haiti \$5,260,000 \24. Honduras \$500,000 \25. Indonesia \$600,000 \26. Kenya…
+- 3 Apr 2024 · [[4-936-24-002-U - ARPA Global Health COVID-19 Response|🔍 4-936-24-002-U - ARPA Global Health COVID-19 Response]] — *Audit (American Rescue Plan Act funds)* · 1 mention
+    - …Iraq \$3,000,000 \20. Egypt \$5,050,000 \53. Kenya \$3,000,000 \21. Ecuador \$5,000,000 \54. Namibia \$3,000,000 \22. **Guatemala** \$5,000,000 \55. Sudan \$3,000,000 \23. Mali \$5,000,000 \56. Cameroon \$2,900,000 \24. Nigeria \$5,000,000 \57. Kyrgyz…
+- 3 Apr 2024 · [[4-936-24-005-U - ARPA Funds for PEPFAR|🔍 4-936-24-005-U - ARPA Funds for PEPFAR]] — *Audit (American Rescue Plan Act funds)* · 1 mention
+    - …Burundi Cambodia Cameroon Cote d'Ivoire Democratic Republic of the Congo Dominican Republic Eswatini Ethiopia Ghana **Guatemala** Haiti India Indonesia Jamaica Kazakhstan Kenya Kyrgyzstan Laos Lesotho US Agency for International Development…
+- 30 May 2024 · [[9-000-24-004-P - Pre-Award Risk Management of Local Entities in Latin America|🔍 9-000-24-004-P - Pre-Award Risk Management of Local Entities in Latin America]] — *Audit* · 1 mention
+    - …Government (GAO-14-704G), September 2014. 35 The nine countries were Colombia, Dominican Republic, El Salvador, **Guatemala**, Haiti, Jamaica, Mexico, Paraguay, and Peru. USAID Office of Inspector General 16 **— Page 20 —** To answer the…
+- 5 Jul 2024 · [[3-000-24-006-U - COVID-19 Costs Incurred by CARE USA|🔍 3-000-24-006-U - COVID-19 Costs Incurred by CARE USA]] — *Audit (incurred costs)* · 2 mentions
+    - …Atlanta, Georgia and employs approximately 8,000 employees globally in a number of countries including Yemen, **Guatemala**, Syria, Zimbabwe, Mozambique, Ethiopia, Cameroon and more. For Fiscal Year (FY) 2022, CARE had annual revenue…
+- 5 Jul 2024 · [[3-000-24-007-U - COVID-19 Costs Incurred by Catholic Relief Services|🔍 3-000-24-007-U - COVID-19 Costs Incurred by Catholic Relief Services]] — *Audit (incurred costs)* · 2 mentions
+    - …emergencies by working with local organizations around the world in places such as Cameroon, El Salvador, Ethiopia, **Guatemala**, Sudan, South Sudan, and Italy. During the emergency, CRS-USCCB aids the survivors, and after the emergency is…
+- 5 Jul 2024 · [[3-000-24-010-U - COVID-19 Costs Incurred by Save the Children|🔍 3-000-24-010-U - COVID-19 Costs Incurred by Save the Children]] — *Audit (incurred costs)* · 1 mention
+    - …locations had transactions that were included in our samples: Bangladesh, Niger, Cambodia, Ethiopia, South Sudan, **Guatemala**, Kenya, Democratic Republic of the Congo, Sudan, Zimbabwe, Mozambique, Peru, Nicaragua, Yemen, Somalia, El Salvador,…
+- 10 Jul 2024 · [[3-000-24-005-U - COVID-19 Costs Incurred by World Vision|🔍 3-000-24-005-U - COVID-19 Costs Incurred by World Vision]] — *Audit (incurred costs)* · 1 mention
+    - …addition, the following World Vision overseas locations had transactions that were included in our samples: Kenya, **Guatemala**, El Salvador, Brazil, South Sudan, Syria, Democratic Republic of the Congo, Afghanistan, Mozambique, Ecuador,…
+- 19 Sep 2024 · [[A-000-24-005-C - Information Security Program (FISMA), FY 2024|🔍 A-000-24-005-C - Information Security Program (FISMA), FY 2024]] — *Audit (FISMA)* · 1 mention
+    - …Washington, DC. In addition, the following overseas missions were included in our samples: Afghanistan, Ukraine, **Guatemala**, Germany, Central Asia, Kosovo, Honduras, and the Democratic Republic of the Congo. Our vulnerability scans covered…
 
 ## Organizations
 - [[Meta|🔵 Meta]] (19)

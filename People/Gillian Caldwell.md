@@ -6,7 +6,8 @@ role: ""
 document_count: 1
 first_seen: "2022-07-22"
 last_seen: "2022-07-22"
-tags: ["person"]
+tags: ["person", "oig/5-000-24-002-p"]
+oig_reports: ["[[5-000-24-002-P - Climate Strategy Information Quality]]"]
 compiled: "2026-11-27"
 ---
 
@@ -34,3 +35,7 @@ compiled: "2026-11-27"
 
 ## Topics
 - [[Digital Democracy|🟣 Digital Democracy]] (1)
+
+## OIG reports
+
+- 17 Jul 2024 · [[5-000-24-002-P - Climate Strategy Information Quality|🔍 5-000-24-002-P - Climate Strategy Information Quality]] — Audit

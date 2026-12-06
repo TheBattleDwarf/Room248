@@ -6,8 +6,9 @@ role: "U.S. Ambassador to Tunisia."
 document_count: 1
 first_seen: "2023-05"
 last_seen: "2023-05"
-tags: ["person", "state-department"]
+tags: ["person", "state-department", "oig/lig-operation-inherent-resolve-iraq-and-syria-oct-dec-2019", "oig/lig-operation-freedom-s-sentinel-afghanistan-oct-dec-2019", "oig/lig-operation-inherent-resolve-iraq-and-syria-jul-sep-2020", "oig/lig-operation-inherent-resolve-iraq-and-syria-apr-jun-2021"]
 batch: 2
+oig_reports: ["[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]]", "[[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Oct-Dec 2019]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2020]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2021]]"]
 compiled: "2026-12-03"
 ---
 
@@ -47,3 +48,10 @@ compiled: "2026-12-03"
 - [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (1)
 - [[Democratic Backsliding & Authoritarianism|🟣 Democratic Backsliding & Authoritarianism]] (1)
 - [[Interagency Coordination|🟣 Interagency Coordination]] (1)
+
+## OIG reports
+
+- 3 Feb 2020 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]] — Lead Inspector General quarterly report to Congress
+- 14 Feb 2020 · [[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Oct-Dec 2019|🔍 Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Oct-Dec 2019]] — Lead Inspector General quarterly report to Congress
+- 30 Oct 2020 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2020|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2020]] — Lead Inspector General quarterly report to Congress
+- 30 Jul 2021 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2021|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2021]] — Lead Inspector General quarterly report to Congress

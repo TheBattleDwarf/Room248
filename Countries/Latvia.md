@@ -4,8 +4,8 @@ type: "country"
 region: "Europe & Eurasia"
 document_count: 0
 subject_count: 0
-mention_count: 5
-mentioned_in: ["[[GDI Presentation by Daniel Rogers to USAID]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Belarusian Independent Media and BigTech - Briefing Paper (Jan 2024)]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
+mention_count: 10
+mentioned_in: ["[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[GDI Presentation by Daniel Rogers to USAID]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2024]]", "[[Belarusian Independent Media and BigTech - Briefing Paper (Jan 2024)]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2025]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
 tags: ["country", "europe-eurasia"]
 added: "2026-12-04"
 compiled: "2026-12-04"
@@ -13,7 +13,7 @@ compiled: "2026-12-04"
 
 # 🟢 Latvia
 
-> Europe & Eurasia. Subject of 0 notes; mentioned in 5 others.
+> Europe & Eurasia. Subject of 0 notes; mentioned in 10 others.
 
 ## Subject of
 Notes that are about Latvia: tagged with it when they were compiled, or named in the title.
@@ -32,8 +32,18 @@ Notes that name Latvia in their text but are not about it. Each quotes the first
 - Jan 2024 · [[Belarusian Independent Media and BigTech - Briefing Paper (Jan 2024)|🟠 Belarusian Independent Media and BigTech - Briefing Paper (Jan 2024)]] — *Report* · 2 mentions
     - …various locations, including Poland, Lithuania, Georgia, Ukraine, Germany, UK, Italy, Slovenia, Spain, Portugal, **Latvia**, and the U.S., with Poland and Lithuania being popular legal bases within the EU. Many Belarusian media outlets…
 
-**OIG reports (2)**
+**OIG reports (7)**
 
+- 1 Oct 2020 · [[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021|🔍 Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]] — *Comprehensive oversight plan* · 1 mention
+    - …Czech Republic Denmark 160 91 108 Estonia 45 Finland 65 Georgia 860 Germany 1,300 Greece 11 Hungary 89 Iceland 3 **Latvia** 40 Lithuania 25 Luxembourg 2 Mongolia 233 Montenegro 32 Netherlands 160 New Zealand 9 North Macedonia 42 Norway…
+- 8 Nov 2021 · [[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022|🔍 Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]] — *Comprehensive oversight plan* · 1 mention
+    - …Cyprus Czech Republic Denmark Estonia Finland France Georgia Germany Greece Hungary Iceland Ireland Italy Kosovo **Latvia** Lithuania Luxembourg Republic of North Macedonia Moldova Montenegro Netherlands Norway Poland Source: The Global…
+- 26 Oct 2023 · [[Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2024|🔍 Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2024]] — *Joint strategic oversight plan* · 1 mention
+    - …OVERSIGHT PLAN A UC.Sa.pAtriomnytSko. (ldSioeurrpcerepphaoretos)for takeoff aboard a UH-60 Black Hawk at Camp Adazi, **Latvia**. (U.S. Army photo) CONTENTS 3 Introduction 6 FY 2024 Joint Strategic Oversight Plan for Operation Atlantic Resolve…
+- 15 Aug 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]] — *Special Inspector General quarterly report to Congress* · 14 mentions
+    - …still poses a cyber and indirect actions threat inside these NATO countries, including Bulgaria, Estonia, Hungary, **Latvia**, Lithuania, Romania, and Slovakia, and retains the capability to conduct long-range strikes against their critical…
+- 1 Oct 2024 · [[Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2025|🔍 Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2025]] — *Joint strategic oversight plan* · 6 mentions
+    - …war in Ukraine. In FY 2025, State OIG will conduct inspections of the U.S. embassies in Moscow, Russia; Riga, **Latvia**; and Ankara and constituent posts, Türkiye. During these inspections, State OIG will assess each post’s executive…
 - 31 Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — *Special Inspector General quarterly report to Congress* · 2 mentions
     - …Slovenia 50,000,000.00 Luxembourg 31,298,949.63 Lithuania 30,765,337.00 Croatia 17,649,000.00 Estonia 11,640,000.00 **Latvia** 8,374,900.00 Iceland 6,671,719.44 North Macedonia 1,000,000.00 Undisclosed 1,170,000.00 TOTAL \$4,151,515,848.52…
 - 30 Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — *Special Inspector General quarterly report to Congress* · 12 mentions

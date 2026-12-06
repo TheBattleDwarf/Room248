@@ -5,8 +5,9 @@ category: "Other"
 document_count: 2
 first_seen: "2024"
 last_seen: "2024-03-19"
-tags: ["organization", "other"]
+tags: ["organization", "other", "oig/5-391-20-001-p"]
 batch: 2
+oig_reports: ["[[5-391-20-001-P - Pakistan Education Program Oversight]]"]
 compiled: "2026-12-03"
 ---
 
@@ -44,3 +45,7 @@ compiled: "2026-12-03"
 - [[Summit for Democracy|🟣 Summit for Democracy]] (1)
 - [[Election Integrity|🟣 Election Integrity]] (1)
 - [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (1)
+
+## OIG reports
+
+- 22 Jul 2020 · [[5-391-20-001-P - Pakistan Education Program Oversight|🔍 5-391-20-001-P - Pakistan Education Program Oversight]] — Audit

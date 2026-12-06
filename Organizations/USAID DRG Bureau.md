@@ -5,7 +5,8 @@ category: "USAID unit"
 document_count: 32
 first_seen: "2023"
 last_seen: "2024-12-13"
-tags: ["organization", "usaid-unit"]
+tags: ["organization", "usaid-unit", "oig/8-000-20-001-p", "oig/5-000-23-001-p", "oig/9-000-24-001-p"]
+oig_reports: ["[[8-000-20-001-P - Democracy, Human Rights and Governance Programs]]", "[[5-000-23-001-P - Counter-Trafficking in Persons in Asia]]", "[[9-000-24-001-P - Democratic Backsliding in Latin America and the Caribbean]]"]
 line_items: ["[[Line Item - Advancing Digital Democracy five-year mechanism (USD 165 million) - Global]]", "[[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions]]", "[[Line Item - Counter PRC Influence Fund support for Zambia telecommunications (USD 6 million) - Zambia]]", "[[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global]]"]
 compiled: "2026-11-27"
 ---
@@ -106,6 +107,12 @@ compiled: "2026-11-27"
 - [[Disinformation Primer|🟣 Disinformation Primer]] (4)
 - [[Staff & Partner Security|🟣 Staff & Partner Security]] (3)
 - [[Independent Media|🟣 Independent Media]] (3)
+
+## OIG reports
+
+- 26 Nov 2019 · [[8-000-20-001-P - Democracy, Human Rights and Governance Programs|🔍 8-000-20-001-P - Democracy, Human Rights and Governance Programs]] — Audit
+- 11 Sep 2023 · [[5-000-23-001-P - Counter-Trafficking in Persons in Asia|🔍 5-000-23-001-P - Counter-Trafficking in Persons in Asia]] — Audit
+- 23 Jan 2024 · [[9-000-24-001-P - Democratic Backsliding in Latin America and the Caribbean|🔍 9-000-24-001-P - Democratic Backsliding in Latin America and the Caribbean]] — Audit
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

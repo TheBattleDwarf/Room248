@@ -4,8 +4,8 @@ type: "country"
 region: "Asia"
 document_count: 15
 subject_count: 15
-mention_count: 15
-mentioned_in: ["[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Information Integrity and Resilience OKRs (Jan 2023)]]", "[[Concept Note - Disinformation Pilot Campaigns (Mar 2023)]]", "[[Briefer - AA Schiffer at Internal Webinar on Disinformation as Foreign Malign Influence in E&E and Asia (Mar 2023)]]", "[[Notes - IRC Senior Leadership Meeting (May 2023)]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[Info Memo Draft - Digital Democracy Update (Jun 2023)]]", "[[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]]", "[[Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023)]]", "[[BCL - Vera Zakem Meeting with GEC Special Envoy Jamie Rubin (Sep 2023)]]", "[[Talking Points - Agency Information Integrity and Resilience OKRs Session (Sep 2023)]]", "[[Talking Points - Vera Zakem at the Policy Advisory Council on IIR Position Paper]]", "[[Briefer - Administrator Power Remarks at IRC Senior-Level Meeting (Final, Jul 2024)]]", "[[Briefer - Administrator Power at IRC Senior-Level Meeting and IIR Guidance Launch (Jul 2024)]]", "[[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]]"]
+mention_count: 18
+mentioned_in: ["[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Information Integrity and Resilience OKRs (Jan 2023)]]", "[[Concept Note - Disinformation Pilot Campaigns (Mar 2023)]]", "[[Briefer - AA Schiffer at Internal Webinar on Disinformation as Foreign Malign Influence in E&E and Asia (Mar 2023)]]", "[[Notes - IRC Senior Leadership Meeting (May 2023)]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[Info Memo Draft - Digital Democracy Update (Jun 2023)]]", "[[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]]", "[[Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023)]]", "[[BCL - Vera Zakem Meeting with GEC Special Envoy Jamie Rubin (Sep 2023)]]", "[[Talking Points - Agency Information Integrity and Resilience OKRs Session (Sep 2023)]]", "[[Talking Points - Vera Zakem at the Policy Advisory Council on IIR Position Paper]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2023]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[3-000-24-005-U - COVID-19 Costs Incurred by World Vision]]", "[[Briefer - Administrator Power Remarks at IRC Senior-Level Meeting (Final, Jul 2024)]]", "[[Briefer - Administrator Power at IRC Senior-Level Meeting and IIR Guidance Launch (Jul 2024)]]", "[[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]]"]
 tags: ["country", "asia"]
 batch: 2
 line_items: ["[[Line Item - Next-phase reputation campaigns, per-country allocation (up to USD 80,000 per country) - Nepal, Serbia and Solomon Islands]]", "[[Line Item - IRC strategic communications campaigns, front-office total (USD 299,000) - Kenya, Serbia, Nepal and Solomon Islands]]", "[[Line Item - Solomon Islands strategic communications campaign (USD 83,000) - Solomon Islands]]"]
@@ -14,7 +14,7 @@ compiled: "2026-12-03"
 
 # 🟢 Solomon Islands
 
-> Asia. Subject of 15 notes; mentioned in 15 others.
+> Asia. Subject of 15 notes; mentioned in 18 others.
 
 ## Subject of
 Notes that are about Solomon Islands: tagged with it when they were compiled, or named in the title.
@@ -72,6 +72,15 @@ Notes that name Solomon Islands in their text but are not about it. Each quotes 
     - …successful strategic communications campaigns in Kenya and Serbia — and with ongoing campaigns in Nepal and the **Solomon Islands** — to elevating USAID’s leadership on this topic at the NSC and the interagency … From working to develop mechanisms…
 - 22 Nov 2024 · [[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID|🟠 FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]] — *Talking points* · 7 mentions
     - …food security campaign to address this info manipulation. **— Page 4 —** Asia “Is US Plotting Electoral Coup in **Solomon Islands**?” Sputnik (April 9, 2024). The story: Russian state-backed outlet Sputnik published an “investigation” into USAID’s…
+
+**OIG reports (3)**
+
+- 8 Nov 2023 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2023|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2023]] — *Lead Inspector General quarterly report to Congress* · 2 mentions
+    - …Crisis,” 9/17/2023; Saudi Gazette, “Saudi FM Meets with UN Special Envoy for Syria,” 9/18/2023; Muscat Daily, “Oman, **Solomon Islands** Establish Diplomatic Ties,” 9/20/2023; Kingdom of Bahrain Ministry of Foreign Affairs—News, “Foreign Minister…
+- 3 Apr 2024 · [[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness|🔍 4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]] — *Audit (American Rescue Plan Act funds)* · 1 mention
+    - …selected implementing partner to initiate the activities. 7 Pacific Islands included Fiji, Kiribati, Micronesia, **Solomon Islands**, Tonga, and Vanuatu (assistance may include other countries with emerging needs, such as Marshall Islands and…
+- 10 Jul 2024 · [[3-000-24-005-U - COVID-19 Costs Incurred by World Vision|🔍 3-000-24-005-U - COVID-19 Costs Incurred by World Vision]] — *Audit (incurred costs)* · 2 mentions
+    - …number of countries, including: Brazil, South Sudan, Syria, Afghanistan, El Salvador, Brazil, Burundi, and the **Solomon Islands**. World Vision partners with children, families, and their communities to reach their full potential by tackling…
 
 ## Organizations
 - [[USAID Information Resilience Council|🔵 USAID Information Resilience Council]] (14)

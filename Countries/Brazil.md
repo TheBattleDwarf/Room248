@@ -3,16 +3,17 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Latin America & Caribbean"
 document_count: 8
-subject_count: 8
-mention_count: 29
-mentioned_in: ["[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[Presentation - Digital Threats to Civic Space]]", "[[SILVER LAKE Outline (Solar Winds Map Export)]]", "[[Concept Note - COVID-19 Vaccine Information via Facebook and WhatsApp]]", "[[Consolidated Q&A - Confirmation Hot Topics (DRG Input)]]", "[[Meta Northern Triangle Deep Dive Follow-Up]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[GDI Presentation by Daniel Rogers to USAID]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Email - Out Brief and Next Steps from Our Meeting with YouTube (July 2022)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[Email - Follow Up Qs (YouTube Creative Cohorts, Aug 2022)]]", "[[Email - Questions for Voices Panel on Closing Civic Space (Honduras, Oct 2022)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Alphabet Global Election Protection - Lessons Learned Brief (Dec 2022)]]", "[[Email - Readout, Alphabet Global Election Protection Brief]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Presentation - Information Resilience Mission Consultations Findings, Recommendations and Next Steps]]", "[[Presentation - Mission Consultation PPT (Information Resilience Findings)]]", "[[Notes - USG Meeting with YouTube on Violence and Atrocity Prevention Pilot (Apr 2023)]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]]", "[[IIR Primer Draft - Information Integrity and Resilience in Electoral Processes]]", "[[Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024)]]", "[[Email - Re- TPP Response (No Further Meta Engagement, May 2024)]]", "[[Paper - The Economics of Dis- and Misinformation (Michael Wyzan, May 2024)]]", "[[China Entrepreneur Club AKA China Inc]]", "[[Solar Winds]]"]
-tags: ["country", "latin-america-caribbean"]
+subject_count: 9
+mention_count: 36
+mentioned_in: ["[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[Presentation - Digital Threats to Civic Space]]", "[[SILVER LAKE Outline (Solar Winds Map Export)]]", "[[5-000-21-001-P - Private Sector Engagement]]", "[[Concept Note - COVID-19 Vaccine Information via Facebook and WhatsApp]]", "[[Consolidated Q&A - Confirmation Hot Topics (DRG Input)]]", "[[Meta Northern Triangle Deep Dive Follow-Up]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[GDI Presentation by Daniel Rogers to USAID]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Email - Out Brief and Next Steps from Our Meeting with YouTube (July 2022)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[Email - Follow Up Qs (YouTube Creative Cohorts, Aug 2022)]]", "[[Email - Questions for Voices Panel on Closing Civic Space (Honduras, Oct 2022)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Alphabet Global Election Protection - Lessons Learned Brief (Dec 2022)]]", "[[Email - Readout, Alphabet Global Election Protection Brief]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Presentation - Information Resilience Mission Consultations Findings, Recommendations and Next Steps]]", "[[Presentation - Mission Consultation PPT (Information Resilience Findings)]]", "[[Notes - USG Meeting with YouTube on Violence and Atrocity Prevention Pilot (Apr 2023)]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]]", "[[IIR Primer Draft - Information Integrity and Resilience in Electoral Processes]]", "[[Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024)]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[Email - Re- TPP Response (No Further Meta Engagement, May 2024)]]", "[[Paper - The Economics of Dis- and Misinformation (Michael Wyzan, May 2024)]]", "[[3-000-24-005-U - COVID-19 Costs Incurred by World Vision]]", "[[5-000-24-002-P - Climate Strategy Information Quality]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[China Entrepreneur Club AKA China Inc]]", "[[Solar Winds]]"]
+tags: ["country", "latin-america-caribbean", "oig/9-000-21-005-p"]
+oig_reports: ["[[9-000-21-005-P - Venezuela Regional Crisis Response]]"]
 compiled: "2026-11-27"
 ---
 
 # 🟢 Brazil
 
-> Latin America & Caribbean. Subject of 8 notes; mentioned in 29 others.
+> Latin America & Caribbean. Subject of 9 notes; mentioned in 36 others.
 
 ## Subject of
 Notes that are about Brazil: tagged with it when they were compiled, or named in the title.
@@ -27,6 +28,10 @@ Notes that are about Brazil: tagged with it when they were compiled, or named in
 - 25 Oct 2022 · [[Email - Escobari-Meta Follow-Up (Guatemala Event and LAC POC List)|🟠 Email - Escobari-Meta Follow-Up (Guatemala Event and LAC POC List)]] — *Contact list*
 - 25 Oct 2022 · [[Presentation - Democracy and Anti-Corruption, Backsliding and Opportunity (MD Conference 2022)|🟠 Presentation - Democracy and Anti-Corruption, Backsliding and Opportunity (MD Conference 2022)]] — *Presentation*
 - 13 Sep 2023 · [[Summary of Conclusions - CDDRO Zakem Meeting with GEC Special Envoy Rubin (Sep 2023)|🟠 Summary of Conclusions - CDDRO Zakem Meeting with GEC Special Envoy Rubin (Sep 2023)]] — *Meeting notes*
+
+**OIG reports (1)**
+
+- 16 Apr 2021 · [[9-000-21-005-P - Venezuela Regional Crisis Response|🔍 9-000-21-005-P - Venezuela Regional Crisis Response]] — *Audit*
 
 ## Mentioned in
 Notes that name Brazil in their text but are not about it. Each quotes the first mention.
@@ -85,6 +90,23 @@ Notes that name Brazil in their text but are not about it. Each quotes the first
     - …please let us know; we are continuously working on improving and adding new organizations. Best, Sandy Argentina **Brazil** Chile Colombia Costa Rica Dominican Republic Guatemala Haiti Jamaica Honduras **— Page 3 —** Mexico Nicaragua…
 - 8 May 2024 · [[Paper - The Economics of Dis- and Misinformation (Michael Wyzan, May 2024)|🟠 Paper - The Economics of Dis- and Misinformation (Michael Wyzan, May 2024)]] — *Report* · 1 mention
     - …claim in 2016 in Correio do Brasil that they were privatizing a 1.2 million square kilometer aquifer lying beneath **Brazil**, Argentina, Paraguay, and Uruguay. Ryan et al. (2020) make one of the more comprehensive and thoughtful attempts…
+
+**OIG reports (7)**
+
+- 9 Dec 2020 · [[5-000-21-001-P - Private Sector Engagement|🔍 5-000-21-001-P - Private Sector Engagement]] — *Audit* · 1 mention
+    - …partnerships that the private sector tends to focus on emerging markets in areas with large populations—such as **Brazil**, Russia, India, China, Indonesia, South Africa, and Nigeria—making it difficult to entice the private sector to…
+- 24 Feb 2021 · [[4-936-21-002-P - COVID-19 Ventilator Donations|🔍 4-936-21-002-P - COVID-19 Ventilator Donations]] — *Audit* · 1 mention
+    - …Ventilator Donations by Country Country Afghanistan Ventilators Donated 100 Bangladesh 100 Bhutan 15 Bolivia 200 **Brazil** 1000 Colombia 200 Dominican Republic 50 DRC 50 Ecuador 250 Egypt 250 El Salvador 600 Ethiopia 250 Fiji 30 Ghana…
+- 21 May 2021 · [[9-000-21-007-P - Program Monitoring During COVID-19|🔍 9-000-21-007-P - Program Monitoring During COVID-19]] — *Audit* · 1 mention
+    - …Philippines Regional Development Mission for Asia Somalia Reduced Afghanistan Armenia Bosnia-Herzegovina Botswana **Brazil** Cameroon Caucasus Colombia Cote D'Ivoire El Salvador Eastern and Southern Caribbean (Barbados) Ethiopia Guinea…
+- 3 Apr 2024 · [[4-936-24-002-U - ARPA Global Health COVID-19 Response|🔍 4-936-24-002-U - ARPA Global Health COVID-19 Response]] — *Audit (American Rescue Plan Act funds)* · 12 mentions
+    - …both remotely as well as at overseas Mission, implementer, and beneficiary locations in 16 countries: Bangladesh, **Brazil**, Dominican Republic, Eswatini, Georgia, Ghana, Indonesia, Jordan, Lesotho, Malawi, Mozambique, Philippines, Senegal,…
+- 10 Jul 2024 · [[3-000-24-005-U - COVID-19 Costs Incurred by World Vision|🔍 3-000-24-005-U - COVID-19 Costs Incurred by World Vision]] — *Audit (incurred costs)* · 4 mentions
+    - …Federal Way, Washington, is a humanitarian aid organization that operates in a number of countries, including: **Brazil**, South Sudan, Syria, Afghanistan, El Salvador, Brazil, Burundi, and the Solomon Islands. World Vision partners…
+- 17 Jul 2024 · [[5-000-24-002-P - Climate Strategy Information Quality|🔍 5-000-24-002-P - Climate Strategy Information Quality]] — *Audit* · 7 mentions
+    - …operating units,3 selected based on (1) high proportions of funding, (2) priority areas, and (3) regional diversity: **Brazil**, Central Africa (regional), India, Indonesia, Mexico, Power Africa (regional), South Africa, Southern Africa (regional),…
+- 15 Aug 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]] — *Special Inspector General quarterly report to Congress* · 1 mention
+    - …Fertilizer Challenge, which the U.S. Department of Agriculture (USDA) implements for OES, launched a new project in **Brazil**, Colombia, Pakistan, and Vietnam to help these countries with high fertilizer usage and loss, improve crop system…
 
 **Reports (1)**
 

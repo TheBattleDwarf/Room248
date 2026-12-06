@@ -4,15 +4,15 @@ type: "country"
 region: "Latin America & Caribbean"
 document_count: 5
 subject_count: 5
-mention_count: 19
-mentioned_in: ["[[Meta Northern Triangle Deep Dive Follow-Up]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[Email - Escobari-Meta Follow-Up (Guatemala Event and LAC POC List)]]", "[[Draft - USAID-Meta Engagement Reset (Categories of Asks)]]", "[[GDI Call for Country Partners - Media Market Risk Assessments]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[DRI Information Resilience Workplan and Calendar (Jun-Dec 2023)]]", "[[NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)]]", "[[Transcript - IRC Programming Committee, NORC Presentation of IIR Program Review (Aug 2023)]]", "[[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]]", "[[Draft Outline - Information Integrity and Resilience Technical Update (Disinformation Primer Update, 2024)]]", "[[IIR Primer Section - Regional Best Practices]]", "[[Briefer - DAA Guilarte Meeting with Meta (Central America)]]", "[[Readout - DAA Guilarte Meeting with Meta (Apr 2024)]]", "[[Email - Re- TPP Response (No Further Meta Engagement, May 2024)]]"]
+mention_count: 27
+mentioned_in: ["[[9-598-21-001-P - El Salvador Crime and Violence Prevention]]", "[[Meta Northern Triangle Deep Dive Follow-Up]]", "[[A-000-21-004-C - Information Security Program (FISMA), FY 2020]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[A-000-22-005-C - Information Security Program (FISMA), FY 2021]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[Email - Escobari-Meta Follow-Up (Guatemala Event and LAC POC List)]]", "[[Draft - USAID-Meta Engagement Reset (Categories of Asks)]]", "[[GDI Call for Country Partners - Media Market Risk Assessments]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[DRI Information Resilience Workplan and Calendar (Jun-Dec 2023)]]", "[[NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)]]", "[[Transcript - IRC Programming Committee, NORC Presentation of IIR Program Review (Aug 2023)]]", "[[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]]", "[[5-000-23-001-P - Counter-Trafficking in Persons in Asia]]", "[[Draft Outline - Information Integrity and Resilience Technical Update (Disinformation Primer Update, 2024)]]", "[[IIR Primer Section - Regional Best Practices]]", "[[9-000-24-001-P - Democratic Backsliding in Latin America and the Caribbean]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[Briefer - DAA Guilarte Meeting with Meta (Central America)]]", "[[Readout - DAA Guilarte Meeting with Meta (Apr 2024)]]", "[[Email - Re- TPP Response (No Further Meta Engagement, May 2024)]]", "[[3-000-24-010-U - COVID-19 Costs Incurred by Save the Children]]"]
 tags: ["country", "latin-america-caribbean"]
 compiled: "2026-11-27"
 ---
 
 # 🟢 Nicaragua
 
-> Latin America & Caribbean. Subject of 5 notes; mentioned in 19 others.
+> Latin America & Caribbean. Subject of 5 notes; mentioned in 27 others.
 
 ## Subject of
 Notes that are about Nicaragua: tagged with it when they were compiled, or named in the title.
@@ -68,6 +68,25 @@ Notes that name Nicaragua in their text but are not about it. Each quotes the fi
     - …one is that we are making them sign up for two-factor authenticators; this tool was launched with countries like **Nicaragua**. Sandra Luff: Through DHS, they can identify high-risk communities and work to help secure them, and they launched…
 - 3 May 2024 · [[Email - Re- TPP Response (No Further Meta Engagement, May 2024)|🟠 Email - Re: TPP Response (No Further Meta Engagement, May 2024)]] — *Email thread* · 1 mention
     - …Argentina Brazil Chile Colombia Costa Rica Dominican Republic Guatemala Haiti Jamaica Honduras **— Page 3 —** Mexico **Nicaragua** Paraguay Peru Venezuela -Democracy, Human Rights and Governance Specialist Bureau for Latin America & the Caribbean…
+
+**OIG reports (8)**
+
+- 30 Nov 2020 · [[9-598-21-001-P - El Salvador Crime and Violence Prevention|🔍 9-598-21-001-P - El Salvador Crime and Violence Prevention]] — *Audit* · 1 mention
+    - …United States began allocating funds to Central American countries including El Salvador, Guatemala, Honduras, and **Nicaragua** to combat organized crime and narcotrafficking through the Merida Initiative. This initiative was a security cooperation…
+- 7 Jan 2021 · [[A-000-21-004-C - Information Security Program (FISMA), FY 2020|🔍 A-000-21-004-C - Information Security Program (FISMA), FY 2020]] — *Audit (FISMA)* · 2 mentions
+    - …overseas missions were included in two of our samples: Ethiopia, Liberia, Malawi, Morocco, Mozambique, Nepal, **Nicaragua**, Nigeria, Peru, Rwanda, Tanzania, and Thailand. Fieldwork was conducted from April 9, 2020 to September 28, 2020…
+- 21 May 2021 · [[9-000-21-007-P - Program Monitoring During COVID-19|🔍 9-000-21-007-P - Program Monitoring During COVID-19]] — *Audit* · 1 mention
+    - …Indonesia Jamaica Jordan Kosovo Lebanon Libya Madagascar Middle East Regional Platform Mexico Moldovia Mongolia **Nicaragua** Niger North Macedonia Paraguay Serbia Southern Africa Tanzania Timor Leste Uganda Ukraine Vietnam West Africa…
+- 7 Dec 2021 · [[A-000-22-005-C - Information Security Program (FISMA), FY 2021|🔍 A-000-22-005-C - Information Security Program (FISMA), FY 2021]] — *Audit (FISMA)* · 2 mentions
+    - …overseas missions were included in two of our samples: Bangladesh, Ghana, Haiti, Kenya, Madagascar, Mozambique, **Nicaragua**, Nigeria, Republic of Guatemala, Rwanda, Senegal, Sri Lanka, South Africa, Thailand, and Uganda. Fieldwork was…
+- 11 Sep 2023 · [[5-000-23-001-P - Counter-Trafficking in Persons in Asia|🔍 5-000-23-001-P - Counter-Trafficking in Persons in Asia]] — *Audit* · 2 mentions
+    - …recommended that USAID/Egypt verify the use of TIP clauses in acquisition awards; a 2014 report recommended that USAID/**Nicaragua** provide all implementers a copy of the C-TIP Field Guide and guidance for reporting TIP allegations to OIG; and…
+- 23 Jan 2024 · [[9-000-24-001-P - Democratic Backsliding in Latin America and the Caribbean|🔍 9-000-24-001-P - Democratic Backsliding in Latin America and the Caribbean]] — *Audit* · 2 mentions
+    - …missions in the LAC region that have experienced democratic backsliding, including the selected missions as well as **Nicaragua** and Venezuela. However, DRG Center staff and DRG staff at the selected missions believed this would be useful.…
+- 3 Apr 2024 · [[4-936-24-002-U - ARPA Global Health COVID-19 Response|🔍 4-936-24-002-U - ARPA Global Health COVID-19 Response]] — *Audit (American Rescue Plan Act funds)* · 1 mention
+    - …Africa Regional14 \$1,200,000 \92. Costa Rica \$1,000,000 \93. Eswatini \$1,000,000 \94. Liberia \$1,000,000 \95. **Nicaragua** \$1,000,000 \96. Sierra Leone \$1,000,000 \97. Lebanon \$850,755 \98. Malaysia \$800,000 \99. Cabo Verde \$500,000…
+- 5 Jul 2024 · [[3-000-24-010-U - COVID-19 Costs Incurred by Save the Children|🔍 3-000-24-010-U - COVID-19 Costs Incurred by Save the Children]] — *Audit (incurred costs)* · 2 mentions
+    - …BACKGROUND About STC STC is a humanitarian organization that operates in a number of countries, including Bangladesh, **Nicaragua**, Cambodia, Ethiopia, Peru, South Sudan, and Somalia. STC’s mission is to help provide each child a healthy start,…
 
 ## Organizations
 - [[Meta|🔵 Meta]] (3)

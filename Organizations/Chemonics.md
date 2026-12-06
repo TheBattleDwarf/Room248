@@ -5,8 +5,8 @@ category: "NGO / implementer"
 document_count: 2
 first_seen: "2022-08-16"
 last_seen: "2022-10-06"
-tags: ["organization", "ngo-implementer", "oig/interest-payments", "oig/oir-q3-2026", "oig/oar-q3-2026"]
-oig_reports: ["[[1-000-26-002-A - Interest Payments to Vendors in 2025]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
+tags: ["organization", "ngo-implementer", "oig/4-936-20-002-p", "oig/9-000-21-004-p", "oig/3-000-24-009-u", "oig/interest-payments", "oig/oir-q3-2026", "oig/oar-q3-2026"]
+oig_reports: ["[[4-936-20-002-P - Global Health Supply Chain Risk Management]]", "[[9-000-21-004-P - Global Health Supply Chain Project (GHSC-PSM) Award and Oversight]]", "[[3-000-24-009-U - COVID-19 Costs Incurred by Chemonics]]", "[[1-000-26-002-A - Interest Payments to Vendors in 2025]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
 line_items: ["[[Line Item - Belarus Regional Initiative (OTI) (USD 2.1M) - Belarus]]", "[[Line Item - Iraq Community Resilience Initiative (ICRI) (USD 93,900,000) - Iraq]]", "[[Line Item - Libya Transition Initiative 3 (Approx. USD 631,350) - Libya]]", "[[Line Item - OTI Ukraine program funding (USD 5.8 M) - Ukraine]]", "[[Line Item - Transformation Communications Activity (Ukraine) (USD 24,000,000) - Ukraine]]", "[[Line Item - Ukraine Confidence Building Initiative (OTI) (Approximately USD 14M since February 2022) - Ukraine]]"]
 compiled: "2026-11-27"
 ---
@@ -49,6 +49,9 @@ compiled: "2026-11-27"
 
 ## OIG reports
 
+- 10 Jul 2020 · [[4-936-20-002-P - Global Health Supply Chain Risk Management|🔍 4-936-20-002-P - Global Health Supply Chain Risk Management]] — Audit
+- 25 Mar 2021 · [[9-000-21-004-P - Global Health Supply Chain Project (GHSC-PSM) Award and Oversight|🔍 9-000-21-004-P - Global Health Supply Chain Project (GHSC-PSM) Award and Oversight]] — Audit
+- 5 Jul 2024 · [[3-000-24-009-U - COVID-19 Costs Incurred by Chemonics|🔍 3-000-24-009-U - COVID-19 Costs Incurred by Chemonics]] — Audit (incurred costs)
 - 5 May 2026 · [[1-000-26-002-A - Interest Payments to Vendors in 2025|🔍 1-000-26-002-A - Interest Payments to Vendors in 2025]] — Management advisory
 - Apr–Jun 2026 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026]] — Lead Inspector General quarterly report to Congress
 - Apr–Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — Special Inspector General quarterly report to Congress

@@ -4,8 +4,8 @@ type: "country"
 region: "Europe & Eurasia"
 document_count: 5
 subject_count: 5
-mention_count: 21
-mentioned_in: ["[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[Draft White Paper - USAID's Approach to Addressing MDM, Current Gaps and Recommendations]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]]", "[[Email - Introduction at USAID on Democracy (GDI)]]", "[[Email - Great Talking to You (GDI and USAID, July 2022)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[GDI Concept Note for USAID (Aug 2022)]]", "[[Email - Fwd- TDY to E&E Region for Senior Advisor Vera Zakem (Sep 2022)]]", "[[Email - Re- ACTION- Strategic Comms for Bright Spots (Zambia, Nov 2022)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Email - Call with Meta on Monday (Dec 2022)]]", "[[GDI Call for Country Partners - Media Market Risk Assessments]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Concept Note - Disinformation Pilot Campaigns (Mar 2023)]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]]", "[[Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024)]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]", "[[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]]"]
+mention_count: 26
+mentioned_in: ["[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[Draft White Paper - USAID's Approach to Addressing MDM, Current Gaps and Recommendations]]", "[[8-199-22-002-P - Countering Malign Kremlin Influence (CMKI) Framework]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]]", "[[Email - Introduction at USAID on Democracy (GDI)]]", "[[Email - Great Talking to You (GDI and USAID, July 2022)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[GDI Concept Note for USAID (Aug 2022)]]", "[[Email - Fwd- TDY to E&E Region for Senior Advisor Vera Zakem (Sep 2022)]]", "[[Email - Re- ACTION- Strategic Comms for Bright Spots (Zambia, Nov 2022)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Email - Call with Meta on Monday (Dec 2022)]]", "[[GDI Call for Country Partners - Media Market Risk Assessments]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Concept Note - Disinformation Pilot Campaigns (Mar 2023)]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]]", "[[Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024)]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]", "[[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]]"]
 tags: ["country", "europe-eurasia"]
 batch: 2
 line_items: ["[[Line Item - Strengthening Eurasian News (SEN) (USD 6,500,000) - Eurasia]]", "[[Line Item - Strengthening Transparency and Accountability through Investigative Reporting (STAIR) (USD 20 million) - Europe and Eurasia]]", "[[Line Item - The Media Program in Armenia (TMPA) (USD 15 million) - Armenia]]"]
@@ -14,7 +14,7 @@ compiled: "2026-12-03"
 
 # 🟢 Armenia
 
-> Europe & Eurasia. Subject of 5 notes; mentioned in 21 others.
+> Europe & Eurasia. Subject of 5 notes; mentioned in 26 others.
 
 ## Subject of
 Notes that are about Armenia: tagged with it when they were compiled, or named in the title.
@@ -69,8 +69,18 @@ Notes that name Armenia in their text but are not about it. Each quotes the firs
 - 19 Mar 2024 · [[Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024)|🟠 Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024)]] — *Briefer* · 1 mention
     - …from democracydelivers@usaid.gov on materials related to Democracy Delivers (formerly “Bright Spot”) countries: **Armenia**, Dominican Republic, Ecuador, Malawi, Maldives, Moldova, Nepal, Tanzania, and Zambia. Global Relationship Managers:…
 
-**OIG reports (3)**
+**OIG reports (8)**
 
+- 1 Oct 2020 · [[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021|🔍 Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]] — *Comprehensive oversight plan* · 1 mention
+    - …COMPREHENSIVE OVERSIGHT PLAN 45 **— Page 62 —** Table 1. Resolute Support Mission Troop-Contributing Nations I Albania 99 **Armenia** 121 ■ Australia 200 - - Austria 11 I.Iii Azerbaijan 120 I Belgium 92 It,.. Bosnia-Herzegovina 66 •I•Bulgaria Czech…
+- 21 May 2021 · [[9-000-21-007-P - Program Monitoring During COVID-19|🔍 9-000-21-007-P - Program Monitoring During COVID-19]] — *Audit* · 1 mention
+    - …Routine Angola Azerbaijan Cambodia Philippines Regional Development Mission for Asia Somalia Reduced Afghanistan **Armenia** Bosnia-Herzegovina Botswana Brazil Cameroon Caucasus Colombia Cote D'Ivoire El Salvador Eastern and Southern Caribbean…
+- 26 Jan 2022 · [[8-199-22-002-P - Countering Malign Kremlin Influence (CMKI) Framework|🔍 8-199-22-002-P - Countering Malign Kremlin Influence (CMKI) Framework]] — *Audit* · 1 mention
+    - …that aims to deepen and strengthen relations between the EU, its member states, and its six eastern neighbors: **Armenia**, Azerbaijan, Belarus, Georgia, Moldova, and Ukraine. 18 GAO’s Standards for Internal Control in the Federal Government…
+- 3 Apr 2024 · [[4-936-24-002-U - ARPA Global Health COVID-19 Response|🔍 4-936-24-002-U - ARPA Global Health COVID-19 Response]] — *Audit (American Rescue Plan Act funds)* · 1 mention
+    - …\$2,500,000 \70. Uzbekistan \$2,500,000 \71. Kazakhstan \$2,400,000 \72. Laos \$2,400,000 \73. Panama \$2,250,000 \74. **Armenia** \$2,100,000 \75. Algeria \$2,000,000 \76. Benin \$2,000,000 \77. Burma \$2,000,000 \78. El Salvador \$2,000,000 \79.…
+- 15 Aug 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]] — *Special Inspector General quarterly report to Congress* · 2 mentions
+    - …Similar training programs took place for public- and private-sector stakeholders in the former Soviet countries of **Armenia**, Georgia, and Moldova, State said.790 State INL efforts also included a series of engagements, training events,…
 - 31 Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — *Special Inspector General quarterly report to Congress* · 1 mention
     - …Europe is defined to include countries to the west of the Urals and north of the Caucasus including Georgia but not **Armenia**, Azerbaijan or Kazakhstan. Sources: See endnote on page 74. The Federal agencies allocated a majority of funding…
 - 30 Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — *Special Inspector General quarterly report to Congress* · 1 mention

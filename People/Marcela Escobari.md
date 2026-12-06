@@ -6,7 +6,8 @@ role: "Assistant Administrator, Latin America & Caribbean Bureau."
 document_count: 12
 first_seen: "2022-04-09"
 last_seen: "2024-04-09"
-tags: ["person", "usaid"]
+tags: ["person", "usaid", "oig/9-000-24-001-p"]
+oig_reports: ["[[9-000-24-001-P - Democratic Backsliding in Latin America and the Caribbean]]"]
 compiled: "2026-11-27"
 ---
 
@@ -72,3 +73,7 @@ compiled: "2026-11-27"
 - [[Independent Media|🟣 Independent Media]] (1)
 - [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (1)
 - [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (1)
+
+## OIG reports
+
+- 23 Jan 2024 · [[9-000-24-001-P - Democratic Backsliding in Latin America and the Caribbean|🔍 9-000-24-001-P - Democratic Backsliding in Latin America and the Caribbean]] — Audit

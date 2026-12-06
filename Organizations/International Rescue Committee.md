@@ -5,7 +5,8 @@ category: "Other"
 document_count: 1
 first_seen: "2022-03"
 last_seen: "2022-03"
-tags: ["organization", "other"]
+tags: ["organization", "other", "oig/8-000-21-001-p", "oig/3-000-24-013-u"]
+oig_reports: ["[[8-000-21-001-P - Syria Response Fraud Risk Oversight]]", "[[3-000-24-013-U - COVID-19 Costs Incurred by the International Rescue Committee]]"]
 usaid_notes: ["[[Web - Rajiv J. Shah (American Academy of Arts and Sciences profile)]]"]
 compiled: "2026-11-27"
 ---
@@ -48,6 +49,11 @@ compiled: "2026-11-27"
 - [[Platform Engagement|🟣 Platform Engagement]] (1)
 - [[Independent Media|🟣 Independent Media]] (1)
 - [[Summit for Democracy|🟣 Summit for Democracy]] (1)
+
+## OIG reports
+
+- 4 Mar 2021 · [[8-000-21-001-P - Syria Response Fraud Risk Oversight|🔍 8-000-21-001-P - Syria Response Fraud Risk Oversight]] — Audit
+- 5 Jul 2024 · [[3-000-24-013-U - COVID-19 Costs Incurred by the International Rescue Committee|🔍 3-000-24-013-U - COVID-19 Costs Incurred by the International Rescue Committee]] — Audit (incurred costs)
 
 ## USAID group
 Notes in the 🏛️ USAID group that concern International Rescue Committee.

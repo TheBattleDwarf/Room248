@@ -4,8 +4,8 @@ type: "country"
 region: "Europe & Eurasia"
 document_count: 15
 subject_count: 15
-mention_count: 17
-mentioned_in: ["[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[Presentation - Digital Threats to Civic Space]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]]", "[[Follow-Up Questions for Google (May 2022)]]", "[[Follow-Up Questions for Google - with Google's Answers (May 2022)]]", "[[Email - Out Brief and Next Steps from Our Meeting with YouTube (July 2022)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[Session Design - Democracy and Anticorruption- Backsliding and Opportunities (MD Conference)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Draft - USAID-Meta Engagement Reset (Categories of Asks)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Info Memo - Reporting on Information Manipulation Research (Sep 2023)]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
+mention_count: 24
+mentioned_in: ["[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[Presentation - Digital Threats to Civic Space]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[5-000-22-002-P - Cost Sharing in Asia]]", "[[8-199-22-002-P - Countering Malign Kremlin Influence (CMKI) Framework]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2021]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]]", "[[Follow-Up Questions for Google (May 2022)]]", "[[Follow-Up Questions for Google - with Google's Answers (May 2022)]]", "[[Email - Out Brief and Next Steps from Our Meeting with YouTube (July 2022)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[Session Design - Democracy and Anticorruption- Backsliding and Opportunities (MD Conference)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Draft - USAID-Meta Engagement Reset (Categories of Asks)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Info Memo - Reporting on Information Manipulation Research (Sep 2023)]]", "[[8-121-24-001-P - Ukraine Award Modifications]]", "[[Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2025]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
 tags: ["country", "europe-eurasia"]
 line_items: ["[[Line Item - Belarus Civil Society Activity (BCSA) (At least USD 1.5 million) - Belarus]]", "[[Line Item - Belarus Regional Initiative (OTI) (USD 2.1M) - Belarus]]", "[[Line Item - Increasing Political Participation in Belarus (USD 5 million) - Belarus]]", "[[Line Item - Strengthening Eurasian News (SEN) (USD 6,500,000) - Eurasia]]", "[[Line Item - Strengthening Transparency and Accountability through Investigative Reporting (STAIR) (USD 20 million) - Europe and Eurasia]]", "[[Line Item - The Media Activity in Belarus (TMA) (USD 14,996,730) - Belarus]]"]
 compiled: "2026-11-27"
@@ -13,7 +13,7 @@ compiled: "2026-11-27"
 
 # 🟢 Belarus
 
-> Europe & Eurasia. Subject of 15 notes; mentioned in 17 others.
+> Europe & Eurasia. Subject of 15 notes; mentioned in 24 others.
 
 ## Subject of
 Notes that are about Belarus: tagged with it when they were compiled, or named in the title.
@@ -72,8 +72,22 @@ Notes that name Belarus in their text but are not about it. Each quotes the firs
 - 19 Sep 2023 · [[Info Memo - Reporting on Information Manipulation Research (Sep 2023)|🟠 Info Memo - Reporting on Information Manipulation Research (Sep 2023)]] — *Memo* · 1 mention
     - …host-nation governments; and reports that are used to inform USG programming in nonpermissive environments, such as **Belarus**. Additionally, USAID should continue to review unclassified research or information prior to releasing it. Information…
 
-**OIG reports (2)**
+**OIG reports (9)**
 
+- 26 Nov 2021 · [[5-000-22-002-P - Cost Sharing in Asia|🔍 5-000-22-002-P - Cost Sharing in Asia]] — *Audit* · 1 mention
+    - …track cost- sharing contributions. 3 One example of a prior USAID OIG report on cost sharing is “USAID/Azerbaijan, **Belarus**, Ukraine, and Other Offices Would Benefit From Additional Guidance and Training on Using Cost Sharing” (8-000-16-002-P),…
+- 26 Jan 2022 · [[8-199-22-002-P - Countering Malign Kremlin Influence (CMKI) Framework|🔍 8-199-22-002-P - Countering Malign Kremlin Influence (CMKI) Framework]] — *Audit* · 1 mention
+    - …and strengthen relations between the EU, its member states, and its six eastern neighbors: Armenia, Azerbaijan, **Belarus**, Georgia, Moldova, and Ukraine. 18 GAO’s Standards for Internal Control in the Federal Government establishes…
+- 7 Feb 2022 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2021|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2021]] — *Lead Inspector General quarterly report to Congress* · 2 mentions
+    - …European Union who had been drawn to Europe by trafficking organizations and were trapped at the border between **Belarus** and Poland. The KRG estimated that about half the people—between 7,500 and 8,000— who had amassed on the border…
+- 16 Oct 2023 · [[8-121-24-001-P - Ukraine Award Modifications|🔍 8-121-24-001-P - Ukraine Award Modifications]] — *Audit* · 1 mention
+    - …USAID Administrator approved expedited acquisition and assistance actions for Ukraine and neighboring countries **Belarus** and Moldova. About a week later, Congress enacted the Ukraine USAID Office of Inspector General 2 **— Page 6 —**…
+- 26 Oct 2023 · [[Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2024|🔍 Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2024]] — *Joint strategic oversight plan* · 2 mentions
+    - …NO. PROJECT NO. SOA UKR 0152 2023-470 1 Audit of the Bureau of Industry and Security’s Enforcement of Russia and **Belarus** Export Controls To assess the Bureau of Industry and Security’s actions and progress to detect and prosecute violations…
+- 15 Aug 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]] — *Special Inspector General quarterly report to Congress* · 12 mentions
+    - …and target individuals, financial institutions, and other corporations in multiple countries, including Russia, **Belarus**, and the People’s Republic of China (PRC).15 State expressed particular concern for the “scale and breadth” of…
+- 1 Oct 2024 · [[Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2025|🔍 Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2025]] — *Joint strategic oversight plan* · 8 mentions
+    - …existing restrictions since Russia’s occupation of Crimea in 2014. These restrictions have also been applied to **Belarus** in response to its assistance in Russia’s invasion. Specifically, the Bureau imposed controls on a range of items…
 - 31 Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — *Special Inspector General quarterly report to Congress* · 2 mentions
     - …COMMERCE OFFICE OF INSPECTOR GENERAL Audit of the Bureau of Industry and Security’s Enforcement of Russia and **Belarus** Export Controls (Project no. 2023-470) To assess the actions taken by Bureau of Industry and Security to detect…
 - 30 Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — *Special Inspector General quarterly report to Congress* · 4 mentions

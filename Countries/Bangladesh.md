@@ -3,17 +3,17 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Asia"
 document_count: 8
-subject_count: 9
-mention_count: 12
-mentioned_in: ["[[Presentation - Digital Threats to Civic Space]]", "[[Consolidated Q&A - Confirmation Hot Topics (DRG Input)]]", "[[Spreadsheet - Tech and Human Rights Defenders Mapping (Working Draft 1)]]", "[[Spreadsheet - Tech and Human Rights Defenders Mapping (Working Draft)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Memo - Information Resilience Mission Findings Read-Out (Backup Draft, May 2023)]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]]", "[[Planning and Run of Show - DRI Tuesday Group Talk on IIR Stocktaking Review (Nov 2023)]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
-tags: ["country", "asia", "oig/third-party-monitoring"]
-oig_reports: ["[[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]]"]
+subject_count: 15
+mention_count: 24
+mentioned_in: ["[[4-936-20-001-P - Health Systems Strengthening Guidance and Tracking]]", "[[Presentation - Digital Threats to Civic Space]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]]", "[[Lead IG Report - Operation Pacific Eagle (Philippines), Apr-Jun 2020]]", "[[Consolidated Q&A - Confirmation Hot Topics (DRG Input)]]", "[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[A-000-22-005-C - Information Security Program (FISMA), FY 2021]]", "[[Spreadsheet - Tech and Human Rights Defenders Mapping (Working Draft 1)]]", "[[Spreadsheet - Tech and Human Rights Defenders Mapping (Working Draft)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Memo - Information Resilience Mission Findings Read-Out (Backup Draft, May 2023)]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]]", "[[A-000-23-004-C - Information Security Program (FISMA), FY 2023]]", "[[Planning and Run of Show - DRI Tuesday Group Talk on IIR Stocktaking Review (Nov 2023)]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Oct-Dec 2023]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[3-000-24-010-U - COVID-19 Costs Incurred by Save the Children]]", "[[3-000-24-013-U - COVID-19 Costs Incurred by the International Rescue Committee]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2024]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
+tags: ["country", "asia", "oig/9-000-21-008-p", "oig/5-000-22-001-p", "oig/5-000-22-002-p", "oig/5-000-24-001-p", "oig/4-936-24-002-u", "oig/4-936-24-004-u", "oig/third-party-monitoring"]
+oig_reports: ["[[9-000-21-008-P - Branding and Marking Policies and Waivers]]", "[[5-000-22-001-P - Third-Party Monitoring in Bangladesh, Nepal and Pakistan]]", "[[5-000-22-002-P - Cost Sharing in Asia]]", "[[5-000-24-001-P - Rohingya Crisis – Humanitarian to Development Transition]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-004-U - ARPA COVID-19 Rapid Response Commodities]]", "[[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]]"]
 compiled: "2026-11-27"
 ---
 
 # 🟢 Bangladesh
 
-> Asia. Subject of 9 notes; mentioned in 12 others.
+> Asia. Subject of 15 notes; mentioned in 24 others.
 
 ## Subject of
 Notes that are about Bangladesh: tagged with it when they were compiled, or named in the title.
@@ -29,8 +29,14 @@ Notes that are about Bangladesh: tagged with it when they were compiled, or name
 - 20 Apr 2023 · [[Notes - USG Meeting with YouTube on Violence and Atrocity Prevention Pilot (Apr 2023)|🟠 Notes - USG Meeting with YouTube on Violence and Atrocity Prevention Pilot (Apr 2023)]] — *Meeting notes*
 - May 2023 · [[Memo - Information Resilience Mission Consultations Read-Out (Final, 2023)|🟠 Memo - Information Resilience Mission Consultations Read-Out (Final, 2023)]] — *Report*
 
-**OIG reports (1)**
+**OIG reports (7)**
 
+- 23 Jul 2021 · [[9-000-21-008-P - Branding and Marking Policies and Waivers|🔍 9-000-21-008-P - Branding and Marking Policies and Waivers]] — *Audit*
+- 17 Nov 2021 · [[5-000-22-001-P - Third-Party Monitoring in Bangladesh, Nepal and Pakistan|🔍 5-000-22-001-P - Third-Party Monitoring in Bangladesh, Nepal and Pakistan]] — *Audit*
+- 26 Nov 2021 · [[5-000-22-002-P - Cost Sharing in Asia|🔍 5-000-22-002-P - Cost Sharing in Asia]] — *Audit*
+- 19 Jan 2024 · [[5-000-24-001-P - Rohingya Crisis – Humanitarian to Development Transition|🔍 5-000-24-001-P - Rohingya Crisis – Humanitarian to Development Transition]] — *Audit*
+- 3 Apr 2024 · [[4-936-24-002-U - ARPA Global Health COVID-19 Response|🔍 4-936-24-002-U - ARPA Global Health COVID-19 Response]] — *Audit (American Rescue Plan Act funds)*
+- 3 Apr 2024 · [[4-936-24-004-U - ARPA COVID-19 Rapid Response Commodities|🔍 4-936-24-004-U - ARPA COVID-19 Rapid Response Commodities]] — *Audit (American Rescue Plan Act funds)*
 - 29 Oct 2026 · [[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future|🔍 E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]] — *Information brief (lessons learned)*
 
 ## Mentioned in
@@ -61,8 +67,32 @@ Notes that name Bangladesh in their text but are not about it. Each quotes the f
 - Nov 2023 · [[Planning and Run of Show - DRI Tuesday Group Talk on IIR Stocktaking Review (Nov 2023)|🟠 Planning and Run of Show - DRI Tuesday Group Talk on IIR Stocktaking Review (Nov 2023)]] — *Briefer* · 1 mention
     - …the Evaluators: Measures of Press Freedom and Media Contributions to Development. Abbott has work experience in **Bangladesh**, Bosnia and Herzegovina, Hungary, Jordan, Mozambique, North Macedonia, Serbia, Somalia, Ukraine, and Zimbabwe…
 
-**OIG reports (1)**
+**OIG reports (13)**
 
+- 21 Oct 2019 · [[4-936-20-001-P - Health Systems Strengthening Guidance and Tracking|🔍 4-936-20-001-P - Health Systems Strengthening Guidance and Tracking]] — *Audit* · 3 mentions
+    - …Appendix A contains our full scope and methodology. 1 We reviewed HSS activities carried out by the USAID missions in **Bangladesh**, Democratic Republic of the Congo, Ethiopia, Ghana, Guatemala, Haiti, Jordan, Kenya, Liberia, Nigeria, and Tanzania.…
+- 3 Feb 2020 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …during ISIS’s re-pledging campaign after his death. As of November 29, 2019, ISIS fighters from Sinai, Khorasan, **Bangladesh**, I I 40 LEAD IG REPORT TO THE U.S. CONGRESS OCTOBER 1, 2019‒DECEMBER 31, 2019 **— Page 47 —** EVENTS IN SYRIA…
+- 30 Jun 2020 · [[Lead IG Report - Operation Pacific Eagle (Philippines), Apr-Jun 2020|🔍 Lead IG Report - Operation Pacific Eagle (Philippines), Apr-Jun 2020]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …presence into a functional trans-Southeast Asian movement, despite vulnerable Muslim populations in Burma and **Bangladesh**. The DIA reported that while ISIS affiliates have conducted attacks in Indonesia, there was no evidence of a concerted…
+- 24 Feb 2021 · [[4-936-21-002-P - COVID-19 Ventilator Donations|🔍 4-936-21-002-P - COVID-19 Ventilator Donations]] — *Audit* · 2 mentions
+    - …coordination with USAID missions allowed for a bottom-up approach to its COVID-19 response. 10 The 10 countries were **Bangladesh**, Burma, Cambodia, Ethiopia, Indonesia, Laos, Nepal, Philippines, Thailand, and Vietnam. 11 The Global Health Security…
+- 21 May 2021 · [[9-000-21-007-P - Program Monitoring During COVID-19|🔍 9-000-21-007-P - Program Monitoring During COVID-19]] — *Audit* · 1 mention
+    - …Macedonia Paraguay Serbia Southern Africa Tanzania Timor Leste Uganda Ukraine Vietnam West Africa Restricted Albania **Bangladesh** Benin Burkina Faso Burma Burundi Central Asia Regional Democratic Republic of Congo Djibouti Dominican Republic…
+- 7 Dec 2021 · [[A-000-22-005-C - Information Security Program (FISMA), FY 2021|🔍 A-000-22-005-C - Information Security Program (FISMA), FY 2021]] — *Audit (FISMA)* · 2 mentions
+    - …headquarters located in Washington, DC. In addition, the following overseas missions were included in two of our samples: **Bangladesh**, Ghana, Haiti, Kenya, Madagascar, Mozambique, Nicaragua, Nigeria, Republic of Guatemala, Rwanda, Senegal, Sri…
+- 8 Sep 2023 · [[A-000-23-004-C - Information Security Program (FISMA), FY 2023|🔍 A-000-23-004-C - Information Security Program (FISMA), FY 2023]] — *Audit (FISMA)* · 2 mentions
+    - …included in three of our samples: Philippines, Honduras, Georgia, Ethiopia, Peru, Kenya, South Sudan, Nigeria, **Bangladesh**, and Uganda. It covered the period from October 1, 2022, through June 22, 2023. We conducted this performance…
+- 28 Feb 2024 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Oct-Dec 2023|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Oct-Dec 2023]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …\$2,668,079 Provides scholarships to female Afghan university students to complete their university education in **Bangladesh** and complete a fellowship with a counternarcotics focus. Afghan Opiate Trade Project \$3,272,548 Supports UN research…
+- 3 Apr 2024 · [[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness|🔍 4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]] — *Audit (American Rescue Plan Act funds)* · 11 mentions
+    - …https://oig.usaid.gov/node/6743 \| \| Pages \| 24 \| \| Tag \| '\#oig/4-936-24-001-u' \| \#\# Findings - Fieldwork in 12 countries, including **Bangladesh**, Ghana, Indonesia, the Philippines, South Africa and Vietnam. - All eleven activities fit the notification's strategic…
+- 5 Jul 2024 · [[3-000-24-010-U - COVID-19 Costs Incurred by Save the Children|🔍 3-000-24-010-U - COVID-19 Costs Incurred by Save the Children]] — *Audit (incurred costs)* · 3 mentions
+    - …2022 BACKGROUND About STC STC is a humanitarian organization that operates in a number of countries, including **Bangladesh**, Nicaragua, Cambodia, Ethiopia, Peru, South Sudan, and Somalia. STC’s mission is to help provide each child a…
+- 5 Jul 2024 · [[3-000-24-013-U - COVID-19 Costs Incurred by the International Rescue Committee|🔍 3-000-24-013-U - COVID-19 Costs Incurred by the International Rescue Committee]] — *Audit (incurred costs)* · 1 mention
+    - …Libya, Democratic Republic of the Congo, Cameroon, Burkina Faso, Mali, Niger, Syria, Afghanistan, Chad, Ethiopia, **Bangladesh**, and Burma. Limitation: See the Limitations or Uncertainties with the Reliability or Validity of Evidence section…
+- 31 Jul 2024 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2024|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2024]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …Terrorist Organizations.69 Less operationally active Foreign Terrorist Organizations affiliated with ISIS operate in **Bangladesh**, Egypt, and the Philippines.70 In its 2024 Annual Threat Assessment, the U.S. Intelligence Community assessed…
 - 3 Nov 2026 · [[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards|🔍 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]] — *Evaluation* · 1 mention
     - …longer-term assistance. We reported in 2024 that USAID faced challenges, including host country restrictions in **Bangladesh** and access and security issues in Burma, that impeded its ability to transition from humanitarian aid to long-term…
 

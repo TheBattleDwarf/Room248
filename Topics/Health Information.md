@@ -2,7 +2,8 @@
 cssclasses: ["type-topic"]
 type: "topic"
 document_count: 6
-tags: ["topic"]
+tags: ["topic", "oig/4-936-21-002-p", "oig/4-936-22-001-p", "oig/4-936-22-002-p", "oig/4-936-24-001-u", "oig/4-936-24-002-u", "oig/4-936-24-003-u", "oig/4-936-24-004-u", "oig/4-936-24-005-u", "oig/4-936-24-006-u"]
+oig_reports: ["[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[4-936-22-001-P - PEPFAR in Africa – Local Partners]]", "[[4-936-22-002-P - PEPFAR in Africa – Data Quality Controls]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-003-U - PEPFAR Funds Adapted for COVID-19]]", "[[4-936-24-004-U - ARPA COVID-19 Rapid Response Commodities]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[4-936-24-006-U - ARPA COVID-19 Oxygen Ecosystem Program]]"]
 usaid_notes: ["[[Web - Q and A with Outgoing USAID Administrator Rajiv Shah (Fogarty, Mar-Apr 2015)]]"]
 line_items: ["[[Line Item - Investing in Youth (India) (USD 10-15 million) - India]]", "[[Line Item - Kenya medical supply chain program (USD 549 million) - Kenya]]", "[[Line Item - UNICEF India COVID-19 risk communication and community engagement (USD 2 million) - India]]", "[[Line Item - USAID-Kosovo COVID-19 vaccine disinformation programming (USD 1,000,000) - Kosovo]]", "[[Line Item - Facebook ad credits for COVID-19 vaccine information (more than USD 30 million) - Global]]", "[[Line Item - Facebook and Merck contribution to the Alliance for Advancing Health Online (USD 40M) - Global]]", "[[Line Item - DRC Ebola response funding (USD 13 million) - Democratic Republic of the Congo]]", "[[Line Item - State health programs in Ukraine (USD 217 million) - Ukraine]]", "[[Line Item - Active former USAID awards by sector (USD 23.5 billion health) - Global]]", "[[Line Item - Family planning commodities stored in Belgium (USD 9.7 million) - Belgium]]", "[[Line Item - Cost of vaccine-preventable disease in U.S. adults (USD 9 billion) - United States]]"]
 compiled: "2026-11-27"
@@ -78,6 +79,18 @@ compiled: "2026-11-27"
 Notes in the 🏛️ USAID group that concern Health Information.
 
 - [[Web - Q and A with Outgoing USAID Administrator Rajiv Shah (Fogarty, Mar-Apr 2015)|🏛️ Web - Q and A with Outgoing USAID Administrator Rajiv Shah (Fogarty, Mar-Apr 2015)]] — *Web page (saved .mhtml)*
+
+## OIG reports
+
+- 24 Feb 2021 · [[4-936-21-002-P - COVID-19 Ventilator Donations|🔍 4-936-21-002-P - COVID-19 Ventilator Donations]] — Audit
+- 13 Dec 2021 · [[4-936-22-001-P - PEPFAR in Africa – Local Partners|🔍 4-936-22-001-P - PEPFAR in Africa – Local Partners]] — Audit
+- 14 Sep 2022 · [[4-936-22-002-P - PEPFAR in Africa – Data Quality Controls|🔍 4-936-22-002-P - PEPFAR in Africa – Data Quality Controls]] — Audit
+- 3 Apr 2024 · [[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness|🔍 4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]] — Audit (American Rescue Plan Act funds)
+- 3 Apr 2024 · [[4-936-24-002-U - ARPA Global Health COVID-19 Response|🔍 4-936-24-002-U - ARPA Global Health COVID-19 Response]] — Audit (American Rescue Plan Act funds)
+- 3 Apr 2024 · [[4-936-24-003-U - PEPFAR Funds Adapted for COVID-19|🔍 4-936-24-003-U - PEPFAR Funds Adapted for COVID-19]] — Audit (American Rescue Plan Act funds)
+- 3 Apr 2024 · [[4-936-24-004-U - ARPA COVID-19 Rapid Response Commodities|🔍 4-936-24-004-U - ARPA COVID-19 Rapid Response Commodities]] — Audit (American Rescue Plan Act funds)
+- 3 Apr 2024 · [[4-936-24-005-U - ARPA Funds for PEPFAR|🔍 4-936-24-005-U - ARPA Funds for PEPFAR]] — Audit (American Rescue Plan Act funds)
+- 3 Apr 2024 · [[4-936-24-006-U - ARPA COVID-19 Oxygen Ecosystem Program|🔍 4-936-24-006-U - ARPA COVID-19 Oxygen Ecosystem Program]] — Audit (American Rescue Plan Act funds)
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

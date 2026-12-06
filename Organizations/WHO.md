@@ -5,8 +5,8 @@ category: "Other"
 document_count: 3
 first_seen: "2021"
 last_seen: "2023-01-04"
-tags: ["organization", "other", "oig/dashboard-1806", "oig/dashboard-1809", "oig/dashboard-1812", "oig/dashboard-1903", "oig/dashboard-1906"]
-oig_reports: ["[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2018]]", "[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Sep 2018]]", "[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Dec 2018]]", "[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Mar 2019]]", "[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2019]]"]
+tags: ["organization", "other", "oig/dashboard-1806", "oig/dashboard-1809", "oig/dashboard-1812", "oig/dashboard-1903", "oig/dashboard-1906", "oig/4-936-20-001-p", "oig/4-936-21-002-p", "oig/8-000-22-001-p", "oig/4-000-24-001-p", "oig/4-936-24-001-u", "oig/4-936-24-002-u", "oig/4-936-24-004-u"]
+oig_reports: ["[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2018]]", "[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Sep 2018]]", "[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Dec 2018]]", "[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Mar 2019]]", "[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2019]]", "[[4-936-20-001-P - Health Systems Strengthening Guidance and Tracking]]", "[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[8-000-22-001-P - Water, Sanitation and Hygiene (WASH) High-Priority Countries]]", "[[4-000-24-001-P - COVID-19 Expedited Procurement Procedures]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-004-U - ARPA COVID-19 Rapid Response Commodities]]"]
 compiled: "2026-11-27"
 ---
 
@@ -67,3 +67,10 @@ compiled: "2026-11-27"
 - 1 Jan 2019 · [[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Dec 2018|🔍 USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Dec 2018]] — Investigations dashboard (Iraq–Syria)
 - 31 Mar 2019 · [[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Mar 2019|🔍 USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Mar 2019]] — Investigations dashboard (Iraq–Syria)
 - 30 Jun 2019 · [[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2019|🔍 USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2019]] — Investigations dashboard (Iraq–Syria)
+- 21 Oct 2019 · [[4-936-20-001-P - Health Systems Strengthening Guidance and Tracking|🔍 4-936-20-001-P - Health Systems Strengthening Guidance and Tracking]] — Audit
+- 24 Feb 2021 · [[4-936-21-002-P - COVID-19 Ventilator Donations|🔍 4-936-21-002-P - COVID-19 Ventilator Donations]] — Audit
+- 3 Jan 2022 · [[8-000-22-001-P - Water, Sanitation and Hygiene (WASH) High-Priority Countries|🔍 8-000-22-001-P - Water, Sanitation and Hygiene (WASH) High-Priority Countries]] — Audit
+- 18 Oct 2023 · [[4-000-24-001-P - COVID-19 Expedited Procurement Procedures|🔍 4-000-24-001-P - COVID-19 Expedited Procurement Procedures]] — Audit
+- 3 Apr 2024 · [[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness|🔍 4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]] — Audit (American Rescue Plan Act funds)
+- 3 Apr 2024 · [[4-936-24-002-U - ARPA Global Health COVID-19 Response|🔍 4-936-24-002-U - ARPA Global Health COVID-19 Response]] — Audit (American Rescue Plan Act funds)
+- 3 Apr 2024 · [[4-936-24-004-U - ARPA COVID-19 Rapid Response Commodities|🔍 4-936-24-004-U - ARPA COVID-19 Rapid Response Commodities]] — Audit (American Rescue Plan Act funds)

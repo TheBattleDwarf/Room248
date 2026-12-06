@@ -2,7 +2,8 @@
 cssclasses: ["type-topic"]
 type: "topic"
 document_count: 16
-tags: ["topic"]
+tags: ["topic", "oig/9-000-24-001-p"]
+oig_reports: ["[[9-000-24-001-P - Democratic Backsliding in Latin America and the Caribbean]]"]
 line_items: ["[[Line Item - Chinese lending worldwide, 1947–2017 (USD 1.5 trillion) - China]]", "[[Line Item - Chinese loans to Nigeria (USD 3.121 billion) - Nigeria and China]]", "[[Line Item - Montenegro Belt and Road highway (USD 1 billion) - Montenegro]]"]
 compiled: "2026-11-27"
 ---
@@ -82,6 +83,10 @@ compiled: "2026-11-27"
 - [[Digital Democracy|🟣 Digital Democracy]] (2)
 - [[Research & Monitoring|🟣 Research & Monitoring]] (2)
 - [[Platform Engagement|🟣 Platform Engagement]] (1)
+
+## OIG reports
+
+- 23 Jan 2024 · [[9-000-24-001-P - Democratic Backsliding in Latin America and the Caribbean|🔍 9-000-24-001-P - Democratic Backsliding in Latin America and the Caribbean]] — Audit
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

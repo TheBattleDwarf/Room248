@@ -4,8 +4,8 @@ type: "country"
 region: "Asia"
 document_count: 4
 subject_count: 5
-mention_count: 10
-mentioned_in: ["[[China Entrepreneur Club Member Brochure]]", "[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[SILVER LAKE Outline (Solar Winds Map Export)]]", "[[Email - Heads Up- A Few Partnership Possibilities (YouTube)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Action Memo - Agency Guidance on Information Integrity and Resilience (Approved, Apr 2024)]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]", "[[China Entrepreneur Club AKA China Inc]]", "[[Solar Winds]]"]
+mention_count: 17
+mentioned_in: ["[[China Entrepreneur Club Member Brochure]]", "[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[Lead IG Report - Operation Pacific Eagle (Philippines), Jan-Mar 2020]]", "[[Lead IG Report - Operation Pacific Eagle (Philippines), Apr-Jun 2020]]", "[[Lead IG Report - Operation Pacific Eagle (Philippines), Jul-Sep 2020]]", "[[SILVER LAKE Outline (Solar Winds Map Export)]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[Email - Heads Up- A Few Partnership Possibilities (YouTube)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Action Memo - Agency Guidance on Information Integrity and Resilience (Approved, Apr 2024)]]", "[[5-000-24-002-P - Climate Strategy Information Quality]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]", "[[China Entrepreneur Club AKA China Inc]]", "[[Solar Winds]]"]
 tags: ["country", "asia", "map/hootan-yaghoobzadeh"]
 compiled: "2026-11-27"
 mind_maps: ["[[Hootan Yaghoobzadeh]]"]
@@ -13,7 +13,7 @@ mind_maps: ["[[Hootan Yaghoobzadeh]]"]
 
 # 🟢 South Korea
 
-> Asia. Subject of 5 notes; mentioned in 10 others.
+> Asia. Subject of 5 notes; mentioned in 17 others.
 
 ## Subject of
 Notes that are about South Korea: tagged with it when they were compiled, or named in the title.
@@ -45,8 +45,22 @@ Notes that name South Korea in their text but are not about it. Each quotes the 
 - 10 Apr 2024 · [[Action Memo - Agency Guidance on Information Integrity and Resilience (Approved, Apr 2024)|🟠 Action Memo - Agency Guidance on Information Integrity and Resilience (Approved, Apr 2024)]] — *Memo* · 1 mention
     - …Blinken outlined the U.S. strategy to promote information integrity and resilience on Monday, March 18 in Seoul, **Republic of Korea**, at the Third Summit for Democracy. Posts and diplomats around the world are already doing much of the work described…
 
-**OIG reports (1)**
+**OIG reports (8)**
 
+- 31 Mar 2020 · [[Lead IG Report - Operation Pacific Eagle (Philippines), Jan-Mar 2020|🔍 Lead IG Report - Operation Pacific Eagle (Philippines), Jan-Mar 2020]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …that pulling out of the VFA would negatively affect the Philippines’ defense relations with Australia, Japan, **South Korea**, and other U.S. allies, as U.S. training and interoperability are I I JANUARY 1, 2020‒MARCH 31, 2020 LEAD IG REPORT…
+- 30 Jun 2020 · [[Lead IG Report - Operation Pacific Eagle (Philippines), Apr-Jun 2020|🔍 Lead IG Report - Operation Pacific Eagle (Philippines), Apr-Jun 2020]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …initiated any new investigations there. Any OPE-P related cases will be addressed by DCIS investigators stationed in **South Korea**. DoS OIG and USAID OIG investigators have temporarily relocated from the Philippines, but have been teleworking…
+- 6 Nov 2020 · [[Lead IG Report - Operation Pacific Eagle (Philippines), Jul-Sep 2020|🔍 Lead IG Report - Operation Pacific Eagle (Philippines), Jul-Sep 2020]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …investigations there. Ongoing and future OPE-P related cases will be addressed by DCIS investigators stationed in **South Korea**. USAID OIG investigators have temporarily relocated from the Philippines but have been teleworking from other…
+- 8 Nov 2021 · [[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022|🔍 Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]] — *Comprehensive oversight plan* · 1 mention
+    - …AMERICAS Canada Panama United States ASIA PACIFIC Australia Fiji Japan Malaysia New Zealand Philippines Singapore **South Korea** Taiwan EUROPE Albania Austria Belgium Bosnia and Herzegovina Bulgaria Croatia Cyprus Czech Republic Denmark Estonia…
+- 17 Jul 2024 · [[5-000-24-002-P - Climate Strategy Information Quality|🔍 5-000-24-002-P - Climate Strategy Information Quality]] — *Audit* · 1 mention
+    - …Russia, Brazil* 19% 14 Japan, Iran, Canada, Saudi Arabia, Germany, Democratic Republic of Congo (DRC),* Mexico,* **South Korea**, Australia, South Africa,* Turkey, Pakistan,* Vietnam,* Thailand* *Countries under the purview of USAID operating…
+- 15 Aug 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]] — *Special Inspector General quarterly report to Congress* · 1 mention
+    - …to media reporting. The June NATO summit included a discussion about strengthening security ties with Japan and **South Korea** in light of the deepening military cooperation between Russia and North Korea.139 The exercise included approximately…
+- 28 Aug 2024 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2024|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2024]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …CONGRESS 29 **— Page 34 —** OPERATION ENDURING SENTINEL Joonkook Hwang (at podium), Permanent Representative of the **Republic of Korea** to the United Nations and President of the Security Council for the month of June, briefs the press on climate…
 - 30 Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — *Special Inspector General quarterly report to Congress* · 1 mention
     - …United Kingdom, Ukraine, and the EU; additional observers from Australia, Egypt, Kazakhstan, Morocco, Pakistan, and **South Korea** Tested NATO ally and partner digital interoperability, information technology services, and command and control…
 

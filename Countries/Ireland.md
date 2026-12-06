@@ -4,8 +4,8 @@ type: "country"
 region: "Europe & Eurasia"
 document_count: 0
 subject_count: 0
-mention_count: 3
-mentioned_in: ["[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]"]
+mention_count: 5
+mentioned_in: ["[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]"]
 tags: ["country", "europe-eurasia"]
 added: "2026-12-04"
 compiled: "2026-12-04"
@@ -13,7 +13,7 @@ compiled: "2026-12-04"
 
 # 🟢 Ireland
 
-> Europe & Eurasia. Subject of 0 notes; mentioned in 3 others.
+> Europe & Eurasia. Subject of 0 notes; mentioned in 5 others.
 
 ## Subject of
 Notes that are about Ireland: tagged with it when they were compiled, or named in the title.
@@ -31,3 +31,10 @@ Notes that name Ireland in their text but are not about it. Each quotes the firs
     - …in Nigeria, among others – other countries have become increasingly wary of applying it for voting processes. **Ireland** put the use of electronic voting machines on hold months before their planned use in nationwide elections in 200419…
 - 10 Jan 2023 · [[Democratic Openings FY23 Country List (SEGA Work Order 3)|🟠 Democratic Openings FY23 Country List (SEGA Work Order 3)]] — *Report* · 1 mention
     - …0.736 Equatorial Guinea 0.041 0.054 United Arab Emirates 0.027 0.081 Norway 0.002 0.857 Turkmenistan 0.048 0.042 **Ireland** 0.002 0.820 Belgium 0.002 0.815 Finland 0.002 0.829 Jamaica 0.002 0.690 Switzerland 0.001 0.836 Sweden 0.001 0.878…
+
+**OIG reports (2)**
+
+- 3 Feb 2020 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …foreign terrorists, a dozen of whom went to Morocco, 11 to France, 9 to Germany, 2 to the Netherlands, and 1 to **Ireland**.287 ISIS Active in IDP Camps as SDF Focuses on Turkey The DIA reported that SDF leaders told local news organizations…
+- 8 Nov 2021 · [[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022|🔍 Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]] — *Comprehensive oversight plan* · 1 mention
+    - …Herzegovina Bulgaria Croatia Cyprus Czech Republic Denmark Estonia Finland France Georgia Germany Greece Hungary Iceland **Ireland** Italy Kosovo Latvia Lithuania Luxembourg Republic of North Macedonia Moldova Montenegro Netherlands Norway Poland…

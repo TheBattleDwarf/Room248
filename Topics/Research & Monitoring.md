@@ -2,7 +2,8 @@
 cssclasses: ["type-topic"]
 type: "topic"
 document_count: 57
-tags: ["topic"]
+tags: ["topic", "oig/5-000-22-001-p"]
+oig_reports: ["[[5-000-22-001-P - Third-Party Monitoring in Bangladesh, Nepal and Pakistan]]"]
 line_items: ["[[Line Item - Basiki ni Tagne Kunafoni (Information for Peace and Development), Mali (USD 4,500,000) - Mali]]", "[[Line Item - Georgia Information Integrity Program (GIIP) (USD 7.5 million) - Georgia]]", "[[Line Item - Peace Support Initiative (PSI) (USD 464,368) - Afghanistan]]", "[[Line Item - Vibrant Information Barometer (VIBE) (USD 1.465 million) - Europe and Eurasia]]", "[[Line Item - IIR monitoring capability costs (draft results framework) (USD 250k) - Global]]", "[[Line Item - IRC initial resource ask- OSINT analytics vendor (USD 200,000 DA) - Global]]", "[[Line Item - IRC request- counter-MDM technology development (USD 1 million) - Global]]", "[[Line Item - IRC request- global public opinion polling (USD 3 million) - Global]]", "[[Line Item - IRC request- MDM monitoring pilot subcontract (USD 450,000) - Global]]", "[[Line Item - Regional monitoring hub cost (USD 1 million per year) - Global]]", "[[Line Item - USAID-Serbia media monitoring budget (USD 6,000 per year) - Serbia]]", "[[Line Item - Kenya ad pilot, research and social listening (USD 30,000) - Kenya]]", "[[Line Item - GDI research honorarium for country partners (approximately USD20,000 per partner) - Global]]", "[[Line Item - Google misinformation research and fact-checking funding (Ukraine crisis) (USD 10 million) - Ukraine]]", "[[Line Item - Social listening tool prices (USD 9,000–USD 9,600-year) - Global]]"]
 compiled: "2026-11-27"
 ---
@@ -123,6 +124,10 @@ compiled: "2026-11-27"
 - [[Staff & Partner Security|🟣 Staff & Partner Security]] (5)
 - [[Fact-Checking|🟣 Fact-Checking]] (4)
 - [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (4)
+
+## OIG reports
+
+- 17 Nov 2021 · [[5-000-22-001-P - Third-Party Monitoring in Bangladesh, Nepal and Pakistan|🔍 5-000-22-001-P - Third-Party Monitoring in Bangladesh, Nepal and Pakistan]] — Audit
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

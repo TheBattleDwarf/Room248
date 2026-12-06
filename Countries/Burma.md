@@ -3,16 +3,17 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Asia"
 document_count: 5
-subject_count: 5
-mention_count: 12
-mentioned_in: ["[[Consolidated Q&A - Confirmation Hot Topics (DRG Input)]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Draft White Paper - USAID's Approach to Addressing MDM, Current Gaps and Recommendations]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Briefer - AA Schiffer at Internal Webinar on Disinformation as Foreign Malign Influence in E&E and Asia (Mar 2023)]]", "[[Briefer - ATA Round Table on Belarusian Media and US Tech Platforms]]", "[[Draft - IIR Mission Guidance, Trust & Safety Section]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
-tags: ["country", "asia"]
+subject_count: 8
+mention_count: 18
+mentioned_in: ["[[Lead IG Report - Operation Pacific Eagle (Philippines), Apr-Jun 2020]]", "[[Consolidated Q&A - Confirmation Hot Topics (DRG Input)]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[Draft White Paper - USAID's Approach to Addressing MDM, Current Gaps and Recommendations]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Briefer - AA Schiffer at Internal Webinar on Disinformation as Foreign Malign Influence in E&E and Asia (Mar 2023)]]", "[[Briefer - ATA Round Table on Belarusian Media and US Tech Platforms]]", "[[Draft - IIR Mission Guidance, Trust & Safety Section]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[3-000-24-013-U - COVID-19 Costs Incurred by the International Rescue Committee]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
+tags: ["country", "asia", "oig/9-000-21-007-p", "oig/5-000-22-002-p", "oig/5-000-24-001-p"]
+oig_reports: ["[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[5-000-22-002-P - Cost Sharing in Asia]]", "[[5-000-24-001-P - Rohingya Crisis – Humanitarian to Development Transition]]"]
 compiled: "2026-11-27"
 ---
 
 # 🟢 Burma
 
-> Asia. Subject of 5 notes; mentioned in 12 others.
+> Asia. Subject of 8 notes; mentioned in 18 others.
 
 ## Subject of
 Notes that are about Burma: tagged with it when they were compiled, or named in the title.
@@ -24,6 +25,12 @@ Notes that are about Burma: tagged with it when they were compiled, or named in 
 - 2 Feb 2023 · [[Email - Sub-IPC on Tech, Atrocity Prevention and Key Events (Clearances)|🟠 Email - Sub-IPC on Tech, Atrocity Prevention and Key Events (Clearances)]] — *Email thread*
 - 13 Apr 2023 · [[Draft Agenda - Roundtable with Meta on Burma and Bangladesh (Atrocity Prevention Pilot)|🟠 Draft Agenda - Roundtable with Meta on Burma and Bangladesh (Atrocity Prevention Pilot)]] — *Talking points*
 - 20 Apr 2023 · [[Notes - USG Meeting with YouTube on Violence and Atrocity Prevention Pilot (Apr 2023)|🟠 Notes - USG Meeting with YouTube on Violence and Atrocity Prevention Pilot (Apr 2023)]] — *Meeting notes*
+
+**OIG reports (3)**
+
+- 21 May 2021 · [[9-000-21-007-P - Program Monitoring During COVID-19|🔍 9-000-21-007-P - Program Monitoring During COVID-19]] — *Audit*
+- 26 Nov 2021 · [[5-000-22-002-P - Cost Sharing in Asia|🔍 5-000-22-002-P - Cost Sharing in Asia]] — *Audit*
+- 19 Jan 2024 · [[5-000-24-001-P - Rohingya Crisis – Humanitarian to Development Transition|🔍 5-000-24-001-P - Rohingya Crisis – Humanitarian to Development Transition]] — *Audit*
 
 ## Mentioned in
 Notes that name Burma in their text but are not about it. Each quotes the first mention.
@@ -53,8 +60,20 @@ Notes that name Burma in their text but are not about it. Each quotes the first 
 - 2024 · [[Draft - IIR Mission Guidance, Trust & Safety Section|🟠 Draft - IIR Mission Guidance, Trust & Safety Section]] — *Policy draft* · 1 mention
     - …disastrous. One infamous example is the failure to sufficiently moderate local language hate speech on Facebook in **Myanmar** in 2017, which directly fueled the Rohingya genocide. **— Page 2 —** Reports have also noted that social media…
 
-**OIG reports (1)**
+**OIG reports (7)**
 
+- 30 Jun 2020 · [[Lead IG Report - Operation Pacific Eagle (Philippines), Apr-Jun 2020|🔍 Lead IG Report - Operation Pacific Eagle (Philippines), Apr-Jun 2020]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …ISIS-EA’s presence into a functional trans-Southeast Asian movement, despite vulnerable Muslim populations in **Burma** and Bangladesh. The DIA reported that while ISIS affiliates have conducted attacks in Indonesia, there was no…
+- 24 Feb 2021 · [[4-936-21-002-P - COVID-19 Ventilator Donations|🔍 4-936-21-002-P - COVID-19 Ventilator Donations]] — *Audit* · 1 mention
+    - …USAID missions allowed for a bottom-up approach to its COVID-19 response. 10 The 10 countries were Bangladesh, **Burma**, Cambodia, Ethiopia, Indonesia, Laos, Nepal, Philippines, Thailand, and Vietnam. 11 The Global Health Security…
+- 3 Apr 2024 · [[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness|🔍 4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]] — *Audit (American Rescue Plan Act funds)* · 1 mention
+    - …COVID-19 Vaccine Readiness Efforts 6 **— Page 12 —** Country/Region \4. Bangladesh 5. Benin 6. Burkina Faso 7. **Burma** 8. Burundi 9. Cameroon 10. Chad 11. Congo (Brazzaville) 12. Côte d’Ivoire Total Allocation \$4,200,000 \$1,500,000…
+- 3 Apr 2024 · [[4-936-24-002-U - ARPA Global Health COVID-19 Response|🔍 4-936-24-002-U - ARPA Global Health COVID-19 Response]] — *Audit (American Rescue Plan Act funds)* · 1 mention
+    - …Laos \$2,400,000 \73. Panama \$2,250,000 \74. Armenia \$2,100,000 \75. Algeria \$2,000,000 \76. Benin \$2,000,000 \77. **Burma** \$2,000,000 \78. El Salvador \$2,000,000 \79. Gambia \$2,000,000 \80. Ghana \$2,000,000 \81. Maldives \$2,000,000 \82.…
+- 3 Apr 2024 · [[4-936-24-005-U - ARPA Funds for PEPFAR|🔍 4-936-24-005-U - ARPA Funds for PEPFAR]] — *Audit (American Rescue Plan Act funds)* · 1 mention
+    - …COUNTRY ALLOCATIONS ARPA PEPFAR Allocations by country is shown below. Country Angola Benin Botswana Burkina Faso **Burma** Burundi Cambodia Cameroon Cote d'Ivoire Democratic Republic of the Congo Dominican Republic Eswatini Ethiopia…
+- 5 Jul 2024 · [[3-000-24-013-U - COVID-19 Costs Incurred by the International Rescue Committee|🔍 3-000-24-013-U - COVID-19 Costs Incurred by the International Rescue Committee]] — *Audit (incurred costs)* · 1 mention
+    - …Republic of the Congo, Cameroon, Burkina Faso, Mali, Niger, Syria, Afghanistan, Chad, Ethiopia, Bangladesh, and **Burma**. Limitation: See the Limitations or Uncertainties with the Reliability or Validity of Evidence section of this…
 - 3 Nov 2026 · [[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards|🔍 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]] — *Evaluation* · 1 mention
     - …that USAID faced challenges, including host country restrictions in Bangladesh and access and security issues in **Burma**, that impeded its ability to transition from humanitarian aid to long-term development assistance supporting displaced…
 

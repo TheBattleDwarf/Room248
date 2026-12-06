@@ -6,8 +6,9 @@ role: "Office of Budget and Resource Management (BRM)."
 document_count: 3
 first_seen: "2022-09-20"
 last_seen: "2023-01-13"
-tags: ["person", "usaid"]
+tags: ["person", "usaid", "oig/8-000-21-001-p", "oig/9-000-21-005-p", "oig/9-000-24-004-p"]
 batch: 2
+oig_reports: ["[[8-000-21-001-P - Syria Response Fraud Risk Oversight]]", "[[9-000-21-005-P - Venezuela Regional Crisis Response]]", "[[9-000-24-004-P - Pre-Award Risk Management of Local Entities in Latin America]]"]
 compiled: "2026-12-03"
 ---
 
@@ -58,3 +59,9 @@ compiled: "2026-12-03"
 - [[Staff & Partner Security|🟣 Staff & Partner Security]] (1)
 - [[Research & Monitoring|🟣 Research & Monitoring]] (1)
 - [[Cybersecurity|🟣 Cybersecurity]] (1)
+
+## OIG reports
+
+- 4 Mar 2021 · [[8-000-21-001-P - Syria Response Fraud Risk Oversight|🔍 8-000-21-001-P - Syria Response Fraud Risk Oversight]] — Audit
+- 16 Apr 2021 · [[9-000-21-005-P - Venezuela Regional Crisis Response|🔍 9-000-21-005-P - Venezuela Regional Crisis Response]] — Audit
+- 30 May 2024 · [[9-000-24-004-P - Pre-Award Risk Management of Local Entities in Latin America|🔍 9-000-24-004-P - Pre-Award Risk Management of Local Entities in Latin America]] — Audit
