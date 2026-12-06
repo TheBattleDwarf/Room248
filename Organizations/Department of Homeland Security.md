@@ -5,8 +5,8 @@ category: "US Government"
 document_count: 7
 first_seen: "2022-03-01"
 last_seen: "2024-05"
-tags: ["organization", "us-government", "map/va-elections", "oig/a-000-20-005-c", "oig/a-000-21-004-c", "oig/a-000-22-005-c", "oig/a-000-22-009-c", "oig/doj-ms13-arrest", "oig/oes-q2-2026"]
-oig_reports: ["[[A-000-20-005-C - Information Security Program (FISMA), FY 2019]]", "[[A-000-21-004-C - Information Security Program (FISMA), FY 2020]]", "[[A-000-22-005-C - Information Security Program (FISMA), FY 2021]]", "[[A-000-22-009-C - Information Security Program (FISMA), FY 2022]]", "[[DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]]"]
+tags: ["organization", "us-government", "map/va-elections", "oig/a-000-20-005-c", "oig/a-000-21-004-c", "oig/a-000-22-005-c", "oig/a-000-22-009-c", "oig/doj-ms13-arrest", "oig/lig-operation-enduring-sentinel-afghanistan-apr-jun-2025", "oig/oes-q2-2026"]
+oig_reports: ["[[A-000-20-005-C - Information Security Program (FISMA), FY 2019]]", "[[A-000-21-004-C - Information Security Program (FISMA), FY 2020]]", "[[A-000-22-005-C - Information Security Program (FISMA), FY 2021]]", "[[A-000-22-009-C - Information Security Program (FISMA), FY 2022]]", "[[DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2025]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[VA Elections]]"]
 ---
@@ -92,4 +92,5 @@ mind_maps: ["[[VA Elections]]"]
 - 7 Dec 2021 · [[A-000-22-005-C - Information Security Program (FISMA), FY 2021|🔍 A-000-22-005-C - Information Security Program (FISMA), FY 2021]] — Audit (FISMA)
 - 14 Sep 2022 · [[A-000-22-009-C - Information Security Program (FISMA), FY 2022|🔍 A-000-22-009-C - Information Security Program (FISMA), FY 2022]] — Evaluation (FISMA)
 - 15 Nov 2023 · [[DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023|🔍 DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023]] — DOJ press release (arrest)
+- 26 Aug 2025 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2025|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2025]] — Lead Inspector General quarterly report to Congress
 - Jan–Mar 2026 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]] — Lead Inspector General quarterly report to Congress

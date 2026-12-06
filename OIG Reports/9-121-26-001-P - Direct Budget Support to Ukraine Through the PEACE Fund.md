@@ -14,7 +14,7 @@ topics: []
 media: []
 financial_institutions: ["[[World Bank]]"]
 people_named: ["Eric Ueland", "Gabriele Tonsil"]
-related_oig_reports: ["[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
+related_oig_reports: ["[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]", "[[8-121-27-001-P - Ukraine Asset Disposition for Terminated Awards]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025]]"]
 source_file: "_Sources/OIG Reports/Audit of Direct Budget Support to Ukraine (9-121-26-001-P)_0.pdf"
 pages: 25
 text_extraction: "PDF text layer (pdftotext)"
@@ -66,7 +66,7 @@ Each linked note is tagged `#oig/ukraine-budget-support` and lists this report i
 **Organizations:** [[State Department|🔵 State Department]], [[USAID Ukraine|🔵 USAID Ukraine]]  
 **Countries:** [[Ukraine|🟢 Ukraine]], [[Russia|🟢 Russia]]  
 **Financial institutions:** [[World Bank|🏦 World Bank]]  
-**Related OIG reports:** [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]], [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]  
+**Related OIG reports:** [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]], [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]], [[8-121-27-001-P - Ukraine Asset Disposition for Terminated Awards|🔍 8-121-27-001-P - Ukraine Asset Disposition for Terminated Awards]], [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025]]  
 
 ## Passing mentions (not tagged)
 - Deloitte, KPMG (oversight contractors; no vault notes)

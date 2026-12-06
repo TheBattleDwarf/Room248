@@ -14,7 +14,7 @@ topics: ["[[Foreign Malign Influence]]", "[[Cybersecurity]]"]
 media: []
 financial_institutions: ["[[World Bank]]"]
 people_named: ["Platte B. Moring III", "Arne B. Baker", "Van Nguyen", "Volodymyr Zelenskyy"]
-related_oig_reports: ["[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]", "[[9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund]]", "[[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]]"]
+related_oig_reports: ["[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]", "[[9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund]]", "[[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025]]"]
 source_file: "_Sources/OIG Reports/Special_IG_OAR_Q2_Final_Report.pdf"
 pages: 78
 text_extraction: "PDF text layer (pdftotext)"
@@ -63,7 +63,7 @@ Each linked note is tagged `#oig/oar-q2-2026` and lists this report in its OIG r
 **Countries:** [[Ukraine|🟢 Ukraine]], [[Russia|🟢 Russia]], [[Poland|🟢 Poland]], [[Germany|🟢 Germany]]  
 **Topics:** [[Foreign Malign Influence|🟣 Foreign Malign Influence]], [[Cybersecurity|🟣 Cybersecurity]]  
 **Financial institutions:** [[World Bank|🏦 World Bank]]  
-**Related OIG reports:** [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]], [[9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund|🔍 9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund]], [[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future|🔍 E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]]  
+**Related OIG reports:** [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]], [[9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund|🔍 9-121-26-001-P - Direct Budget Support to Ukraine Through the PEACE Fund]], [[E-000-27-001-M - Third-Party Monitoring - Lessons for the Future|🔍 E-000-27-001-M - Third-Party Monitoring - Lessons for the Future]], [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025]]  
 
 ## Passing mentions (not tagged)
 - Netherlands, Slovakia, Hungary, Lithuania, United Kingdom and others

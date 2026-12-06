@@ -4,8 +4,8 @@ type: "country"
 region: "Latin America & Caribbean"
 document_count: 4
 subject_count: 8
-mention_count: 17
-mentioned_in: ["[[Presentation - Digital Threats to Civic Space]]", "[[Meta Northern Triangle Deep Dive Follow-Up]]", "[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[Email - Great Talking to You (GDI and USAID, July 2022)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[Email - Re- ACTION- Strategic Comms for Bright Spots (Zambia, Nov 2022)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)]]", "[[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]]", "[[Presentation - Lessons from a Stocktaking of USAID-Funded IIR Programs (Tuesday Group, Nov 2023)]]", "[[IIR Primer Section - Regional Best Practices]]", "[[Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024)]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[3-000-24-005-U - COVID-19 Costs Incurred by World Vision]]", "[[5-000-24-002-P - Climate Strategy Information Quality]]"]
+mention_count: 21
+mentioned_in: ["[[Presentation - Digital Threats to Civic Space]]", "[[Meta Northern Triangle Deep Dive Follow-Up]]", "[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[Email - Great Talking to You (GDI and USAID, July 2022)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[Email - Re- ACTION- Strategic Comms for Bright Spots (Zambia, Nov 2022)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)]]", "[[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]]", "[[Presentation - Lessons from a Stocktaking of USAID-Funded IIR Programs (Tuesday Group, Nov 2023)]]", "[[IIR Primer Section - Regional Best Practices]]", "[[Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024)]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[3-000-24-005-U - COVID-19 Costs Incurred by World Vision]]", "[[5-000-24-002-P - Climate Strategy Information Quality]]", "[[0-000-25-001-C - Financial Statements, FY 2024 and 2023]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025]]"]
 tags: ["country", "latin-america-caribbean", "map/china-entrepreneur-club", "map/solarwinds", "reports/silver-lake", "oig/9-000-21-005-p"]
 reports: ["[[SILVER LAKE Outline (Solar Winds Map Export)]]"]
 oig_reports: ["[[9-000-21-005-P - Venezuela Regional Crisis Response]]"]
@@ -16,7 +16,7 @@ mind_maps: ["[[China Entrepreneur Club AKA China Inc]]", "[[Solar Winds]]"]
 
 # 🟢 Ecuador
 
-> Latin America & Caribbean. Subject of 8 notes; mentioned in 17 others.
+> Latin America & Caribbean. Subject of 8 notes; mentioned in 21 others.
 
 ## Subject of
 Notes that are about Ecuador: tagged with it when they were compiled, or named in the title.
@@ -73,7 +73,7 @@ Notes that name Ecuador in their text but are not about it. Each quotes the firs
 - 19 Mar 2024 · [[Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024)|🟠 Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024)]] — *Briefer* · 1 mention
     - …emocracydelivers@usaid.gov on materials related to Democracy Delivers (formerly “Bright Spot”) countries: Armenia, Dominican Republic, **Ecuador**, Malawi, Maldives, Moldova, Nepal, Tanzania, and Zambia. Global Relationship Managers: Seek clearance from the…
 
-**OIG reports (4)**
+**OIG reports (8)**
 
 - 24 Feb 2021 · [[4-936-21-002-P - COVID-19 Ventilator Donations|🔍 4-936-21-002-P - COVID-19 Ventilator Donations]] — *Audit* · 1 mention
     - …Ventilators Donated 100 Bangladesh 100 Bhutan 15 Bolivia 200 Brazil 1000 Colombia 200 Dominican Republic 50 DRC 50 **Ecuador** 250 Egypt 250 El Salvador 600 Ethiopia 250 Fiji 30 Ghana 50 Guatemala 50 Haiti 37 Honduras 210 India 200 Indonesia…
@@ -83,6 +83,14 @@ Notes that name Ecuador in their text but are not about it. Each quotes the firs
     - …Guatemala, El Salvador, Brazil, South Sudan, Syria, Democratic Republic of the Congo, Afghanistan, Mozambique, **Ecuador**, Ethiopia, El Salvador, Brazil, Solomon Islands, Lebanon, Burundi, Ethiopia, India, and Nigeria. A-1 **— Page…
 - 17 Jul 2024 · [[5-000-24-002-P - Climate Strategy Information Quality|🔍 5-000-24-002-P - Climate Strategy Information Quality]] — *Audit* · 3 mentions
     - …and FY 2022 were in countries that were not among the top 20 global GHG emitters. • Additionally, missions in **Ecuador** received \$4.2 million in clean energy funding; Jordan received \$5 million and India \$8.8 million.28 However, data…
+- 14 Nov 2024 · [[0-000-25-001-C - Financial Statements, FY 2024 and 2023|🔍 0-000-25-001-C - Financial Statements, FY 2024 and 2023]] — *Audit (financial statements)* · 1 mention
+    - …SUPPLEMENTARY INFORMATION **— Page 68 —** (Preceding page) Esthela Noteno, a young Kichwa Indigenous woman in **Ecuador**, launched beverage brand Andi Wayusa based on her grandmother’s guayusa recipe and expanded the business with…
+- 14 Nov 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024]] — *Special Inspector General quarterly report to Congress* · 4 mentions
+    - …supplies Czechia 325,520 305,520 Advanced Targeting Capability; UH-1Y helicopters; AH-1Z helicopters; spare engines **Ecuador** 100,000 ― Estonia 164,350 129,500 Hi Mobility Artillery Rocket System (HIMARS) Greece 60,000 12,675 Practice ammunition;…
+- 12 Feb 2025 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024]] — *Special Inspector General quarterly report to Congress* · 2 mentions
+    - …JLTVs, Common Remote Weapons Systems (CROWS) Other Countries, Total 2,329,920 1,461,672 Non-European Countries **Ecuador** 100,000 0 Zambia 80,000 56,239 Bell 412 Helicopters Non-European Countries, Total 180,000 56,239 GRAND TOTAL \$6,132,650…
+- 15 May 2025 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025]] — *Special Inspector General quarterly report to Congress* · 1 mention
+    - …Tactical Vehicles; Common Remote Weapons Systems Other Countries, Total \$2,557,920 \$1,540,523 Non-European Countries **Ecuador** 100,000 0 Zambia Non-European Countries, Total 80,000 \$180,000 0 Bell 412 Helicopters \$0 GRAND TOTAL \$6,296,694…
 
 ## Organizations
 - [[USAID LAC Bureau|🔵 USAID LAC Bureau]] (2)

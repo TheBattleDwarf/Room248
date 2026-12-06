@@ -5,8 +5,8 @@ category: "USAID unit"
 document_count: 21
 first_seen: "2021-11-23"
 last_seen: "2024-12-20"
-tags: ["organization", "usaid-unit", "oig/wbg-vetting"]
-oig_reports: ["[[8-294-26-003-P - West Bank and Gaza Partner Vetting]]"]
+tags: ["organization", "usaid-unit", "oig/5-000-25-002-p", "oig/wbg-vetting"]
+oig_reports: ["[[5-000-25-002-P - Afghanistan Implementer Safety and Taliban Interference]]", "[[8-294-26-003-P - West Bank and Gaza Partner Vetting]]"]
 compiled: "2026-11-27"
 ---
 
@@ -89,4 +89,5 @@ compiled: "2026-11-27"
 
 ## OIG reports
 
+- 28 May 2025 · [[5-000-25-002-P - Afghanistan Implementer Safety and Taliban Interference|🔍 5-000-25-002-P - Afghanistan Implementer Safety and Taliban Interference]] — Audit
 - 14 May 2026 · [[8-294-26-003-P - West Bank and Gaza Partner Vetting|🔍 8-294-26-003-P - West Bank and Gaza Partner Vetting]] — Audit (performance)

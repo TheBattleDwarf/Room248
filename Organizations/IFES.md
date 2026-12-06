@@ -5,8 +5,8 @@ category: "NGO / implementer"
 document_count: 8
 first_seen: "2019-08"
 last_seen: "2024-01-04"
-tags: ["organization", "ngo-implementer", "oig/8-000-20-001-p"]
-oig_reports: ["[[8-000-20-001-P - Democracy, Human Rights and Governance Programs]]"]
+tags: ["organization", "ngo-implementer", "oig/8-000-20-001-p", "oig/3-000-25-001-u", "oig/3-000-25-010-u"]
+oig_reports: ["[[8-000-20-001-P - Democracy, Human Rights and Governance Programs]]", "[[3-000-25-001-U - Ukraine Incurred Cost Audits – Tetra Tech and Summary]]", "[[3-000-25-010-U - Ukraine Incurred Costs – CEPPS, 2018-2022]]"]
 line_items: ["[[Line Item - Iraq elections resilience award (IRI and IFES) (USD 25,400,000) - Iraq]]", "[[Line Item - Hate speech fines and political ad disclosure threshold (EUR 50 million) - Germany and United States]]"]
 compiled: "2026-11-27"
 ---
@@ -71,6 +71,8 @@ compiled: "2026-11-27"
 ## OIG reports
 
 - 26 Nov 2019 · [[8-000-20-001-P - Democracy, Human Rights and Governance Programs|🔍 8-000-20-001-P - Democracy, Human Rights and Governance Programs]] — Audit
+- 18 Feb 2025 · [[3-000-25-001-U - Ukraine Incurred Cost Audits – Tetra Tech and Summary|🔍 3-000-25-001-U - Ukraine Incurred Cost Audits – Tetra Tech and Summary]] — Audit (incurred costs)
+- 6 Mar 2025 · [[3-000-25-010-U - Ukraine Incurred Costs – CEPPS, 2018-2022|🔍 3-000-25-010-U - Ukraine Incurred Costs – CEPPS, 2018-2022]] — Audit (incurred costs)
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

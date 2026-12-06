@@ -4,8 +4,8 @@ type: "country"
 region: "Sub-Saharan Africa"
 document_count: 8
 subject_count: 10
-mention_count: 24
-mentioned_in: ["[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Oct-Dec 2019]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Apr-Jun 2020]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jul-Sep 2020]]", "[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Apr-Jun 2021]]", "[[A-000-22-005-C - Information Security Program (FISMA), FY 2021]]", "[[8-000-22-001-P - Water, Sanitation and Hygiene (WASH) High-Priority Countries]]", "[[4-936-22-002-P - PEPFAR in Africa – Data Quality Controls]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Presentation - IR Council Briefing (SBU, Dec 2022)]]", "[[Presentation - IR Council Briefing to DA Coleman (Dec 2022, Copy)]]", "[[Fact Sheet Draft - Information Integrity and Resilience (DRG Global Trends and Technology Team)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Memo - Information Resilience Mission Findings Read-Out (Backup Draft, May 2023)]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[A-000-23-004-C - Information Security Program (FISMA), FY 2023]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2023]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[3-000-24-004-U - COVID-19 Costs Incurred by FHI 360]]"]
+mention_count: 26
+mentioned_in: ["[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Oct-Dec 2019]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Apr-Jun 2020]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jul-Sep 2020]]", "[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Apr-Jun 2021]]", "[[A-000-22-005-C - Information Security Program (FISMA), FY 2021]]", "[[8-000-22-001-P - Water, Sanitation and Hygiene (WASH) High-Priority Countries]]", "[[4-936-22-002-P - PEPFAR in Africa – Data Quality Controls]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Presentation - IR Council Briefing (SBU, Dec 2022)]]", "[[Presentation - IR Council Briefing to DA Coleman (Dec 2022, Copy)]]", "[[Fact Sheet Draft - Information Integrity and Resilience (DRG Global Trends and Technology Team)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Memo - Information Resilience Mission Findings Read-Out (Backup Draft, May 2023)]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[A-000-23-004-C - Information Security Program (FISMA), FY 2023]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2023]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[3-000-24-004-U - COVID-19 Costs Incurred by FHI 360]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2024]]", "[[4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries]]"]
 tags: ["country", "sub-saharan-africa", "oig/4-936-22-001-p", "oig/nfa-g2g"]
 oig_reports: ["[[4-936-22-001-P - PEPFAR in Africa – Local Partners]]", "[[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]]"]
 compiled: "2026-11-27"
@@ -13,7 +13,7 @@ compiled: "2026-11-27"
 
 # 🟢 Uganda
 
-> Sub-Saharan Africa. Subject of 10 notes; mentioned in 24 others.
+> Sub-Saharan Africa. Subject of 10 notes; mentioned in 26 others.
 
 ## Subject of
 Notes that are about Uganda: tagged with it when they were compiled, or named in the title.
@@ -54,7 +54,7 @@ Notes that name Uganda in their text but are not about it. Each quotes the first
 - 8 Jun 2023 · [[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)|🟠 Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]] — *Memo* · 1 mention
     - …Page 10 —** Who did we talk with? E&E ASIA AFR Armenia Bangladesh Kenya Azerbaijan India Mali Georgia Indonesia **Uganda** Macedonia Kazakhstan Moldova Philippines Serbia Tajikistan Ukraine Uzbekistan MENA Iraq Libya LAC El Salvador…
 
-**OIG reports (17)**
+**OIG reports (19)**
 
 - 11 Feb 2020 · [[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Oct-Dec 2019|🔍 Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Oct-Dec 2019]] — *Lead Inspector General quarterly report to Congress* · 1 mention
     - …UN-approved peacekeeping mission in Somalia that is operated by the African Union. AMISOM includes 20,000 troops from **Uganda**, Burundi, Ethiopia, Kenya, and Djibouti. AMISOM has operated in Somalia since 2007 and has plans to reduce its…
@@ -90,6 +90,10 @@ Notes that name Uganda in their text but are not about it. Each quotes the first
     - …Nigeria Papua New Guinea Philippines Rwanda Senegal South Africa South Sudan Tajikistan Tanzania Thailand Togo **Uganda** Venezuela Vietnam Zambia Zimbabwe Total: Amount \$400,000 \$4,461,139 \$500,000 \$11,136,904 \$3,500,000 \$520,000 \$8,308,250…
 - 13 Jun 2024 · [[3-000-24-004-U - COVID-19 Costs Incurred by FHI 360|🔍 3-000-24-004-U - COVID-19 Costs Incurred by FHI 360]] — *Audit (incurred costs)* · 1 mention
     - …Eswatini, Thailand, Tanzania, Egypt, Honduras, Indonesia, Fiji, India, Maldives, Dominican Republic, Malawi, Zimbabwe, **Uganda**, Mozambique, Dominican Republic of the Congo, Panama, Nepal, Nigeria, Jamaica, Paraguay, Kenya, Mali, Senegal,…
+- 1 Nov 2024 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2024|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2024]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …the Democratic Republic of the Congo. Swalleh also facilitates the movement of ISIS-affiliated individuals from **Uganda** to South Africa and vice-versa.684 • Zayd Gangat. Gangat is an ISIS facilitator and trainer based in South Africa,…
+- 27 Feb 2025 · [[4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries|🔍 4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries]] — *Audit* · 2 mentions
+    - …reported that just four African countries—Nigeria (27 percent), the Democratic Republic of the Congo (12 percent), **Uganda** (5 percent), and Mozambique (4 percent)—accounted for almost half of all cases globally. In 2019, WHO issued a…
 
 ## Organizations
 - [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (7)

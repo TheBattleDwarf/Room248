@@ -13,7 +13,7 @@ countries: ["[[Afghanistan]]", "[[Pakistan]]", "[[Iran]]"]
 topics: []
 media: ["[[U.S. Agency for Global Media]]"]
 people_named: ["Platte B. Moring III", "Arne B. Baker", "Van Nguyen", "Dennis Coyle"]
-related_oig_reports: ["[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]]"]
+related_oig_reports: ["[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2025]]"]
 source_file: "_Sources/OIG Reports/Lead_IG_OES_Q2_Final_Report.pdf"
 pages: 26
 text_extraction: "PDF text layer (pdftotext)"
@@ -60,7 +60,7 @@ Each linked note is tagged `#oig/oes-q2-2026` and lists this report in its OIG r
 **Organizations:** [[State Department|🔵 State Department]], [[Department of Homeland Security|🔵 Department of Homeland Security]], [[UNICEF|🔵 UNICEF]]  
 **Countries:** [[Afghanistan|🟢 Afghanistan]], [[Pakistan|🟢 Pakistan]], [[Iran|🟢 Iran]]  
 **Media:** [[U.S. Agency for Global Media|📰 U.S. Agency for Global Media]]  
-**Related OIG reports:** [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]]  
+**Related OIG reports:** [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]], [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2025|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2025]]  
 
 ## Passing mentions (not tagged)
 - Qatar (no vault note)

@@ -13,7 +13,7 @@ countries: []
 topics: []
 media: []
 people_named: ["Bill Woolf", "Khadija Walker"]
-related_oig_reports: ["[[0-000-26-009-C - Payment Integrity Review, FY 2025]]"]
+related_oig_reports: ["[[0-000-26-009-C - Payment Integrity Review, FY 2025]]", "[[0-000-26-004-C - Financial Statements, FY 2025]]"]
 source_file: "_Sources/OIG Reports/0-000-27-001-C.pdf"
 pages: 76
 text_extraction: "PDF text layer (pdftotext)"
@@ -58,7 +58,7 @@ Bill Woolf, Khadija Walker
 Each linked note is tagged `#oig/fs-2026` and lists this report in its OIG reports section.
 
 **Organizations:** [[State Department|🔵 State Department]], [[USAID Office of the General Counsel|🔵 USAID Office of the General Counsel]]  
-**Related OIG reports:** [[0-000-26-009-C - Payment Integrity Review, FY 2025|🔍 0-000-26-009-C - Payment Integrity Review, FY 2025]]  
+**Related OIG reports:** [[0-000-26-009-C - Payment Integrity Review, FY 2025|🔍 0-000-26-009-C - Payment Integrity Review, FY 2025]], [[0-000-26-004-C - Financial Statements, FY 2025|🔍 0-000-26-004-C - Financial Statements, FY 2025]]  
 
 ## Passing mentions (not tagged)
 - Williams, Adley & Company-DC LLP (audit firm; no vault note)

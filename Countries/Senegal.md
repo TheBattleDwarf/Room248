@@ -4,8 +4,8 @@ type: "country"
 region: "Sub-Saharan Africa"
 document_count: 6
 subject_count: 7
-mention_count: 18
-mentioned_in: ["[[4-936-20-001-P - Health Systems Strengthening Guidance and Tracking]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[4-000-21-001-P - Lake Chad Region Humanitarian Assistance]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jul-Sep 2020]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[A-000-22-005-C - Information Security Program (FISMA), FY 2021]]", "[[8-000-22-001-P - Water, Sanitation and Hygiene (WASH) High-Priority Countries]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[GDI Call for Country Partners - Media Market Risk Assessments]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2023]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-003-U - PEPFAR Funds Adapted for COVID-19]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[3-000-24-004-U - COVID-19 Costs Incurred by FHI 360]]", "[[E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State]]"]
+mention_count: 20
+mentioned_in: ["[[4-936-20-001-P - Health Systems Strengthening Guidance and Tracking]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[4-000-21-001-P - Lake Chad Region Humanitarian Assistance]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jul-Sep 2020]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[A-000-22-005-C - Information Security Program (FISMA), FY 2021]]", "[[8-000-22-001-P - Water, Sanitation and Hygiene (WASH) High-Priority Countries]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[GDI Call for Country Partners - Media Market Risk Assessments]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2023]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-003-U - PEPFAR Funds Adapted for COVID-19]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[3-000-24-004-U - COVID-19 Costs Incurred by FHI 360]]", "[[4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries]]", "[[4-624-25-003-P - West Africa Preventing and Countering Violent Extremism]]", "[[E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State]]"]
 tags: ["country", "sub-saharan-africa", "oig/4-000-21-003-p"]
 batch: 2
 oig_reports: ["[[4-000-21-003-P - RISE Resilience Program in the Sahel]]"]
@@ -14,7 +14,7 @@ compiled: "2026-12-03"
 
 # 🟢 Senegal
 
-> Sub-Saharan Africa. Subject of 7 notes; mentioned in 18 others.
+> Sub-Saharan Africa. Subject of 7 notes; mentioned in 20 others.
 
 ## Subject of
 Notes that are about Senegal: tagged with it when they were compiled, or named in the title.
@@ -44,7 +44,7 @@ Notes that name Senegal in their text but are not about it. Each quotes the firs
 - 10 Jan 2023 · [[Democratic Openings FY23 Country List (SEGA Work Order 3)|🟠 Democratic Openings FY23 Country List (SEGA Work Order 3)]] — *Report* · 5 mentions
     - …2022 – 2023 V-DEM LIBERAL DEMOCRACY SCORE IN 2021 (“v2x_libdem”) Namibia 0.023 0.514 South Africa 0.019 0.593 **Senegal** 0.020 0.552 Solomon Islands 0.022 0.473 Rwanda 0.084 0.123 Cape Verde 0.016 0.648 Panama 0.018 0.560 Laos 0.103…
 
-**OIG reports (15)**
+**OIG reports (17)**
 
 - 21 Oct 2019 · [[4-936-20-001-P - Health Systems Strengthening Guidance and Tracking|🔍 4-936-20-001-P - Health Systems Strengthening Guidance and Tracking]] — *Audit* · 1 mention
     - …Various health risks (HIV/AIDS, malaria, Ebola, Zika, avian flu) We performed desk reviews in OIG offices in Dakar, **Senegal**; San Salvador, El Salvador; Port-au-Prince, Haiti; Pretoria, South Africa; and Washington, DC. The desk reviews…
@@ -74,6 +74,10 @@ Notes that name Senegal in their text but are not about it. Each quotes the firs
     - …In-Person Nigeria Africa \$8,308,250 Document Review Virtual Philippines Asia \$500,000 Interview Only In-Peron **Senegal** Africa \$322,000 Interview Only In-Person South Africa Africa \$11,250,000 Document Review & Interview In-Person…
 - 13 Jun 2024 · [[3-000-24-004-U - COVID-19 Costs Incurred by FHI 360|🔍 3-000-24-004-U - COVID-19 Costs Incurred by FHI 360]] — *Audit (incurred costs)* · 1 mention
     - …Zimbabwe, Uganda, Mozambique, Dominican Republic of the Congo, Panama, Nepal, Nigeria, Jamaica, Paraguay, Kenya, Mali, **Senegal**, Vietnam, and Sri Lanka. Limitation: See the Limitations or Uncertainties with the Reliability or Validity of…
+- 27 Feb 2025 · [[4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries|🔍 4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries]] — *Audit* · 1 mention
+    - …Leone Moderate-Burden Madagascar Malawi Tanzania Uganda Zambia Low-Burden Burma Cambodia Ethiopia Kenya Rwanda **Senegal** Thailand Zimbabwe *High-burden countries are countries with malaria prevalence greater than 20 percent and all-cause…
+- 31 Jul 2025 · [[4-624-25-003-P - West Africa Preventing and Countering Violent Extremism|🔍 4-624-25-003-P - West Africa Preventing and Countering Violent Extremism]] — *Audit* · 1 mention
+    - …awards had been terminated. Source: USAID Bureau for Africa and USAID/West Africa. 6 USAID/West Africa and USAID/**Senegal** and its Sahel Regional Office developed the Cooperation Strategy. 7 USAID, Policy for Countering Violent Extremism…
 - 1 Jun 2026 · [[E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State|🔍 E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State]] — *Evaluation* · 1 mention
     - …Office of Inspector General 11 **— Page 15 —** Appendix A. Scope and Methodology We conducted our work in Dakar, **Senegal**, and Pretoria, South Africa, from April 2025 through April 2026 in accordance with the Council of the Inspectors…
 

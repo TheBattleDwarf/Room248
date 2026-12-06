@@ -5,8 +5,8 @@ category: "USAID unit"
 document_count: 20
 first_seen: "2022-08-26"
 last_seen: "2024-10-23"
-tags: ["organization", "usaid-unit", "oig/fs-2026"]
-oig_reports: ["[[0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements]]"]
+tags: ["organization", "usaid-unit", "oig/8-121-25-002-p", "oig/fs-2026"]
+oig_reports: ["[[8-121-25-002-P - Ukraine Energy Security Project Procurement Oversight]]", "[[0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements]]"]
 line_items: ["[[Line Item - USAID liabilities and contingent losses, FY 2026 (USD 21.9 million) - Global]]"]
 compiled: "2026-11-27"
 ---
@@ -98,6 +98,7 @@ compiled: "2026-11-27"
 
 ## OIG reports
 
+- 28 Mar 2025 · [[8-121-25-002-P - Ukraine Energy Security Project Procurement Oversight|🔍 8-121-25-002-P - Ukraine Energy Security Project Procurement Oversight]] — Audit
 - 16 Nov 2026 · [[0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements|🔍 0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements]] — Audit (financial statements)
 
 ## Line items

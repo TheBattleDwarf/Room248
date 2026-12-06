@@ -3,19 +3,19 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Asia"
 document_count: 3
-subject_count: 4
-mention_count: 29
-mentioned_in: ["[[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Oct-Dec 2019]]", "[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Jul-Sep 2021]]", "[[8-000-22-001-P - Water, Sanitation and Hygiene (WASH) High-Priority Countries]]", "[[Lead IG Report - Operation Freedom's Sentinel and Enduring Sentinel (Afghanistan), Oct-Dec 2021]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2022]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2022]]", "[[4-936-22-002-P - PEPFAR in Africa – Data Quality Controls]]", "[[Session Design - Democracy and Anticorruption- Backsliding and Opportunities (MD Conference)]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jul-Sep 2022]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2023]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2023]]", "[[5-000-23-001-P - Counter-Trafficking in Persons in Asia]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jul-Sep 2023]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Oct-Dec 2023]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2024]]", "[[3-000-24-008-U - COVID-19 Costs Incurred by Abt Associates]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2024]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]]"]
-tags: ["country", "asia", "oig/lig-operation-enduring-sentinel-afghanistan-apr-jun-2024"]
+subject_count: 5
+mention_count: 32
+mentioned_in: ["[[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Oct-Dec 2019]]", "[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Jul-Sep 2021]]", "[[8-000-22-001-P - Water, Sanitation and Hygiene (WASH) High-Priority Countries]]", "[[Lead IG Report - Operation Freedom's Sentinel and Enduring Sentinel (Afghanistan), Oct-Dec 2021]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2022]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2022]]", "[[4-936-22-002-P - PEPFAR in Africa – Data Quality Controls]]", "[[Session Design - Democracy and Anticorruption- Backsliding and Opportunities (MD Conference)]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jul-Sep 2022]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2023]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2023]]", "[[5-000-23-001-P - Counter-Trafficking in Persons in Asia]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jul-Sep 2023]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Oct-Dec 2023]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2024]]", "[[3-000-24-008-U - COVID-19 Costs Incurred by Abt Associates]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2024]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jul-Sep 2024]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Oct-Dec 2024]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2025]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]]"]
+tags: ["country", "asia", "oig/lig-operation-enduring-sentinel-afghanistan-apr-jun-2024", "oig/lig-operation-enduring-sentinel-afghanistan-apr-jun-2025"]
 batch: 2
-oig_reports: ["[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2024]]"]
+oig_reports: ["[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2024]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2025]]"]
 line_items: ["[[Line Item - Central Asia Media Program (MediaCAMP) (USD 15 million) - Central Asia]]", "[[Line Item - Central Asia counter-disinformation funding (approximately USD 3.9 million) - Central Asia]]"]
 compiled: "2026-12-03"
 ---
 
 # 🟢 Tajikistan
 
-> Asia. Subject of 4 notes; mentioned in 29 others.
+> Asia. Subject of 5 notes; mentioned in 32 others.
 
 ## Subject of
 Notes that are about Tajikistan: tagged with it when they were compiled, or named in the title.
@@ -26,9 +26,10 @@ Notes that are about Tajikistan: tagged with it when they were compiled, or name
 - Mar 2023 · [[Presentation - Mission Consultation PPT (Information Resilience Findings)|🟠 Presentation - Mission Consultation PPT (Information Resilience Findings)]] — *Presentation*
 - 27 Mar 2023 · [[Briefer - AA Schiffer at Internal Webinar on Disinformation as Foreign Malign Influence in E&E and Asia (Mar 2023)|🟠 Briefer - AA Schiffer at Internal Webinar on Disinformation as Foreign Malign Influence in E&E and Asia (Mar 2023)]] — *Briefer*
 
-**OIG reports (1)**
+**OIG reports (2)**
 
 - 28 Aug 2024 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2024|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2024]] — *Lead Inspector General quarterly report to Congress*
+- 26 Aug 2025 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2025|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2025]] — *Lead Inspector General quarterly report to Congress*
 
 ## Mentioned in
 Notes that name Tajikistan in their text but are not about it. Each quotes the first mention.
@@ -50,7 +51,7 @@ Notes that name Tajikistan in their text but are not about it. Each quotes the f
 - 9 Jun 2023 · [[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)|🟠 Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]] — *Briefer* · 1 mention
     - …Bangladesh Kenya Azerbaijan India Mali Georgia Indonesia Uganda Macedonia Kazakhstan Moldova Philippines Serbia **Tajikistan** Ukraine Uzbekistan MENA Iraq Libya LAC El Salvador Peru **— Page 10 · OCR —** Mission Consultations Core Questions:…
 
-**OIG reports (22)**
+**OIG reports (25)**
 
 - 14 Feb 2020 · [[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Oct-Dec 2019|🔍 Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Oct-Dec 2019]] — *Lead Inspector General quarterly report to Congress* · 5 mentions
     - …According to the DIA, Russia’s regional objectives include the continued bolstering of its bases in Kyrgyzstan and **Tajikistan**, pushing for closer military cooperation with them, and preventing an expansion of U.S. military logistics access…
@@ -92,6 +93,12 @@ Notes that name Tajikistan in their text but are not about it. Each quotes the f
     - …March 31, 2022 BACKGROUND About Abt Abt works and operates globally in several countries, including Afghanistan, **Tajikistan**, Turkmenistan, Laos, Nepal, Cambodia, and Mozambique. Abt’s mission is to improve the quality of life and economic…
 - 31 Jul 2024 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2024|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2024]] — *Lead Inspector General quarterly report to Congress* · 3 mentions
     - …additional 197 Iraqis not living in displaced persons camps were repatriated from Syria to Iraq during the quarter.338 **Tajikistan**: On April 25, Tajikistan repatriated approximately 50 women and children. Kurdish-led authorities in northeastern…
+- 26 Nov 2024 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jul-Sep 2024|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jul-Sep 2024]] — *Lead Inspector General quarterly report to Congress* · 4 mentions
+    - …the PRC conducted military or counterterrorism operations in Afghanistan this quarter. In September, the PRC and **Tajikistan** conducted a counterterrorism exercise on the TajikistanAfghanistan border which focused on countering terrorist…
+- 27 Feb 2025 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Oct-Dec 2024|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Oct-Dec 2024]] — *Lead Inspector General quarterly report to Congress* · 2 mentions
+    - …concerns about terrorist threats emanating from Afghanistan.63 Central Asian States: As of mid-December, Kazakhstan, **Tajikistan**, and Kyrgyzstan sought to cooperate with Russia through the Collective Security Treaty Organization to address…
+- 29 May 2025 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2025|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2025]] — *Lead Inspector General quarterly report to Congress* · 5 mentions
+    - …terrorism instead of providing direct security assistance to the Taliban.113 Central Asian States: Kazakhstan, **Tajikistan**, and the Kyrgyz Republic continued to seek cooperation with Russia through the Collective Security Treaty Organization…
 - 31 Mar 2026 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]] — *Lead Inspector General quarterly report to Congress* · 1 mention
     - …the period October 1 to December 31, 2025. Regional border security: State continued border security programs in **Tajikistan** and Uzbekistan to help secure borders against terrorism, drug trafficking, and other transnational crimes. Assistance…
 - 30 Jun 2026 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]] — *Lead Inspector General quarterly report to Congress* · 1 mention

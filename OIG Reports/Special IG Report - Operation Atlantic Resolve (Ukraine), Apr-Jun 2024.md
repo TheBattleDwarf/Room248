@@ -15,7 +15,7 @@ countries: ["[[Ukraine]]", "[[Russia]]", "[[Poland]]"]
 topics: []
 media: []
 people_named: []
-related_oig_reports: []
+related_oig_reports: ["[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024]]"]
 source_file: "_Sources/OIG Reports/FY2024/OAR_Q3_JUN2024_REVISE.pdf"
 source_url: "https://oig.usaid.gov/node/7030"
 companion_files: ["_Sources/OIG Reports/FY2024/Special_IG_OAR_Q3_In_Brief_508.pdf"]
@@ -55,6 +55,7 @@ Each linked note is tagged `#oig/sig-operation-atlantic-resolve-ukraine-apr-jun-
 **People:** [[Joe Biden|🔴 Joe Biden]], [[Paul Martin|🔴 Paul Martin]]  
 **Organizations:** [[NATO|🔵 NATO]], [[Department of Defense|🔵 Department of Defense]], [[State Department|🔵 State Department]], [[USAID Ukraine|🔵 USAID Ukraine]], [[USAID Bureau for Humanitarian Assistance|🔵 USAID Bureau for Humanitarian Assistance]]  
 **Countries:** [[Ukraine|🟢 Ukraine]], [[Russia|🟢 Russia]], [[Poland|🟢 Poland]]  
+**Related OIG reports:** [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024]]  
 
 ## Countries mentioned
 Named in the text but not a subject of this note (number of mentions in brackets).

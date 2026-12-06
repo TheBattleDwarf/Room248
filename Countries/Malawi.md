@@ -4,8 +4,8 @@ type: "country"
 region: "Sub-Saharan Africa"
 document_count: 1
 subject_count: 4
-mention_count: 20
-mentioned_in: ["[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Apr-Jun 2020]]", "[[A-000-21-004-C - Information Security Program (FISMA), FY 2020]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[4-936-22-001-P - PEPFAR in Africa – Local Partners]]", "[[8-000-22-001-P - Water, Sanitation and Hygiene (WASH) High-Priority Countries]]", "[[Email - Great Talking to You (GDI and USAID, July 2022)]]", "[[Email - Re- ACTION- Strategic Comms for Bright Spots (Zambia, Nov 2022)]]", "[[GDI Call for Country Partners - Media Market Risk Assessments]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Concept Note - Disinformation Pilot Campaigns (Mar 2023)]]", "[[Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024)]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-003-U - PEPFAR Funds Adapted for COVID-19]]", "[[4-936-24-004-U - ARPA COVID-19 Rapid Response Commodities]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[3-000-24-003-U - COVID-19 Costs Incurred by Jhpiego]]", "[[3-000-24-004-U - COVID-19 Costs Incurred by FHI 360]]", "[[3-000-24-012-U - COVID-19 Costs Incurred by Right to Care]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
+mention_count: 21
+mentioned_in: ["[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Apr-Jun 2020]]", "[[A-000-21-004-C - Information Security Program (FISMA), FY 2020]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[4-936-22-001-P - PEPFAR in Africa – Local Partners]]", "[[8-000-22-001-P - Water, Sanitation and Hygiene (WASH) High-Priority Countries]]", "[[Email - Great Talking to You (GDI and USAID, July 2022)]]", "[[Email - Re- ACTION- Strategic Comms for Bright Spots (Zambia, Nov 2022)]]", "[[GDI Call for Country Partners - Media Market Risk Assessments]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Concept Note - Disinformation Pilot Campaigns (Mar 2023)]]", "[[Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024)]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-003-U - PEPFAR Funds Adapted for COVID-19]]", "[[4-936-24-004-U - ARPA COVID-19 Rapid Response Commodities]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[3-000-24-003-U - COVID-19 Costs Incurred by Jhpiego]]", "[[3-000-24-004-U - COVID-19 Costs Incurred by FHI 360]]", "[[3-000-24-012-U - COVID-19 Costs Incurred by Right to Care]]", "[[4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
 tags: ["country", "sub-saharan-africa", "oig/4-936-20-002-p", "oig/4-936-22-002-p", "oig/4-936-24-006-u"]
 oig_reports: ["[[4-936-20-002-P - Global Health Supply Chain Risk Management]]", "[[4-936-22-002-P - PEPFAR in Africa – Data Quality Controls]]", "[[4-936-24-006-U - ARPA COVID-19 Oxygen Ecosystem Program]]"]
 compiled: "2026-11-27"
@@ -13,7 +13,7 @@ compiled: "2026-11-27"
 
 # 🟢 Malawi
 
-> Sub-Saharan Africa. Subject of 4 notes; mentioned in 20 others.
+> Sub-Saharan Africa. Subject of 4 notes; mentioned in 21 others.
 
 ## Subject of
 Notes that are about Malawi: tagged with it when they were compiled, or named in the title.
@@ -46,7 +46,7 @@ Notes that name Malawi in their text but are not about it. Each quotes the first
 - 19 Mar 2024 · [[Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024)|🟠 Briefer - Vera Zakem at Summit for Democracy Panel on Disinformation and Electoral Processes (Seoul, Mar 2024)]] — *Briefer* · 1 mention
     - …materials related to Democracy Delivers (formerly “Bright Spot”) countries: Armenia, Dominican Republic, Ecuador, **Malawi**, Maldives, Moldova, Nepal, Tanzania, and Zambia. Global Relationship Managers: Seek clearance from the Private-Sector…
 
-**OIG reports (14)**
+**OIG reports (15)**
 
 - 1 Sep 2020 · [[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Apr-Jun 2020|🔍 Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Apr-Jun 2020]] — *Lead Inspector General quarterly report to Congress* · 1 mention
     - …violent extremist threat, but the Mozambican government has also turned to long-time security partner Russia Zambia **Malawi** CABO DELGADO for assistance.64 In 2019, the Mozambican government hired the Wagner Group, the Zimbabwe Mozambique…
@@ -74,6 +74,8 @@ Notes that name Malawi in their text but are not about it. Each quotes the first
     - …research, education, and services. It operates in a number of countries, including Jordan, Cambodia, Papua New Guinea, **Malawi**, Zimbabwe, Dominican Republic of the Congo, Mozambique, and Jamaica. FHI uses data-driven strategies and implementation…
 - 5 Jul 2024 · [[3-000-24-012-U - COVID-19 Costs Incurred by Right to Care|🔍 3-000-24-012-U - COVID-19 Costs Incurred by Right to Care]] — *Audit (incurred costs)* · 3 mentions
     - …https://oig.usaid.gov/node/6943 \| \| Pages \| 23 \| \| Tag \| '\#oig/3-000-24-012-u' \| \#\# Findings - Activities in South Africa, Lesotho and **Malawi**. \#\# Extracted text **— Page 1 —** OFFICE OF INSPECTOR GENERAL U.S. Agency for International Development COVID-19:…
+- 27 Feb 2025 · [[4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries|🔍 4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries]] — *Audit* · 1 mention
+    - …Democratic Republic of Congo Ghana Guinea Liberia Mali Mozambique Niger Nigeria Sierra Leone Moderate-Burden Madagascar **Malawi** Tanzania Uganda Zambia Low-Burden Burma Cambodia Ethiopia Kenya Rwanda Senegal Thailand Zimbabwe *High-burden…
 - 3 Nov 2026 · [[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards|🔍 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]] — *Evaluation* · 1 mention
     - …strengthen longterm goals. For example, we found in our 2020 audit of USAID’s global health supply chain program in **Malawi**, Mozambique, Nigeria, and Tanzania that USAID used workarounds, such as operating a parallel supply chain or relying…
 

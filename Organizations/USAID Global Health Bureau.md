@@ -5,8 +5,8 @@ category: "USAID unit"
 document_count: 3
 first_seen: "2021-06-18"
 last_seen: "2024-05-08"
-tags: ["organization", "usaid-unit", "oig/4-936-20-001-p", "oig/4-936-20-002-p", "oig/4-936-21-002-p", "oig/9-000-21-004-p", "oig/4-936-22-001-p", "oig/4-936-22-002-p", "oig/4-000-24-001-p", "oig/4-936-24-001-u", "oig/4-936-24-002-u", "oig/4-936-24-003-u", "oig/4-936-24-004-u", "oig/4-936-24-005-u", "oig/4-936-24-006-u"]
-oig_reports: ["[[4-936-20-001-P - Health Systems Strengthening Guidance and Tracking]]", "[[4-936-20-002-P - Global Health Supply Chain Risk Management]]", "[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[9-000-21-004-P - Global Health Supply Chain Project (GHSC-PSM) Award and Oversight]]", "[[4-936-22-001-P - PEPFAR in Africa – Local Partners]]", "[[4-936-22-002-P - PEPFAR in Africa – Data Quality Controls]]", "[[4-000-24-001-P - COVID-19 Expedited Procurement Procedures]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-003-U - PEPFAR Funds Adapted for COVID-19]]", "[[4-936-24-004-U - ARPA COVID-19 Rapid Response Commodities]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[4-936-24-006-U - ARPA COVID-19 Oxygen Ecosystem Program]]"]
+tags: ["organization", "usaid-unit", "oig/4-936-20-001-p", "oig/4-936-20-002-p", "oig/4-936-21-002-p", "oig/9-000-21-004-p", "oig/4-936-22-001-p", "oig/4-936-22-002-p", "oig/4-000-24-001-p", "oig/4-936-24-001-u", "oig/4-936-24-002-u", "oig/4-936-24-003-u", "oig/4-936-24-004-u", "oig/4-936-24-005-u", "oig/4-936-24-006-u", "oig/4-000-25-001-p", "oig/4-000-25-002-p"]
+oig_reports: ["[[4-936-20-001-P - Health Systems Strengthening Guidance and Tracking]]", "[[4-936-20-002-P - Global Health Supply Chain Risk Management]]", "[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[9-000-21-004-P - Global Health Supply Chain Project (GHSC-PSM) Award and Oversight]]", "[[4-936-22-001-P - PEPFAR in Africa – Local Partners]]", "[[4-936-22-002-P - PEPFAR in Africa – Data Quality Controls]]", "[[4-000-24-001-P - COVID-19 Expedited Procurement Procedures]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-003-U - PEPFAR Funds Adapted for COVID-19]]", "[[4-936-24-004-U - ARPA COVID-19 Rapid Response Commodities]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[4-936-24-006-U - ARPA COVID-19 Oxygen Ecosystem Program]]", "[[4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries]]", "[[4-000-25-002-P - Global Health Emergency Response Planning]]"]
 usaid_notes: ["[[USAID - A Meta History (Dec 2026)]]"]
 compiled: "2026-11-27"
 ---
@@ -79,6 +79,8 @@ compiled: "2026-11-27"
 - 3 Apr 2024 · [[4-936-24-004-U - ARPA COVID-19 Rapid Response Commodities|🔍 4-936-24-004-U - ARPA COVID-19 Rapid Response Commodities]] — Audit (American Rescue Plan Act funds)
 - 3 Apr 2024 · [[4-936-24-005-U - ARPA Funds for PEPFAR|🔍 4-936-24-005-U - ARPA Funds for PEPFAR]] — Audit (American Rescue Plan Act funds)
 - 3 Apr 2024 · [[4-936-24-006-U - ARPA COVID-19 Oxygen Ecosystem Program|🔍 4-936-24-006-U - ARPA COVID-19 Oxygen Ecosystem Program]] — Audit (American Rescue Plan Act funds)
+- 27 Feb 2025 · [[4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries|🔍 4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries]] — Audit
+- 3 Mar 2025 · [[4-000-25-002-P - Global Health Emergency Response Planning|🔍 4-000-25-002-P - Global Health Emergency Response Planning]] — Audit
 
 ## USAID group
 Notes in the 🏛️ USAID group that concern USAID Global Health Bureau.

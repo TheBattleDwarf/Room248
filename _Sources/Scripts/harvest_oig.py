@@ -1,6 +1,6 @@
 """Harvest USAID OIG report files (.pdf, .xlsx, .xlsm) from oig.usaid.gov.
 
-Scope: USAID only, fiscal years 2020-2024, from the two listings that filter by fiscal year and organization:
+Scope: USAID only, fiscal years 2020-2024 (first run) and 2025-2027 (second run: calendar 2025-2026), from the two listings that filter by fiscal year and organization:
   /our-work/audits-memos  and  /our-work/Overseas-Contingency-Operations
 
 Steps (each is safe to re-run and resumes where it stopped):
@@ -10,7 +10,8 @@ Steps (each is safe to re-run and resumes where it stopped):
 
 Files go to _Sources/OIG Reports/FY<year>/<original file name>. The inventory is
 _Sources/OIG Reports/oig_inventory.csv. Only .pdf, .xlsx and .xlsm files are saved; anything else is ignored.
-Downloaded files are checked by content (PDF header or ZIP header) and never opened or run.
+Reports from FY2025 on that already have a vault note, or whose file is already in _Sources/OIG Reports, are marked
+"already in vault" and not kept. Downloaded files are checked by content (PDF header or ZIP header) and never opened or run.
 """
 import codecs
 import csv
@@ -30,7 +31,8 @@ INV = os.path.join(OUT, "oig_inventory.csv")
 UA = "Mozilla/5.0 (compatible; research-archive)"
 DELAY = 1.5  # seconds between requests
 ORG_USAID = "45"
-FY = {"2020": "205", "2021": "208", "2022": "211", "2023": "216", "2024": "222"}
+FY = {"2020": "205", "2021": "208", "2022": "211", "2023": "216", "2024": "222", "2025": "223", "2026": "227", "2027": "229"}
+# `list --fy 2025,2026,2027` limits a run to those fiscal years (the default is all of them)
 SECTIONS = {"Audits and memos": "/our-work/audits-memos",
             "Overseas contingency operations": "/our-work/Overseas-Contingency-Operations"}
 EXTS = (".pdf", ".xlsx", ".xlsm")
@@ -109,12 +111,25 @@ def save(rows):
     os.replace(tmp, INV)
 
 
+ONLY_FY = []
+
+
+def in_vault():
+    """Report numbers with a vault note, and SHA-256 of the OIG PDFs already in _Sources/OIG Reports (outside FY folders)."""
+    nos = {f.split(" - ")[0] for f in os.listdir(os.path.join(VAULT, "OIG Reports")) if f.endswith(".md")}
+    shas = {hashlib.sha256(open(os.path.join(OUT, f), "rb").read()).hexdigest()
+            for f in os.listdir(OUT) if f.lower().endswith(EXTS) and os.path.isfile(os.path.join(OUT, f))}
+    return nos, shas
+
+
 def build_list():
     rows = load()
     seen_pages = {r["page_url"] for r in rows}
     seen_files = {r["file_url"] for r in rows if r["file_url"]}
     for section, path in SECTIONS.items():
         for fy, fid in FY.items():
+            if ONLY_FY and fy not in ONLY_FY:
+                continue
             page_no = 0
             while True:
                 q = urllib.parse.urlencode({"field_organization_target_id": ORG_USAID, "field_fiscal_year_reports_target_id": fid,
@@ -161,8 +176,14 @@ def download(batch):
     todo = [r for r in rows if r["status"] in ("pending", "error")][:batch]
     if not todo:
         print("Nothing pending.")
+    nos, shas = in_vault()
     for r in todo:
         name = urllib.parse.unquote(os.path.basename(urllib.parse.urlparse(r["file_url"]).path))
+        if r["report_no"] and r["report_no"] in nos and int(r["fiscal_year"]) >= 2025:
+            r["status"] = "already in vault"
+            print(f"  skip {name}: report {r['report_no']} already has a vault note")
+            save(rows)
+            continue
         dest = os.path.join(OUT, f"FY{r['fiscal_year']}", name)
         if os.path.exists(dest):
             root, ext = os.path.splitext(name)
@@ -177,6 +198,11 @@ def download(batch):
             os.makedirs(os.path.dirname(dest), exist_ok=True)
             with open(dest, "wb") as f:
                 f.write(data)
+            if hashlib.sha256(data).hexdigest() in shas:
+                os.remove(dest)
+                r.update(status="already in vault", sha256=hashlib.sha256(data).hexdigest())
+                print(f"  skip {name}: same file is already in _Sources/OIG Reports")
+                continue
             r.update(status="downloaded", bytes=str(len(data)), sha256=hashlib.sha256(data).hexdigest(),
                      local_path=os.path.relpath(dest, VAULT).replace("\\", "/"))
             print(f"  ok {r['fiscal_year']} {name} ({len(data) / 1e6:.1f} MB)")
@@ -201,6 +227,8 @@ def report(rows):
 
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "status"
+    if "--fy" in sys.argv:
+        ONLY_FY[:] = sys.argv[sys.argv.index("--fy") + 1].split(",")
     if cmd == "list":
         build_list()
     elif cmd == "download":

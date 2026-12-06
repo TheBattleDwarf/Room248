@@ -4,8 +4,8 @@ type: "country"
 region: "Asia"
 document_count: 5
 subject_count: 8
-mention_count: 18
-mentioned_in: ["[[Lead IG Report - Operation Pacific Eagle (Philippines), Apr-Jun 2020]]", "[[Consolidated Q&A - Confirmation Hot Topics (DRG Input)]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[Draft White Paper - USAID's Approach to Addressing MDM, Current Gaps and Recommendations]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Briefer - AA Schiffer at Internal Webinar on Disinformation as Foreign Malign Influence in E&E and Asia (Mar 2023)]]", "[[Briefer - ATA Round Table on Belarusian Media and US Tech Platforms]]", "[[Draft - IIR Mission Guidance, Trust & Safety Section]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[3-000-24-013-U - COVID-19 Costs Incurred by the International Rescue Committee]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
+mention_count: 20
+mentioned_in: ["[[Lead IG Report - Operation Pacific Eagle (Philippines), Apr-Jun 2020]]", "[[Consolidated Q&A - Confirmation Hot Topics (DRG Input)]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[Draft White Paper - USAID's Approach to Addressing MDM, Current Gaps and Recommendations]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Briefer - AA Schiffer at Internal Webinar on Disinformation as Foreign Malign Influence in E&E and Asia (Mar 2023)]]", "[[Briefer - ATA Round Table on Belarusian Media and US Tech Platforms]]", "[[Draft - IIR Mission Guidance, Trust & Safety Section]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[3-000-24-013-U - COVID-19 Costs Incurred by the International Rescue Committee]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024]]", "[[4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
 tags: ["country", "asia", "oig/9-000-21-007-p", "oig/5-000-22-002-p", "oig/5-000-24-001-p"]
 oig_reports: ["[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[5-000-22-002-P - Cost Sharing in Asia]]", "[[5-000-24-001-P - Rohingya Crisis – Humanitarian to Development Transition]]"]
 compiled: "2026-11-27"
@@ -13,7 +13,7 @@ compiled: "2026-11-27"
 
 # 🟢 Burma
 
-> Asia. Subject of 8 notes; mentioned in 18 others.
+> Asia. Subject of 8 notes; mentioned in 20 others.
 
 ## Subject of
 Notes that are about Burma: tagged with it when they were compiled, or named in the title.
@@ -60,7 +60,7 @@ Notes that name Burma in their text but are not about it. Each quotes the first 
 - 2024 · [[Draft - IIR Mission Guidance, Trust & Safety Section|🟠 Draft - IIR Mission Guidance, Trust & Safety Section]] — *Policy draft* · 1 mention
     - …disastrous. One infamous example is the failure to sufficiently moderate local language hate speech on Facebook in **Myanmar** in 2017, which directly fueled the Rohingya genocide. **— Page 2 —** Reports have also noted that social media…
 
-**OIG reports (7)**
+**OIG reports (9)**
 
 - 30 Jun 2020 · [[Lead IG Report - Operation Pacific Eagle (Philippines), Apr-Jun 2020|🔍 Lead IG Report - Operation Pacific Eagle (Philippines), Apr-Jun 2020]] — *Lead Inspector General quarterly report to Congress* · 1 mention
     - …ISIS-EA’s presence into a functional trans-Southeast Asian movement, despite vulnerable Muslim populations in **Burma** and Bangladesh. The DIA reported that while ISIS affiliates have conducted attacks in Indonesia, there was no…
@@ -74,6 +74,10 @@ Notes that name Burma in their text but are not about it. Each quotes the first 
     - …COUNTRY ALLOCATIONS ARPA PEPFAR Allocations by country is shown below. Country Angola Benin Botswana Burkina Faso **Burma** Burundi Cambodia Cameroon Cote d'Ivoire Democratic Republic of the Congo Dominican Republic Eswatini Ethiopia…
 - 5 Jul 2024 · [[3-000-24-013-U - COVID-19 Costs Incurred by the International Rescue Committee|🔍 3-000-24-013-U - COVID-19 Costs Incurred by the International Rescue Committee]] — *Audit (incurred costs)* · 1 mention
     - …Republic of the Congo, Cameroon, Burkina Faso, Mali, Niger, Syria, Afghanistan, Chad, Ethiopia, Bangladesh, and **Burma**. Limitation: See the Limitations or Uncertainties with the Reliability or Validity of Evidence section of this…
+- 14 Nov 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024]] — *Special Inspector General quarterly report to Congress* · 1 mention
+    - …the country the third-worst jailer of journalists in the world, after the People’s Republic of China (PRC) and **Myanmar**, according to a media report.623 In late August, another journalist, Andrey Kuznechyk, passed the 1,000-day mark…
+- 27 Feb 2025 · [[4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries|🔍 4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries]] — *Audit* · 1 mention
+    - …Mali Mozambique Niger Nigeria Sierra Leone Moderate-Burden Madagascar Malawi Tanzania Uganda Zambia Low-Burden **Burma** Cambodia Ethiopia Kenya Rwanda Senegal Thailand Zimbabwe *High-burden countries are countries with malaria prevalence…
 - 3 Nov 2026 · [[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards|🔍 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]] — *Evaluation* · 1 mention
     - …that USAID faced challenges, including host country restrictions in Bangladesh and access and security issues in **Burma**, that impeded its ability to transition from humanitarian aid to long-term development assistance supporting displaced…
 

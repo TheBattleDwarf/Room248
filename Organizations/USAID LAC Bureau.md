@@ -5,8 +5,8 @@ category: "USAID unit"
 document_count: 25
 first_seen: "2021"
 last_seen: "2024-05-03"
-tags: ["organization", "usaid-unit", "oig/9-598-21-001-p", "oig/9-000-24-001-p"]
-oig_reports: ["[[9-598-21-001-P - El Salvador Crime and Violence Prevention]]", "[[9-000-24-001-P - Democratic Backsliding in Latin America and the Caribbean]]"]
+tags: ["organization", "usaid-unit", "oig/9-598-21-001-p", "oig/9-000-24-001-p", "oig/1-000-25-001-p"]
+oig_reports: ["[[9-598-21-001-P - El Salvador Crime and Violence Prevention]]", "[[9-000-24-001-P - Democratic Backsliding in Latin America and the Caribbean]]", "[[1-000-25-001-P - Colombia Assistance Limits Compliance]]"]
 compiled: "2026-11-27"
 ---
 
@@ -104,3 +104,4 @@ compiled: "2026-11-27"
 
 - 30 Nov 2020 · [[9-598-21-001-P - El Salvador Crime and Violence Prevention|🔍 9-598-21-001-P - El Salvador Crime and Violence Prevention]] — Audit
 - 23 Jan 2024 · [[9-000-24-001-P - Democratic Backsliding in Latin America and the Caribbean|🔍 9-000-24-001-P - Democratic Backsliding in Latin America and the Caribbean]] — Audit
+- 6 May 2025 · [[1-000-25-001-P - Colombia Assistance Limits Compliance|🔍 1-000-25-001-P - Colombia Assistance Limits Compliance]] — Audit

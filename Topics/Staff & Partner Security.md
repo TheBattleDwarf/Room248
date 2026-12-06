@@ -2,8 +2,8 @@
 cssclasses: ["type-topic"]
 type: "topic"
 document_count: 30
-tags: ["topic", "oig/9-000-21-008-p"]
-oig_reports: ["[[9-000-21-008-P - Branding and Marking Policies and Waivers]]"]
+tags: ["topic", "oig/9-000-21-008-p", "oig/5-000-25-002-p"]
+oig_reports: ["[[9-000-21-008-P - Branding and Marking Policies and Waivers]]", "[[5-000-25-002-P - Afghanistan Implementer Safety and Taliban Interference]]"]
 line_items: ["[[Line Item - Cleared staffing for monitoring hubs (USD 500,000) - Global]]"]
 compiled: "2026-11-27"
 ---
@@ -101,6 +101,7 @@ compiled: "2026-11-27"
 ## OIG reports
 
 - 23 Jul 2021 · [[9-000-21-008-P - Branding and Marking Policies and Waivers|🔍 9-000-21-008-P - Branding and Marking Policies and Waivers]] — Audit
+- 28 May 2025 · [[5-000-25-002-P - Afghanistan Implementer Safety and Taliban Interference|🔍 5-000-25-002-P - Afghanistan Implementer Safety and Taliban Interference]] — Audit
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

@@ -12,7 +12,7 @@ countries: ["[[Ukraine]]", "[[Pakistan]]", "[[Iraq]]", "[[Libya]]", "[[Banglades
 topics: []
 media: []
 people_named: []
-related_oig_reports: ["[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]", "[[E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State]]"]
+related_oig_reports: ["[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]", "[[E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025]]"]
 source_file: "_Sources/OIG Reports/E-000-27-001-M.pdf"
 pages: 4
 text_extraction: "PDF text layer (pdftotext)"
@@ -55,7 +55,7 @@ Each linked note is tagged `#oig/third-party-monitoring` and lists this report i
 
 **Organizations:** [[State Department|🔵 State Department]], [[USAID Ukraine|🔵 USAID Ukraine]]  
 **Countries:** [[Ukraine|🟢 Ukraine]], [[Pakistan|🟢 Pakistan]], [[Iraq|🟢 Iraq]], [[Libya|🟢 Libya]], [[Bangladesh|🟢 Bangladesh]], [[Nepal|🟢 Nepal]], [[Haiti|🟢 Haiti]], [[Afghanistan|🟢 Afghanistan]]  
-**Related OIG reports:** [[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards|🔍 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]], [[E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State|🔍 E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State]]  
+**Related OIG reports:** [[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards|🔍 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]], [[E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State|🔍 E-650-26-001-M - Sudan Humanitarian Assistance Monitoring and Handover to State]], [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025]]  
 
 ## Passing mentions (not tagged)
 - Syria, Somalia (no vault notes)

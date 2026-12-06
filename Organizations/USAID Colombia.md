@@ -5,8 +5,8 @@ category: "USAID unit"
 document_count: 2
 first_seen: "2022-04-29"
 last_seen: "2022-11-18"
-tags: ["organization", "usaid-unit", "oig/5-000-21-001-p", "oig/9-000-21-005-p", "oig/key-lessons"]
-oig_reports: ["[[5-000-21-001-P - Private Sector Engagement]]", "[[9-000-21-005-P - Venezuela Regional Crisis Response]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
+tags: ["organization", "usaid-unit", "oig/5-000-21-001-p", "oig/9-000-21-005-p", "oig/1-000-25-001-p", "oig/key-lessons"]
+oig_reports: ["[[5-000-21-001-P - Private Sector Engagement]]", "[[9-000-21-005-P - Venezuela Regional Crisis Response]]", "[[1-000-25-001-P - Colombia Assistance Limits Compliance]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
 compiled: "2026-11-27"
 ---
 
@@ -65,4 +65,5 @@ compiled: "2026-11-27"
 
 - 9 Dec 2020 · [[5-000-21-001-P - Private Sector Engagement|🔍 5-000-21-001-P - Private Sector Engagement]] — Audit
 - 16 Apr 2021 · [[9-000-21-005-P - Venezuela Regional Crisis Response|🔍 9-000-21-005-P - Venezuela Regional Crisis Response]] — Audit
+- 6 May 2025 · [[1-000-25-001-P - Colombia Assistance Limits Compliance|🔍 1-000-25-001-P - Colombia Assistance Limits Compliance]] — Audit
 - 3 Nov 2026 · [[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards|🔍 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]] — Evaluation

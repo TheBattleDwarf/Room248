@@ -4,8 +4,8 @@ type: "country"
 region: "Europe & Eurasia"
 document_count: 2
 subject_count: 2
-mention_count: 17
-mentioned_in: ["[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[5-000-21-001-P - Private Sector Engagement]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2020]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Concept Note - Disinformation Pilot Campaigns (Mar 2023)]]", "[[Planning and Run of Show - DRI Tuesday Group Talk on IIR Stocktaking Review (Nov 2023)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2023]]", "[[9-000-24-002-P - Fixed Amount Awards Risk Assessments]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]"]
+mention_count: 19
+mentioned_in: ["[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[5-000-21-001-P - Private Sector Engagement]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2020]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Concept Note - Disinformation Pilot Campaigns (Mar 2023)]]", "[[Planning and Run of Show - DRI Tuesday Group Talk on IIR Stocktaking Review (Nov 2023)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2023]]", "[[9-000-24-002-P - Fixed Amount Awards Risk Assessments]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024]]"]
 tags: ["country", "europe-eurasia"]
 line_items: ["[[Line Item - Balkan Media Assistance Program Forward (USD 10 million) - Western Balkans]]", "[[Line Item - Investigative Journalism in Bosnia and Herzegovina (USD 2.5 million) - Bosnia and Herzegovina]]", "[[Line Item - Media Engagement Activity (Bosnia and Herzegovina) (USD 10 million) - Bosnia and Herzegovina]]"]
 compiled: "2026-11-27"
@@ -13,7 +13,7 @@ compiled: "2026-11-27"
 
 # 🟢 Bosnia and Herzegovina
 
-> Europe & Eurasia. Subject of 2 notes; mentioned in 17 others.
+> Europe & Eurasia. Subject of 2 notes; mentioned in 19 others.
 
 ## Subject of
 Notes that are about Bosnia and Herzegovina: tagged with it when they were compiled, or named in the title.
@@ -45,7 +45,7 @@ Notes that name Bosnia and Herzegovina in their text but are not about it. Each 
 - Nov 2023 · [[Planning and Run of Show - DRI Tuesday Group Talk on IIR Stocktaking Review (Nov 2023)|🟠 Planning and Run of Show - DRI Tuesday Group Talk on IIR Stocktaking Review (Nov 2023)]] — *Briefer* · 1 mention
     - …Evaluators: Measures of Press Freedom and Media Contributions to Development. Abbott has work experience in Bangladesh, **Bosnia and Herzegovina**, Hungary, Jordan, Mozambique, North Macedonia, Serbia, Somalia, Ukraine, and Zimbabwe as well on many global/international…
 
-**OIG reports (9)**
+**OIG reports (11)**
 
 - 1 Oct 2020 · [[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021|🔍 Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]] — *Comprehensive oversight plan* · 1 mention
     - …Troop-Contributing Nations I Albania 99 Armenia 121 ■ Australia 200 - - Austria 11 I.Iii Azerbaijan 120 I Belgium 92 It,.. **Bosnia-Herzegovina** 66 •I•Bulgaria Czech Republic Denmark 160 91 108 Estonia 45 Finland 65 Georgia 860 Germany 1,300 Greece 11 Hungary…
@@ -65,6 +65,10 @@ Notes that name Bosnia and Herzegovina in their text but are not about it. Each 
     - …Tajikistan \$2,800,000 \28. Burkina Faso \$4,500,000 \61. Tunisia \$2,800,000 \29. Dominican Republic \$4,500,000 \62. **Bosnia** \$2,700,000 \30. Paraguay \$4,500,000 \63. Guinea \$2,700,000 \31. Vietnam \$4,500,000 \64. North Macedonia \$2,700,000…
 - 15 Aug 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]] — *Special Inspector General quarterly report to Congress* · 1 mention
     - …disinformation and promoting pro-Western narratives. USEUCOM contributed to these information operation efforts in **Bosnia and Herzegovina**, Bulgaria, Latvia, Georgia, Moldova, Poland, Romania, and Ukraine.626 In many cases, these NATO-attributed multimedia…
+- 14 Nov 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024]] — *Special Inspector General quarterly report to Congress* · 3 mentions
+    - …their operations.735 During the quarter, USEUCOM had active U.S.-attributed information operation campaigns in **Bosnia and Herzegovina**, Bulgaria, Georgia, Poland, and Romania. (See Figure 8.) Campaigns in Georgia and Bosnia and Herzegovina aimed…
+- 12 Feb 2025 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024]] — *Special Inspector General quarterly report to Congress* · 1 mention
+    - …digital, and other emerging media. During the quarter, this platform conducted campaigns in Bulgaria, Georgia, and **Bosnia-Herzegovina** with the goal of disrupting Russia’s influence and improving allies’ and partners’ resilience to Russia’s malign…
 
 ## Organizations
 - [[USAID OTI|🔵 USAID OTI]] (1)

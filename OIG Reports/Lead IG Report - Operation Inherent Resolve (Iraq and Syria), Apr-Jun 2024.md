@@ -15,7 +15,7 @@ countries: ["[[Iraq]]", "[[Syria]]", "[[Israel]]", "[[West Bank and Gaza]]"]
 topics: []
 media: []
 people_named: []
-related_oig_reports: ["[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2023]]"]
+related_oig_reports: ["[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2023]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2024]]"]
 source_file: "_Sources/OIG Reports/FY2024/OIR_Q3_Jun2024_Final_508.pdf"
 source_url: "https://oig.usaid.gov/node/6989"
 companion_files: ["_Sources/OIG Reports/FY2024/OIR_Q3_Jun2024_Brief_508.pdf"]
@@ -53,7 +53,7 @@ Each linked note is tagged `#oig/lig-operation-inherent-resolve-iraq-and-syria-a
 **People:** [[Paul Martin|🔴 Paul Martin]]  
 **Organizations:** [[Department of Defense|🔵 Department of Defense]], [[State Department|🔵 State Department]], [[USAID Bureau for Humanitarian Assistance|🔵 USAID Bureau for Humanitarian Assistance]]  
 **Countries:** [[Iraq|🟢 Iraq]], [[Syria|🟢 Syria]], [[Israel|🟢 Israel]], [[West Bank and Gaza|🟢 West Bank and Gaza]]  
-**Related OIG reports:** [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2023|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2023]]  
+**Related OIG reports:** [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2023|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2023]], [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2024|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2024]]  
 
 ## Countries mentioned
 Named in the text but not a subject of this note (number of mentions in brackets).

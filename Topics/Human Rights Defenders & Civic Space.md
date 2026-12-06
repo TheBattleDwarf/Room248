@@ -2,7 +2,8 @@
 cssclasses: ["type-topic"]
 type: "topic"
 document_count: 20
-tags: ["topic"]
+tags: ["topic", "oig/3-000-25-004-u", "oig/3-000-25-011-u"]
+oig_reports: ["[[3-000-25-004-U - Ukraine Incurred Costs – Ukraine Helsinki Human Rights Union, 2018-2022]]", "[[3-000-25-011-U - Ukraine Incurred Costs – Ednannia (Joining Forces), 2018-2022]]"]
 line_items: ["[[Line Item - Belarus Civil Society Activity (BCSA) (At least USD 1.5 million) - Belarus]]", "[[Line Item - Chad Civil Society Strengthening Activity (CCSSA) (USD 8,514,730) - Chad]]", "[[Line Item - Citizen Voices and Engagement Activity (Peru) (USD 2,346,445.00) - Peru]]", "[[Line Item - Strengthening Civil Society System (Sawt), Jordan (Approx. USD 1.5 million) - Jordan]]"]
 compiled: "2026-11-27"
 ---
@@ -86,6 +87,11 @@ compiled: "2026-11-27"
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (2)
 - [[Election Integrity|🟣 Election Integrity]] (2)
 - [[Gendered Disinformation|🟣 Gendered Disinformation]] (2)
+
+## OIG reports
+
+- 21 Feb 2025 · [[3-000-25-004-U - Ukraine Incurred Costs – Ukraine Helsinki Human Rights Union, 2018-2022|🔍 3-000-25-004-U - Ukraine Incurred Costs – Ukraine Helsinki Human Rights Union, 2018-2022]] — Audit (incurred costs)
+- 6 Mar 2025 · [[3-000-25-011-U - Ukraine Incurred Costs – Ednannia (Joining Forces), 2018-2022|🔍 3-000-25-011-U - Ukraine Incurred Costs – Ednannia (Joining Forces), 2018-2022]] — Audit (incurred costs)
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

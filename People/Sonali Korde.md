@@ -6,7 +6,8 @@ role: ""
 document_count: 3
 first_seen: "2022-02-22"
 last_seen: "2023-02-23"
-tags: ["person"]
+tags: ["person", "oig/8-121-25-002-u"]
+oig_reports: ["[[8-121-25-002-U - Ukraine Response – BHA Localization Approach]]"]
 compiled: "2026-11-27"
 ---
 
@@ -57,3 +58,7 @@ compiled: "2026-11-27"
 - [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (1)
 - [[Democratic Openings & Bright Spots|🟣 Democratic Openings & Bright Spots]] (1)
 - [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]] (1)
+
+## OIG reports
+
+- 15 Jan 2025 · [[8-121-25-002-U - Ukraine Response – BHA Localization Approach|🔍 8-121-25-002-U - Ukraine Response – BHA Localization Approach]] — Audit (Ukraine supplemental funds)

@@ -3,18 +3,19 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Asia"
 document_count: 3
-subject_count: 3
-mention_count: 32
-mentioned_in: ["[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]]", "[[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Jul-Sep 2020]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2020]]", "[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2021]]", "[[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Jul-Sep 2021]]", "[[Lead IG Report - Operation Freedom's Sentinel and Enduring Sentinel (Afghanistan), Oct-Dec 2021]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2022]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2022]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jul-Sep 2022]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Information Integrity and Resilience OKRs (Jan 2023)]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Oct-Dec 2022]]", "[[Concept Note - Disinformation Pilot Campaigns (Mar 2023)]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2023]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2023]]", "[[5-000-23-001-P - Counter-Trafficking in Persons in Asia]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jul-Sep 2023]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Oct-Dec 2023]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2024]]", "[[3-000-24-008-U - COVID-19 Costs Incurred by Abt Associates]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2024]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2024]]", "[[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]]"]
-tags: ["country", "asia"]
+subject_count: 4
+mention_count: 36
+mentioned_in: ["[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]]", "[[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Jul-Sep 2020]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2020]]", "[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2021]]", "[[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Jul-Sep 2021]]", "[[Lead IG Report - Operation Freedom's Sentinel and Enduring Sentinel (Afghanistan), Oct-Dec 2021]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2022]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2022]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jul-Sep 2022]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Information Integrity and Resilience OKRs (Jan 2023)]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Oct-Dec 2022]]", "[[Concept Note - Disinformation Pilot Campaigns (Mar 2023)]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2023]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2023]]", "[[5-000-23-001-P - Counter-Trafficking in Persons in Asia]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jul-Sep 2023]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Oct-Dec 2023]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2024]]", "[[3-000-24-008-U - COVID-19 Costs Incurred by Abt Associates]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2024]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2024]]", "[[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jul-Sep 2024]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Oct-Dec 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2025]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]]"]
+tags: ["country", "asia", "oig/lig-operation-enduring-sentinel-afghanistan-apr-jun-2025"]
 batch: 2
+oig_reports: ["[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2025]]"]
 line_items: ["[[Line Item - Central Asia Media Program (MediaCAMP) (USD 15 million) - Central Asia]]", "[[Line Item - Central Asia counter-disinformation funding (approximately USD 3.9 million) - Central Asia]]"]
 compiled: "2026-12-03"
 ---
 
 # 🟢 Uzbekistan
 
-> Asia. Subject of 3 notes; mentioned in 32 others.
+> Asia. Subject of 4 notes; mentioned in 36 others.
 
 ## Subject of
 Notes that are about Uzbekistan: tagged with it when they were compiled, or named in the title.
@@ -24,6 +25,10 @@ Notes that are about Uzbekistan: tagged with it when they were compiled, or name
 - Mar 2023 · [[Presentation - Information Resilience Mission Consultations Findings, Recommendations and Next Steps|🟠 Presentation - Information Resilience Mission Consultations Findings, Recommendations and Next Steps]] — *Presentation*
 - Mar 2023 · [[Presentation - Mission Consultation PPT (Information Resilience Findings)|🟠 Presentation - Mission Consultation PPT (Information Resilience Findings)]] — *Presentation*
 - 27 Mar 2023 · [[Briefer - AA Schiffer at Internal Webinar on Disinformation as Foreign Malign Influence in E&E and Asia (Mar 2023)|🟠 Briefer - AA Schiffer at Internal Webinar on Disinformation as Foreign Malign Influence in E&E and Asia (Mar 2023)]] — *Briefer*
+
+**OIG reports (1)**
+
+- 26 Aug 2025 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2025|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2025]] — *Lead Inspector General quarterly report to Congress*
 
 ## Mentioned in
 Notes that name Uzbekistan in their text but are not about it. Each quotes the first mention.
@@ -47,7 +52,7 @@ Notes that name Uzbekistan in their text but are not about it. Each quotes the f
 - 22 Nov 2024 · [[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID|🟠 FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]] — *Talking points* · 1 mention
     - …violence. In Russia, accusations that USAID initiatives, such as the educational All Children Succeeding Activity in **Uzbekistan**, serve as fronts for recruiting “agents of influence” highlight how malign information manipulation aims to discredit…
 
-**OIG reports (24)**
+**OIG reports (28)**
 
 - 3 Feb 2020 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]] — *Lead Inspector General quarterly report to Congress* · 1 mention
     - …INHERENT RESOLVE In a report issued in November, the International Crisis Group reported that Russia, Malaysia, **Uzbekistan** and Kosovo made concerted efforts to begin repatriations of their nationals being held in SDF detention, although…
@@ -93,6 +98,14 @@ Notes that name Uzbekistan in their text but are not about it. Each quotes the f
     - …of, ISIS, pursuant to Executive Order 13224.588 The individuals were: • Olimkhon Makhmudjon Ugli Ismailov: An **Uzbekistan**-based individual involved in the ISIS-linked human smuggling network. • Muhammad Ibrohimjon Niyazov: A supporter…
 - 28 Aug 2024 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2024|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2024]] — *Lead Inspector General quarterly report to Congress* · 8 mentions
     - …People’s Republic of China (PRC) and Russia. Its members also include Kazakhstan, Kyrgyzstan, Tajikistan, and **Uzbekistan**.92 Russian President Vladimir Putin, who attended the SCO summit, said that the resumption of an SCO contact group…
+- 26 Nov 2024 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jul-Sep 2024|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jul-Sep 2024]] — *Lead Inspector General quarterly report to Congress* · 7 mentions
+    - …its list of banned organizations to enhance regional stability and bolster ongoing dialogue with the Taliban.83 **Uzbekistan**’s state security service said that countries in the region should “consolidate and coordinate” their efforts to…
+- 27 Feb 2025 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Oct-Dec 2024|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Oct-Dec 2024]] — *Lead Inspector General quarterly report to Congress* · 2 mentions
+    - …travel ban exemption for Abdul Salam Hanafi Ali Mardan Qul (Council of Ministers) regarding his visit to Tashkent, **Uzbekistan**, for negotiations with the leadership of the country. November 15 Approved a travel ban exemption for Najibullah…
+- 15 May 2025 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025]] — *Special Inspector General quarterly report to Congress* · 5 mentions
+    - …Russia’s armed forces because of their small numbers and likely poor military training.125 Lastly, Russia and **Uzbekistan** signed a 5-year military strategic partnership agreement on January 22, according to media reporting. The partnership…
+- 29 May 2025 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2025|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2025]] — *Lead Inspector General quarterly report to Congress* · 7 mentions
+    - …terrorism, both bilaterally and through the CSTO and Shanghai Cooperation Organization.115 In a pivot away from Russia, **Uzbekistan** recently expanded its military cooperation with China, including by acquiring Chinese air defense systems in February,…
 - 31 Mar 2026 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]] — *Lead Inspector General quarterly report to Congress* · 5 mentions
     - …October 1 to December 31, 2025. Regional border security: State continued border security programs in Tajikistan and **Uzbekistan** to help secure borders against terrorism, drug trafficking, and other transnational crimes. Assistance provided…
 - 30 Jun 2026 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]] — *Lead Inspector General quarterly report to Congress* · 4 mentions

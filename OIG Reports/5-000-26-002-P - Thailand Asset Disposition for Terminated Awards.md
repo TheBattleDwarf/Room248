@@ -13,7 +13,7 @@ countries: ["[[Thailand]]"]
 topics: []
 media: []
 people_named: ["Eric Ueland", "Gabriele Tonsil"]
-related_oig_reports: ["[[5-000-26-001-P - Philippines Asset Disposition for Terminated Awards]]", "[[4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards]]"]
+related_oig_reports: ["[[5-000-26-001-P - Philippines Asset Disposition for Terminated Awards]]", "[[4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards]]", "[[1-000-26-001-P - El Salvador Asset Disposition for Terminated Awards]]"]
 source_file: "_Sources/OIG Reports/5-000-26-002-P_1.pdf"
 pages: 15
 text_extraction: "PDF text layer (pdftotext)"
@@ -63,7 +63,7 @@ Each linked note is tagged `#oig/thailand-assets` and lists this report in its O
 
 **Organizations:** [[State Department|🔵 State Department]], [[USAID RDMA|🔵 USAID RDMA]]  
 **Countries:** [[Thailand|🟢 Thailand]]  
-**Related OIG reports:** [[5-000-26-001-P - Philippines Asset Disposition for Terminated Awards|🔍 5-000-26-001-P - Philippines Asset Disposition for Terminated Awards]], [[4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards|🔍 4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards]]  
+**Related OIG reports:** [[5-000-26-001-P - Philippines Asset Disposition for Terminated Awards|🔍 5-000-26-001-P - Philippines Asset Disposition for Terminated Awards]], [[4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards|🔍 4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards]], [[1-000-26-001-P - El Salvador Asset Disposition for Terminated Awards|🔍 1-000-26-001-P - El Salvador Asset Disposition for Terminated Awards]]  
 
 ## Passing mentions (not tagged)
 - Egypt, El Salvador, Haiti, Pakistan, Southern Africa, Ukraine, Philippines (missions covered by the other audits in the series)

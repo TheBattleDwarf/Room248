@@ -4,8 +4,8 @@ type: "country"
 region: "Sub-Saharan Africa"
 document_count: 0
 subject_count: 0
-mention_count: 13
-mentioned_in: ["[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Oct-Dec 2019]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Apr-Jun 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jul-Sep 2020]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[4-936-22-001-P - PEPFAR in Africa – Local Partners]]", "[[4-936-22-002-P - PEPFAR in Africa – Data Quality Controls]]", "[[Session Design - Democracy and Anticorruption- Backsliding and Opportunities (MD Conference)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[3-000-24-005-U - COVID-19 Costs Incurred by World Vision]]"]
+mention_count: 14
+mentioned_in: ["[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Oct-Dec 2019]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Apr-Jun 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jul-Sep 2020]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[4-936-22-001-P - PEPFAR in Africa – Local Partners]]", "[[4-936-22-002-P - PEPFAR in Africa – Data Quality Controls]]", "[[Session Design - Democracy and Anticorruption- Backsliding and Opportunities (MD Conference)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[3-000-24-005-U - COVID-19 Costs Incurred by World Vision]]", "[[4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries]]"]
 tags: ["country", "sub-saharan-africa"]
 added: "2026-12-04"
 compiled: "2026-12-04"
@@ -13,7 +13,7 @@ compiled: "2026-12-04"
 
 # 🟢 Burundi
 
-> Sub-Saharan Africa. Subject of 0 notes; mentioned in 13 others.
+> Sub-Saharan Africa. Subject of 0 notes; mentioned in 14 others.
 
 ## Subject of
 Notes that are about Burundi: tagged with it when they were compiled, or named in the title.
@@ -30,7 +30,7 @@ Notes that name Burundi in their text but are not about it. Each quotes the firs
 - 10 Jan 2023 · [[Democratic Openings FY23 Country List (SEGA Work Order 3)|🟠 Democratic Openings FY23 Country List (SEGA Work Order 3)]] — *Report* · 1 mention
     - …Papua New Guinea 0.049 0.336 Greece 0.023 0.668 Bangladesh 0.122 0.120 Egypt 0.117 0.123 Cameroon 0.113 0.126 **Burundi** 0.185 0.076 Austria 0.018 0.749 Turkey 0.116 0.115 North Macedonia 0.034 0.396 Kuwait 0.048 0.272 COMBINED SCORES…
 
-**OIG reports (11)**
+**OIG reports (12)**
 
 - 11 Feb 2020 · [[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Oct-Dec 2019|🔍 Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Oct-Dec 2019]] — *Lead Inspector General quarterly report to Congress* · 1 mention
     - …peacekeeping mission in Somalia that is operated by the African Union. AMISOM includes 20,000 troops from Uganda, **Burundi**, Ethiopia, Kenya, and Djibouti. AMISOM has operated in Somalia since 2007 and has plans to reduce its presence.…
@@ -54,3 +54,5 @@ Notes that name Burundi in their text but are not about it. Each quotes the firs
     - …ALLOCATIONS ARPA PEPFAR Allocations by country is shown below. Country Angola Benin Botswana Burkina Faso Burma **Burundi** Cambodia Cameroon Cote d'Ivoire Democratic Republic of the Congo Dominican Republic Eswatini Ethiopia Ghana Guatemala…
 - 10 Jul 2024 · [[3-000-24-005-U - COVID-19 Costs Incurred by World Vision|🔍 3-000-24-005-U - COVID-19 Costs Incurred by World Vision]] — *Audit (incurred costs)* · 2 mentions
     - …that operates in a number of countries, including: Brazil, South Sudan, Syria, Afghanistan, El Salvador, Brazil, **Burundi**, and the Solomon Islands. World Vision partners with children, families, and their communities to reach their…
+- 27 Feb 2025 · [[4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries|🔍 4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries]] — *Audit* · 1 mention
+    - …malaria activities in existing high-burden countries, the Coordinator added two additional highburden countries—**Burundi** and Togo—to the PMI portfolio and allocated \$16 million to these two countries. The Gambia, a moderate-burden…

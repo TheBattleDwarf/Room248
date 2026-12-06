@@ -3,18 +3,18 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Sub-Saharan Africa"
 document_count: 1
-subject_count: 5
-mention_count: 23
-mentioned_in: ["[[0-000-20-006-C - Financial Statements, FY 2019 and 2018]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Apr-Jun 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jul-Sep 2020]]", "[[Consolidated Q&A - Confirmation Hot Topics (DRG Input)]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[A-000-22-005-C - Information Security Program (FISMA), FY 2021]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[4-936-22-002-P - PEPFAR in Africa – Data Quality Controls]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Draft - USAID-Meta Engagement Reset (Categories of Asks)]]", "[[GDI Call for Country Partners - Media Market Risk Assessments]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Transcript - IRC Programming Committee, Information Ecosystems Infographic (TAI, Aug 2023)]]", "[[Justification Language - OTI Information Integrity and Resilience Funding Request]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2023]]", "[[4-936-24-003-U - PEPFAR Funds Adapted for COVID-19]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[3-000-24-009-U - COVID-19 Costs Incurred by Chemonics]]", "[[3-000-24-011-U - COVID-19 Costs Incurred by JSI Research & Training]]"]
-tags: ["country", "sub-saharan-africa", "oig/4-936-20-001-p", "oig/4-936-24-001-u", "oig/4-936-24-002-u", "oig/4-936-24-006-u"]
+subject_count: 6
+mention_count: 25
+mentioned_in: ["[[0-000-20-006-C - Financial Statements, FY 2019 and 2018]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Apr-Jun 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jul-Sep 2020]]", "[[Consolidated Q&A - Confirmation Hot Topics (DRG Input)]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[A-000-22-005-C - Information Security Program (FISMA), FY 2021]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[4-936-22-002-P - PEPFAR in Africa – Data Quality Controls]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Draft - USAID-Meta Engagement Reset (Categories of Asks)]]", "[[GDI Call for Country Partners - Media Market Risk Assessments]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Transcript - IRC Programming Committee, Information Ecosystems Infographic (TAI, Aug 2023)]]", "[[Justification Language - OTI Information Integrity and Resilience Funding Request]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2023]]", "[[4-936-24-003-U - PEPFAR Funds Adapted for COVID-19]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[3-000-24-009-U - COVID-19 Costs Incurred by Chemonics]]", "[[3-000-24-011-U - COVID-19 Costs Incurred by JSI Research & Training]]", "[[8-121-25-001-U - Ukraine Response – OTI Engagement of Local Partners]]", "[[4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries]]"]
+tags: ["country", "sub-saharan-africa", "oig/4-936-20-001-p", "oig/4-936-24-001-u", "oig/4-936-24-002-u", "oig/4-936-24-006-u", "oig/4-624-25-003-p"]
 batch: 2
-oig_reports: ["[[4-936-20-001-P - Health Systems Strengthening Guidance and Tracking]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-006-U - ARPA COVID-19 Oxygen Ecosystem Program]]"]
+oig_reports: ["[[4-936-20-001-P - Health Systems Strengthening Guidance and Tracking]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-006-U - ARPA COVID-19 Oxygen Ecosystem Program]]", "[[4-624-25-003-P - West Africa Preventing and Countering Violent Extremism]]"]
 compiled: "2026-12-03"
 ---
 
 # 🟢 Ghana
 
-> Sub-Saharan Africa. Subject of 5 notes; mentioned in 23 others.
+> Sub-Saharan Africa. Subject of 6 notes; mentioned in 25 others.
 
 ## Subject of
 Notes that are about Ghana: tagged with it when they were compiled, or named in the title.
@@ -23,12 +23,13 @@ Notes that are about Ghana: tagged with it when they were compiled, or named in 
 
 - Jan 2024 · [[Annotated Draft Agenda - Information Integrity in West Africa Workshop (Dakar, Jan 2024)|🟠 Annotated Draft Agenda - Information Integrity in West Africa Workshop (Dakar, Jan 2024)]] — *Briefer*
 
-**OIG reports (4)**
+**OIG reports (5)**
 
 - 21 Oct 2019 · [[4-936-20-001-P - Health Systems Strengthening Guidance and Tracking|🔍 4-936-20-001-P - Health Systems Strengthening Guidance and Tracking]] — *Audit*
 - 3 Apr 2024 · [[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness|🔍 4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]] — *Audit (American Rescue Plan Act funds)*
 - 3 Apr 2024 · [[4-936-24-002-U - ARPA Global Health COVID-19 Response|🔍 4-936-24-002-U - ARPA Global Health COVID-19 Response]] — *Audit (American Rescue Plan Act funds)*
 - 3 Apr 2024 · [[4-936-24-006-U - ARPA COVID-19 Oxygen Ecosystem Program|🔍 4-936-24-006-U - ARPA COVID-19 Oxygen Ecosystem Program]] — *Audit (American Rescue Plan Act funds)*
+- 31 Jul 2025 · [[4-624-25-003-P - West Africa Preventing and Countering Violent Extremism|🔍 4-624-25-003-P - West Africa Preventing and Countering Violent Extremism]] — *Audit*
 
 ## Mentioned in
 Notes that name Ghana in their text but are not about it. Each quotes the first mention.
@@ -56,7 +57,7 @@ Notes that name Ghana in their text but are not about it. Each quotes the first 
 - 2024 · [[Justification Language - OTI Information Integrity and Resilience Funding Request|🟠 Justification Language - OTI Information Integrity and Resilience Funding Request]] — *Concept note* · 5 mentions
     - …promote social cohesion and resolve conflict. Training and networking media professionals to do fact-checking in **Ghana** In July 2023, OTI partnered with FactSpace West Africa to train 40 journalists from media organizations in the…
 
-**OIG reports (13)**
+**OIG reports (15)**
 
 - 19 Nov 2019 · [[0-000-20-006-C - Financial Statements, FY 2019 and 2018|🔍 0-000-20-006-C - Financial Statements, FY 2019 and 2018]] — *Audit (financial statements)* · 2 mentions
     - …recertification did not include 18 out of the 25 users assigned access to the Mission;  There were 17 individuals at the **Ghana** Mission that were assigned roles that were not recertified on their system user access request list form;  The…
@@ -84,6 +85,10 @@ Notes that name Ghana in their text but are not about it. Each quotes the first 
     - …were included in our samples: Ukraine, Philippines, Pakistan, Cote d'lvoire, Dominican Republic of the Congo, **Ghana**, Guinea, and Benin. Limitation See the Limitations or Uncertainties with the Reliability or Validity of Evidence…
 - 5 Jul 2024 · [[3-000-24-011-U - COVID-19 Costs Incurred by JSI Research & Training|🔍 3-000-24-011-U - COVID-19 Costs Incurred by JSI Research & Training]] — *Audit (incurred costs)* · 2 mentions
     - …organizations, and governments to improve health systems worldwide, primarily within Zambia, Pakistan, Madagascar, and **Ghana**. JSI is helping countries and facilities meet people’s needs and help ensure they are resilient enough to withstand…
+- 15 Jan 2025 · [[8-121-25-001-U - Ukraine Response – OTI Engagement of Local Partners|🔍 8-121-25-001-U - Ukraine Response – OTI Engagement of Local Partners]] — *Audit (Ukraine supplemental funds)* · 2 mentions
+    - …International NGO Ukraine Mental Health / Psychosocial Support to Ukrainians International NGO Ukraine, Nigeria, **Ghana**, CSO Delegations to the Global Private Entity Kenya, Ethiopia South Source: Auditor generated list. Obligated…
+- 27 Feb 2025 · [[4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries|🔍 4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries]] — *Audit* · 1 mention
+    - …PMI’s Strategy 2021–2026 High-Burden Angola Benin Burkina Faso Cameroon Cote D’Ivoire Democratic Republic of Congo **Ghana** Guinea Liberia Mali Mozambique Niger Nigeria Sierra Leone Moderate-Burden Madagascar Malawi Tanzania Uganda Zambia…
 
 ## Organizations
 - [[USAID Africa Bureau|🔵 USAID Africa Bureau]] (1)

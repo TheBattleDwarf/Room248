@@ -4,8 +4,8 @@ type: "country"
 region: "Europe & Eurasia"
 document_count: 2
 subject_count: 2
-mention_count: 21
-mentioned_in: ["[[China Entrepreneur Club Member Brochure]]", "[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Dec 2018]]", "[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Mar 2019]]", "[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2019]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2020]]", "[[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Oct-Dec 2020]]", "[[9-000-21-004-P - Global Health Supply Chain Project (GHSC-PSM) Award and Oversight]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2021]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2021]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2025]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]", "[[China Entrepreneur Club AKA China Inc]]"]
+mention_count: 24
+mentioned_in: ["[[China Entrepreneur Club Member Brochure]]", "[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Dec 2018]]", "[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Mar 2019]]", "[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2019]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2020]]", "[[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Oct-Dec 2020]]", "[[9-000-21-004-P - Global Health Supply Chain Project (GHSC-PSM) Award and Oversight]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2021]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2021]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2025]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]", "[[China Entrepreneur Club AKA China Inc]]"]
 tags: ["country", "europe-eurasia"]
 batch: 2
 line_items: ["[[Line Item - NATO contributions through PURL and JUMPSTART (USD 4.15B - USD 4.80B transferred) - Multiple countries]]", "[[Line Item - Family planning commodities stored in Belgium (USD 9.7 million) - Belgium]]"]
@@ -14,7 +14,7 @@ compiled: "2026-12-03"
 
 # 🟢 Belgium
 
-> Europe & Eurasia. Subject of 2 notes; mentioned in 21 others.
+> Europe & Eurasia. Subject of 2 notes; mentioned in 24 others.
 
 ## Subject of
 Notes that are about Belgium: tagged with it when they were compiled, or named in the title.
@@ -34,7 +34,7 @@ Notes that name Belgium in their text but are not about it. Each quotes the firs
 - 10 Jan 2023 · [[Democratic Openings FY23 Country List (SEGA Work Order 3)|🟠 Democratic Openings FY23 Country List (SEGA Work Order 3)]] — *Report* · 2 mentions
     - …Guinea 0.041 0.054 United Arab Emirates 0.027 0.081 Norway 0.002 0.857 Turkmenistan 0.048 0.042 Ireland 0.002 0.820 **Belgium** 0.002 0.815 Finland 0.002 0.829 Jamaica 0.002 0.690 Switzerland 0.001 0.836 Sweden 0.001 0.878 COMBINED SCORES…
 
-**OIG reports (17)**
+**OIG reports (20)**
 
 - 1 Jan 2019 · [[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Dec 2018|🔍 USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Dec 2018]] — *Investigations dashboard (Iraq–Syria)* · 1 mention
     - …Investigations Working Group In November 2018, the European Anti-Fraud Office (OLAF) hosted the SIWG in Brussels, **Belgium**. USAID OIG assisted in organizing the event and provided several presentations. The focus of this meeting was…
@@ -64,6 +64,12 @@ Notes that name Belgium in their text but are not about it. Each quotes the firs
     - …operations.155 BALTOPS involved approximately 3,400 U.S. military personnel and 8,400 partner force personnel from **Belgium**, Denmark, Estonia, Finland, France, Italy, Latvia, Lithuania, the Netherlands, Norway, Poland, Spain, Sweden,…
 - 1 Oct 2024 · [[Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2025|🔍 Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2025]] — *Joint strategic oversight plan* · 2 mentions
     - …REF NO. PROJECT NO. SOA OAR 0044 D2024-D000RH-0124.000 1 Audit of Storage for U.S. Army Prepositioned Stocks in **Belgium** and the Netherlands To assess the effectiveness of the Army’s storage of prepositioned stocks in Belgium and the…
+- 14 Nov 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024]] — *Special Inspector General quarterly report to Congress* · 5 mentions
+    - …Artillery Rocket System crewmembers simulate firing rockets during rapid insertion training at Chievres Air Base, **Belgium**. (U.S. Air Force photo) **— Page 3 —** We are pleased to present this Special Inspector General report to Congress…
+- 12 Feb 2025 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024]] — *Special Inspector General quarterly report to Congress* · 3 mentions
+    - …Oreshnik missile launched from Russia can reach an air base in Poland in 11 minutes or NATO’s headquarters in **Belgium** in 17 minutes, and it is impossible to determine whether the ballistic missile is carrying a conventional or nuclear…
+- 15 May 2025 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025]] — *Special Inspector General quarterly report to Congress* · 4 mentions
+    - …ukraineoversight.gov. DEPARTMENT OF DEFENSE OFFICE OF INSPECTOR GENERAL Audit of Storage of U.S. Army Prepositioned Stocks in **Belgium** and the Netherlands DODIG-2025-081; March 31, 2025 The DoD OIG conducted this audit to assess the effectiveness…
 - 31 Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — *Special Inspector General quarterly report to Congress* · 3 mentions
     - …by French helicopters, seized an oil tanker in the North Sea that was reported to be part of the shadow fleet. **Belgium**’s federal prosecutor’s office stated that the tanker’s captain was Russian, and they suspected that the ship’s…
 - 30 Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — *Special Inspector General quarterly report to Congress* · 3 mentions

@@ -5,8 +5,8 @@ category: "US Government"
 document_count: 2
 first_seen: "2021-04-26"
 last_seen: "2021-06-01"
-tags: ["organization", "us-government", "oig/4-936-21-002-p", "oig/4-936-24-005-u"]
-oig_reports: ["[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]"]
+tags: ["organization", "us-government", "oig/4-936-21-002-p", "oig/4-936-24-005-u", "oig/sig-operation-atlantic-resolve-ukraine-oct-dec-2024"]
+oig_reports: ["[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024]]"]
 compiled: "2026-11-27"
 ---
 
@@ -52,3 +52,4 @@ compiled: "2026-11-27"
 
 - 24 Feb 2021 · [[4-936-21-002-P - COVID-19 Ventilator Donations|🔍 4-936-21-002-P - COVID-19 Ventilator Donations]] — Audit
 - 3 Apr 2024 · [[4-936-24-005-U - ARPA Funds for PEPFAR|🔍 4-936-24-005-U - ARPA Funds for PEPFAR]] — Audit (American Rescue Plan Act funds)
+- 12 Feb 2025 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024]] — Special Inspector General quarterly report to Congress

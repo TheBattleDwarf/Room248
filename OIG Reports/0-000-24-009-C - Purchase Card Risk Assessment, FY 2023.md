@@ -15,7 +15,7 @@ countries: []
 topics: []
 media: []
 people_named: []
-related_oig_reports: ["[[0-000-23-010-C - Purchase Card Risk Assessment, FY 2022]]"]
+related_oig_reports: ["[[0-000-23-010-C - Purchase Card Risk Assessment, FY 2022]]", "[[0-000-25-007-C - Purchase Card Risk Assessment, FY 2024]]"]
 source_file: "_Sources/OIG Reports/FY2024/0-000-24-009-C.pdf"
 source_url: "https://oig.usaid.gov/node/7013"
 fiscal_year: 2024
@@ -51,7 +51,7 @@ compiled: "2026-12-06"
 Each linked note is tagged `#oig/0-000-24-009-c` and lists this report in its OIG reports section.
 
 **People:** [[Toayoa Aldridge|🔴 Toayoa Aldridge]]  
-**Related OIG reports:** [[0-000-23-010-C - Purchase Card Risk Assessment, FY 2022|🔍 0-000-23-010-C - Purchase Card Risk Assessment, FY 2022]]  
+**Related OIG reports:** [[0-000-23-010-C - Purchase Card Risk Assessment, FY 2022|🔍 0-000-23-010-C - Purchase Card Risk Assessment, FY 2022]], [[0-000-25-007-C - Purchase Card Risk Assessment, FY 2024|🔍 0-000-25-007-C - Purchase Card Risk Assessment, FY 2024]]  
 
 ## Countries mentioned
 Named in the text but not a subject of this note (number of mentions in brackets).

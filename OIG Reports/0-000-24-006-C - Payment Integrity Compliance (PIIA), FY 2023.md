@@ -15,7 +15,7 @@ countries: []
 topics: []
 media: []
 people_named: []
-related_oig_reports: ["[[0-000-23-006-C - Payment Integrity Compliance (PIIA), FY 2022]]"]
+related_oig_reports: ["[[0-000-23-006-C - Payment Integrity Compliance (PIIA), FY 2022]]", "[[0-000-25-006-C - Payment Integrity Compliance (PIIA), FY 2024]]"]
 source_file: "_Sources/OIG Reports/FY2024/0-000-24-006-C.pdf"
 source_url: "https://oig.usaid.gov/node/6841"
 fiscal_year: 2024
@@ -52,7 +52,7 @@ Each linked note is tagged `#oig/0-000-24-006-c` and lists this report in its OI
 
 **People:** [[Toayoa Aldridge|🔴 Toayoa Aldridge]]  
 **Organizations:** [[State Department|🔵 State Department]]  
-**Related OIG reports:** [[0-000-23-006-C - Payment Integrity Compliance (PIIA), FY 2022|🔍 0-000-23-006-C - Payment Integrity Compliance (PIIA), FY 2022]]  
+**Related OIG reports:** [[0-000-23-006-C - Payment Integrity Compliance (PIIA), FY 2022|🔍 0-000-23-006-C - Payment Integrity Compliance (PIIA), FY 2022]], [[0-000-25-006-C - Payment Integrity Compliance (PIIA), FY 2024|🔍 0-000-25-006-C - Payment Integrity Compliance (PIIA), FY 2024]]  
 
 ## Countries mentioned
 Named in the text but not a subject of this note (number of mentions in brackets).

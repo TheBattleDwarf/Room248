@@ -911,14 +911,18 @@ dash("oir1906", "oir-dashboard-June-2019.pdf", "Jan 2015-Jun 2019", "2019-06-30"
 
 
 # ---------------------------------------------------------------------------
-# USAID OIG reports harvested from oig.usaid.gov: USAID, fiscal years 2020-2024 (_Sources/Scripts/harvest_oig.py).
-# Curated details are in oig_fy2020_2024.py; dates, files and report pages come from the harvest inventory.
+# USAID OIG reports harvested from oig.usaid.gov: USAID, fiscal years 2020-2027 (_Sources/Scripts/harvest_oig.py).
+# Curated details are in oig_fy2020_2024.py and oig_fy2025_2027.py; dates, files and report pages come from the harvest inventory.
 import csv  # noqa: E402
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import oig_fy2020_2024 as HV  # noqa: E402
+import oig_fy2025_2027 as HV2  # noqa: E402
+
+ENTRIES = {**HV.E, **HV2.E}
 
 INVENTORY = os.path.join(SDIR, "oig_inventory.csv")
 HARVEST = []  # keys of harvested reports, in inventory order
+RELS = {}  # harvested key -> extra related reports from the entries
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 TIE_FOLDER = {"People": "people", "Organizations": "orgs", "Countries": "countries", "Topics": "topics", "Media": "media",
               "States": "states", "Social Media": "social", "Financial Institutions": "fin"}
@@ -928,9 +932,24 @@ def h_slug(s):
     return re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", s.lower())).strip("-")
 
 
+def pdftotext(path, *args):
+    """pdftotext output; paths over Windows' 260-character limit are copied to a temp file first."""
+    import shutil, tempfile
+    tmp = None
+    if len(os.path.abspath(path)) >= 250:
+        fd, tmp = tempfile.mkstemp(suffix=".pdf")
+        os.close(fd)
+        shutil.copyfile(path, tmp)
+    try:
+        return subprocess.run(["pdftotext", "-enc", "UTF-8", *args, tmp or path, "-"], capture_output=True).stdout.decode("utf-8", "replace")
+    finally:
+        if tmp:
+            os.remove(tmp)
+
+
 def h_memo(path):
     """Addressee and sender from the cover memo (TO: ... FROM: ... SUBJECT:)."""
-    out = subprocess.run(["pdftotext", "-enc", "UTF-8", "-l", "8", path, "-"], capture_output=True).stdout.decode("utf-8", "replace")
+    out = pdftotext(path, "-l", "8")
     t = re.sub(r"\s+", " ", out)
     m = re.search(r"\bTO:\s*(.*?)\s*FROM:\s*(.*?)\s*SUBJECT:", t)
     if not m:
@@ -949,7 +968,7 @@ def h_series(title):
 def load_harvest():
     if not os.path.exists(INVENTORY):
         return
-    rows = list(csv.DictReader(open(INVENTORY, encoding="utf-8")))
+    rows = [r for r in csv.DictReader(open(INVENTORY, encoding="utf-8")) if r["status"] == "downloaded"]
     pages = {}
     for r in rows:
         pages.setdefault(r["page_url"], []).append(r)
@@ -975,10 +994,13 @@ def load_harvest():
                 folders.setdefault(f[:-3], folder)
     missing = set()
     for key, inv, pdf, extra, versions in units:
-        d = HV.E.get(key)
+        d = ENTRIES.get(key)
         if d is None:
-            raise SystemExit(f"No entry in oig_fy2020_2024.py for {key}")
+            raise SystemExit(f"No entry in oig_fy2020_2024.py or oig_fy2025_2027.py for {key}")
         no = inv["report_no"]
+        if not no and int(inv["fiscal_year"]) >= 2025:  # a report page listed without its number (3-000-25-001-U)
+            m = re.match(r"([0-9A-Z]-[0-9A-Z]{3}-\d{2}-\d{3}-[A-Z])", os.path.basename(pdf))
+            no = m.group(1) if m else ""
         title = f"{no} - {d['short']}" if no else d["short"]
         dt = __import__("datetime").datetime.strptime(inv["date"], "%b %d, %Y").date()
         to, frm = d["to"], d["frm"]
@@ -1003,8 +1025,10 @@ def load_harvest():
                people_named=d["people_named"], fiscal_year=int(inv["fiscal_year"]), section=inv["section"], site_title=inv["title"], **ties)
         assert k not in HARVEST, f"duplicate key {k}"
         HARVEST.append(k)
+        if d.get("rel"):
+            RELS[k] = d["rel"]
     if missing:
-        raise SystemExit(f"oig_fy2020_2024.py ties to notes that don't exist: {sorted(missing)}")
+        raise SystemExit(f"oig_fy20xx entries tie to notes that don't exist: {sorted(missing)}")
     # link each report to the previous and next report in its series (FISMA, financial statements, a Lead IG operation ...)
     series = {}
     for k in HARVEST:
@@ -1015,6 +1039,14 @@ def load_harvest():
         ks.sort(key=lambda k: R[k]["date"])
         for i, k in enumerate(ks):
             R[k]["related"] = [x for x in (ks[i - 1] if i else None, ks[i + 1] if i + 1 < len(ks) else None) if x]
+    # extra links named in the entries (`rel`): harvested keys or curated keys, made in both directions
+    for k, rel in RELS.items():
+        for x in rel:
+            x = x if x in R else "h-" + h_slug(x)
+            assert x in R, f"{k}: rel {x} is not a report"
+            for a, b in ((k, x), (x, k)):
+                if b not in R[a]["related"]:
+                    R[a]["related"].append(b)
 
 
 load_harvest()
@@ -1025,7 +1057,7 @@ ORDER = sorted(R, key=lambda k: R[k]["date"] or "9999")
 
 # ---------------------------------------------------------------------------
 def pdftext(pdf):
-    out = subprocess.run(["pdftotext", "-enc", "UTF-8", pdf, "-"], capture_output=True).stdout.decode("utf-8", "replace")
+    out = pdftotext(pdf)
     pages = out.split("\f")
     if pages and not pages[-1].strip():
         pages = pages[:-1]
@@ -1241,7 +1273,7 @@ assert sorted(k for _, ks in GROUPS for k in ks) == sorted(ORIG), set(ORIG) ^ {k
 # harvested reports: one group per listing and fiscal year
 HGROUPS = []
 for _sec, _lab in (("Audits and memos", "Audits and memos"), ("Overseas contingency operations", "Lead IG reports and oversight plans")):
-    for _fy in range(2020, 2025):
+    for _fy in range(2020, 2028):
         _ks = sorted([k for k in HARVEST if R[k]["section"] == _sec and R[k]["fiscal_year"] == _fy], key=lambda k: R[k]["date"])
         if _ks:
             HGROUPS.append((f"{_lab}, FY{_fy}", _ks))
@@ -1265,12 +1297,17 @@ def home_section():
             lines.append(f"- {link(R[k]['title'], 'OIG Reports')} ({R[k]['date_disp']}): {first}")
         lines.append("")
     if HARVEST:
-        lines += ["### USAID OIG reports, FY2020–2024 (from oig.usaid.gov)",
+        late = [k for k in HARVEST if R[k]["fiscal_year"] >= 2025]
+        lines += ["### USAID OIG reports, FY2020–2027 (from oig.usaid.gov)",
                   f"{len(HARVEST)} reports ({n_files(HARVEST)} files) downloaded from oig.usaid.gov on 6 Dec 2026: every USAID report the site tags "
-                  "with fiscal years 2020–2024 in its audit and overseas-contingency listings. They include performance audits, the annual financial "
+                  "with fiscal years 2020–2027 in its audit and overseas-contingency listings, except those already in the group above. "
+                  f"{len(HARVEST) - len(late)} are from FY2020–2024: performance audits, the annual financial "
                   "statement, FISMA, charge card and improper payment audits, COVID-19 cost audits, and the Lead IG quarterly reports and oversight "
-                  "plans for Afghanistan, Iraq and Syria, Africa, the Philippines and Ukraine. Each note has a summary, findings, ties, the PDF and "
-                  "its full text, and links to the previous and next report in its series. Search `tag:#oig-fy2020` … `tag:#oig-fy2024`.", ""]
+                  "plans for Afghanistan, Iraq and Syria, Africa, the Philippines and Ukraine. "
+                  f"{len(late)} are from FY2025–2027 (October 2024 to December 2026): twelve Ukraine incurred-cost audits, performance audits from "
+                  "West Africa to Pakistan, the FY 2024 and FY 2025 financial statements, asset disposition in El Salvador and Ukraine, and the "
+                  "Lead IG reports up to mid-2025. Each note has a summary, findings, ties, the PDF and "
+                  "its full text, and links to the previous and next report in its series. Search `tag:#oig-fy2020` … `tag:#oig-fy2027`.", ""]
         for label, keys in HGROUPS:
             lines.append(f"**{label} ({len(keys)})**")
             lines.append(" · ".join(link(R[k]["title"], "OIG Reports", re.sub(r"^Lead IG Report - ", "", R[k]["title"])) for k in keys))
@@ -1308,15 +1345,17 @@ def harvest_readme():
     by = {label: len(keys) for label, keys in HGROUPS}
     audits = sum(v for k, v in by.items() if k.startswith("Audits"))
     tied = {n for k in HARVEST for _, key, _ in TIE_KEYS for n in R[k][key]}
+    late = sum(R[k]["fiscal_year"] >= 2025 for k in HARVEST)
     return f"""
-### USAID OIG reports, FY2020–2024 (added 6 Dec 2026)
-- {len(HARVEST)} more notes, from {files} PDFs that `_Sources/Scripts/harvest_oig.py` downloaded from oig.usaid.gov on 6 Dec 2026: every file the site lists for USAID (organization filter) with fiscal years 2020–2024 in its "Audits and memos" ({audits} reports) and "Overseas contingency operations" ({len(HARVEST) - audits} reports) listings. Only PDF and Excel files were collected; there were no Excel files. The PDFs are in `_Sources/OIG Reports/FY2020/` … `FY2024/`, and `_Sources/OIG Reports/oig_inventory.csv` lists every file with its date, report number, title, source page, size and SHA-256.
+### USAID OIG reports, FY2020–2027 (added 6 Dec 2026)
+- {len(HARVEST)} more notes, from {files} PDFs that `_Sources/Scripts/harvest_oig.py` downloaded from oig.usaid.gov on 6 Dec 2026: every file the site lists for USAID (organization filter) with fiscal years 2020–2027 in its "Audits and memos" ({audits} reports) and "Overseas contingency operations" ({len(HARVEST) - audits} reports) listings. Only PDF and Excel files were collected; there were no Excel files. The PDFs are in `_Sources/OIG Reports/FY2020/` … `FY2027/`, and `_Sources/OIG Reports/oig_inventory.csv` lists every file with its date, report number, title, source page, size and SHA-256.
 - One note per report page. "Report in brief" PDFs are companion files on the same note. Pages that posted the same report twice (`_0`, `_1` …) keep one copy as the original and list the other under "Other versions". A combined page of twelve COVID-19 cost audits was skipped, because each audit also has its own page; a page holding six separate ARPA audits gives six notes.
 - Dates are the dates on oig.usaid.gov. Fiscal years are the site's tags, so a few reports fall just outside the October–September year of their date. Notes carry `fiscal_year` and an `#oig-fy20xx` tag.
 - To and From come from each report's cover memo; Lead IG reports are addressed to Congress. Summaries and findings were written by Claude from each report's memo, summary and key passages, not from a full reading; check the original before quoting.
 - Ties are curated per report: the organizations, people and topics a report is about, and the countries it covers (other countries it names are picked up by `add_countries.py` under "Mentioned in"). {len(tied)} vault notes are tied, including people who sent, received or are named in the reports (administrators, assistant administrators and the inspectors general). Implementers without a vault note (World Vision, Catholic Relief Services, Save the Children, Abt Associates and others) are listed under "Passing mentions".
 - Each report links to the previous and next report in its series (the annual FISMA, financial statement, charge card and improper payment audits, and each Lead IG operation), through `related_oig_reports`.
-- The details are in `_Sources/Scripts/oig_fy2020_2024.py`; `add_oig.py` reads it with the inventory.
+- FY2025–2027 ({late} notes) was a second pass, run with `harvest_oig.py list --fy 2025,2026,2027`. Fiscal years 2025–2027 cover October 2024 to the date of the harvest. Reports already in the group above (the 2026 audits and Lead IG reports added on 29–30 Nov 2026) were not downloaded again: 9 matched by report number and 6 were identical files. Two Lead IG report pages (Atlantic Resolve and Inherent Resolve, Apr–Jun 2025) had no PDF on the site, so those quarters have no note. These notes also link to related notes in the 2026 group, such as the FY 2026 financial statements and the other asset-disposition audits.
+- The details are in `_Sources/Scripts/oig_fy2020_2024.py` and `oig_fy2025_2027.py`; `add_oig.py` reads them with the inventory.
 """
 
 

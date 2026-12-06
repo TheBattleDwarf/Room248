@@ -4,8 +4,8 @@ type: "country"
 region: "Asia"
 document_count: 2
 subject_count: 3
-mention_count: 17
-mentioned_in: ["[[Presentation - Digital Threats to Civic Space]]", "[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[Draft White Paper - USAID's Approach to Addressing MDM, Current Gaps and Recommendations]]", "[[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[GDI Call for Country Partners - Media Market Risk Assessments]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[4-000-24-001-P - COVID-19 Expedited Procurement Procedures]]", "[[9-000-24-002-P - Fixed Amount Awards Risk Assessments]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[3-000-24-004-U - COVID-19 Costs Incurred by FHI 360]]", "[[3-000-24-008-U - COVID-19 Costs Incurred by Abt Associates]]", "[[3-000-24-010-U - COVID-19 Costs Incurred by Save the Children]]"]
+mention_count: 18
+mentioned_in: ["[[Presentation - Digital Threats to Civic Space]]", "[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[Draft White Paper - USAID's Approach to Addressing MDM, Current Gaps and Recommendations]]", "[[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[GDI Call for Country Partners - Media Market Risk Assessments]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[4-000-24-001-P - COVID-19 Expedited Procurement Procedures]]", "[[9-000-24-002-P - Fixed Amount Awards Risk Assessments]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[3-000-24-004-U - COVID-19 Costs Incurred by FHI 360]]", "[[3-000-24-008-U - COVID-19 Costs Incurred by Abt Associates]]", "[[3-000-24-010-U - COVID-19 Costs Incurred by Save the Children]]", "[[4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries]]"]
 tags: ["country", "asia", "oig/5-000-22-002-p"]
 oig_reports: ["[[5-000-22-002-P - Cost Sharing in Asia]]"]
 line_items: ["[[Line Item - Digital APEX support (Cambodia) (USD 200,000.00) - Cambodia]]"]
@@ -14,7 +14,7 @@ compiled: "2026-11-27"
 
 # 🟢 Cambodia
 
-> Asia. Subject of 3 notes; mentioned in 17 others.
+> Asia. Subject of 3 notes; mentioned in 18 others.
 
 ## Subject of
 Notes that are about Cambodia: tagged with it when they were compiled, or named in the title.
@@ -50,7 +50,7 @@ Notes that name Cambodia in their text but are not about it. Each quotes the fir
 - 10 Jan 2023 · [[Democratic Openings FY23 Country List (SEGA Work Order 3)|🟠 Democratic Openings FY23 Country List (SEGA Work Order 3)]] — *Report* · 1 mention
     - …0.837 Luxembourg 0.001 0.797 North Korea 0.040 0.015 Saudi Arabia 0.013 0.044 Eritrea 0.053 0.010 Germany 0.002 NA **Cambodia** 0.106 NA Kyrgyzstan 0.155 NA USA 0.016 NA Zimbabwe 0.150 NA Italy 0.005 NA Russia 0.107 NA Belarus 0.262 NA UK…
 
-**OIG reports (9)**
+**OIG reports (10)**
 
 - 24 Feb 2021 · [[4-936-21-002-P - COVID-19 Ventilator Donations|🔍 4-936-21-002-P - COVID-19 Ventilator Donations]] — *Audit* · 1 mention
     - …missions allowed for a bottom-up approach to its COVID-19 response. 10 The 10 countries were Bangladesh, Burma, **Cambodia**, Ethiopia, Indonesia, Laos, Nepal, Philippines, Thailand, and Vietnam. 11 The Global Health Security index is…
@@ -70,6 +70,8 @@ Notes that name Cambodia in their text but are not about it. Each quotes the fir
     - …works and operates globally in several countries, including Afghanistan, Tajikistan, Turkmenistan, Laos, Nepal, **Cambodia**, and Mozambique. Abt’s mission is to improve the quality of life and economic well-being of people around the…
 - 5 Jul 2024 · [[3-000-24-010-U - COVID-19 Costs Incurred by Save the Children|🔍 3-000-24-010-U - COVID-19 Costs Incurred by Save the Children]] — *Audit (incurred costs)* · 2 mentions
     - …STC STC is a humanitarian organization that operates in a number of countries, including Bangladesh, Nicaragua, **Cambodia**, Ethiopia, Peru, South Sudan, and Somalia. STC’s mission is to help provide each child a healthy start, the opportunity…
+- 27 Feb 2025 · [[4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries|🔍 4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries]] — *Audit* · 1 mention
+    - …Mozambique Niger Nigeria Sierra Leone Moderate-Burden Madagascar Malawi Tanzania Uganda Zambia Low-Burden Burma **Cambodia** Ethiopia Kenya Rwanda Senegal Thailand Zimbabwe *High-burden countries are countries with malaria prevalence greater…
 
 ## Organizations
 - [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (1)

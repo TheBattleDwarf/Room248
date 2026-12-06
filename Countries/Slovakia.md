@@ -4,8 +4,8 @@ type: "country"
 region: "Europe & Eurasia"
 document_count: 3
 subject_count: 3
-mention_count: 20
-mentioned_in: ["[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[Lead IG Report - Operation Freedom's Sentinel and Enduring Sentinel (Afghanistan), Oct-Dec 2021]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Email - Re- Summit of Americas (Meta Meeting Request)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Draft - USAID-Meta Engagement Reset (Categories of Asks)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2023]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[Info Memo Draft - Digital Democracy Update (Jun 2023)]]", "[[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]]", "[[Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023)]]", "[[Primer - AI, Information Integrity, and Threats to Global Development]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2025]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
+mention_count: 24
+mentioned_in: ["[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[Lead IG Report - Operation Freedom's Sentinel and Enduring Sentinel (Afghanistan), Oct-Dec 2021]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Email - Re- Summit of Americas (Meta Meeting Request)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Draft - USAID-Meta Engagement Reset (Categories of Asks)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2023]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[Info Memo Draft - Digital Democracy Update (Jun 2023)]]", "[[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]]", "[[Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023)]]", "[[Primer - AI, Information Integrity, and Threats to Global Development]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2025]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
 tags: ["country", "europe-eurasia"]
 line_items: ["[[Line Item - U.S. Army Europe and Africa costs (USD 364.6 million) - Multiple countries]]"]
 compiled: "2026-11-27"
@@ -13,7 +13,7 @@ compiled: "2026-11-27"
 
 # 🟢 Slovakia
 
-> Europe & Eurasia. Subject of 3 notes; mentioned in 20 others.
+> Europe & Eurasia. Subject of 3 notes; mentioned in 24 others.
 
 ## Subject of
 Notes that are about Slovakia: tagged with it when they were compiled, or named in the title.
@@ -52,7 +52,7 @@ Notes that name Slovakia in their text but are not about it. Each quotes the fir
 - 2024 · [[Primer - AI, Information Integrity, and Threats to Global Development|🟠 Primer - AI, Information Integrity, and Threats to Global Development]] — *Report* · 1 mention
     - …Facebook, and was seen by more than one million users. Finally, in the days before the Presidential election in **Slovakia**, AI-generated audio was released that purportedly showed one of the candidates describing how he would rig the…
 
-**OIG reports (9)**
+**OIG reports (13)**
 
 - 3 Feb 2020 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]] — *Lead Inspector General quarterly report to Congress* · 1 mention
     - …deployed to Iraq The DoD announces a “pause” in operations against ISIS in Iraq JANUARY 7 NATO, Germany, Canada, **Slovakia**, and Croatia among countries shifting troops out of Iraq over security concerns; some say the shift is temporary…
@@ -68,6 +68,14 @@ Notes that name Slovakia in their text but are not about it. Each quotes the fir
     - …Leopard tanks, French Leclerc tanks, U.S. Army Abrams tanks, as well as other military vehicles from Türkiye and **Slovakia**, line up in a covered area in Poland. (NATO photo) I I 4 SPECIAL IG REPORT TO THE U.S. CONGRESS APRIL 1, 2024–JUNE…
 - 1 Oct 2024 · [[Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2025|🔍 Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2025]] — *Joint strategic oversight plan* · 4 mentions
     - …Projects Related to SOA 1, FY 2025 defense articles transferred to Ukraine through European countries such as **Slovakia** and Romania.68 State OIG is planning to conduct a review of the Bureau of International Narcotics and Law Enforcement…
+- 1 Nov 2024 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2024|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2024]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …Syria in 2012.530 Italy and seven other European Union (EU) states—Austria, Croatia, Cyprus, Czechia, Greece, **Slovakia**, and Slovenia—sent a letter to the bloc’s foreign policy chief, Josep Borrell, asking the EU to play a more active…
+- 14 Nov 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024]] — *Special Inspector General quarterly report to Congress* · 7 mentions
+    - …Cybersecurity services, FOTS and SCOMAR equipment; BAK-12; PUMA AE and UAVs, Virtual battlespace software and support **Slovakia** 234,000 207,328 JLTVs, M4 Rifles/Optics Slovenia 57,500 39,144 JLTVs, Common Remote Weapons Systems (CROWS) Taiwan…
+- 12 Feb 2025 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024]] — *Special Inspector General quarterly report to Congress* · 7 mentions
+    - …increased energy costs for European consumers, especially in Eastern Europe. Austria, Hungary, Moldova, Serbia, and **Slovakia** had remained major consumers of Russian gas, according to media reporting.113 Moldova was particularly reliant…
+- 15 May 2025 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025]] — *Special Inspector General quarterly report to Congress* · 1 mention
+    - …virtual battlespace software and support Romania 441,000 50,460 Joint Light Tactical Vehicles; M4 rifles and optics **Slovakia** 234,000 207,328 Joint Light Tactical Vehicles; Common Remote Weapons Systems Slovenia 57,500 37,086 Joint Light…
 - 31 Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — *Special Inspector General quarterly report to Congress* · 9 mentions
     - …European Union Budget Support to Ukraine State reported that European Union (EU) member states—excluding Hungary, **Slovakia**, and Czechia—had committed to financing a €90 billion (approximately \$105 billion) support loan for Ukraine. The…
 - 30 Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — *Special Inspector General quarterly report to Congress* · 6 mentions

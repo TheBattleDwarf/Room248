@@ -3,23 +3,26 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Sub-Saharan Africa"
 document_count: 0
-subject_count: 0
-mention_count: 12
-mentioned_in: ["[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Oct-Dec 2019]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Apr-Jun 2020]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Draft - USAID-Meta Engagement Reset (Categories of Asks)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Justification Language - OTI Information Integrity and Resilience Funding Request]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[3-000-24-009-U - COVID-19 Costs Incurred by Chemonics]]"]
-tags: ["country", "sub-saharan-africa"]
+subject_count: 1
+mention_count: 13
+mentioned_in: ["[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Oct-Dec 2019]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Apr-Jun 2020]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Draft - USAID-Meta Engagement Reset (Categories of Asks)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Justification Language - OTI Information Integrity and Resilience Funding Request]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[3-000-24-009-U - COVID-19 Costs Incurred by Chemonics]]", "[[4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries]]"]
+tags: ["country", "sub-saharan-africa", "oig/4-624-25-003-p"]
 added: "2026-12-04"
+oig_reports: ["[[4-624-25-003-P - West Africa Preventing and Countering Violent Extremism]]"]
 line_items: ["[[Line Item - Benin economy (GDP per capita USD 1,428.40) - Benin]]"]
 compiled: "2026-12-04"
 ---
 
 # 🟢 Benin
 
-> Sub-Saharan Africa. Subject of 0 notes; mentioned in 12 others.
+> Sub-Saharan Africa. Subject of 1 note; mentioned in 13 others.
 
 ## Subject of
 Notes that are about Benin: tagged with it when they were compiled, or named in the title.
 
-None. No note in the collection is about Benin; it is only mentioned.
+**OIG reports (1)**
+
+- 31 Jul 2025 · [[4-624-25-003-P - West Africa Preventing and Countering Violent Extremism|🔍 4-624-25-003-P - West Africa Preventing and Countering Violent Extremism]] — *Audit*
 
 ## Mentioned in
 Notes that name Benin in their text but are not about it. Each quotes the first mention.
@@ -35,7 +38,7 @@ Notes that name Benin in their text but are not about it. Each quotes the first 
 - 2024 · [[Justification Language - OTI Information Integrity and Resilience Funding Request|🟠 Justification Language - OTI Information Integrity and Resilience Funding Request]] — *Concept note* · 4 mentions
     - …unity, resilience, and information security. Using radio dramas to counter mis/disinformation in northern Togo and **Benin** OTI is using radio soap operas dramas across the northern regions of Togo and Benin to counter mis/disinformation…
 
-**OIG reports (8)**
+**OIG reports (9)**
 
 - 11 Feb 2020 · [[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Oct-Dec 2019|🔍 Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Oct-Dec 2019]] — *Lead Inspector General quarterly report to Congress* · 6 mentions
     - …Mauritania, and Niger. The U.S. military also supports Multinational Joint Task Force, which is composed of troops from **Benin**, Cameroon, Chad, Niger, and Nigeria. According to the USAFRICOM Posture Statement, USAFRICOM and USAID work with…
@@ -53,6 +56,8 @@ Notes that name Benin in their text but are not about it. Each quotes the first 
     - …APPENDIX 3: ARPA PEPFAR COUNTRY ALLOCATIONS ARPA PEPFAR Allocations by country is shown below. Country Angola **Benin** Botswana Burkina Faso Burma Burundi Cambodia Cameroon Cote d'Ivoire Democratic Republic of the Congo Dominican…
 - 5 Jul 2024 · [[3-000-24-009-U - COVID-19 Costs Incurred by Chemonics|🔍 3-000-24-009-U - COVID-19 Costs Incurred by Chemonics]] — *Audit (incurred costs)* · 1 mention
     - …our samples: Ukraine, Philippines, Pakistan, Cote d'lvoire, Dominican Republic of the Congo, Ghana, Guinea, and **Benin**. Limitation See the Limitations or Uncertainties with the Reliability or Validity of Evidence section of this…
+- 27 Feb 2025 · [[4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries|🔍 4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries]] — *Audit* · 1 mention
+    - …Inspector General 12 **— Page 16 —** Appendix B. Countries Included in PMI’s Strategy 2021–2026 High-Burden Angola **Benin** Burkina Faso Cameroon Cote D’Ivoire Democratic Republic of Congo Ghana Guinea Liberia Mali Mozambique Niger Nigeria…
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

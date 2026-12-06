@@ -5,7 +5,8 @@ category: "US Government"
 document_count: 4
 first_seen: "2022-11-10"
 last_seen: "2024-05"
-tags: ["organization", "us-government"]
+tags: ["organization", "us-government", "oig/lig-operation-enduring-sentinel-afghanistan-jan-mar-2025"]
+oig_reports: ["[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2025]]"]
 compiled: "2026-11-27"
 ---
 
@@ -66,3 +67,7 @@ compiled: "2026-11-27"
 - [[Fact-Checking|🟣 Fact-Checking]] (1)
 - [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]] (1)
 - [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]] (1)
+
+## OIG reports
+
+- 29 May 2025 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2025|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2025]] — Lead Inspector General quarterly report to Congress

@@ -13,7 +13,7 @@ countries: ["[[Iraq]]", "[[Iran]]", "[[Jordan]]"]
 topics: []
 media: []
 people_named: ["Platte B. Moring III", "Arne B. Baker", "Van Nguyen"]
-related_oig_reports: ["[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026]]"]
+related_oig_reports: ["[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2025]]"]
 source_file: "_Sources/OIG Reports/Lead_IG_OIR_Q2_Final_Report_Revised 5.28_0.pdf"
 pages: 56
 text_extraction: "PDF text layer (pdftotext)"
@@ -58,7 +58,7 @@ Each linked note is tagged `#oig/oir-q2-2026` and lists this report in its OIG r
 
 **Organizations:** [[State Department|🔵 State Department]], [[UNICEF|🔵 UNICEF]], [[NATO|🔵 NATO]]  
 **Countries:** [[Iraq|🟢 Iraq]], [[Iran|🟢 Iran]], [[Jordan|🟢 Jordan]]  
-**Related OIG reports:** [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026]]  
+**Related OIG reports:** [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2026]], [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2025|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2025]]  
 
 ## Passing mentions (not tagged)
 - Syria (no vault note)

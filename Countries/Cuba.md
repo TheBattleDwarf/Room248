@@ -4,15 +4,15 @@ type: "country"
 region: "Latin America & Caribbean"
 document_count: 1
 subject_count: 1
-mention_count: 9
-mentioned_in: ["[[Presentation - Digital Threats to Civic Space]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2020]]", "[[Email - META-FB Points of Contact and Trainings (Nicaragua)]]", "[[GDI Call for Country Partners - Media Market Risk Assessments]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[9-000-24-001-P - Democratic Backsliding in Latin America and the Caribbean]]", "[[9-000-24-004-P - Pre-Award Risk Management of Local Entities in Latin America]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]"]
+mention_count: 10
+mentioned_in: ["[[Presentation - Digital Threats to Civic Space]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2020]]", "[[Email - META-FB Points of Contact and Trainings (Nicaragua)]]", "[[GDI Call for Country Partners - Media Market Risk Assessments]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[9-000-24-001-P - Democratic Backsliding in Latin America and the Caribbean]]", "[[9-000-24-004-P - Pre-Award Risk Management of Local Entities in Latin America]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024]]"]
 tags: ["country", "latin-america-caribbean"]
 compiled: "2026-11-27"
 ---
 
 # 🟢 Cuba
 
-> Latin America & Caribbean. Subject of 1 note; mentioned in 9 others.
+> Latin America & Caribbean. Subject of 1 note; mentioned in 10 others.
 
 ## Subject of
 Notes that are about Cuba: tagged with it when they were compiled, or named in the title.
@@ -35,7 +35,7 @@ Notes that name Cuba in their text but are not about it. Each quotes the first m
 - 10 Jan 2023 · [[Democratic Openings FY23 Country List (SEGA Work Order 3)|🟠 Democratic Openings FY23 Country List (SEGA Work Order 3)]] — *Report* · 3 mentions
     - …0.123 Cape Verde 0.016 0.648 Panama 0.018 0.560 Laos 0.103 0.097 Czech Republic 0.014 0.709 Djibouti 0.078 0.124 **Cuba** 0.115 0.077 Canada 0.011 0.755 Azerbaijan 0.119 0.068 Kazakhstan 0.063 0.128 Chad 0.115 0.067 Chile 0.010 0.770…
 
-**OIG reports (5)**
+**OIG reports (6)**
 
 - 1 Oct 2020 · [[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021|🔍 Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]] — *Comprehensive oversight plan* · 1 mention
     - …activities in Africa and the Philippines, as well as detainee operations on U.S. Naval Station Guantanamo Bay, **Cuba**.35 Military Personnel (\$0.4 B): These funds are for active and reserve component requirements. For the active…
@@ -47,6 +47,8 @@ Notes that name Cuba in their text but are not about it. Each quotes the first m
     - …Mexico, and five from Peru. 8 According to IAF’s grant eligibility criteria, it is unable to fund organizations in **Cuba**; Venezuela; or U.S., British, French, and other territories. USAID Office of Inspector General 3 **— Page 7 —**…
 - 15 Aug 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]] — *Special Inspector General quarterly report to Congress* · 1 mention
     - …Counter Disinformation Middle East Broadcasting Networks 125 125 125 125 125 125 Radio Free Asia 125 125 91 Ofice of **Cuba** Broadcasting 125 125 91 GRAND TOTAL \$25,000 \$23,404 \$18,000 Note: Numbers may not add to totals due to rounding.…
+- 14 Nov 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024]] — *Special Inspector General quarterly report to Congress* · 1 mention
+    - …Coverage in Regional Markets to Counter Disinformation Middle East Broadcasting Networks Radio Free Asia Office of **Cuba** Broadcasting GRAND TOTAL Note: Numbers may not add to totals due to rounding. Source: USAGM, response to State…
 
 ## Organizations
 - [[Meta|🔵 Meta]] (1)

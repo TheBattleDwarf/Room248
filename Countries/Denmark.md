@@ -4,8 +4,8 @@ type: "country"
 region: "Europe & Eurasia"
 document_count: 0
 subject_count: 0
-mention_count: 19
-mentioned_in: ["[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2020]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2020]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2021]]", "[[Email - Email Addresses (Facebook Philippines and USAID Elections)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2021]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2021]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[Info Memo Draft - Digital Democracy Update (Jun 2023)]]", "[[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]]", "[[Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023)]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
+mention_count: 21
+mentioned_in: ["[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2020]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2020]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2021]]", "[[Email - Email Addresses (Facebook Philippines and USAID Elections)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2021]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2021]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[Info Memo Draft - Digital Democracy Update (Jun 2023)]]", "[[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]]", "[[Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023)]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
 tags: ["country", "europe-eurasia"]
 added: "2026-12-04"
 compiled: "2026-12-04"
@@ -13,7 +13,7 @@ compiled: "2026-12-04"
 
 # 🟢 Denmark
 
-> Europe & Eurasia. Subject of 0 notes; mentioned in 19 others.
+> Europe & Eurasia. Subject of 0 notes; mentioned in 21 others.
 
 ## Subject of
 Notes that are about Denmark: tagged with it when they were compiled, or named in the title.
@@ -40,7 +40,7 @@ Notes that name Denmark in their text but are not about it. Each quotes the firs
 - 16 Jun 2023 · [[Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023)|🟠 Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023)]] — *Briefer* · 1 mention
     - …number of private-sector, foundation, and bilateral partners, including WhatsApp, Microsoft, Skoll Foundation, **Denmark**, Canada, Estonia, and the Netherlands. ● The IRC will “red team” a risk framework to see how we can apply it to…
 
-**OIG reports (12)**
+**OIG reports (14)**
 
 - 12 May 2020 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2020|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2020]] — *Lead Inspector General quarterly report to Congress* · 1 mention
     - …members were redeploying select training personnel to their home countries.7 Australia, Canada, the Czech Republic, **Denmark**, Estonia, France, Germany, Italy, Lithuania, the Netherlands, Portugal, Spain, and the United Kingdom announced…
@@ -62,6 +62,10 @@ Notes that name Denmark in their text but are not about it. Each quotes the firs
     - …October 5 and 6, the U.S. Government assisted in the repatriation of 48 Danish and German women and children to **Denmark** and Germany.697 According to the DoS, from October 1 through December 10, 330 Syrian displaced persons left al-Hol…
 - 15 Aug 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]] — *Special Inspector General quarterly report to Congress* · 6 mentions
     - …operations.155 BALTOPS involved approximately 3,400 U.S. military personnel and 8,400 partner force personnel from Belgium, **Denmark**, Estonia, Finland, France, Italy, Latvia, Lithuania, the Netherlands, Norway, Poland, Spain, Sweden, Türkiye,…
+- 14 Nov 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024]] — *Special Inspector General quarterly report to Congress* · 3 mentions
+    - …INTERNATIONAL TRAINING OF THE UKRAINIAN ARMED FORCES Countries Training the UAF by Type Basic Training Canada **Denmark** Lithuania Netherlands Norway Collective Training Belgium Czechia France Germany Poland Sweden Romania United Kingdom…
+- 15 May 2025 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025]] — *Special Inspector General quarterly report to Congress* · 6 mentions
+    - …though those troops have suffered heavy losses since deploying to Russia in 2024.18 European allies, including **Denmark**, Germany, the Netherlands, Romania, and the United Kingdom, agreed to increase their defense spending.19 In March,…
 - 31 Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — *Special Inspector General quarterly report to Congress* · 7 mentions
     - …denial-of-service campaigns targeted the Milan-Cortina 2026 Olympics and government websites, including Luxembourg and **Denmark**, and pledged support for Iran at the outset of the U.S.-Israel combat operations against Iran.71 Assassinations:…
 - 30 Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — *Special Inspector General quarterly report to Congress* · 9 mentions

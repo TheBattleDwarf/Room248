@@ -4,8 +4,8 @@ type: "country"
 region: "Europe & Eurasia"
 document_count: 5
 subject_count: 8
-mention_count: 19
-mentioned_in: ["[[Cyber Espionage Through Botnets (Security Journal)]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2020]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2021]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Alphabet Global Election Protection - Lessons Learned Brief (Dec 2022)]]", "[[GDI Call for Country Partners - Media Market Risk Assessments]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[E&E Response on Tech Sanctions Affecting Russian Civil Society (June 2023)]]", "[[Briefer - ATA Round Table on Belarusian Media and US Tech Platforms]]", "[[8-121-24-001-P - Ukraine Award Modifications]]", "[[Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2024]]", "[[Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2025]]", "[[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]]"]
+mention_count: 24
+mentioned_in: ["[[Cyber Espionage Through Botnets (Security Journal)]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2020]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2021]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Alphabet Global Election Protection - Lessons Learned Brief (Dec 2022)]]", "[[GDI Call for Country Partners - Media Market Risk Assessments]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[E&E Response on Tech Sanctions Affecting Russian Civil Society (June 2023)]]", "[[Briefer - ATA Round Table on Belarusian Media and US Tech Platforms]]", "[[8-121-24-001-P - Ukraine Award Modifications]]", "[[Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2024]]", "[[Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2025]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024]]", "[[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]]", "[[8-121-25-001-U - Ukraine Response – OTI Engagement of Local Partners]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025]]"]
 tags: ["country", "europe-eurasia", "oig/sig-operation-atlantic-resolve-ukraine-apr-jun-2024", "oig/oar-q2-2026", "oig/oar-q3-2026"]
 oig_reports: ["[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
 line_items: ["[[Line Item - DoW funding for the Ukraine response (USD 135.59 billion) - Ukraine and Poland]]", "[[Line Item - Foreign Military Financing for Ukraine and the region (USD 7.11 billion) - Ukraine and Poland]]", "[[Line Item - U.S. Army Europe and Africa costs (USD 364.6 million) - Multiple countries]]", "[[Line Item - Other donors to the Russian Language News Exchange (EUR 1.3 million) - Eurasia]]"]
@@ -14,7 +14,7 @@ compiled: "2026-11-27"
 
 # 🟢 Poland
 
-> Europe & Eurasia. Subject of 8 notes; mentioned in 19 others.
+> Europe & Eurasia. Subject of 8 notes; mentioned in 24 others.
 
 ## Subject of
 Notes that are about Poland: tagged with it when they were compiled, or named in the title.
@@ -59,7 +59,7 @@ Notes that name Poland in their text but are not about it. Each quotes the first
 - 22 Nov 2024 · [[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID|🟠 FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]] — *Talking points* · 1 mention
     - …with “Ачуу чындык,” with 1.71k subscribers, 359 videos, and 170,955 views. The channel’s registered location is **Poland**, and it was established on March 8, 2022. The existence of multiple platforms suggests a coordinated effort to…
 
-**OIG reports (8)**
+**OIG reports (13)**
 
 - 16 Jul 2020 · [[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020|🔍 Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]] — *Lead Inspector General quarterly report to Congress* · 1 mention
     - …Belgium (21) Canada (25) Czech Republic (9) France (4) Germany (14) Italy (32) Japan (2) Netherlands (35) Norway (3) **Poland** (21) Portugal (11) Spain (41) United Kingdom (34) Source: DoD USAFRICOM/J372 Joint Exercises Branch, response…
@@ -77,6 +77,16 @@ Notes that name Poland in their text but are not about it. Each quotes the first
     - …region. State OIG is conducting a review of State anti-corruption programs and activities in Hungary, Moldova, **Poland**, and Ukraine to determine whether it has implemented and monitored anti-corruption assistance programs and activities…
 - 1 Oct 2024 · [[Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2025|🔍 Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2025]] — *Joint strategic oversight plan* · 16 mentions
     - …STRATEGIC OVERSIGHT PLAN U.S. Army Soldiers go through their exercises on the M1A2 Abrams tank at Bemowo Piskie, **Poland**. (U.S. Army photo) INTRODUCTION BACKGROUND The Inspector General Act of 1978, as amended (IG Act), established…
+- 1 Nov 2024 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2024|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2024]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …Syria to Allow Safe Zones In June, seven European countries—Austria, Czechia, Cyprus, Greece, Italy, Malta, and **Poland**—appealed to the UN Security Council for a reassessment of the situation in Syria and for allowing the voluntary…
+- 14 Nov 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024]] — *Special Inspector General quarterly report to Congress* · 37 mentions
+    - …Soldier participates in a chemical, biological, radiological and nuclear protective exercise in Camp Karliki, **Poland**. (U.S. Army photo) I I 2 SPECIAL IG REPORT TO THE U.S. CONGRESS JULY 1, 2024–SEPTEMBER 30, 2024 **— Page 7 —**…
+- 15 Jan 2025 · [[8-121-25-001-U - Ukraine Response – OTI Engagement of Local Partners|🔍 8-121-25-001-U - Ukraine Response – OTI Engagement of Local Partners]] — *Audit (Ukraine supplemental funds)* · 4 mentions
+    - …guidance. We performed walkthroughs with OTI, including the OTI Washington team and the OTI Field team in Ukraine and **Poland** directly supporting the UCBI task orders to obtain an understanding of their processes and specifics surrounding…
+- 12 Feb 2025 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024]] — *Special Inspector General quarterly report to Congress* · 28 mentions
+    - …Western allies following the ATACMS launch. An Oreshnik missile launched from Russia can reach an air base in **Poland** in 11 minutes or NATO’s headquarters in Belgium in 17 minutes, and it is impossible to determine whether the ballistic…
+- 15 May 2025 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025]] — *Special Inspector General quarterly report to Congress* · 21 mentions
+    - …cover: M1A2 Abrams main battle tanks are stored at the Powidz Army Prepositioned Stocks-2 worksite in Powidz, **Poland**. (U.S. Army photo) **— Page 3 —** We are pleased to present this Special Inspector General report to Congress…
 
 **Reports (1)**
 

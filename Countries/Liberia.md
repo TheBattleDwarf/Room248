@@ -4,8 +4,8 @@ type: "country"
 region: "Sub-Saharan Africa"
 document_count: 0
 subject_count: 2
-mention_count: 15
-mentioned_in: ["[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]]", "[[A-000-21-004-C - Information Security Program (FISMA), FY 2020]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[DDI Digital Development Topic Brief]]", "[[8-000-22-001-P - Water, Sanitation and Hygiene (WASH) High-Priority Countries]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[4-936-22-002-P - PEPFAR in Africa – Data Quality Controls]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[9-000-24-002-P - Fixed Amount Awards Risk Assessments]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[3-000-24-003-U - COVID-19 Costs Incurred by Jhpiego]]", "[[3-000-24-007-U - COVID-19 Costs Incurred by Catholic Relief Services]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
+mention_count: 16
+mentioned_in: ["[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]]", "[[A-000-21-004-C - Information Security Program (FISMA), FY 2020]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[DDI Digital Development Topic Brief]]", "[[8-000-22-001-P - Water, Sanitation and Hygiene (WASH) High-Priority Countries]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[4-936-22-002-P - PEPFAR in Africa – Data Quality Controls]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[9-000-24-002-P - Fixed Amount Awards Risk Assessments]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[3-000-24-003-U - COVID-19 Costs Incurred by Jhpiego]]", "[[3-000-24-007-U - COVID-19 Costs Incurred by Catholic Relief Services]]", "[[4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
 tags: ["country", "sub-saharan-africa", "oig/4-936-20-001-p"]
 added: "2026-12-04"
 oig_reports: ["[[4-936-20-001-P - Health Systems Strengthening Guidance and Tracking]]"]
@@ -14,7 +14,7 @@ compiled: "2026-12-04"
 
 # 🟢 Liberia
 
-> Sub-Saharan Africa. Subject of 2 notes; mentioned in 15 others.
+> Sub-Saharan Africa. Subject of 2 notes; mentioned in 16 others.
 
 ## Subject of
 Notes that are about Liberia: tagged with it when they were compiled, or named in the title.
@@ -36,7 +36,7 @@ Notes that name Liberia in their text but are not about it. Each quotes the firs
 - 10 Jan 2023 · [[Democratic Openings FY23 Country List (SEGA Work Order 3)|🟠 Democratic Openings FY23 Country List (SEGA Work Order 3)]] — *Report* · 1 mention
     - …0.145 0.145 Venezuela 0.287 0.072 Comoros 0.163 0.126 Peru 0.031 0.654 Madagascar 0.084 0.241 Croatia 0.032 0.634 **Liberia** 0.044 0.460 Sierra Leone 0.047 0.425 Niger 0.049 0.397 Burkina Faso 0.040 0.476 Moldova 0.030 0.615 Morocco 0.076…
 
-**OIG reports (12)**
+**OIG reports (13)**
 
 - 16 Jul 2020 · [[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020|🔍 Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]] — *Lead Inspector General quarterly report to Congress* · 1 mention
     - …(15) Cameroon (25) Chad (91) Cote d’Ivoire (2) Egypt (2) G5 Sahel (5) Ghana (1) Guinea (48) Guinea Bissau (2) **Liberia** (2) Mali (50) Mauritania (224) Morocco (43) Niger (88) Nigeria (43) Senegal (108) Sierra Leone (2) Togo (2) Tunisia…
@@ -60,5 +60,7 @@ Notes that name Liberia in their text but are not about it. Each quotes the firs
     - …increasing the quality of life for residents of foreign countries including Tanzania, Malawi, Guinea, Lesotho, **Liberia**, India, and South Sudan. They have many projects designed to combat Malaria, HIV, and COVID-19. Jhpiego works…
 - 5 Jul 2024 · [[3-000-24-007-U - COVID-19 Costs Incurred by Catholic Relief Services|🔍 3-000-24-007-U - COVID-19 Costs Incurred by Catholic Relief Services]] — *Audit (incurred costs)* · 1 mention
     - …transactions that were included in our samples: El Salvador, Ethiopia, Guatemala, Haiti, Honduras, Italy, Gaza, **Liberia**, Micronesia, Nigeria, Philippines, South Sudan, Sierra Leone, and Zimbabwe. A-1 **— Page 29 —** Office of Inspector…
+- 27 Feb 2025 · [[4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries|🔍 4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries]] — *Audit* · 1 mention
+    - …2021–2026 High-Burden Angola Benin Burkina Faso Cameroon Cote D’Ivoire Democratic Republic of Congo Ghana Guinea **Liberia** Mali Mozambique Niger Nigeria Sierra Leone Moderate-Burden Madagascar Malawi Tanzania Uganda Zambia Low-Burden…
 - 3 Nov 2026 · [[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards|🔍 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]] — *Evaluation* · 1 mention
     - …and storage capacity challenges. The Agency procured 6 months’ worth of protective equipment for 650 clinics in **Liberia** even though only one confirmed Ebola case had occurred in the previous month prior to the procurement. In addition,…

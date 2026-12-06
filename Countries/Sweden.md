@@ -4,8 +4,8 @@ type: "country"
 region: "Europe & Eurasia"
 document_count: 0
 subject_count: 0
-mention_count: 20
-mentioned_in: ["[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[Draft Outline - Disinformation Primer ('Disinformation for Dummies')]]", "[[Lead IG Report - Operation Pacific Eagle (Philippines), Oct-Dec 2019]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Apr-Jun 2020]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Apr-Jun 2021]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2021]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2022]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2023]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2023]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2023]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
+mention_count: 21
+mentioned_in: ["[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[Draft Outline - Disinformation Primer ('Disinformation for Dummies')]]", "[[Lead IG Report - Operation Pacific Eagle (Philippines), Oct-Dec 2019]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Apr-Jun 2020]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Apr-Jun 2021]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2021]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2022]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2023]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2023]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2023]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
 tags: ["country", "europe-eurasia"]
 added: "2026-12-04"
 compiled: "2026-12-04"
@@ -13,7 +13,7 @@ compiled: "2026-12-04"
 
 # 🟢 Sweden
 
-> Europe & Eurasia. Subject of 0 notes; mentioned in 20 others.
+> Europe & Eurasia. Subject of 0 notes; mentioned in 21 others.
 
 ## Subject of
 Notes that are about Sweden: tagged with it when they were compiled, or named in the title.
@@ -38,7 +38,7 @@ Notes that name Sweden in their text but are not about it. Each quotes the first
 - 10 Jan 2023 · [[Democratic Openings FY23 Country List (SEGA Work Order 3)|🟠 Democratic Openings FY23 Country List (SEGA Work Order 3)]] — *Report* · 1 mention
     - …0.042 Ireland 0.002 0.820 Belgium 0.002 0.815 Finland 0.002 0.829 Jamaica 0.002 0.690 Switzerland 0.001 0.836 **Sweden** 0.001 0.878 COMBINED SCORES 0.065 0.063 0.063 0.062 0.061 0.057 0.057 0.057 0.056 0.054 0.051 0.049 0.048 0.048…
 
-**OIG reports (14)**
+**OIG reports (15)**
 
 - 11 Feb 2020 · [[Lead IG Report - Operation Pacific Eagle (Philippines), Oct-Dec 2019|🔍 Lead IG Report - Operation Pacific Eagle (Philippines), Oct-Dec 2019]] — *Lead Inspector General quarterly report to Congress* · 1 mention
     - …Bombing Threat Remains Low Last quarter, Philippine authorities arrested foreign fighters from Kenya, Jordan, and **Sweden** on various terrorism-related charges, and the Lead IG report last quarter discussed apparent trends toward increases…
@@ -64,6 +64,8 @@ Notes that name Sweden in their text but are not about it. Each quotes the first
     - …\112. DIA, response to DoD OIG request for information, 24.2 OES 034, 4/10/2024; Focus Online, “Attack Plan in **Sweden**– Suspected Islamists Arrested in Thuringia,” 3/19/2024. \113. DIA, response to DoD OIG request for information,…
 - 15 Aug 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]] — *Special Inspector General quarterly report to Congress* · 7 mentions
     - …approximately 90,000 troops from all 32 NATO countries, including the newest NATO member countries, Finland and **Sweden**.10 The exercise sought to demonstrate NATO’s ability to defend the sovereign territory of its members and the…
+- 14 Nov 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024]] — *Special Inspector General quarterly report to Congress* · 2 mentions
+    - …Training Canada Denmark Lithuania Netherlands Norway Collective Training Belgium Czechia France Germany Poland **Sweden** Romania United Kingdom Lithuania Poland Slovakia Spain Platform/Specialist Training Canada Czechia Finland Germany…
 - 31 Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — *Special Inspector General quarterly report to Congress* · 5 mentions
     - …infrastructure—particularly in the Leningrad Military District that was reestablished in 2024—in response to Finland and **Sweden** joining NATO.80 Some of the new infrastructure will facilitate Russian ground forces’ eventual expansion.81 Force…
 - 30 Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — *Special Inspector General quarterly report to Congress* · 10 mentions

@@ -3,17 +3,18 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Sub-Saharan Africa"
 document_count: 2
-subject_count: 2
+subject_count: 3
 mention_count: 14
 mentioned_in: ["[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Apr-Jun 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jul-Sep 2020]]", "[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[4-936-22-001-P - PEPFAR in Africa – Local Partners]]", "[[Draft - USAID-Meta Engagement Reset (Categories of Asks)]]", "[[NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)]]", "[[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]]", "[[BCL - Vera Zakem Meeting with GEC Special Envoy Jamie Rubin (Sep 2023)]]", "[[Annotated Draft Agenda - Information Integrity in West Africa Workshop (Dakar, Jan 2024)]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[4-936-24-006-U - ARPA COVID-19 Oxygen Ecosystem Program]]", "[[3-000-24-009-U - COVID-19 Costs Incurred by Chemonics]]"]
-tags: ["country", "sub-saharan-africa"]
+tags: ["country", "sub-saharan-africa", "oig/4-624-25-003-p"]
 batch: 2
+oig_reports: ["[[4-624-25-003-P - West Africa Preventing and Countering Violent Extremism]]"]
 compiled: "2026-12-03"
 ---
 
 # 🟢 Côte d'Ivoire
 
-> Sub-Saharan Africa. Subject of 2 notes; mentioned in 14 others.
+> Sub-Saharan Africa. Subject of 3 notes; mentioned in 14 others.
 
 ## Subject of
 Notes that are about Côte d'Ivoire: tagged with it when they were compiled, or named in the title.
@@ -22,6 +23,10 @@ Notes that are about Côte d'Ivoire: tagged with it when they were compiled, or 
 
 - Mar 2024 · [[Presentation - IRC Briefing on Information Integrity in the Sahel (Mar 2024)|🟠 Presentation - IRC Briefing on Information Integrity in the Sahel (Mar 2024)]] — *Presentation*
 - Mar 2024 · [[Presentation - IRC Briefing on Information Integrity in the Sahel (Mar 2024, Google Slides Export)|🟠 Presentation - IRC Briefing on Information Integrity in the Sahel (Mar 2024, Google Slides Export)]] — *Presentation*
+
+**OIG reports (1)**
+
+- 31 Jul 2025 · [[4-624-25-003-P - West Africa Preventing and Countering Violent Extremism|🔍 4-624-25-003-P - West Africa Preventing and Countering Violent Extremism]] — *Audit*
 
 ## Mentioned in
 Notes that name Côte d'Ivoire in their text but are not about it. Each quotes the first mention.

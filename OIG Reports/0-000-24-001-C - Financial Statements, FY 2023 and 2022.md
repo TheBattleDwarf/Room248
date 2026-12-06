@@ -15,7 +15,7 @@ countries: []
 topics: []
 media: []
 people_named: []
-related_oig_reports: ["[[0-000-23-001-C - Financial Statements, FY 2022 and 2021]]"]
+related_oig_reports: ["[[0-000-23-001-C - Financial Statements, FY 2022 and 2021]]", "[[0-000-25-001-C - Financial Statements, FY 2024 and 2023]]"]
 source_file: "_Sources/OIG Reports/FY2024/0-000-24-001-C.pdf"
 source_url: "https://oig.usaid.gov/node/6427"
 fiscal_year: 2024
@@ -50,7 +50,7 @@ Each linked note is tagged `#oig/0-000-24-001-c` and lists this report in its OI
 
 **People:** [[Toayoa Aldridge|🔴 Toayoa Aldridge]]  
 **Organizations:** [[State Department|🔵 State Department]], [[U.S. Department of Agriculture|🔵 U.S. Department of Agriculture]]  
-**Related OIG reports:** [[0-000-23-001-C - Financial Statements, FY 2022 and 2021|🔍 0-000-23-001-C - Financial Statements, FY 2022 and 2021]]  
+**Related OIG reports:** [[0-000-23-001-C - Financial Statements, FY 2022 and 2021|🔍 0-000-23-001-C - Financial Statements, FY 2022 and 2021]], [[0-000-25-001-C - Financial Statements, FY 2024 and 2023|🔍 0-000-25-001-C - Financial Statements, FY 2024 and 2023]]  
 
 ## Countries mentioned
 Named in the text but not a subject of this note (number of mentions in brackets).

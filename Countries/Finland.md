@@ -4,8 +4,8 @@ type: "country"
 region: "Europe & Eurasia"
 document_count: 0
 subject_count: 0
-mention_count: 17
-mentioned_in: ["[[China Entrepreneur Club Member Brochure]]", "[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[Draft Outline - Disinformation Primer ('Disinformation for Dummies')]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2020]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2021]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2023]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
+mention_count: 21
+mentioned_in: ["[[China Entrepreneur Club Member Brochure]]", "[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[Draft Outline - Disinformation Primer ('Disinformation for Dummies')]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2020]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2021]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2023]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
 tags: ["country", "europe-eurasia"]
 added: "2026-12-04"
 compiled: "2026-12-04"
@@ -13,7 +13,7 @@ compiled: "2026-12-04"
 
 # 🟢 Finland
 
-> Europe & Eurasia. Subject of 0 notes; mentioned in 17 others.
+> Europe & Eurasia. Subject of 0 notes; mentioned in 21 others.
 
 ## Subject of
 Notes that are about Finland: tagged with it when they were compiled, or named in the title.
@@ -40,7 +40,7 @@ Notes that name Finland in their text but are not about it. Each quotes the firs
 - 10 Jan 2023 · [[Democratic Openings FY23 Country List (SEGA Work Order 3)|🟠 Democratic Openings FY23 Country List (SEGA Work Order 3)]] — *Report* · 1 mention
     - …Arab Emirates 0.027 0.081 Norway 0.002 0.857 Turkmenistan 0.048 0.042 Ireland 0.002 0.820 Belgium 0.002 0.815 **Finland** 0.002 0.829 Jamaica 0.002 0.690 Switzerland 0.001 0.836 Sweden 0.001 0.878 COMBINED SCORES 0.065 0.063 0.063 0.062…
 
-**OIG reports (9)**
+**OIG reports (13)**
 
 - 1 Oct 2020 · [[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021|🔍 Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]] — *Comprehensive oversight plan* · 1 mention
     - …Azerbaijan 120 I Belgium 92 It,.. Bosnia-Herzegovina 66 •I•Bulgaria Czech Republic Denmark 160 91 108 Estonia 45 **Finland** 65 Georgia 860 Germany 1,300 Greece 11 Hungary 89 Iceland 3 Latvia 40 Lithuania 25 Luxembourg 2 Mongolia 233 Montenegro…
@@ -56,6 +56,14 @@ Notes that name Finland in their text but are not about it. Each quotes the firs
     - …M1A2 Abrams Main Battle Tank during a force-on-force, simulated training exercise in Niinisalo Training Area, **Finland**, in support of Operation Atlantic Resolve. (U.S. Army photo) **— Page 3 —** We are pleased to submit our annual…
 - 15 Aug 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]] — *Special Inspector General quarterly report to Congress* · 7 mentions
     - …EXECUTIVE SUMMARY The Arc Integrity Vehicle Carrier vessel lifs the roll-on roll-of ramp in the port of Kemi, **Finland**, as DEFENDER 24 closes out. (U.S. Army photo) EXECUTIVE SUMMARY Operation Atlantic Resolve (OAR) is the U.S. contingency…
+- 1 Nov 2024 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2024|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2024]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …Information Systems authority announced in April that it had signed contracts with companies from the United States, **Finland**, Canada, and China to implement the census. Each will be responsible for different parts of the census process.549…
+- 14 Nov 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024]] — *Special Inspector General quarterly report to Congress* · 2 mentions
+    - …Poland Sweden Romania United Kingdom Lithuania Poland Slovakia Spain Platform/Specialist Training Canada Czechia **Finland** Germany Italy Netherlands Leadership Training Australia Canada Denmark Finland France Germany Kosovo Poland Slovakia…
+- 12 Feb 2025 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024]] — *Special Inspector General quarterly report to Congress* · 1 mention
+    - …prepares a makeshift Bangalore torpedo at a demolition range in support of exercise Freezing Winds 24 in Syndalen, **Finland**. (U.S. Marine Corps photo) CONTENTS OCTOBER 1, 2024–DECEMBER 31, 2024 3 EXECUTIVE SUMMARY 9 STATUS OF THE WAR…
+- 15 May 2025 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025]] — *Special Inspector General quarterly report to Congress* · 3 mentions
+    - …countries, including \$370 million for Ukraine, \$160 million for Romania, \$48 million for Greece, and \$20 million for **Finland**. State had also obligated approximately \$1.4 billion for the Ukraine Defense Enterprise Program, but it has not…
 - 31 Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — *Special Inspector General quarterly report to Congress* · 4 mentions
     - …military infrastructure—particularly in the Leningrad Military District that was reestablished in 2024—in response to **Finland** and Sweden joining NATO.80 Some of the new infrastructure will facilitate Russian ground forces’ eventual expansion.81…
 - 30 Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — *Special Inspector General quarterly report to Congress* · 11 mentions

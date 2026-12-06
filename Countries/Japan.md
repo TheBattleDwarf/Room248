@@ -4,8 +4,8 @@ type: "country"
 region: "Asia"
 document_count: 2
 subject_count: 2
-mention_count: 23
-mentioned_in: ["[[China Entrepreneur Club Member Brochure]]", "[[Lead IG Report - Operation Pacific Eagle (Philippines), Jan-Mar 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]]", "[[SILVER LAKE Outline (Solar Winds Map Export)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2020]]", "[[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Oct-Dec 2020]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[Lead IG Report - Operation Freedom's Sentinel and Enduring Sentinel (Afghanistan), Oct-Dec 2021]]", "[[Email - Heads Up- A Few Partnership Possibilities (YouTube)]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jul-Sep 2022]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Oct-Dec 2022]]", "[[Trip Report - Counselor White to Brussels and the Middle East (May 2023)]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Oct-Dec 2023]]", "[[5-000-24-002-P - Climate Strategy Information Quality]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]", "[[China Entrepreneur Club AKA China Inc]]", "[[Dominion Software Systems 7]]", "[[GA VOTE FRAUD Update]]", "[[Solar Winds]]"]
+mention_count: 28
+mentioned_in: ["[[China Entrepreneur Club Member Brochure]]", "[[Lead IG Report - Operation Pacific Eagle (Philippines), Jan-Mar 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]]", "[[SILVER LAKE Outline (Solar Winds Map Export)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2020]]", "[[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Oct-Dec 2020]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[Lead IG Report - Operation Freedom's Sentinel and Enduring Sentinel (Afghanistan), Oct-Dec 2021]]", "[[Email - Heads Up- A Few Partnership Possibilities (YouTube)]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jul-Sep 2022]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Oct-Dec 2022]]", "[[Trip Report - Counselor White to Brussels and the Middle East (May 2023)]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Oct-Dec 2023]]", "[[5-000-24-002-P - Climate Strategy Information Quality]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2024]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2025]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]", "[[China Entrepreneur Club AKA China Inc]]", "[[Dominion Software Systems 7]]", "[[GA VOTE FRAUD Update]]", "[[Solar Winds]]"]
 tags: ["country", "asia"]
 batch: 2
 compiled: "2026-12-03"
@@ -13,7 +13,7 @@ compiled: "2026-12-03"
 
 # 🟢 Japan
 
-> Asia. Subject of 2 notes; mentioned in 23 others.
+> Asia. Subject of 2 notes; mentioned in 28 others.
 
 ## Subject of
 Notes that are about Japan: tagged with it when they were compiled, or named in the title.
@@ -37,7 +37,7 @@ Notes that name Japan in their text but are not about it. Each quotes the first 
 - May 2023 · [[Trip Report - Counselor White to Brussels and the Middle East (May 2023)|🟠 Trip Report - Counselor White to Brussels and the Middle East (May 2023)]] — *Report* · 1 mention
     - …part of an event to address Tech-Facilitated Gender-Based Violence (GF-GBV) at the Internet Governance Forum in **Japan** with the White House’s Gender Policy Council and State Department’s Cyber and Digital Policy Bureau, and Office…
 
-**OIG reports (13)**
+**OIG reports (18)**
 
 - 31 Mar 2020 · [[Lead IG Report - Operation Pacific Eagle (Philippines), Jan-Mar 2020|🔍 Lead IG Report - Operation Pacific Eagle (Philippines), Jan-Mar 2020]] — *Lead Inspector General quarterly report to Congress* · 1 mention
     - …stated that pulling out of the VFA would negatively affect the Philippines’ defense relations with Australia, **Japan**, South Korea, and other U.S. allies, as U.S. training and interoperability are I I JANUARY 1, 2020‒MARCH 31, 2020…
@@ -63,6 +63,16 @@ Notes that name Japan in their text but are not about it. Each quotes the first 
     - …cooperation to address pressing environmental and socio-economic issues. Multinational water experts from Germany, **Japan**, Switzerland, Türkiye, and the United Kingdom attended. High-level officials agreed that Iraq’s water scarcity…
 - 15 Aug 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]] — *Special Inspector General quarterly report to Congress* · 3 mentions
     - …according to media reporting. The June NATO summit included a discussion about strengthening security ties with **Japan** and South Korea in light of the deepening military cooperation between Russia and North Korea.139 The exercise…
+- 1 Nov 2024 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2024|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2024]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …Damascus: Bulgaria, Cyprus, Czechia, Greece, Hungary, and Romania.533 None of Italy’s G7 partners—the United States, **Japan**, United Kingdom, Canada, France, and Germany—have returned their ambassadors to Syria.534 Additionally, on September…
+- 14 Nov 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024]] — *Special Inspector General quarterly report to Congress* · 2 mentions
+    - …billion total.66 The European Union has provided \$40.5 billion, the International Monetary Fund \$10.2 billion, **Japan** \$6.3 billion, and Canada \$5.1 billion.67 Table 7. USAID Allocation of DBS from the 5th Supplemental Assistance…
+- 12 Feb 2025 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024]] — *Special Inspector General quarterly report to Congress* · 1 mention
+    - …nuclear power to deliver electricity at a small scale. State said commercial partners from the United States, **Japan**, and South Korea contribute to this effort.369 Implementers will develop a national-level roadmap, as well as…
+- 19 Feb 2025 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2024|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2024]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …Commitment to Syrian People On December 12, the Group of Seven (G7)—the United States, Canada, France, Germany, Italy, **Japan**, and the United Kingdom—reaffirmed its commitment to the people of Syria to lend full support for an inclusive…
+- 29 May 2025 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2025|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2025]] — *Lead Inspector General quarterly report to Congress* · 6 mentions
+    - …embassy in Tehran, media reported.207 On February 17, Taliban Deputy Economy Minister Abdul Latif Nazari traveled to **Japan** to meet with Japanese Special Representative for Afghanistan Toshihide Ando for unofficial talks sponsored by…
 - 30 Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — *Special Inspector General quarterly report to Congress* · 2 mentions
     - …Ally/Partner Sum of Announced Amounts Luxembourg 51 Slovenia 50 Croatia 38 Latvia 28 Estonia 25 Greece 24 Bulgaria 20 **Japan** 15 Iceland 15 New Zealand 9 North Macedonia 1 TOTAL \$6,308 Note: The table excludes a contribution not yet announced,…
 

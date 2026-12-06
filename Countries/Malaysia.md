@@ -4,8 +4,8 @@ type: "country"
 region: "Asia"
 document_count: 2
 subject_count: 2
-mention_count: 19
-mentioned_in: ["[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]]", "[[Lead IG Report - Operation Pacific Eagle (Philippines), Apr-Jun 2020]]", "[[Lead IG Report - Operation Pacific Eagle (Philippines), Jul-Sep 2020]]", "[[SILVER LAKE Outline (Solar Winds Map Export)]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Email - Quick After Action on Platform Accountability- What's Our Role-]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[5-000-22-001-P - Third-Party Monitoring in Bangladesh, Nepal and Pakistan]]", "[[GDI Presentation by Daniel Rogers to USAID]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[5-000-24-001-P - Rohingya Crisis – Humanitarian to Development Transition]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[China Entrepreneur Club AKA China Inc]]", "[[Solar Winds]]"]
+mention_count: 21
+mentioned_in: ["[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]]", "[[Lead IG Report - Operation Pacific Eagle (Philippines), Apr-Jun 2020]]", "[[Lead IG Report - Operation Pacific Eagle (Philippines), Jul-Sep 2020]]", "[[SILVER LAKE Outline (Solar Winds Map Export)]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Email - Quick After Action on Platform Accountability- What's Our Role-]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[5-000-22-001-P - Third-Party Monitoring in Bangladesh, Nepal and Pakistan]]", "[[GDI Presentation by Daniel Rogers to USAID]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[5-000-24-001-P - Rohingya Crisis – Humanitarian to Development Transition]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025]]", "[[China Entrepreneur Club AKA China Inc]]", "[[Solar Winds]]"]
 tags: ["country", "asia"]
 line_items: ["[[Line Item - Malaysia Resilience Initiative (MARI) (Approx. USD 488,160) - Malaysia]]", "[[Line Item - Malaysia economy and 1MDB (GDP per capita a bit above USD 26,200) - Malaysia]]"]
 compiled: "2026-11-27"
@@ -13,7 +13,7 @@ compiled: "2026-11-27"
 
 # 🟢 Malaysia
 
-> Asia. Subject of 2 notes; mentioned in 19 others.
+> Asia. Subject of 2 notes; mentioned in 21 others.
 
 ## Subject of
 Notes that are about Malaysia: tagged with it when they were compiled, or named in the title.
@@ -47,7 +47,7 @@ Notes that name Malaysia in their text but are not about it. Each quotes the fir
 - 10 Jan 2023 · [[Democratic Openings FY23 Country List (SEGA Work Order 3)|🟠 Democratic Openings FY23 Country List (SEGA Work Order 3)]] — *Report* · 30 mentions
     - …COMBINED SCORES Somewhat Likely Brazil 0.148 0.512 0.275 Colombia 0.140 0.471 0.256 Armenia 0.124 0.556 0.262 **Malaysia** Dominican Republic Unlikely The Gambia Mexico Thailand Montenegro Zambia Bolivia Maldives Sri Lanka Ecuador 0.227…
 
-**OIG reports (7)**
+**OIG reports (9)**
 
 - 3 Feb 2020 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]] — *Lead Inspector General quarterly report to Congress* · 1 mention
     - …OPERATION INHERENT RESOLVE In a report issued in November, the International Crisis Group reported that Russia, **Malaysia**, Uzbekistan and Kosovo made concerted efforts to begin repatriations of their nationals being held in SDF detention,…
@@ -63,6 +63,10 @@ Notes that name Malaysia in their text but are not about it. Each quotes the fir
     - …Nations (ASEAN) and has also been carrying out bilateral discussions with other governments, including those of **Malaysia** and Indonesia, to advocate for the Rohingya.16 The situation in Burma has remained challenging too. The Rohingya…
 - 3 Apr 2024 · [[4-936-24-002-U - ARPA Global Health COVID-19 Response|🔍 4-936-24-002-U - ARPA Global Health COVID-19 Response]] — *Audit (American Rescue Plan Act funds)* · 1 mention
     - …\$1,000,000 \94. Liberia \$1,000,000 \95. Nicaragua \$1,000,000 \96. Sierra Leone \$1,000,000 \97. Lebanon \$850,755 \98. **Malaysia** \$800,000 \99. Cabo Verde \$500,000 Source: Allocation information provided by Global Health Countries 100-101 \100.…
+- 12 Feb 2025 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024]] — *Special Inspector General quarterly report to Congress* · 1 mention
+    - …Russia’s military-industrial base, including those in countries such as the People’s Republic of China (PRC), India, **Malaysia**, Thailand, Türkiye, the United Arab Emirates, and Belarus.283 Producers of Russia’s Garpiya long-range attack…
+- 15 May 2025 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025]] — *Special Inspector General quarterly report to Congress* · 1 mention
+    - …In January, prior to the stop-work orders, State ISN’s Office of Export Control Cooperation held trainings in **Malaysia**, the Philippines, Thailand, and Türkiye on how to identify people and firms that circumvent Ukraine-related sanctions.244…
 
 **Reports (1)**
 

@@ -4,8 +4,8 @@ type: "country"
 region: "Europe & Eurasia"
 document_count: 2
 subject_count: 2
-mention_count: 15
-mentioned_in: ["[[Cyber Espionage Through Botnets (Security Journal)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Apr-Jun 2020]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2020]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
+mention_count: 20
+mentioned_in: ["[[Cyber Espionage Through Botnets (Security Journal)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Apr-Jun 2020]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2020]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
 tags: ["country", "europe-eurasia"]
 line_items: ["[[Line Item - Other donors to the Russian Language News Exchange (EUR 1.3 million) - Eurasia]]"]
 compiled: "2026-11-27"
@@ -13,7 +13,7 @@ compiled: "2026-11-27"
 
 # 🟢 Czech Republic
 
-> Europe & Eurasia. Subject of 2 notes; mentioned in 15 others.
+> Europe & Eurasia. Subject of 2 notes; mentioned in 20 others.
 
 ## Subject of
 Notes that are about Czech Republic: tagged with it when they were compiled, or named in the title.
@@ -37,7 +37,7 @@ Notes that name Czech Republic in their text but are not about it. Each quotes t
 - 10 Jan 2023 · [[Democratic Openings FY23 Country List (SEGA Work Order 3)|🟠 Democratic Openings FY23 Country List (SEGA Work Order 3)]] — *Report* · 2 mentions
     - …0.552 Solomon Islands 0.022 0.473 Rwanda 0.084 0.123 Cape Verde 0.016 0.648 Panama 0.018 0.560 Laos 0.103 0.097 **Czech Republic** 0.014 0.709 Djibouti 0.078 0.124 Cuba 0.115 0.077 Canada 0.011 0.755 Azerbaijan 0.119 0.068 Kazakhstan 0.063 0.128…
 
-**OIG reports (10)**
+**OIG reports (15)**
 
 - 12 May 2020 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2020|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2020]] — *Lead Inspector General quarterly report to Congress* · 1 mention
     - …Coalition members were redeploying select training personnel to their home countries.7 Australia, Canada, the **Czech Republic**, Denmark, Estonia, France, Germany, Italy, Lithuania, the Netherlands, Portugal, Spain, and the United Kingdom…
@@ -55,6 +55,16 @@ Notes that name Czech Republic in their text but are not about it. Each quotes t
     - …Philippines Singapore South Korea Taiwan EUROPE Albania Austria Belgium Bosnia and Herzegovina Bulgaria Croatia Cyprus **Czech Republic** Denmark Estonia Finland France Georgia Germany Greece Hungary Iceland Ireland Italy Kosovo Latvia Lithuania Luxembourg…
 - 15 Aug 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]] — *Special Inspector General quarterly report to Congress* · 3 mentions
     - …airbase.151 Swift Response involved approximately 3,000 U.S. military personnel and 11,000 partner force personnel from **Czechia**, Estonia, Germany, Hungary, Italy, Latvia, Netherlands, Poland, Romania, Slovakia, Spain, Türkiye, and the United…
+- 1 Nov 2024 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2024|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2024]] — *Lead Inspector General quarterly report to Congress* · 5 mentions
+    - …diplomatic activity in Syria in 2012.530 Italy and seven other European Union (EU) states—Austria, Croatia, Cyprus, **Czechia**, Greece, Slovakia, and Slovenia—sent a letter to the bloc’s foreign policy chief, Josep Borrell, asking the EU…
+- 14 Nov 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024]] — *Special Inspector General quarterly report to Congress* · 6 mentions
+    - …AIM-9X Block II Sidewinder missiles Croatia 140,000 140,000 UH-60 helicopter; APX-123A Transponders and supplies **Czechia** 325,520 305,520 Advanced Targeting Capability; UH-1Y helicopters; AH-1Z helicopters; spare engines Ecuador 100,000…
+- 12 Feb 2025 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024]] — *Special Inspector General quarterly report to Congress* · 2 mentions
+    - …140,000 45,326 AIM-9X Block II Sidewinder missiles 140,000 UH-60 helicopter; APX-123A Transponders and supplies **Czechia** 325,520 300,623 Advanced Targeting Capability; UH-1Y helicopters; AH-1Z helicopters; spare engines Estonia 164,350…
+- 19 Feb 2025 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2024|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2024]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …preserve evidence at unsecured crime sites such as detention centers and mass graves in support of these efforts.209 **Czechia**, through its embassy in Damascus, remained the protecting power for U.S. interests in Syria, and will remain so…
+- 15 May 2025 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025]] — *Special Inspector General quarterly report to Congress* · 1 mention
+    - …AIM-9X Block II Sidewinder missiles Croatia 140,000 140,000 UH-60 helicopter; APX-123A Transponders and supplies **Czechia** 325,520 300,623 Advanced Targeting Capability; UH-1Y helicopters; AH-1Z helicopters; spare engines Estonia Finland…
 - 31 Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — *Special Inspector General quarterly report to Congress* · 2 mentions
     - …Targeting Capability; UH-1Y helicopters; AH-1Z helicopters; spare engines. Countries include Romania, Poland, and **Czechia**. Non-European Countries 79,969 Bell 412 Helicopters for Zambia, the only non-European country. GRAND TOTAL \$4,201,113…
 - 30 Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — *Special Inspector General quarterly report to Congress* · 5 mentions

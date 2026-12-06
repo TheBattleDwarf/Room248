@@ -4,8 +4,8 @@ type: "country"
 region: "Asia"
 document_count: 4
 subject_count: 5
-mention_count: 17
-mentioned_in: ["[[China Entrepreneur Club Member Brochure]]", "[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[Lead IG Report - Operation Pacific Eagle (Philippines), Jan-Mar 2020]]", "[[Lead IG Report - Operation Pacific Eagle (Philippines), Apr-Jun 2020]]", "[[Lead IG Report - Operation Pacific Eagle (Philippines), Jul-Sep 2020]]", "[[SILVER LAKE Outline (Solar Winds Map Export)]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[Email - Heads Up- A Few Partnership Possibilities (YouTube)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Action Memo - Agency Guidance on Information Integrity and Resilience (Approved, Apr 2024)]]", "[[5-000-24-002-P - Climate Strategy Information Quality]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]", "[[China Entrepreneur Club AKA China Inc]]", "[[Solar Winds]]"]
+mention_count: 18
+mentioned_in: ["[[China Entrepreneur Club Member Brochure]]", "[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[Lead IG Report - Operation Pacific Eagle (Philippines), Jan-Mar 2020]]", "[[Lead IG Report - Operation Pacific Eagle (Philippines), Apr-Jun 2020]]", "[[Lead IG Report - Operation Pacific Eagle (Philippines), Jul-Sep 2020]]", "[[SILVER LAKE Outline (Solar Winds Map Export)]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[Email - Heads Up- A Few Partnership Possibilities (YouTube)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Action Memo - Agency Guidance on Information Integrity and Resilience (Approved, Apr 2024)]]", "[[5-000-24-002-P - Climate Strategy Information Quality]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]", "[[China Entrepreneur Club AKA China Inc]]", "[[Solar Winds]]"]
 tags: ["country", "asia", "map/hootan-yaghoobzadeh"]
 compiled: "2026-11-27"
 mind_maps: ["[[Hootan Yaghoobzadeh]]"]
@@ -13,7 +13,7 @@ mind_maps: ["[[Hootan Yaghoobzadeh]]"]
 
 # 🟢 South Korea
 
-> Asia. Subject of 5 notes; mentioned in 17 others.
+> Asia. Subject of 5 notes; mentioned in 18 others.
 
 ## Subject of
 Notes that are about South Korea: tagged with it when they were compiled, or named in the title.
@@ -45,7 +45,7 @@ Notes that name South Korea in their text but are not about it. Each quotes the 
 - 10 Apr 2024 · [[Action Memo - Agency Guidance on Information Integrity and Resilience (Approved, Apr 2024)|🟠 Action Memo - Agency Guidance on Information Integrity and Resilience (Approved, Apr 2024)]] — *Memo* · 1 mention
     - …Blinken outlined the U.S. strategy to promote information integrity and resilience on Monday, March 18 in Seoul, **Republic of Korea**, at the Third Summit for Democracy. Posts and diplomats around the world are already doing much of the work described…
 
-**OIG reports (8)**
+**OIG reports (9)**
 
 - 31 Mar 2020 · [[Lead IG Report - Operation Pacific Eagle (Philippines), Jan-Mar 2020|🔍 Lead IG Report - Operation Pacific Eagle (Philippines), Jan-Mar 2020]] — *Lead Inspector General quarterly report to Congress* · 1 mention
     - …that pulling out of the VFA would negatively affect the Philippines’ defense relations with Australia, Japan, **South Korea**, and other U.S. allies, as U.S. training and interoperability are I I JANUARY 1, 2020‒MARCH 31, 2020 LEAD IG REPORT…
@@ -61,6 +61,8 @@ Notes that name South Korea in their text but are not about it. Each quotes the 
     - …to media reporting. The June NATO summit included a discussion about strengthening security ties with Japan and **South Korea** in light of the deepening military cooperation between Russia and North Korea.139 The exercise included approximately…
 - 28 Aug 2024 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2024|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2024]] — *Lead Inspector General quarterly report to Congress* · 1 mention
     - …CONGRESS 29 **— Page 34 —** OPERATION ENDURING SENTINEL Joonkook Hwang (at podium), Permanent Representative of the **Republic of Korea** to the United Nations and President of the Security Council for the month of June, briefs the press on climate…
+- 12 Feb 2025 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024]] — *Special Inspector General quarterly report to Congress* · 1 mention
+    - …power to deliver electricity at a small scale. State said commercial partners from the United States, Japan, and **South Korea** contribute to this effort.369 Implementers will develop a national-level roadmap, as well as complete a suite…
 - 30 Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — *Special Inspector General quarterly report to Congress* · 1 mention
     - …United Kingdom, Ukraine, and the EU; additional observers from Australia, Egypt, Kazakhstan, Morocco, Pakistan, and **South Korea** Tested NATO ally and partner digital interoperability, information technology services, and command and control…
 

@@ -4,8 +4,8 @@ type: "country"
 region: "Europe & Eurasia"
 document_count: 0
 subject_count: 0
-mention_count: 19
-mentioned_in: ["[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Apr-Jun 2020]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jul-Sep 2020]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[GDI Presentation by Daniel Rogers to USAID]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2023]]", "[[E&E Response on Tech Sanctions Affecting Russian Civil Society (June 2023)]]", "[[Belarusian Independent Media and BigTech - Briefing Paper (Jan 2024)]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
+mention_count: 21
+mentioned_in: ["[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Apr-Jun 2020]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jul-Sep 2020]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[GDI Presentation by Daniel Rogers to USAID]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2023]]", "[[E&E Response on Tech Sanctions Affecting Russian Civil Society (June 2023)]]", "[[Belarusian Independent Media and BigTech - Briefing Paper (Jan 2024)]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
 tags: ["country", "europe-eurasia"]
 added: "2026-12-04"
 compiled: "2026-12-04"
@@ -13,7 +13,7 @@ compiled: "2026-12-04"
 
 # 🟢 Spain
 
-> Europe & Eurasia. Subject of 0 notes; mentioned in 19 others.
+> Europe & Eurasia. Subject of 0 notes; mentioned in 21 others.
 
 ## Subject of
 Notes that are about Spain: tagged with it when they were compiled, or named in the title.
@@ -38,7 +38,7 @@ Notes that name Spain in their text but are not about it. Each quotes the first 
 - Jan 2024 · [[Belarusian Independent Media and BigTech - Briefing Paper (Jan 2024)|🟠 Belarusian Independent Media and BigTech - Briefing Paper (Jan 2024)]] — *Report* · 1 mention
     - …entities operate from various locations, including Poland, Lithuania, Georgia, Ukraine, Germany, UK, Italy, Slovenia, **Spain**, Portugal, Latvia, and the U.S., with Poland and Lithuania being popular legal bases within the EU. Many Belarusian…
 
-**OIG reports (13)**
+**OIG reports (15)**
 
 - 3 Feb 2020 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]] — *Lead Inspector General quarterly report to Congress* · 1 mention
     - …not currently support their reintegration into local communities.339 In December, the U.S. Embassy in Port of **Spain**, Trinidad and Tobago, convened speakers from the United States and the United Kingdom to help representatives…
@@ -62,6 +62,10 @@ Notes that name Spain in their text but are not about it. Each quotes the first 
     - …Repatriations of Foreign Nationals from al-Hol During the Quarter Month Country/Total January Iraq: 580 France: 47 **Spain**: 15 Barbados: 3 February Iraq: 581 Kyrgyzstan: 59 (18 women and 41 children) Slovakia: 3 (1 woman and 2 children)…
 - 15 Aug 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]] — *Special Inspector General quarterly report to Congress* · 7 mentions
     - …approximately 2,900 U.S. military personnel and 2,200 partner force personnel from Germany, Italy, Poland, and **Spain**.149 Immediate Response: This exercise established a Far North Task Force to improve Arctic capability. Participating…
+- 14 Nov 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024]] — *Special Inspector General quarterly report to Congress* · 2 mentions
+    - …Collective Training Belgium Czechia France Germany Poland Sweden Romania United Kingdom Lithuania Poland Slovakia **Spain** Platform/Specialist Training Canada Czechia Finland Germany Italy Netherlands Leadership Training Australia Canada…
+- 12 Feb 2025 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024]] — *Special Inspector General quarterly report to Congress* · 2 mentions
+    - …noted that the U.S. Embassy in Kyiv rarely shuts down or provides such a specific warning.80 Greece, Italy, and **Spain** also closed their embassies in Kyiv on November 20, according to media reporting.81 In other alerts during the…
 - 31 Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — *Special Inspector General quarterly report to Congress* · 2 mentions
     - …the PURL Initiative, as of March 2026 Country/Group Netherlands Norway Germany Canada Denmark, Norway, Sweden **Spain** Finland Belgium Poland Denmark Sweden Romania Contribution Amount \$765,796,743.03 700,000,000.00 699,301,648.87…
 - 30 Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — *Special Inspector General quarterly report to Congress* · 8 mentions

@@ -3,18 +3,18 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Latin America & Caribbean"
 document_count: 4
-subject_count: 8
+subject_count: 9
 mention_count: 25
 mentioned_in: ["[[Email - FW- Facebook Communication (OTI Country Engagement, 2013)]]", "[[Presentation - Digital Threats to Civic Space]]", "[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[0-000-22-005-C - Financial Statements, FY 2021 and 2020]]", "[[Email - Communications Training with YouTube (LAC)]]", "[[Email - Escobari-Meta Follow-Up (Guatemala Event and LAC POC List)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Talking Points - Vera Zakem for MDM Webinar (Mar 2023)]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[Info Memo Draft - Digital Democracy Update (Jun 2023)]]", "[[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]]", "[[Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023)]]", "[[4-000-24-001-P - COVID-19 Expedited Procurement Procedures]]", "[[9-000-24-003-P - New Partnerships Initiative]]", "[[Readout - DAA Guilarte Meeting with Meta (Apr 2024)]]", "[[Email - Re- TPP Response (No Further Meta Engagement, May 2024)]]", "[[9-000-24-004-P - Pre-Award Risk Management of Local Entities in Latin America]]", "[[3-000-24-008-U - COVID-19 Costs Incurred by Abt Associates]]", "[[5-000-24-002-P - Climate Strategy Information Quality]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
-tags: ["country", "latin-america-caribbean", "oig/5-000-21-001-p", "oig/9-000-21-005-p", "oig/9-000-21-006-p", "oig/key-lessons"]
-oig_reports: ["[[5-000-21-001-P - Private Sector Engagement]]", "[[9-000-21-005-P - Venezuela Regional Crisis Response]]", "[[9-000-21-006-P - Preventing Sexual Exploitation and Abuse of Beneficiaries]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
+tags: ["country", "latin-america-caribbean", "oig/5-000-21-001-p", "oig/9-000-21-005-p", "oig/9-000-21-006-p", "oig/1-000-25-001-p", "oig/key-lessons"]
+oig_reports: ["[[5-000-21-001-P - Private Sector Engagement]]", "[[9-000-21-005-P - Venezuela Regional Crisis Response]]", "[[9-000-21-006-P - Preventing Sexual Exploitation and Abuse of Beneficiaries]]", "[[1-000-25-001-P - Colombia Assistance Limits Compliance]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
 line_items: ["[[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions]]"]
 compiled: "2026-11-27"
 ---
 
 # 🟢 Colombia
 
-> Latin America & Caribbean. Subject of 8 notes; mentioned in 25 others.
+> Latin America & Caribbean. Subject of 9 notes; mentioned in 25 others.
 
 ## Subject of
 Notes that are about Colombia: tagged with it when they were compiled, or named in the title.
@@ -26,11 +26,12 @@ Notes that are about Colombia: tagged with it when they were compiled, or named 
 - 2023 · [[Talking Points - Vera Zakem for Administrator's Mission Director Meeting (Digital Democracy, 2023)|🟠 Talking Points - Vera Zakem for Administrator's Mission Director Meeting (Digital Democracy, 2023)]] — *Talking points*
 - 13 Sep 2023 · [[Summary of Conclusions - CDDRO Zakem Meeting with GEC Special Envoy Rubin (Sep 2023)|🟠 Summary of Conclusions - CDDRO Zakem Meeting with GEC Special Envoy Rubin (Sep 2023)]] — *Meeting notes*
 
-**OIG reports (4)**
+**OIG reports (5)**
 
 - 9 Dec 2020 · [[5-000-21-001-P - Private Sector Engagement|🔍 5-000-21-001-P - Private Sector Engagement]] — *Audit*
 - 16 Apr 2021 · [[9-000-21-005-P - Venezuela Regional Crisis Response|🔍 9-000-21-005-P - Venezuela Regional Crisis Response]] — *Audit*
 - 12 May 2021 · [[9-000-21-006-P - Preventing Sexual Exploitation and Abuse of Beneficiaries|🔍 9-000-21-006-P - Preventing Sexual Exploitation and Abuse of Beneficiaries]] — *Audit*
+- 6 May 2025 · [[1-000-25-001-P - Colombia Assistance Limits Compliance|🔍 1-000-25-001-P - Colombia Assistance Limits Compliance]] — *Audit*
 - 3 Nov 2026 · [[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards|🔍 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]] — *Evaluation*
 
 ## Mentioned in

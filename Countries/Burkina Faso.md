@@ -4,8 +4,8 @@ type: "country"
 region: "Sub-Saharan Africa"
 document_count: 5
 subject_count: 10
-mention_count: 13
-mentioned_in: ["[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]]", "[[Lead IG Report - Operation Pacific Eagle (Philippines), Oct-Dec 2019]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[Talking Points and Asks for Google and YouTube (Ukraine Crisis, 2022)]]", "[[Draft - USAID-Meta Engagement Reset (Categories of Asks)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[3-000-24-013-U - COVID-19 Costs Incurred by the International Rescue Committee]]", "[[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]]"]
+mention_count: 15
+mentioned_in: ["[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]]", "[[Lead IG Report - Operation Pacific Eagle (Philippines), Oct-Dec 2019]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[Talking Points and Asks for Google and YouTube (Ukraine Crisis, 2022)]]", "[[Draft - USAID-Meta Engagement Reset (Categories of Asks)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-005-U - ARPA Funds for PEPFAR]]", "[[3-000-24-013-U - COVID-19 Costs Incurred by the International Rescue Committee]]", "[[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]]", "[[4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries]]", "[[4-624-25-003-P - West Africa Preventing and Countering Violent Extremism]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]]"]
 tags: ["country", "sub-saharan-africa", "oig/lig-east-africa-and-north-and-west-africa-counterterrorism-operations-oct-dec-2019", "oig/lig-east-africa-and-north-and-west-africa-counterterrorism-operations-jan-mar-2020", "oig/lig-east-africa-and-north-and-west-africa-counterterrorism-operations-apr-jun-2020", "oig/lig-east-africa-and-north-and-west-africa-counterterrorism-operations-jul-sep-2020", "oig/4-000-21-003-p"]
 batch: 2
 oig_reports: ["[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Oct-Dec 2019]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Apr-Jun 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jul-Sep 2020]]", "[[4-000-21-003-P - RISE Resilience Program in the Sahel]]"]
@@ -15,7 +15,7 @@ compiled: "2026-12-03"
 
 # 🟢 Burkina Faso
 
-> Sub-Saharan Africa. Subject of 10 notes; mentioned in 13 others.
+> Sub-Saharan Africa. Subject of 10 notes; mentioned in 15 others.
 
 ## Subject of
 Notes that are about Burkina Faso: tagged with it when they were compiled, or named in the title.
@@ -50,7 +50,7 @@ Notes that name Burkina Faso in their text but are not about it. Each quotes the
 - 22 Nov 2024 · [[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID|🟠 FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]] — *Talking points* · 6 mentions
     - …consistent partners such as Nigeria having paused advancing some work with USAID, and troublesome state agencies like **Burkina Faso**’s Ministry of Health having gone public defending the USG. USAID is often referenced in false narratives alongside…
 
-**OIG reports (9)**
+**OIG reports (11)**
 
 - 3 Feb 2020 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]] — *Lead Inspector General quarterly report to Congress* · 1 mention
     - …Nusrat al Islam wal Muslimin (JNIM), an al Qaeda affiliate active in the Sahel region of Africa, including Mali and **Burkina Faso**. The Secretary of State designated JNIM as a Foreign Terrorist Organization and as an SDGT in September 2018.…
@@ -68,6 +68,10 @@ Notes that name Burkina Faso in their text but are not about it. Each quotes the
     - …ARPA PEPFAR COUNTRY ALLOCATIONS ARPA PEPFAR Allocations by country is shown below. Country Angola Benin Botswana **Burkina Faso** Burma Burundi Cambodia Cameroon Cote d'Ivoire Democratic Republic of the Congo Dominican Republic Eswatini Ethiopia…
 - 5 Jul 2024 · [[3-000-24-013-U - COVID-19 Costs Incurred by the International Rescue Committee|🔍 3-000-24-013-U - COVID-19 Costs Incurred by the International Rescue Committee]] — *Audit (incurred costs)* · 1 mention
     - …transactions that were included in our samples: Sudan, South Sudan, Libya, Democratic Republic of the Congo, Cameroon, **Burkina Faso**, Mali, Niger, Syria, Afghanistan, Chad, Ethiopia, Bangladesh, and Burma. Limitation: See the Limitations or Uncertainties…
+- 27 Feb 2025 · [[4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries|🔍 4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries]] — *Audit* · 1 mention
+    - …General 12 **— Page 16 —** Appendix B. Countries Included in PMI’s Strategy 2021–2026 High-Burden Angola Benin **Burkina Faso** Cameroon Cote D’Ivoire Democratic Republic of Congo Ghana Guinea Liberia Mali Mozambique Niger Nigeria Sierra…
+- 31 Jul 2025 · [[4-624-25-003-P - West Africa Preventing and Countering Violent Extremism|🔍 4-624-25-003-P - West Africa Preventing and Countering Violent Extremism]] — *Audit* · 1 mention
+    - …violence and associated fatalities. This instability has resulted in military coups in five countries since 2020: **Burkina Faso**, Gabon, Guinea, Mali, and Niger. Exploiting this instability, Russia has intervened to support coup leaders, most…
 - 31 Mar 2026 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]] — *Lead Inspector General quarterly report to Congress* · 1 mention
     - …in Rome, cable, “WFP Hotspots Update: Ukraine, Gaza, South Sudan, Sudan, Yemen, Syria, Madagascar, DRC, Haiti, **Burkina Faso**, and Kenya,” 26 UN ROME 44, 2/20/2026. 253. State, response to State OIG request for information, 4/6/2026. 254.…
 

@@ -3,22 +3,25 @@ cssclasses: ["type-country"]
 type: "country"
 region: "Asia"
 document_count: 0
-subject_count: 0
-mention_count: 20
-mentioned_in: ["[[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Oct-Dec 2019]]", "[[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Jan-Mar 2020]]", "[[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Jul-Sep 2020]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2020]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2021]]", "[[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Jul-Sep 2021]]", "[[Lead IG Report - Operation Freedom's Sentinel and Enduring Sentinel (Afghanistan), Oct-Dec 2021]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2022]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2022]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jul-Sep 2022]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Briefer - AA Schiffer at Internal Webinar on Disinformation as Foreign Malign Influence in E&E and Asia (Mar 2023)]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2023]]", "[[5-000-23-001-P - Counter-Trafficking in Persons in Asia]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jul-Sep 2023]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2024]]", "[[3-000-24-008-U - COVID-19 Costs Incurred by Abt Associates]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2024]]"]
-tags: ["country", "asia"]
+subject_count: 1
+mention_count: 22
+mentioned_in: ["[[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Oct-Dec 2019]]", "[[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Jan-Mar 2020]]", "[[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Jul-Sep 2020]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2020]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2021]]", "[[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Jul-Sep 2021]]", "[[Lead IG Report - Operation Freedom's Sentinel and Enduring Sentinel (Afghanistan), Oct-Dec 2021]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2022]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2022]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jul-Sep 2022]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Briefer - AA Schiffer at Internal Webinar on Disinformation as Foreign Malign Influence in E&E and Asia (Mar 2023)]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2023]]", "[[5-000-23-001-P - Counter-Trafficking in Persons in Asia]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jul-Sep 2023]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2024]]", "[[3-000-24-008-U - COVID-19 Costs Incurred by Abt Associates]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2024]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jul-Sep 2024]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2025]]"]
+tags: ["country", "asia", "oig/lig-operation-enduring-sentinel-afghanistan-apr-jun-2025"]
 added: "2026-12-04"
+oig_reports: ["[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2025]]"]
 compiled: "2026-12-04"
 ---
 
 # 🟢 Turkmenistan
 
-> Asia. Subject of 0 notes; mentioned in 20 others.
+> Asia. Subject of 1 note; mentioned in 22 others.
 
 ## Subject of
 Notes that are about Turkmenistan: tagged with it when they were compiled, or named in the title.
 
-None. No note in the collection is about Turkmenistan; it is only mentioned.
+**OIG reports (1)**
+
+- 26 Aug 2025 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2025|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2025]] — *Lead Inspector General quarterly report to Congress*
 
 ## Mentioned in
 Notes that name Turkmenistan in their text but are not about it. Each quotes the first mention.
@@ -32,7 +35,7 @@ Notes that name Turkmenistan in their text but are not about it. Each quotes the
 - 27 Mar 2023 · [[Briefer - AA Schiffer at Internal Webinar on Disinformation as Foreign Malign Influence in E&E and Asia (Mar 2023)|🟠 Briefer - AA Schiffer at Internal Webinar on Disinformation as Foreign Malign Influence in E&E and Asia (Mar 2023)]] — *Briefer* · 1 mention
     - …significant levers and pressure points to manipulate public opinion in all these states with the exception of **Turkmenistan**. All the post-Soviet states in Central Asia have taken an official position of neutrality in the Russian war in…
 
-**OIG reports (17)**
+**OIG reports (19)**
 
 - 14 Feb 2020 · [[Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Oct-Dec 2019|🔍 Lead IG Report - Operation Freedom's Sentinel (Afghanistan), Oct-Dec 2019]] — *Lead Inspector General quarterly report to Congress* · 2 mentions
     - …Countering Violent Extremism. Review of Delays Encountered Constructing the New Embassy Compound in Ashgabat, **Turkmenistan** To examine the genesis of the delays encountered in constructing the new embassy compound in Ashgabat, Turkmenistan;…
@@ -68,3 +71,7 @@ Notes that name Turkmenistan in their text but are not about it. Each quotes the
     - …BACKGROUND About Abt Abt works and operates globally in several countries, including Afghanistan, Tajikistan, **Turkmenistan**, Laos, Nepal, Cambodia, and Mozambique. Abt’s mission is to improve the quality of life and economic well-being…
 - 28 Aug 2024 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2024|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2024]] — *Lead Inspector General quarterly report to Congress* · 2 mentions
     - …Taliban or conducting military or counterterrorism operations related to Afghanistan. As of mid-June, Kazakhstan, **Turkmenistan**, and Uzbekistan have sought to develop their economic cooperation with the Taliban, while Tajikistan has opposed…
+- 26 Nov 2024 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jul-Sep 2024|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jul-Sep 2024]] — *Lead Inspector General quarterly report to Congress* · 5 mentions
+    - …Secretary of State Antony J. Blinken meets with the Foreign Ministers of Kazakhstan, the Kyrgyz Republic, Tajikistan, **Turkmenistan**, and Uzbekistan (C5+1) in New York City on September 27, 2024. (State photo) State Announces Funding for Counterterrorism…
+- 30 Apr 2025 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2025|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2025]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …units will hold liquified natural gas that will be converted to gas. In addition, Iraq was in negotiations with **Turkmenistan** to buy gas to be delivered via a pipeline across Iran.369 This swap will only result in enough gas to provide…

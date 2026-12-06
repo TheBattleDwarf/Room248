@@ -4,8 +4,8 @@ type: "country"
 region: "Sub-Saharan Africa"
 document_count: 0
 subject_count: 0
-mention_count: 10
-mentioned_in: ["[[0-000-21-001-C - Financial Statements, FY 2020 and 2019]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[A-000-22-005-C - Information Security Program (FISMA), FY 2021]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-004-U - ARPA COVID-19 Rapid Response Commodities]]", "[[3-000-24-011-U - COVID-19 Costs Incurred by JSI Research & Training]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]]"]
+mention_count: 12
+mentioned_in: ["[[0-000-21-001-C - Financial Statements, FY 2020 and 2019]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[A-000-22-005-C - Information Security Program (FISMA), FY 2021]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-936-24-004-U - ARPA COVID-19 Rapid Response Commodities]]", "[[3-000-24-011-U - COVID-19 Costs Incurred by JSI Research & Training]]", "[[4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries]]", "[[4-000-25-002-P - Global Health Emergency Response Planning]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]]"]
 tags: ["country", "sub-saharan-africa"]
 added: "2026-12-04"
 compiled: "2026-12-04"
@@ -13,7 +13,7 @@ compiled: "2026-12-04"
 
 # 🟢 Madagascar
 
-> Sub-Saharan Africa. Subject of 0 notes; mentioned in 10 others.
+> Sub-Saharan Africa. Subject of 0 notes; mentioned in 12 others.
 
 ## Subject of
 Notes that are about Madagascar: tagged with it when they were compiled, or named in the title.
@@ -30,7 +30,7 @@ Notes that name Madagascar in their text but are not about it. Each quotes the f
 - 10 Jan 2023 · [[Democratic Openings FY23 Country List (SEGA Work Order 3)|🟠 Democratic Openings FY23 Country List (SEGA Work Order 3)]] — *Report* · 2 mentions
     - …(“v2x_libdem”) Cyprus 0.031 0.689 Algeria 0.145 0.145 Venezuela 0.287 0.072 Comoros 0.163 0.126 Peru 0.031 0.654 **Madagascar** 0.084 0.241 Croatia 0.032 0.634 Liberia 0.044 0.460 Sierra Leone 0.047 0.425 Niger 0.049 0.397 Burkina Faso 0.040…
 
-**OIG reports (8)**
+**OIG reports (10)**
 
 - 16 Nov 2020 · [[0-000-21-001-C - Financial Statements, FY 2020 and 2019|🔍 0-000-21-001-C - Financial Statements, FY 2020 and 2019]] — *Audit (financial statements)* · 1 mention
     - …FINANCIAL SECTION REQUIRED SUPPLEMENTARY INFORMATION **— Page 78 —** (Preceding page) A youth group in western **Madagascar** is leading the charge to protect and reforest the threatened Menabe dry forests. The USAID Mikajy project provides…
@@ -46,5 +46,9 @@ Notes that name Madagascar in their text but are not about it. Each quotes the f
     - …quickly provided additional funding to ten countries in southern Africa–including Botswana, Eswatini, Lesotho, **Madagascar**, Malawi, Mozambique, Namibia, South Africa, Zambia, and Zimbabwe–to strengthen oxygen systems, improve testing,…
 - 5 Jul 2024 · [[3-000-24-011-U - COVID-19 Costs Incurred by JSI Research & Training|🔍 3-000-24-011-U - COVID-19 Costs Incurred by JSI Research & Training]] — *Audit (incurred costs)* · 2 mentions
     - …experts, organizations, and governments to improve health systems worldwide, primarily within Zambia, Pakistan, **Madagascar**, and Ghana. JSI is helping countries and facilities meet people’s needs and help ensure they are resilient enough…
+- 27 Feb 2025 · [[4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries|🔍 4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries]] — *Audit* · 1 mention
+    - …D’Ivoire Democratic Republic of Congo Ghana Guinea Liberia Mali Mozambique Niger Nigeria Sierra Leone Moderate-Burden **Madagascar** Malawi Tanzania Uganda Zambia Low-Burden Burma Cambodia Ethiopia Kenya Rwanda Senegal Thailand Zimbabwe *High-burden…
+- 3 Mar 2025 · [[4-000-25-002-P - Global Health Emergency Response Planning|🔍 4-000-25-002-P - Global Health Emergency Response Planning]] — *Audit* · 2 mentions
+    - …West Africa and the Democratic Republic of the Congo, the Zika virus in the western hemisphere, the plague in **Madagascar**, and the worldwide COVID-19 pandemic.1 The number of health crises continues to grow, with the World Health Organization…
 - 31 Mar 2026 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]] — *Lead Inspector General quarterly report to Congress* · 1 mention
     - …U.S. Mission to the UN in Rome, cable, “WFP Hotspots Update: Ukraine, Gaza, South Sudan, Sudan, Yemen, Syria, **Madagascar**, DRC, Haiti, Burkina Faso, and Kenya,” 26 UN ROME 44, 2/20/2026. 253. State, response to State OIG request for…

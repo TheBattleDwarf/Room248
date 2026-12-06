@@ -5,7 +5,8 @@ category: "NGO / implementer"
 document_count: 2
 first_seen: "2022-06-17"
 last_seen: "2024-08-16"
-tags: ["organization", "ngo-implementer"]
+tags: ["organization", "ngo-implementer", "oig/3-000-25-001-u", "oig/3-000-25-012-u"]
+oig_reports: ["[[3-000-25-001-U - Ukraine Incurred Cost Audits – Tetra Tech and Summary]]", "[[3-000-25-012-U - Ukraine Incurred Costs – DAI Global, 2018-2022]]"]
 line_items: ["[[Line Item - Peace Support Initiative (PSI) (USD 464,368) - Afghanistan]]"]
 compiled: "2026-11-27"
 ---
@@ -52,6 +53,11 @@ compiled: "2026-11-27"
 - [[Inauthentic Behavior|🟣 Inauthentic Behavior]] (1)
 - [[Election Integrity|🟣 Election Integrity]] (1)
 - [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (1)
+
+## OIG reports
+
+- 18 Feb 2025 · [[3-000-25-001-U - Ukraine Incurred Cost Audits – Tetra Tech and Summary|🔍 3-000-25-001-U - Ukraine Incurred Cost Audits – Tetra Tech and Summary]] — Audit (incurred costs)
+- 19 Mar 2025 · [[3-000-25-012-U - Ukraine Incurred Costs – DAI Global, 2018-2022|🔍 3-000-25-012-U - Ukraine Incurred Costs – DAI Global, 2018-2022]] — Audit (incurred costs)
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

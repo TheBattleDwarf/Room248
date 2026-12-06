@@ -5,8 +5,8 @@ category: "NGO / implementer"
 document_count: 29
 first_seen: "2021-07-08"
 last_seen: "2024-09-30"
-tags: ["organization", "ngo-implementer", "oig/oar-q2-2026"]
-oig_reports: ["[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]"]
+tags: ["organization", "ngo-implementer", "oig/3-000-25-001-u", "oig/3-000-25-008-u", "oig/3-000-25-009-u", "oig/oar-q2-2026"]
+oig_reports: ["[[3-000-25-001-U - Ukraine Incurred Cost Audits – Tetra Tech and Summary]]", "[[3-000-25-008-U - Ukraine Incurred Costs – Internews Ukraine, 2018-2022]]", "[[3-000-25-009-U - Ukraine Incurred Costs – Internews Network, 2018-2022]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]"]
 line_items: ["[[Line Item - Balkan Media Assistance Program Forward (USD 10 million) - Western Balkans]]", "[[Line Item - Central Asia Media Program (MediaCAMP) (USD 15 million) - Central Asia]]", "[[Line Item - Media Engagement Activity (Bosnia and Herzegovina) (USD 10 million) - Bosnia and Herzegovina]]", "[[Line Item - Media Program in Ukraine (MPU) (USD 35 million) - Ukraine]]", "[[Line Item - MEDIA-M (Media Enabling Democracy, Inclusion and Accountability in Moldova) (USD 8.3 million) - Moldova]]", "[[Line Item - MPU subgrant to Internews Ukraine (USD 1.6 million) - Ukraine]]", "[[Line Item - Tanzania Media and Civil Society Strengthening (Boresha Habari) (USD 9.7 million) - Tanzania]]", "[[Line Item - The Media Activity in Belarus (TMA) (USD 14,996,730) - Belarus]]", "[[Line Item - The Media Program in Armenia (TMPA) (USD 15 million) - Armenia]]", "[[Line Item - YouTube funding for the Internews-RDMA concept (approximately USD 170K) - Asia]]"]
 compiled: "2026-11-27"
 ---
@@ -107,6 +107,9 @@ compiled: "2026-11-27"
 
 ## OIG reports
 
+- 18 Feb 2025 · [[3-000-25-001-U - Ukraine Incurred Cost Audits – Tetra Tech and Summary|🔍 3-000-25-001-U - Ukraine Incurred Cost Audits – Tetra Tech and Summary]] — Audit (incurred costs)
+- 27 Feb 2025 · [[3-000-25-008-U - Ukraine Incurred Costs – Internews Ukraine, 2018-2022|🔍 3-000-25-008-U - Ukraine Incurred Costs – Internews Ukraine, 2018-2022]] — Audit (incurred costs)
+- 28 Feb 2025 · [[3-000-25-009-U - Ukraine Incurred Costs – Internews Network, 2018-2022|🔍 3-000-25-009-U - Ukraine Incurred Costs – Internews Network, 2018-2022]] — Audit (incurred costs)
 - Jan–Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — Special Inspector General quarterly report to Congress
 
 ## Line items

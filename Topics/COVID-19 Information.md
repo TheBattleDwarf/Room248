@@ -2,7 +2,8 @@
 cssclasses: ["type-topic"]
 type: "topic"
 document_count: 14
-tags: ["topic"]
+tags: ["topic", "oig/4-000-25-002-p"]
+oig_reports: ["[[4-000-25-002-P - Global Health Emergency Response Planning]]"]
 line_items: ["[[Line Item - UNICEF India COVID-19 risk communication and community engagement (USD 2 million) - India]]", "[[Line Item - USAID-Kosovo COVID-19 vaccine disinformation programming (USD 1,000,000) - Kosovo]]", "[[Line Item - Facebook ad credits for COVID-19 vaccine information (more than USD 30 million) - Global]]", "[[Line Item - Stolen USAID ventilators bound for El Salvador (approximately USD 3 million) - El Salvador and United States]]", "[[Line Item - U.S. COVID-19 relief spending (more than USD 2 trillion) - United States]]", "[[Line Item - Fosun Pharma deal with BioNTech (USD 85 million upfront) - China and Germany]]"]
 compiled: "2026-11-27"
 ---
@@ -68,6 +69,10 @@ compiled: "2026-11-27"
 - [[Fact-Checking|🟣 Fact-Checking]] (1)
 - [[Interagency Coordination|🟣 Interagency Coordination]] (1)
 - [[Health Information|🟣 Health Information]] (1)
+
+## OIG reports
+
+- 3 Mar 2025 · [[4-000-25-002-P - Global Health Emergency Response Planning|🔍 4-000-25-002-P - Global Health Emergency Response Planning]] — Audit
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

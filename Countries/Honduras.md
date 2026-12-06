@@ -4,8 +4,8 @@ type: "country"
 region: "Latin America & Caribbean"
 document_count: 18
 subject_count: 20
-mention_count: 24
-mentioned_in: ["[[9-598-21-001-P - El Salvador Crime and Violence Prevention]]", "[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[Draft White Paper - USAID's Approach to Addressing MDM, Current Gaps and Recommendations]]", "[[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]]", "[[Email - Re- Summit of Americas (Meta Meeting Request)]]", "[[Email - Great Talking to You (GDI and USAID, July 2022)]]", "[[Email - YouTube Creative Cohorts and Opportunities for LAC]]", "[[Email - Follow Up Qs (YouTube Creative Cohorts, Aug 2022)]]", "[[Email - Escobari-Meta Follow-Up (Guatemala Event and LAC POC List)]]", "[[Email - Re- ACTION- Strategic Comms for Bright Spots (Zambia, Nov 2022)]]", "[[Draft - USAID-Meta Engagement Reset (Categories of Asks)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Concept Note - Disinformation Pilot Campaigns (Mar 2023)]]", "[[A-000-23-004-C - Information Security Program (FISMA), FY 2023]]", "[[9-000-24-001-P - Democratic Backsliding in Latin America and the Caribbean]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[Email - Re- TPP Response (No Further Meta Engagement, May 2024)]]", "[[3-000-24-004-U - COVID-19 Costs Incurred by FHI 360]]", "[[3-000-24-007-U - COVID-19 Costs Incurred by Catholic Relief Services]]", "[[3-000-24-010-U - COVID-19 Costs Incurred by Save the Children]]", "[[A-000-24-005-C - Information Security Program (FISMA), FY 2024]]"]
+mention_count: 25
+mentioned_in: ["[[9-598-21-001-P - El Salvador Crime and Violence Prevention]]", "[[4-936-21-002-P - COVID-19 Ventilator Donations]]", "[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[Draft White Paper - USAID's Approach to Addressing MDM, Current Gaps and Recommendations]]", "[[Briefer - DA Coleman at Deputies Committee on USG Efforts to Counter Information Manipulation (Mar 2022)]]", "[[Email - Re- Summit of Americas (Meta Meeting Request)]]", "[[Email - Great Talking to You (GDI and USAID, July 2022)]]", "[[Email - YouTube Creative Cohorts and Opportunities for LAC]]", "[[Email - Follow Up Qs (YouTube Creative Cohorts, Aug 2022)]]", "[[Email - Escobari-Meta Follow-Up (Guatemala Event and LAC POC List)]]", "[[Email - Re- ACTION- Strategic Comms for Bright Spots (Zambia, Nov 2022)]]", "[[Draft - USAID-Meta Engagement Reset (Categories of Asks)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Concept Note - Disinformation Pilot Campaigns (Mar 2023)]]", "[[A-000-23-004-C - Information Security Program (FISMA), FY 2023]]", "[[9-000-24-001-P - Democratic Backsliding in Latin America and the Caribbean]]", "[[4-936-24-001-U - ARPA COVID-19 Vaccine Readiness]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[Email - Re- TPP Response (No Further Meta Engagement, May 2024)]]", "[[3-000-24-004-U - COVID-19 Costs Incurred by FHI 360]]", "[[3-000-24-007-U - COVID-19 Costs Incurred by Catholic Relief Services]]", "[[3-000-24-010-U - COVID-19 Costs Incurred by Save the Children]]", "[[A-000-24-005-C - Information Security Program (FISMA), FY 2024]]", "[[4-000-25-002-P - Global Health Emergency Response Planning]]"]
 tags: ["country", "latin-america-caribbean", "oig/9-000-23-001-p", "oig/nfa-g2g"]
 oig_reports: ["[[9-000-23-001-P - Northern Central America Humanitarian Response and Sanctioned Groups]]", "[[8-000-26-003-A - Non-Federal Audits of Government-to-Government Awards]]"]
 line_items: ["[[Line Item - Private-sector commitments for Central America (USD 1 billion) - Central America]]", "[[Line Item - Northern Triangle assistance, FY 2013–2018 (about USD 2.4 billion) - Northern Triangle]]"]
@@ -14,7 +14,7 @@ compiled: "2026-11-27"
 
 # 🟢 Honduras
 
-> Latin America & Caribbean. Subject of 20 notes; mentioned in 24 others.
+> Latin America & Caribbean. Subject of 20 notes; mentioned in 25 others.
 
 ## Subject of
 Notes that are about Honduras: tagged with it when they were compiled, or named in the title.
@@ -77,7 +77,7 @@ Notes that name Honduras in their text but are not about it. Each quotes the fir
 - 3 May 2024 · [[Email - Re- TPP Response (No Further Meta Engagement, May 2024)|🟠 Email - Re: TPP Response (No Further Meta Engagement, May 2024)]] — *Email thread* · 1 mention
     - …organizations. Best, Sandy Argentina Brazil Chile Colombia Costa Rica Dominican Republic Guatemala Haiti Jamaica **Honduras** **— Page 3 —** Mexico Nicaragua Paraguay Peru Venezuela -Democracy, Human Rights and Governance Specialist Bureau…
 
-**OIG reports (11)**
+**OIG reports (12)**
 
 - 30 Nov 2020 · [[9-598-21-001-P - El Salvador Crime and Violence Prevention|🔍 9-598-21-001-P - El Salvador Crime and Violence Prevention]] — *Audit* · 3 mentions
     - …2008, the United States began allocating funds to Central American countries including El Salvador, Guatemala, **Honduras**, and Nicaragua to combat organized crime and narcotrafficking through the Merida Initiative. This initiative was…
@@ -101,6 +101,8 @@ Notes that name Honduras in their text but are not about it. Each quotes the fir
     - …Democratic Republic of the Congo, Sudan, Zimbabwe, Mozambique, Peru, Nicaragua, Yemen, Somalia, El Salvador, Haiti, **Honduras**, Bangladesh, and Afghanistan. Limitation: See the Limitations or Uncertainties with the Reliability or Validity…
 - 19 Sep 2024 · [[A-000-24-005-C - Information Security Program (FISMA), FY 2024|🔍 A-000-24-005-C - Information Security Program (FISMA), FY 2024]] — *Audit (FISMA)* · 2 mentions
     - …overseas missions were included in our samples: Afghanistan, Ukraine, Guatemala, Germany, Central Asia, Kosovo, **Honduras**, and the Democratic Republic of the Congo. Our vulnerability scans covered USAID's headquarters and the following…
+- 3 Mar 2025 · [[4-000-25-002-P - Global Health Emergency Response Planning|🔍 4-000-25-002-P - Global Health Emergency Response Planning]] — *Audit* · 3 mentions
+    - …health emergencies of international concern. We then met virtually with personnel from USAID missions in India, **Honduras**, and the Democratic Republic of the Congo to better understand the missions’ involvement in and awareness of the…
 
 ## Organizations
 - [[Meta|🔵 Meta]] (10)

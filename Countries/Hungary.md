@@ -4,8 +4,8 @@ type: "country"
 region: "Europe & Eurasia"
 document_count: 1
 subject_count: 2
-mention_count: 17
-mentioned_in: ["[[Cyber Espionage Through Botnets (Security Journal)]]", "[[Presentation - Digital Threats to Civic Space]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[8-199-22-003-P - Yemen Humanitarian Assistance Risk Management]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[GDI Call for Country Partners - Media Market Risk Assessments]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Memo - Information Resilience Mission Consultations Read-Out (Final, 2023)]]", "[[Memo - Information Resilience Mission Findings Read-Out (Backup Draft, May 2023)]]", "[[Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2024]]", "[[Planning and Run of Show - DRI Tuesday Group Talk on IIR Stocktaking Review (Nov 2023)]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2025]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
+mention_count: 20
+mentioned_in: ["[[Cyber Espionage Through Botnets (Security Journal)]]", "[[Presentation - Digital Threats to Civic Space]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[8-199-22-003-P - Yemen Humanitarian Assistance Risk Management]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[GDI Call for Country Partners - Media Market Risk Assessments]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Memo - Information Resilience Mission Consultations Read-Out (Final, 2023)]]", "[[Memo - Information Resilience Mission Findings Read-Out (Backup Draft, May 2023)]]", "[[Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2024]]", "[[Planning and Run of Show - DRI Tuesday Group Talk on IIR Stocktaking Review (Nov 2023)]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2025]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
 tags: ["country", "europe-eurasia", "oig/inv-psc-misconduct"]
 oig_reports: ["[[Investigative Summary - Sexual Misconduct by a USAID Personal Services Contractor]]"]
 line_items: ["[[Line Item - U.S. Army Europe and Africa costs (USD 364.6 million) - Multiple countries]]"]
@@ -14,7 +14,7 @@ compiled: "2026-11-27"
 
 # 🟢 Hungary
 
-> Europe & Eurasia. Subject of 2 notes; mentioned in 17 others.
+> Europe & Eurasia. Subject of 2 notes; mentioned in 20 others.
 
 ## Subject of
 Notes that are about Hungary: tagged with it when they were compiled, or named in the title.
@@ -49,7 +49,7 @@ Notes that name Hungary in their text but are not about it. Each quotes the firs
 - Nov 2023 · [[Planning and Run of Show - DRI Tuesday Group Talk on IIR Stocktaking Review (Nov 2023)|🟠 Planning and Run of Show - DRI Tuesday Group Talk on IIR Stocktaking Review (Nov 2023)]] — *Briefer* · 1 mention
     - …Freedom and Media Contributions to Development. Abbott has work experience in Bangladesh, Bosnia and Herzegovina, **Hungary**, Jordan, Mozambique, North Macedonia, Serbia, Somalia, Ukraine, and Zimbabwe as well on many global/international…
 
-**OIG reports (8)**
+**OIG reports (11)**
 
 - 1 Oct 2020 · [[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021|🔍 Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]] — *Comprehensive oversight plan* · 1 mention
     - …Bosnia-Herzegovina 66 •I•Bulgaria Czech Republic Denmark 160 91 108 Estonia 45 Finland 65 Georgia 860 Germany 1,300 Greece 11 **Hungary** 89 Iceland 3 Latvia 40 Lithuania 25 Luxembourg 2 Mongolia 233 Montenegro 32 Netherlands 160 New Zealand 9 North…
@@ -63,6 +63,12 @@ Notes that name Hungary in their text but are not about it. Each quotes the firs
     - …certainly still poses a cyber and indirect actions threat inside these NATO countries, including Bulgaria, Estonia, **Hungary**, Latvia, Lithuania, Romania, and Slovakia, and retains the capability to conduct long-range strikes against their…
 - 1 Oct 2024 · [[Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2025|🔍 Joint Strategic Oversight Plan for Operation Atlantic Resolve, FY 2025]] — *Joint strategic oversight plan* · 1 mention
     - …significant U.S. programming. State OIG is conducting an audit of State anticorruption programs and activities in **Hungary**, Moldova, Poland, and Ukraine to determine whether State implemented and monitored anticorruption assistance programs…
+- 1 Nov 2024 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2024|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2024]] — *Lead Inspector General quarterly report to Congress* · 1 mention
+    - …Syrian government.532 There are six EU embassies currently open in Damascus: Bulgaria, Cyprus, Czechia, Greece, **Hungary**, and Romania.533 None of Italy’s G7 partners—the United States, Japan, United Kingdom, Canada, France, and Germany—have…
+- 12 Feb 2025 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024]] — *Special Inspector General quarterly report to Congress* · 4 mentions
+    - …pipeline will likely result in increased energy costs for European consumers, especially in Eastern Europe. Austria, **Hungary**, Moldova, Serbia, and Slovakia had remained major consumers of Russian gas, according to media reporting.113 Moldova…
+- 15 May 2025 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2025]] — *Special Inspector General quarterly report to Congress* · 1 mention
+    - …information session on skills building, employment, and higher education opportunities for refugees in Budapest, **Hungary**.394 State PRM said that from January 24 to March 7, all State PRM-funded refugee activities were placed under…
 - 31 Mar 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jan-Mar 2026]] — *Special Inspector General quarterly report to Congress* · 7 mentions
     - …2026.94 European Union Budget Support to Ukraine State reported that European Union (EU) member states—excluding **Hungary**, Slovakia, and Czechia—had committed to financing a €90 billion (approximately \$105 billion) support loan for…
 - 30 Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — *Special Inspector General quarterly report to Congress* · 5 mentions

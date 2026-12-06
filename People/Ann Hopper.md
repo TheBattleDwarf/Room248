@@ -6,7 +6,8 @@ role: ""
 document_count: 1
 first_seen: "2021-03-18"
 last_seen: "2021-03-18"
-tags: ["person"]
+tags: ["person", "oig/8-121-25-003-p"]
+oig_reports: ["[[8-121-25-003-P - PEPFAR in Ukraine – Wartime Results and Monitoring]]"]
 compiled: "2026-11-27"
 ---
 
@@ -38,3 +39,7 @@ compiled: "2026-11-27"
 - [[Platform Accountability|🟣 Platform Accountability]] (1)
 - [[Content Moderation|🟣 Content Moderation]] (1)
 - [[Platform Engagement|🟣 Platform Engagement]] (1)
+
+## OIG reports
+
+- 27 Jun 2025 · [[8-121-25-003-P - PEPFAR in Ukraine – Wartime Results and Monitoring|🔍 8-121-25-003-P - PEPFAR in Ukraine – Wartime Results and Monitoring]] — Audit

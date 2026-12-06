@@ -2,7 +2,8 @@
 cssclasses: ["type-topic"]
 type: "topic"
 document_count: 35
-tags: ["topic", "map/dominion-software-systems", "map/eric", "map/ga-vote-fraud", "map/hootan-yaghoobzadeh"]
+tags: ["topic", "map/dominion-software-systems", "map/eric", "map/ga-vote-fraud", "map/hootan-yaghoobzadeh", "oig/3-000-25-010-u"]
+oig_reports: ["[[3-000-25-010-U - Ukraine Incurred Costs – CEPPS, 2018-2022]]"]
 line_items: ["[[Line Item - Iraq elections resilience award (IRI and IFES) (USD 25,400,000) - Iraq]]", "[[Line Item - Bea Reaud's past program portfolio (over USD 60 million) - Nigeria]]", "[[Line Item - Chan Zuckerberg Initiative funding to CEIR (more than USD 70 million) - United States]]", "[[Line Item - ERIC membership fees and budget (USD 25,000) - United States]]", "[[Line Item - Orlando Bravo and Thoma Bravo (more than USD 79 billion) - United States]]", "[[Line Item - Staple Street Capital transfer to UBS Securities (USD 400 million) - Multiple countries]]", "[[Line Item - Virginia campaign donation (USD 100,000) - United States]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[Dominion Software Systems 7]]", "[[ERIC]]", "[[GA VOTE FRAUD Update]]", "[[Hootan Yaghoobzadeh]]"]
@@ -108,6 +109,10 @@ mind_maps: ["[[Dominion Software Systems 7]]", "[[ERIC]]", "[[GA VOTE FRAUD Upda
 - [[ERIC|⚪ ERIC]]
 - [[GA VOTE FRAUD Update|⚪ GA VOTE FRAUD Update]]
 - [[Hootan Yaghoobzadeh|⚪ Hootan Yaghoobzadeh]]
+
+## OIG reports
+
+- 6 Mar 2025 · [[3-000-25-010-U - Ukraine Incurred Costs – CEPPS, 2018-2022|🔍 3-000-25-010-U - Ukraine Incurred Costs – CEPPS, 2018-2022]] — Audit (incurred costs)
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

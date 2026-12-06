@@ -13,7 +13,7 @@ countries: []
 topics: []
 media: []
 people_named: ["Eric Ueland", "Gabriele Tonsil"]
-related_oig_reports: ["[[0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements]]"]
+related_oig_reports: ["[[0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements]]", "[[0-000-25-006-C - Payment Integrity Compliance (PIIA), FY 2024]]"]
 source_file: "_Sources/OIG Reports/USAID FY25 PIIA Memo - 7-29-2026_0.pdf"
 pages: 1
 text_extraction: "PDF text layer (pdftotext)"
@@ -49,7 +49,7 @@ Eric Ueland, Gabriele Tonsil
 ## Ties to vault notes
 Each linked note is tagged `#oig/piia-2025` and lists this report in its OIG reports section.
 
-**Related OIG reports:** [[0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements|🔍 0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements]]  
+**Related OIG reports:** [[0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements|🔍 0-000-27-001-C - Audit of USAID's FY 2026 Financial Statements]], [[0-000-25-006-C - Payment Integrity Compliance (PIIA), FY 2024|🔍 0-000-25-006-C - Payment Integrity Compliance (PIIA), FY 2024]]  
 
 ## Countries mentioned
 Named in the text but not a subject of this note (number of mentions in brackets).

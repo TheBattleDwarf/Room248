@@ -4,8 +4,8 @@ type: "country"
 region: "Middle East & North Africa"
 document_count: 4
 subject_count: 4
-mention_count: 27
-mentioned_in: ["[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[0-000-20-006-C - Financial Statements, FY 2019 and 2018]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Oct-Dec 2019]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Apr-Jun 2020]]", "[[0-000-21-001-C - Financial Statements, FY 2020 and 2019]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jul-Sep 2020]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2020]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2021]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[0-000-22-005-C - Financial Statements, FY 2021 and 2020]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2021]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2022]]", "[[0-000-23-001-C - Financial Statements, FY 2022 and 2021]]", "[[GDI Call for Country Partners - Media Market Risk Assessments]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2023]]", "[[Notes - IRC Senior Leadership Meeting (May 2023)]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[0-000-24-001-C - Financial Statements, FY 2023 and 2022]]", "[[IIR Primer Section - Regional Best Practices]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
+mention_count: 29
+mentioned_in: ["[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[0-000-20-006-C - Financial Statements, FY 2019 and 2018]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Oct-Dec 2019]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jan-Mar 2020]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Apr-Jun 2020]]", "[[0-000-21-001-C - Financial Statements, FY 2020 and 2019]]", "[[Lead IG Report - East Africa and North and West Africa Counterterrorism Operations, Jul-Sep 2020]]", "[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2020]]", "[[9-000-21-007-P - Program Monitoring During COVID-19]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jul-Sep 2021]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[0-000-22-005-C - Financial Statements, FY 2021 and 2020]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2021]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Apr-Jun 2022]]", "[[0-000-23-001-C - Financial Statements, FY 2022 and 2021]]", "[[GDI Call for Country Partners - Media Market Risk Assessments]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2023]]", "[[Notes - IRC Senior Leadership Meeting (May 2023)]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[0-000-24-001-C - Financial Statements, FY 2023 and 2022]]", "[[IIR Primer Section - Regional Best Practices]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[0-000-25-001-C - Financial Statements, FY 2024 and 2023]]", "[[0-000-26-004-C - Financial Statements, FY 2025]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
 tags: ["country", "middle-east-north-africa"]
 line_items: ["[[Line Item - Political Transitions Project (Tunisia) (USD 19M) - Tunisia]]"]
 compiled: "2026-11-27"
@@ -13,7 +13,7 @@ compiled: "2026-11-27"
 
 # 🟢 Tunisia
 
-> Middle East & North Africa. Subject of 4 notes; mentioned in 27 others.
+> Middle East & North Africa. Subject of 4 notes; mentioned in 29 others.
 
 ## Subject of
 Notes that are about Tunisia: tagged with it when they were compiled, or named in the title.
@@ -47,7 +47,7 @@ Notes that name Tunisia in their text but are not about it. Each quotes the firs
 - 2024 · [[IIR Primer Section - Regional Best Practices|🟠 IIR Primer Section - Regional Best Practices]] — *Policy draft* · 2 mentions
     - …qualitative research and involves working on inoculation theory with the University of Cambridge, featuring a pilot in **Tunisia**. The pilot included a local production team to help with localization. They published a report with the University…
 
-**OIG reports (19)**
+**OIG reports (21)**
 
 - 19 Nov 2019 · [[0-000-20-006-C - Financial Statements, FY 2019 and 2018|🔍 0-000-20-006-C - Financial Statements, FY 2019 and 2018]] — *Audit (financial statements)* · 3 mentions
     - …compliance with laws and regulations. - The statements cover loan guarantee programs for Israel, Ukraine, Iraq, **Tunisia** and Jordan, among others. \#\# Extracted text **— Page 1 —** OFFICE OF INSPECTOR GENERAL U.S. Agency for International…
@@ -85,6 +85,10 @@ Notes that name Tunisia in their text but are not about it. Each quotes the firs
     - …under the Consolidated Appropriations Act, 2012 (P.L. 112-74), earmarked to provide support for the Republic of **Tunisia**. Pursuant to section 7034(r) of the Department of State, Foreign Operations, and Related Programs Appropriations…
 - 3 Apr 2024 · [[4-936-24-002-U - ARPA Global Health COVID-19 Response|🔍 4-936-24-002-U - ARPA Global Health COVID-19 Response]] — *Audit (American Rescue Plan Act funds)* · 1 mention
     - …\$5,000,000 \59. Moldova \$2,800,000 \27. Jordan \$4,700,000 \60. Tajikistan \$2,800,000 \28. Burkina Faso \$4,500,000 \61. **Tunisia** \$2,800,000 \29. Dominican Republic \$4,500,000 \62. Bosnia \$2,700,000 \30. Paraguay \$4,500,000 \63. Guinea \$2,700,000…
+- 14 Nov 2024 · [[0-000-25-001-C - Financial Statements, FY 2024 and 2023|🔍 0-000-25-001-C - Financial Statements, FY 2024 and 2023]] — *Audit (financial statements)* · 2 mentions
+    - …under the Consolidated Appropriations Act, 2012 (P.L. 112-74), earmarked to provide support for the Republic of **Tunisia**. Pursuant to section 7034(r) of the State Department, Foreign Operations, and Related Programs Appropriations…
+- 16 Jan 2026 · [[0-000-26-004-C - Financial Statements, FY 2025|🔍 0-000-26-004-C - Financial Statements, FY 2025]] — *Audit (financial statements)* · 2 mentions
+    - …under the Consolidated Appropriations Act, 2012 (P.L. 112-74), earmarked to provide support for the Republic of **Tunisia**. Pursuant to section 7034(r) of the Department of State, Foreign Operations, and Related Programs Appropriations…
 - 30 Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — *Special Inspector General quarterly report to Congress* · 1 mention
     - …Montenegro, Netherlands, New Zealand, Norway, Poland, Portugal, Romania, Slovakia, Spain, Sweden, Switzerland, **Tunisia**, Türkiye, United Kingdom, Ukraine, and the EU; additional observers from Australia, Egypt, Kazakhstan, Morocco,…
 

@@ -14,7 +14,7 @@ countries: ["[[Pakistan]]"]
 topics: []
 media: []
 people_named: []
-related_oig_reports: []
+related_oig_reports: ["[[5-391-25-001-P - Pakistan Construction Sustainability – Jacobabad Water and Sindh Schools]]"]
 source_file: "_Sources/OIG Reports/FY2020/5-391-20-001-P_0.pdf"
 source_url: "https://oig.usaid.gov/node/4200"
 fiscal_year: 2020
@@ -53,6 +53,7 @@ Each linked note is tagged `#oig/5-391-20-001-p` and lists this report in its OI
 
 **Organizations:** [[State Department|🔵 State Department]], [[UNESCO|🔵 UNESCO]]  
 **Countries:** [[Pakistan|🟢 Pakistan]]  
+**Related OIG reports:** [[5-391-25-001-P - Pakistan Construction Sustainability – Jacobabad Water and Sindh Schools|🔍 5-391-25-001-P - Pakistan Construction Sustainability – Jacobabad Water and Sindh Schools]]  
 
 ## Passing mentions (not tagged)
 - Afghanistan (context)

@@ -4,8 +4,8 @@ type: "country"
 region: "Asia"
 document_count: 2
 subject_count: 2
-mention_count: 24
-mentioned_in: ["[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[Presentation - Digital Threats to Civic Space]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]]", "[[Lead IG Report - Operation Pacific Eagle (Philippines), Jan-Mar 2020]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2020]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[SILVER LAKE Outline (Solar Winds Map Export)]]", "[[Report 211220 - Possible CHICOM Intentions in the USA]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2020]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[GDI Presentation by Daniel Rogers to USAID]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2023]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2022]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2023]]", "[[3-000-24-006-U - COVID-19 Costs Incurred by CARE USA]]", "[[5-000-24-002-P - Climate Strategy Information Quality]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]", "[[Appen Company HQ NSW AU]]", "[[China Entrepreneur Club AKA China Inc]]", "[[GA VOTE FRAUD Update]]", "[[Solar Winds]]"]
+mention_count: 27
+mentioned_in: ["[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[Presentation - Digital Threats to Civic Space]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]]", "[[Lead IG Report - Operation Pacific Eagle (Philippines), Jan-Mar 2020]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2020]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2021]]", "[[SILVER LAKE Outline (Solar Winds Map Export)]]", "[[Report 211220 - Possible CHICOM Intentions in the USA]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2020]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2022]]", "[[GDI Presentation by Daniel Rogers to USAID]]", "[[Comprehensive Oversight Plan for Overseas Contingency Operations, FY 2023]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2022]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2023]]", "[[3-000-24-006-U - COVID-19 Costs Incurred by CARE USA]]", "[[5-000-24-002-P - Climate Strategy Information Quality]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jul-Sep 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]", "[[Appen Company HQ NSW AU]]", "[[China Entrepreneur Club AKA China Inc]]", "[[GA VOTE FRAUD Update]]", "[[Solar Winds]]"]
 tags: ["country", "asia"]
 batch: 2
 line_items: ["[[Line Item - Appen acquisition of Leapforce (U.S. USD 80M) - Australia]]"]
@@ -14,7 +14,7 @@ compiled: "2026-12-03"
 
 # 🟢 Australia
 
-> Asia. Subject of 2 notes; mentioned in 24 others.
+> Asia. Subject of 2 notes; mentioned in 27 others.
 
 ## Subject of
 Notes that are about Australia: tagged with it when they were compiled, or named in the title.
@@ -40,7 +40,7 @@ Notes that name Australia in their text but are not about it. Each quotes the fi
 - 10 Jan 2023 · [[Democratic Openings FY23 Country List (SEGA Work Order 3)|🟠 Democratic Openings FY23 Country List (SEGA Work Order 3)]] — *Report* · 1 mention
     - …SCORE IN 2021 (“v2x_libdem”) Iceland 0.006 0.752 South Korea 0.005 0.789 Tajikistan 0.084 0.047 Qatar 0.043 0.089 **Australia** 0.005 0.808 China 0.074 0.044 Lithuania 0.004 0.736 Barbados 0.005 0.683 Trinidad and Tobago 0.005 0.655 Latvia…
 
-**OIG reports (13)**
+**OIG reports (16)**
 
 - 3 Feb 2020 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]] — *Lead Inspector General quarterly report to Congress* · 1 mention
     - …countries such as Morocco and Tunisia, as well as Western governments—particularly EU member states, Canada, and **Australia**—have lagged in this effort. As of October 2019, Western governments had brought home only roughly 180 (110 of…
@@ -66,6 +66,12 @@ Notes that name Australia in their text but are not about it. Each quotes the fi
     - …19% 14 Japan, Iran, Canada, Saudi Arabia, Germany, Democratic Republic of Congo (DRC),* Mexico,* South Korea, **Australia**, South Africa,* Turkey, Pakistan,* Vietnam,* Thailand* *Countries under the purview of USAID operating units receiving…
 - 15 Aug 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2024]] — *Special Inspector General quarterly report to Congress* · 1 mention
     - …European Union (Sanctions List of EU), United Nations (UN Security Council Sanctions) and national sanctions lists of **Australia**, Canada, Japan, the United Kingdom, and the United States.463 USAID reported that implementers have not found…
+- 14 Nov 2024 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Jul-Sep 2024]] — *Special Inspector General quarterly report to Congress* · 1 mention
+    - …Slovakia Spain Platform/Specialist Training Canada Czechia Finland Germany Italy Netherlands Leadership Training **Australia** Canada Denmark Finland France Germany Kosovo Poland Slovakia Spain Romania United Kingdom United States Lithuania…
+- 26 Nov 2024 · [[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jul-Sep 2024|🔍 Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jul-Sep 2024]] — *Lead Inspector General quarterly report to Congress* · 2 mentions
+    - …representation “exacerbates” divisions instead of resolving issues, media reported.141 During the General Assembly session, **Australia**, Canada, Germany, and the Netherlands announced their intention to initiate legal proceedings against the Taliban…
+- 12 Feb 2025 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Oct-Dec 2024]] — *Special Inspector General quarterly report to Congress* · 1 mention
+    - …bonuses, and to compensate the families of Russian soldiers killed fighting Putin’s brutal war against Ukraine. **Australia**, Canada, New Zealand, and the United Kingdom had previously sanctioned Gazprombank.281 Russia’s sanctions evasion…
 - 30 Jun 2026 · [[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026|🔍 Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]] — *Special Inspector General quarterly report to Congress* · 2 mentions
     - …Slovakia, Spain, Sweden, Switzerland, Tunisia, Türkiye, United Kingdom, Ukraine, and the EU; additional observers from **Australia**, Egypt, Kazakhstan, Morocco, Pakistan, and South Korea Tested NATO ally and partner digital interoperability,…
 

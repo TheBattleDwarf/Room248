@@ -4,8 +4,8 @@ type: "country"
 region: "Sub-Saharan Africa"
 document_count: 1
 subject_count: 1
-mention_count: 9
-mentioned_in: ["[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Talking Points - Vera Zakem for MDM Webinar (Mar 2023)]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[Info Memo Draft - Digital Democracy Update (Jun 2023)]]", "[[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]]", "[[Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023)]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]"]
+mention_count: 10
+mentioned_in: ["[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Talking Points - Vera Zakem for MDM Webinar (Mar 2023)]]", "[[Info Memo - Digital Democracy and Information Resilience Progress Report (Jun 2023)]]", "[[Info Memo Draft - Digital Democracy Update (Jun 2023)]]", "[[Briefer - Administrator Power at Digital Democracy Mission Director Engagement (Jun 2023)]]", "[[Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023)]]", "[[4-936-24-002-U - ARPA Global Health COVID-19 Response]]", "[[4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries]]"]
 tags: ["country", "sub-saharan-africa"]
 batch: 2
 line_items: ["[[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions]]", "[[Line Item - Gambia GDP per capita (USD 924.50) - Gambia]]"]
@@ -14,7 +14,7 @@ compiled: "2026-12-03"
 
 # 🟢 Gambia
 
-> Sub-Saharan Africa. Subject of 1 note; mentioned in 9 others.
+> Sub-Saharan Africa. Subject of 1 note; mentioned in 10 others.
 
 ## Subject of
 Notes that are about Gambia: tagged with it when they were compiled, or named in the title.
@@ -43,12 +43,14 @@ Notes that name Gambia in their text but are not about it. Each quotes the first
 - 16 Jun 2023 · [[Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023)|🟠 Briefer - Deputy Administrator Adams-Allen at State Spotlight Session on Disinformation (Jun 2023)]] — *Briefer* · 1 mention
     - …allowances for Regional Development Mission for Asia, Colombia, Dominican Republic, Kenya, North Macedonia, Serbia, **Gambia**, and Zambia. POTENTIAL AREAS OF FRONT OFFICE ENGAGEMENT ● In December 2022 the CDDRO submitted a resource request…
 
-**OIG reports (2)**
+**OIG reports (3)**
 
 - 3 Feb 2020 · [[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019|🔍 Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Oct-Dec 2019]] — *Lead Inspector General quarterly report to Congress* · 2 mentions
     - …Treasury designated Ghani as a terrorist for his work funding Qods Force operations, including in Lebanon and The **Gambia**. According to a Treasury press release, Ghani was responsible for Qods Force financial disbursements to the Lebanese…
 - 3 Apr 2024 · [[4-936-24-002-U - ARPA Global Health COVID-19 Response|🔍 4-936-24-002-U - ARPA Global Health COVID-19 Response]] — *Audit (American Rescue Plan Act funds)* · 1 mention
     - …\$2,100,000 \75. Algeria \$2,000,000 \76. Benin \$2,000,000 \77. Burma \$2,000,000 \78. El Salvador \$2,000,000 \79. **Gambia** \$2,000,000 \80. Ghana \$2,000,000 \81. Maldives \$2,000,000 \82. Morocco \$2,000,000 \83. Zambia \$2,000,000 \84.…
+- 27 Feb 2025 · [[4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries|🔍 4-000-25-001-P - President's Malaria Initiative – Prioritizing High-Burden Countries]] — *Audit* · 1 mention
+    - …highburden countries—Burundi and Togo—to the PMI portfolio and allocated \$16 million to these two countries. The **Gambia**, a moderate-burden country, was also added to the portfolio and received the remaining \$4 million of the budget…
 
 ## Organizations
 - [[USAID DDI-DRG|🔵 USAID DDI/DRG]] (1)
