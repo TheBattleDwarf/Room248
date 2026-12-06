@@ -10,6 +10,7 @@ documents: ["[[IFES Working Paper - Social Media, Disinformation and Electoral I
 mind_maps: ["[[China Entrepreneur Club AKA China Inc]]", "[[Dominion Software Systems 7]]", "[[GA VOTE FRAUD Update]]", "[[Kavtech]]", "[[Solar Winds]]"]
 reports: ["[[SILVER LAKE Outline (Solar Winds Map Export)]]"]
 tags: ["social-media", "social-media/platform", "social-media/microblogging-platform", "tech-company", "map/kavtech", "map/solarwinds", "reports/silver-lake"]
+usaid_notes: ["[[Web - Rajiv J. Shah (Rockefeller Foundation profile)]]"]
 compiled: "2026-11-29"
 moved_from: "Organizations"
 first_seen: "2021-01-24"
@@ -23,7 +24,7 @@ last_seen: "2022-09-12"
 | Field | Value |
 |---|---|
 | Kind | Microblogging platform |
-| Country | [[United States|🟢 United States]] |
+| Country | [[United States\|🟢 United States]] |
 | Documents | 62 |
 | Mind maps | 5 |
 | Reports | 1 |
@@ -249,3 +250,8 @@ Each entry shows the number of matches and the first matching passage.
 
 - Dec 2020 · [[SILVER LAKE Outline (Solar Winds Map Export)|📑 SILVER LAKE Outline (Solar Winds Map Export)]] — 4 matches
     - *…BF70 Dell Technologies FB07 Endeavor Group Holdings FB07 Learfield IMG College BF70 Motorola Solutions BF70 \Twitter\ BF07 UFC BF07 Unity Technologies BF07 VMware FB07 Verily FB07 Waymo Egon Durban joined Silver Lake in 1999…*
+
+## USAID group
+Notes in the 🏛️ USAID group that concern Twitter.
+
+- [[Web - Rajiv J. Shah (Rockefeller Foundation profile)|🏛️ Web - Rajiv J. Shah (Rockefeller Foundation profile)]] — *Web page (saved .mhtml)*

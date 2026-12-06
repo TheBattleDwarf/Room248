@@ -14,8 +14,8 @@ pages: 21
 text_extraction: "PDF text layer"
 tags: ["document", "presentation", "batch-2"]
 batch: 2
-line_items: ["[[Line Item - Mission communications budgets ($25,000 or less) (USD 25,000 or less) - Global]]", "[[Line Item - Kenya ad pilot, digital ad buys (USD 20,000) - Kenya]]"]
 countries_mentioned: ["[[Kenya]]", "[[United States]]"]
+line_items: ["[[Line Item - Mission communications budgets ($25,000 or less) (USD 25,000 or less) - Global]]", "[[Line Item - Kenya ad pilot, digital ad buys (USD 20,000) - Kenya]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 media: ["[[Voice of America]]"]

@@ -14,8 +14,8 @@ pages: 28
 text_extraction: "PDF text layer"
 tags: ["document", "briefer", "batch-2"]
 batch: 2
-line_items: ["[[Line Item - USAID information integrity programs in over 40 countries (approximately USD 150 million) - Global]]", "[[Line Item - USAID-Kosovo COVID-19 vaccine disinformation programming (USD 1,000,000) - Kosovo]]"]
 countries_mentioned: ["[[Afghanistan]]", "[[Armenia]]", "[[Belarus]]", "[[Bolivia]]", "[[Bosnia and Herzegovina]]", "[[Burma]]", "[[Cambodia]]", "[[China]]", "[[Czech Republic]]", "[[El Salvador]]", "[[Ethiopia]]", "[[Georgia]]", "[[Honduras]]", "[[Indonesia]]", "[[Iraq]]", "[[Kenya]]", "[[Kosovo]]", "[[Kyrgyzstan]]", "[[Malaysia]]", "[[Moldova]]", "[[Netherlands]]", "[[Nicaragua]]", "[[Nigeria]]", "[[North Macedonia]]", "[[Peru]]", "[[Philippines]]", "[[Serbia]]", "[[Sudan]]", "[[United Kingdom]]", "[[Zambia]]"]
+line_items: ["[[Line Item - USAID information integrity programs in over 40 countries (approximately USD 150 million) - Global]]", "[[Line Item - USAID-Kosovo COVID-19 vaccine disinformation programming (USD 1,000,000) - Kosovo]]"]
 compiled: "2026-12-03"
 universities: ["[[Harvard University]]", "[[University of Notre Dame]]", "[[University of Oxford]]"]
 states: ["[[Washington, D.C.]]"]

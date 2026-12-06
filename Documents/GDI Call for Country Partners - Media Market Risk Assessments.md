@@ -12,8 +12,8 @@ source_file: "gdi-call-for-country-partners-media-market-reports-23-redacted-b35
 pages: 4
 text_extraction: "PDF text layer"
 tags: ["document", "concept-note"]
-line_items: ["[[Line Item - GDI research honorarium for country partners (approximately USD20,000 per partner) - Global]]"]
 countries_mentioned: ["[[Algeria]]", "[[Armenia]]", "[[Cambodia]]", "[[Cuba]]", "[[Djibouti]]", "[[Georgia]]", "[[Ghana]]", "[[Hungary]]", "[[Malawi]]", "[[Moldova]]", "[[Morocco]]", "[[New Zealand]]", "[[Nicaragua]]", "[[Poland]]", "[[Senegal]]", "[[Serbia]]", "[[Sierra Leone]]", "[[South Africa]]", "[[South Sudan]]", "[[Tanzania]]", "[[Tunisia]]", "[[United Kingdom]]", "[[Venezuela]]", "[[Vietnam]]", "[[Zambia]]"]
+line_items: ["[[Line Item - GDI research honorarium for country partners (approximately USD20,000 per partner) - Global]]"]
 compiled: "2026-11-27"
 social_media: ["[[YouTube]]"]
 ---

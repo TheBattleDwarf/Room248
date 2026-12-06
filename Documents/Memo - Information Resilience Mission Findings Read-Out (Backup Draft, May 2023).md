@@ -14,8 +14,8 @@ pages: 19
 text_extraction: "PDF text layer"
 tags: ["document", "report", "batch-2"]
 batch: 2
-line_items: ["[[Line Item - Georgia Information Integrity Program (GIIP) (USD 7.5 million) - Georgia]]", "[[Line Item - MENA Mission partnership funding gap (USD 500,000) - Middle East and North Africa]]", "[[Line Item - USAID-Moldova public affairs budget (USD 4 million) - Moldova]]", "[[Line Item - USAID-Serbia media monitoring budget (USD 6,000 per year) - Serbia]]"]
 countries_mentioned: ["[[Bangladesh]]", "[[China]]", "[[El Salvador]]", "[[Georgia]]", "[[Hungary]]", "[[Indonesia]]", "[[Iran]]", "[[Jordan]]", "[[Libya]]", "[[Mali]]", "[[Moldova]]", "[[Peru]]", "[[Philippines]]", "[[Russia]]", "[[Serbia]]", "[[Uganda]]", "[[Ukraine]]", "[[United States]]"]
+line_items: ["[[Line Item - Georgia Information Integrity Program (GIIP) (USD 7.5 million) - Georgia]]", "[[Line Item - MENA Mission partnership funding gap (USD 500,000) - Middle East and North Africa]]", "[[Line Item - USAID-Moldova public affairs budget (USD 4 million) - Moldova]]", "[[Line Item - USAID-Serbia media monitoring budget (USD 6,000 per year) - Serbia]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 media: ["[[RT]]"]

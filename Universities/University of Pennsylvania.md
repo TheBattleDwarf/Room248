@@ -10,6 +10,7 @@ documents: ["[[Planning and Run of Show - DRI Tuesday Group Talk on IIR Stocktak
 mind_maps: ["[[China Entrepreneur Club AKA China Inc]]", "[[Solar Winds]]"]
 tags: ["university"]
 reports: ["[[China Entrepreneur Club Member Brochure]]", "[[SILVER LAKE Outline (Solar Winds Map Export)]]"]
+usaid_notes: ["[[Web - Rajiv J. Shah (Rockefeller Foundation profile)]]", "[[Web - Rajiv J. Shah (Federal Reserve Bank of New York profile)]]", "[[Web - Rajiv Shah (National Geographic Society trustee profile)]]", "[[Web - Q and A with Outgoing USAID Administrator Rajiv Shah (Fogarty, Mar-Apr 2015)]]"]
 compiled: "2026-11-27"
 ---
 
@@ -19,8 +20,8 @@ compiled: "2026-11-27"
 
 | Field | Value |
 |---|---|
-| Country | [[United States|🟢 United States]] |
-| State | [[Pennsylvania|🗽 Pennsylvania]] |
+| Country | [[United States\|🟢 United States]] |
+| State | [[Pennsylvania\|🗽 Pennsylvania]] |
 | Documents | 1 |
 | Mind maps | 2 |
 | Reports | 2 |
@@ -40,3 +41,11 @@ Each entry shows the first matching passage. 📚 marks a citation of the univer
 
 - Mar 2015 · [[China Entrepreneur Club Member Brochure|📑 China Entrepreneur Club Member Brochure]] — biography of Deng Feng (p. 25)
 - Dec 2020 · [[SILVER LAKE Outline (Solar Winds Map Export)|📑 SILVER LAKE Outline (Solar Winds Map Export)]] — 7 mentions; p. 2: *…ed on inside information about the change in leadership, said Daniel Taylor, a professor of accounting at the Wharton School of the University of Pennsylvania. The largest stock sales happened on Dec. 7, the same day Thompson r…*
+
+## USAID group
+Notes in the 🏛️ USAID group that concern University of Pennsylvania.
+
+- [[Web - Rajiv J. Shah (Rockefeller Foundation profile)|🏛️ Web - Rajiv J. Shah (Rockefeller Foundation profile)]] — *Web page (saved .mhtml)*
+- [[Web - Rajiv J. Shah (Federal Reserve Bank of New York profile)|🏛️ Web - Rajiv J. Shah (Federal Reserve Bank of New York profile)]] — *Web page (saved .mhtml)*
+- [[Web - Rajiv Shah (National Geographic Society trustee profile)|🏛️ Web - Rajiv Shah (National Geographic Society trustee profile)]] — *Web page (saved .mhtml)*
+- [[Web - Q and A with Outgoing USAID Administrator Rajiv Shah (Fogarty, Mar-Apr 2015)|🏛️ Web - Q and A with Outgoing USAID Administrator Rajiv Shah (Fogarty, Mar-Apr 2015)]] — *Web page (saved .mhtml)*

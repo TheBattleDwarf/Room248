@@ -14,8 +14,8 @@ pages: 4
 text_extraction: "PDF text layer"
 tags: ["document", "briefer", "batch-2"]
 batch: 2
-line_items: ["[[Line Item - Sahel counter-disinformation learning funding (USD 5-10 million) - Sahel]]"]
 countries_mentioned: ["[[Georgia]]"]
+line_items: ["[[Line Item - Sahel counter-disinformation learning funding (USD 5-10 million) - Sahel]]"]
 compiled: "2026-12-03"
 social_media: ["[[Georgia Information Integrity Project]]"]
 ---

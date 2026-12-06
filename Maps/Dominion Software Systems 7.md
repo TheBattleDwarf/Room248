@@ -9,8 +9,8 @@ levels: 5
 nodes_with_notes: 86
 tied_notes: ["[[Election Integrity]]", "[[Philippines]]", "[[Georgia]]", "[[China]]", "[[IFES Draft - Elections and the Challenge of Cybersecurity (Oct 2021, with USAID Comments)]]", "[[NORC Program Review of USAID Information Integrity and Resilience Activities (Aug 2023)]]", "[[NORC Program Review of USAID Information Resilience and Integrity Projects (Draft, July 2023)]]"]
 tags: ["map", "map/dominion-software-systems"]
-line_items: ["[[Line Item - Staple Street Capital transfer to UBS Securities (USD 400 million) - Multiple countries]]"]
 countries_mentioned: ["[[Barbados]]", "[[Canada]]", "[[France]]", "[[Greece]]", "[[Guyana]]", "[[Iran]]", "[[Italy]]", "[[Jamaica]]", "[[Japan]]", "[[North Korea]]", "[[Singapore]]", "[[Switzerland]]", "[[Turkey]]", "[[United Kingdom]]", "[[United States]]"]
+line_items: ["[[Line Item - Staple Street Capital transfer to UBS Securities (USD 400 million) - Multiple countries]]"]
 compiled: "2026-11-27"
 universities: ["[[Cornell University]]", "[[Graduate Institute Geneva]]", "[[Harvard University]]", "[[Johannes Gutenberg University Mainz]]", "[[National University of Singapore]]", "[[New College of Florida]]", "[[Princeton University]]", "[[Tsinghua University]]", "[[Tufts University]]", "[[United Nations University]]", "[[University College London]]", "[[University of Alberta]]", "[[University of Basel]]", "[[University of California, Berkeley]]", "[[University of Chicago]]", "[[University of Cologne]]", "[[University of Konstanz]]", "[[University of Leeds]]", "[[University of Manchester]]", "[[University of Siegen]]", "[[University of Wisconsin]]", "[[University of Zurich]]"]
 states: ["[[California]]", "[[Colorado]]", "[[Massachusetts]]", "[[Nevada]]", "[[New Jersey]]", "[[New York]]", "[[Washington, D.C.]]"]

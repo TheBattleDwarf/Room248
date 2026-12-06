@@ -12,6 +12,7 @@ reports: []
 domains: ["apnews.com"]
 tags: ["media", "media/news-agency"]
 generated_by: "add_media"
+usaid_notes: ["[[USAID - A Meta History (Dec 2026)]]"]
 compiled: "2026-11-28"
 ---
 
@@ -22,7 +23,7 @@ compiled: "2026-11-28"
 | Field | Value |
 |---|---|
 | Kind | News agency |
-| Country | [[United States|🟢 United States]] |
+| Country | [[United States\|🟢 United States]] |
 | Web domains matched | `apnews.com` |
 | Documents | 4 |
 | Mind maps | 1 |
@@ -46,3 +47,8 @@ Each entry shows the number of matches and the first matching passage. Matches i
 
 - [[ERIC|⚪ ERIC]] — 2 matches
     - *…results data. This is commendable work to help the nation. Sarah worked with staff from Dominion, ES&S, EAC, AP News, academic elites, and state elections offices. NIST released these new standards in \2016\ and in \2019\…*
+
+## USAID group
+Notes in the 🏛️ USAID group that concern Associated Press.
+
+- [[USAID - A Meta History (Dec 2026)|🏛️ USAID - A Meta History (Dec 2026)]] — *Compiled history (PDF)*

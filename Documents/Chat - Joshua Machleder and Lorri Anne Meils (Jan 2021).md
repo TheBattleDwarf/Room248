@@ -12,8 +12,8 @@ source_file: "chatlog-jmachleder-lmeils-20210124-e0b04097c616.pdf"
 pages: 11
 text_extraction: "PDF text layer"
 tags: ["document", "chat-log"]
-line_items: ["[[Line Item - Facebook donations to partners (as recalled) (USD 250K) - Global]]", "[[Line Item - Facebook trusted partner program funding (as recalled) (USD 1M) - Global]]"]
 countries_mentioned: ["[[China]]"]
+line_items: ["[[Line Item - Facebook donations to partners (as recalled) (USD 250K) - Global]]", "[[Line Item - Facebook trusted partner program funding (as recalled) (USD 1M) - Global]]"]
 compiled: "2026-11-27"
 social_media: ["[[Facebook]]", "[[Twitter]]", "[[Social Media Use Index]]"]
 ---

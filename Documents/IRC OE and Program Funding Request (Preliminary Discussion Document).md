@@ -14,8 +14,8 @@ pages: 5
 text_extraction: "PDF text layer"
 tags: ["document", "policy-draft", "batch-2"]
 batch: 2
-line_items: ["[[Line Item - IRC OE and program funding request, total (USD 10,040,000) - Global]]", "[[Line Item - IRC request- communications training for all staff (USD 1.5 million) - Global]]", "[[Line Item - IRC request- counter-MDM technology development (USD 1 million) - Global]]", "[[Line Item - IRC request- global public opinion polling (USD 3 million) - Global]]", "[[Line Item - IRC request- MDM monitoring pilot subcontract (USD 450,000) - Global]]", "[[Line Item - IRC request- reputation management and crisis communications staffing (USD 4 million) - Global]]", "[[Line Item - IRC request- TDY travel for senior engagement (USD 90,000) - Global]]"]
 countries_mentioned: ["[[United States]]"]
+line_items: ["[[Line Item - IRC OE and program funding request, total (USD 10,040,000) - Global]]", "[[Line Item - IRC request- communications training for all staff (USD 1.5 million) - Global]]", "[[Line Item - IRC request- counter-MDM technology development (USD 1 million) - Global]]", "[[Line Item - IRC request- global public opinion polling (USD 3 million) - Global]]", "[[Line Item - IRC request- MDM monitoring pilot subcontract (USD 450,000) - Global]]", "[[Line Item - IRC request- reputation management and crisis communications staffing (USD 4 million) - Global]]", "[[Line Item - IRC request- TDY travel for senior engagement (USD 90,000) - Global]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 social_media: ["[[Social Media Use Index]]"]

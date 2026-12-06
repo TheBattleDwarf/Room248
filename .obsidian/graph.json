@@ -83,6 +83,13 @@
         "a": 1,
         "rgb": 15485081
       }
+    },
+    {
+      "query": "path:USAID",
+      "color": {
+        "a": 1,
+        "rgb": 11817737
+      }
     }
   ],
   "collapse-display": true,
@@ -95,6 +102,6 @@
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 0.16211665593005958,
+  "scale": 0.12941933478162332,
   "close": true
 }

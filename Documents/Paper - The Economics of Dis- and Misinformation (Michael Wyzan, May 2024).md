@@ -14,8 +14,8 @@ pages: 6
 text_extraction: "PDF text layer"
 tags: ["document", "report", "batch-2"]
 batch: 2
-line_items: ["[[Line Item - Cost of -fake news- (CHEQ - University of Baltimore, 2019) (USD 78 billion) - Global]]", "[[Line Item - Cost of vaccine-preventable disease in U.S. adults (USD 9 billion) - United States]]", "[[Line Item - Disinformation-driven market losses (examples) (USD 341 billion) - United States]]"]
 countries_mentioned: ["[[Argentina]]", "[[Brazil]]", "[[Paraguay]]", "[[United Kingdom]]", "[[United States]]", "[[Uruguay]]"]
+line_items: ["[[Line Item - Cost of -fake news- (CHEQ - University of Baltimore, 2019) (USD 78 billion) - Global]]", "[[Line Item - Cost of vaccine-preventable disease in U.S. adults (USD 9 billion) - United States]]", "[[Line Item - Disinformation-driven market losses (examples) (USD 341 billion) - United States]]"]
 compiled: "2026-12-03"
 financial_institutions: ["[[Federal Reserve Bank of New York]]"]
 social_media: ["[[Social Media Use Index]]"]

@@ -7,8 +7,8 @@ subject_count: 0
 mention_count: 2
 mentioned_in: ["[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]"]
 tags: ["country", "sub-saharan-africa"]
-line_items: ["[[Line Item - Mauritius per capita income (USD 23,000) - Mauritius]]"]
 added: "2026-12-04"
+line_items: ["[[Line Item - Mauritius per capita income (USD 23,000) - Mauritius]]"]
 compiled: "2026-12-04"
 ---
 

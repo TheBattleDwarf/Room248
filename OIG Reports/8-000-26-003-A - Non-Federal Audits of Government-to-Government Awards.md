@@ -17,8 +17,8 @@ source_file: "_Sources/OIG Reports/8-000-26-003-A.pdf"
 pages: 4
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/nfa-g2g"]
-line_items: ["[[Line Item - Government-to-government award audits (USD 182,738,364 audited) - Global]]", "[[Line Item - Non-Federal audit program results (USD 2,921,366,511 audited) - Global]]", "[[Line Item - Zambia G2G audits (BDO Lusaka) (over USD 4 million audited) - Zambia]]", "[[Line Item - Questioned costs by region and country (USD 26.1 million) - Multiple countries]]"]
 countries_mentioned: ["[[Armenia]]", "[[Dominican Republic]]", "[[El Salvador]]", "[[Georgia]]", "[[Nepal]]", "[[Peru]]", "[[Philippines]]", "[[South Africa]]", "[[Thailand]]", "[[United States]]", "[[Zimbabwe]]"]
+line_items: ["[[Line Item - Government-to-government award audits (USD 182,738,364 audited) - Global]]", "[[Line Item - Non-Federal audit program results (USD 2,921,366,511 audited) - Global]]", "[[Line Item - Zambia G2G audits (BDO Lusaka) (over USD 4 million audited) - Zambia]]", "[[Line Item - Questioned costs by region and country (USD 26.1 million) - Multiple countries]]"]
 compiled: "2026-11-29"
 ---
 

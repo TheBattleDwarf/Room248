@@ -14,8 +14,8 @@ pages: 19
 text_extraction: "PDF text layer"
 tags: ["document", "memo", "batch-2"]
 batch: 2
-line_items: ["[[Line Item - Google investment in Moldova cybersecurity and digital literacy (USD 1 million) - Moldova]]"]
 countries_mentioned: ["[[Indonesia]]", "[[Kenya]]", "[[Moldova]]", "[[South Korea]]", "[[United States]]"]
+line_items: ["[[Line Item - Google investment in Moldova cybersecurity and digital literacy (USD 1 million) - Moldova]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 media: ["[[Reporters Without Borders]]"]

@@ -18,8 +18,8 @@ source_file: "Reports/291220 - REDACTED - CHINA ENTREPRENEUR CLUB.pdf"
 pages: 4
 text_extraction: "PDF text layer; page 3 (email screenshot) transcribed by hand"
 tags: ["reports", "reports/cec-report"]
-line_items: ["[[Line Item - Potash prices (USD 500 - ton) - Global]]"]
 countries_mentioned: ["[[Russia]]"]
+line_items: ["[[Line Item - Potash prices (USD 500 - ton) - Global]]"]
 compiled: "2026-11-28"
 states: ["[[New York]]"]
 media: ["[[En-Volve]]", "[[The New American]]"]

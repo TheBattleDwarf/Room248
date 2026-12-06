@@ -12,8 +12,8 @@ source_file: "covid-19-pse-concept-note-vaccine-information-community-engagement
 pages: 3
 text_extraction: "PDF text layer"
 tags: ["document", "concept-note"]
-line_items: ["[[Line Item - Facebook ad credits for COVID-19 vaccine information (more than USD 30 million) - Global]]"]
 countries_mentioned: ["[[Argentina]]", "[[Brazil]]", "[[India]]", "[[Indonesia]]", "[[South Africa]]"]
+line_items: ["[[Line Item - Facebook ad credits for COVID-19 vaccine information (more than USD 30 million) - Global]]"]
 compiled: "2026-11-27"
 social_media: ["[[Facebook]]", "[[WhatsApp]]"]
 ---

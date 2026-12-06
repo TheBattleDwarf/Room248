@@ -8,6 +8,7 @@ first_seen: "2023-03"
 last_seen: "2023-03"
 tags: ["person", "map/black-rock", "map/china-entrepreneur-club", "map/solarwinds", "reports/cec-brochure", "reports/silver-lake", "reports/cec-report", "reports/biden-cec"]
 reports: ["[[China Entrepreneur Club Member Brochure]]", "[[SILVER LAKE Outline (Solar Winds Map Export)]]", "[[Report 291220 - China Entrepreneur Club]]", "[[T-REP 001-301220 - Biden Family and China Entrepreneur Club Ties]]"]
+usaid_notes: ["[[USAID - A Meta History (Dec 2026)]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[Black Rock]]", "[[China Entrepreneur Club AKA China Inc]]", "[[Solar Winds]]"]
 ---
@@ -47,3 +48,8 @@ mind_maps: ["[[Black Rock]]", "[[China Entrepreneur Club AKA China Inc]]", "[[So
 - Dec 2020 · [[SILVER LAKE Outline (Solar Winds Map Export)|📑 SILVER LAKE Outline (Solar Winds Map Export)]] — Mind map outline (PDF export)
 - 29 Dec 2020 · [[Report 291220 - China Entrepreneur Club|📑 Report 291220 - China Entrepreneur Club]] — Threat report
 - 30 Dec 2020 · [[T-REP 001-301220 - Biden Family and China Entrepreneur Club Ties|📑 T-REP 001-301220 - Biden Family and China Entrepreneur Club Ties]] — Threat report (T-REP)
+
+## USAID group
+Notes in the 🏛️ USAID group that concern Joe Biden.
+
+- [[USAID - A Meta History (Dec 2026)|🏛️ USAID - A Meta History (Dec 2026)]] — *Compiled history (PDF)*

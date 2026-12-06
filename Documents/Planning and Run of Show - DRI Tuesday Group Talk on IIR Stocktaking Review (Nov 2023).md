@@ -14,8 +14,8 @@ pages: 6
 text_extraction: "PDF text layer"
 tags: ["document", "briefer", "batch-2"]
 batch: 2
-line_items: ["[[Line Item - Bea Reaud's past program portfolio (over USD 60 million) - Nigeria]]"]
 countries_mentioned: ["[[Bangladesh]]", "[[Bosnia and Herzegovina]]", "[[China]]", "[[Hungary]]", "[[Jordan]]", "[[Mozambique]]", "[[Nigeria]]", "[[North Macedonia]]", "[[Serbia]]", "[[Somalia]]", "[[Ukraine]]", "[[United States]]", "[[Zimbabwe]]"]
+line_items: ["[[Line Item - Bea Reaud's past program portfolio (over USD 60 million) - Nigeria]]"]
 compiled: "2026-12-03"
 universities: ["[[Central European University]]", "[[University of Chicago]]", "[[University of Pennsylvania]]", "[[University of Westminster]]"]
 states: ["[[Washington, D.C.]]"]

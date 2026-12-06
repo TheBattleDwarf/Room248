@@ -14,8 +14,8 @@ pages: 3
 text_extraction: "PDF text layer"
 tags: ["document", "concept-note", "batch-2"]
 batch: 2
-line_items: ["[[Line Item - OTI information integrity funding request (USD 10M USD) - Five OTI countries]]"]
 countries_mentioned: ["[[Benin]]", "[[Ghana]]", "[[Russia]]", "[[Togo]]"]
+line_items: ["[[Line Item - OTI information integrity funding request (USD 10M USD) - Five OTI countries]]"]
 compiled: "2026-12-03"
 social_media: ["[[Telegram]]", "[[TikTok]]", "[[YouTube]]"]
 ---

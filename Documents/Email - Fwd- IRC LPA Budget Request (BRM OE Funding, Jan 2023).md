@@ -14,8 +14,8 @@ pages: 3
 text_extraction: "PDF text layer"
 tags: ["document", "email-thread", "batch-2"]
 batch: 2
-line_items: ["[[Line Item - IRC request- global public opinion polling (USD 3 million) - Global]]", "[[Line Item - IRC request- MDM monitoring pilot subcontract (USD 450,000) - Global]]", "[[Line Item - IRC request- reputation management and crisis communications staffing (USD 4 million) - Global]]", "[[Line Item - IRC request- TDY travel for senior engagement (USD 90,000) - Global]]"]
 countries_mentioned: ["[[United States]]"]
+line_items: ["[[Line Item - IRC request- global public opinion polling (USD 3 million) - Global]]", "[[Line Item - IRC request- MDM monitoring pilot subcontract (USD 450,000) - Global]]", "[[Line Item - IRC request- reputation management and crisis communications staffing (USD 4 million) - Global]]", "[[Line Item - IRC request- TDY travel for senior engagement (USD 90,000) - Global]]"]
 compiled: "2026-12-03"
 ---
 

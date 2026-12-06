@@ -14,8 +14,8 @@ pages: 3
 text_extraction: "PDF text layer"
 tags: ["document", "talking-points", "batch-2"]
 batch: 2
-line_items: ["[[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions]]", "[[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global]]"]
 countries_mentioned: ["[[China]]"]
+line_items: ["[[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions]]", "[[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 ---

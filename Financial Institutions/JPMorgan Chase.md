@@ -12,6 +12,7 @@ mind_maps: ["[[Black Rock]]", "[[China Entrepreneur Club AKA China Inc]]", "[[Do
 reports: ["[[SILVER LAKE Outline (Solar Winds Map Export)]]"]
 tags: ["financial-institution", "finance/investment-bank-or-securities-firm"]
 generated_by: "add_financial"
+usaid_notes: ["[[Web - Rajiv J. Shah (Rockefeller Foundation profile)]]"]
 compiled: "2026-11-29"
 ---
 
@@ -22,7 +23,7 @@ compiled: "2026-11-29"
 | Field | Value |
 |---|---|
 | Kind | Investment bank or securities firm |
-| Country | [[United States|🟢 United States]] |
+| Country | [[United States\|🟢 United States]] |
 | Headquarters | New York |
 | Documents | 0 |
 | Mind maps | 5 |
@@ -48,3 +49,8 @@ Each entry shows the number of matches and the first matching passage. Matches u
 
 - Dec 2020 · [[SILVER LAKE Outline (Solar Winds Map Export)|📑 SILVER LAKE Outline (Solar Winds Map Export)]] — 4 matches
     - *…quired by Quantum Corporation). Prior to joining Silver Lake, Mr. Hao was with Hambrecht & Quist (now part of JP Morgan Chase & Co.) from 1990 to 1999, where he served as a Managing Director. Mr. Hao also serves on the Executive…*
+
+## USAID group
+Notes in the 🏛️ USAID group that concern JPMorgan Chase.
+
+- [[Web - Rajiv J. Shah (Rockefeller Foundation profile)|🏛️ Web - Rajiv J. Shah (Rockefeller Foundation profile)]] — *Web page (saved .mhtml)*

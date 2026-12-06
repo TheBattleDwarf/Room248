@@ -14,8 +14,8 @@ pages: 21
 text_extraction: "PDF text layer"
 tags: ["document", "meeting-notes", "batch-2"]
 batch: 2
-line_items: ["[[Line Item - Strengthening Media Systems (Serbia) results (USD 3,438,124) - Serbia]]"]
 countries_mentioned: ["[[Indonesia]]", "[[Kyrgyzstan]]", "[[Nicaragua]]", "[[Philippines]]", "[[Tanzania]]", "[[United States]]"]
+line_items: ["[[Line Item - Strengthening Media Systems (Serbia) results (USD 3,438,124) - Serbia]]"]
 compiled: "2026-12-03"
 social_media: ["[[Georgia Information Integrity Project]]"]
 ---

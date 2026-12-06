@@ -177,3 +177,16 @@
 .nav-folder-title[data-path="Line Items"] .nav-folder-title-content { color: #ec4899; font-weight: 600; }
 .nav-file-title[data-path^="Line Items/"] { border-left: 3px solid #ec4899; border-radius: 0; }
 .nav-file-title[data-path^="Line Items/"] .nav-file-title-content { color: #ec4899; }
+
+/* USAID (amber) */
+.type-usaid { --tc: #b45309; }
+.type-usaid .inline-title,
+.type-usaid h1, .type-usaid h2, .type-usaid h3,
+.type-usaid .cm-header { color: #b45309; }
+.type-usaid h1, .type-usaid h2 { border-bottom: 2px solid #b4530955; padding-bottom: 2px; }
+.type-usaid blockquote, .type-usaid .cm-quote { border-left: 4px solid #b45309; }
+.type-usaid th { background: #b4530922; border-bottom: 2px solid #b45309; }
+.type-usaid .metadata-container { border-left: 4px solid #b45309; padding-left: 8px; }
+.nav-folder-title[data-path="USAID"] .nav-folder-title-content { color: #b45309; font-weight: 600; }
+.nav-file-title[data-path^="USAID/"] { border-left: 3px solid #b45309; border-radius: 0; }
+.nav-file-title[data-path^="USAID/"] .nav-file-title-content { color: #b45309; }

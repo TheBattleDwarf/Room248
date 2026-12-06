@@ -14,8 +14,8 @@ pages: 5
 text_extraction: "PDF text layer"
 tags: ["document", "memo", "batch-2"]
 batch: 2
-line_items: ["[[Line Item - Next-phase reputation campaigns, per-country allocation (up to USD 80,000 per country) - Nepal, Serbia and Solomon Islands]]", "[[Line Item - MCC Nepal Compact (USD 500 million) - Nepal]]"]
 countries_mentioned: ["[[China]]", "[[Russia]]", "[[Taiwan]]", "[[United States]]"]
+line_items: ["[[Line Item - Next-phase reputation campaigns, per-country allocation (up to USD 80,000 per country) - Nepal, Serbia and Solomon Islands]]", "[[Line Item - MCC Nepal Compact (USD 500 million) - Nepal]]"]
 compiled: "2026-12-03"
 ---
 

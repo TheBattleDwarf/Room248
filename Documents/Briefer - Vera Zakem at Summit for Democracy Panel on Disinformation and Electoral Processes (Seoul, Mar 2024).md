@@ -14,8 +14,8 @@ pages: 10
 text_extraction: "PDF text layer"
 tags: ["document", "briefer", "batch-2"]
 batch: 2
-line_items: ["[[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global]]"]
 countries_mentioned: ["[[Armenia]]", "[[Brazil]]", "[[Dominican Republic]]", "[[Ecuador]]", "[[Ethiopia]]", "[[Georgia]]", "[[Indonesia]]", "[[Malawi]]", "[[Maldives]]", "[[Moldova]]", "[[Nepal]]", "[[Tanzania]]", "[[Ukraine]]", "[[United States]]", "[[Zambia]]"]
+line_items: ["[[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global]]"]
 compiled: "2026-12-03"
 social_media: ["[[Advancing Media Literacy for New Digital Arrivals]]", "[[Meta University Challenge (Saring Daring)]]", "[[Social Media Use Index]]"]
 ---

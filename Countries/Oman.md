@@ -7,8 +7,8 @@ subject_count: 0
 mention_count: 2
 mentioned_in: ["[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]]"]
 tags: ["country", "middle-east-north-africa"]
-line_items: ["[[Line Item - Afghan education programs (USD 50 million) - Afghanistan and Oman]]"]
 added: "2026-12-04"
+line_items: ["[[Line Item - Afghan education programs (USD 50 million) - Afghanistan and Oman]]"]
 compiled: "2026-12-04"
 ---
 

@@ -12,8 +12,8 @@ source_file: "s4d-concept-note-promoting-information-integrity-and-resilience-01
 pages: 11
 text_extraction: "PDF text layer"
 tags: ["document", "concept-note"]
-line_items: ["[[Line Item - Pro-Info estimated cost (OECD contribution line) (USD 32,000) - Global]]"]
 countries_mentioned: ["[[United States]]"]
+line_items: ["[[Line Item - Pro-Info estimated cost (OECD contribution line) (USD 32,000) - Global]]"]
 compiled: "2026-11-27"
 ---
 

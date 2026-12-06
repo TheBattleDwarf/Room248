@@ -12,8 +12,8 @@ source_file: "2023-09-08-ata-belarusian-orgs-and-american-tech-companies-579e2d5
 pages: 11
 text_extraction: "PDF text layer"
 tags: ["document", "briefer"]
-line_items: ["[[Line Item - The Media Activity in Belarus (TMA) (USD 14,996,730) - Belarus]]"]
 countries_mentioned: ["[[Algeria]]", "[[Burma]]", "[[Democratic Republic of the Congo]]", "[[Egypt]]", "[[France]]", "[[Iraq]]", "[[Jordan]]", "[[Philippines]]", "[[Poland]]", "[[Serbia]]", "[[Syria]]", "[[United States]]"]
+line_items: ["[[Line Item - The Media Activity in Belarus (TMA) (USD 14,996,730) - Belarus]]"]
 compiled: "2026-11-27"
 universities: ["[[Belarusian State University]]"]
 states: ["[[Washington, D.C.]]"]

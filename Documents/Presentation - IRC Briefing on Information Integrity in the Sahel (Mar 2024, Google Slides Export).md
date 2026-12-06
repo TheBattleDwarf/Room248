@@ -14,8 +14,8 @@ pages: 12
 text_extraction: "PDF text layer + OCR (1 page)"
 tags: ["document", "presentation", "batch-2"]
 batch: 2
-line_items: ["[[Line Item - Sahel Regional Office information integrity programming (USD 15M + USD 6.6 LW over 5 years) - Sahel]]", "[[Line Item - USAID-Mali two-year information activity (USD 4.5M) - Mali]]"]
 countries_mentioned: ["[[Kazakhstan]]"]
+line_items: ["[[Line Item - Sahel Regional Office information integrity programming (USD 15M + USD 6.6 LW over 5 years) - Sahel]]", "[[Line Item - USAID-Mali two-year information activity (USD 4.5M) - Mali]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 social_media: ["[[CrowdTangle]]"]

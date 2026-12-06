@@ -15,6 +15,7 @@ reports: ["[[China Entrepreneur Club Member Brochure]]", "[[SILVER LAKE Outline 
 universities: ["[[Amherst College]]", "[[Harvard University]]", "[[Massachusetts Institute of Technology]]", "[[Tufts University]]"]
 tags: ["us-state", "us-state/northeast"]
 generated_by: "add_states"
+usaid_notes: ["[[Web - Rajiv J. Shah (American Academy of Arts and Sciences profile)]]"]
 compiled: "2026-11-28"
 ---
 
@@ -24,7 +25,7 @@ compiled: "2026-11-28"
 
 | Field | Value |
 |---|---|
-| Country | [[United States|🟢 United States]] |
+| Country | [[United States\|🟢 United States]] |
 | Kind | U.S. state |
 | Census region | Northeast |
 | Postal code | MA |
@@ -60,3 +61,8 @@ Each entry shows the number of matches and the first matching passage. Matches i
     - *…nsultant of the World Bank in Washington DC in 1996. Xu was appointed Assistant Professor of Amherst College, Massachusetts, from 1991 to 1995, teaching Economics and Financial Markets. He was employed by the State Development Resear…*
 - Dec 2020 · [[SILVER LAKE Outline (Solar Winds Map Export)|📑 SILVER LAKE Outline (Solar Winds Map Export)]] — 1 match
     - *…rtmouth College \PRIOR EXPERIENCE\ Morgan Stanley Capital Partners, London, England Thomas H. Lee Partners, Boston, MA Morgan Stanley, New York, NY \https://www.thomabravo.com/team/holden-spaht\ Carl D. Thoma \FOUNDER AND MAN…*
+
+## USAID group
+Notes in the 🏛️ USAID group that concern Massachusetts.
+
+- [[Web - Rajiv J. Shah (American Academy of Arts and Sciences profile)|🏛️ Web - Rajiv J. Shah (American Academy of Arts and Sciences profile)]] — *Web page (saved .mhtml)*

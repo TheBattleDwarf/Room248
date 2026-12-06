@@ -14,8 +14,8 @@ pages: 4
 text_extraction: "PDF text layer"
 tags: ["document", "memo", "batch-2"]
 batch: 2
-line_items: ["[[Line Item - State Global Engagement Center budget (USD 12 million) - United States]]"]
 countries_mentioned: ["[[United States]]"]
+line_items: ["[[Line Item - State Global Engagement Center budget (USD 12 million) - United States]]"]
 compiled: "2026-12-03"
 states: ["[[Washington, D.C.]]"]
 ---

@@ -18,8 +18,8 @@ source_file: "_Sources/OIG Reports/District of Maryland _ Sisters Facing Federal
 source_url: "https://www.justice.gov/usao-md/pr/sisters-facing-federal-charges-fraudulently-obtaining-covid-19-cares-act-paycheck"
 text_extraction: "Saved web page (MHTML), article text"
 tags: ["oig-reports", "oig/doj-maryland-ppp"]
-line_items: ["[[Line Item - U.S. COVID-19 relief spending (more than USD 2 trillion) - United States]]"]
 countries_mentioned: ["[[United States]]"]
+line_items: ["[[Line Item - U.S. COVID-19 relief spending (more than USD 2 trillion) - United States]]"]
 compiled: "2026-11-29"
 ---
 

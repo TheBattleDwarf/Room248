@@ -12,8 +12,8 @@ source_file: "ifes-working-paper-social-media-disinformation-and-electoral-integ
 pages: 39
 text_extraction: "PDF text layer"
 tags: ["document", "report"]
-line_items: ["[[Line Item - Hate speech fines and political ad disclosure threshold (EUR 50 million) - Germany and United States]]"]
 countries_mentioned: ["[[Albania]]", "[[Australia]]", "[[Belarus]]", "[[Brazil]]", "[[China]]", "[[Denmark]]", "[[Egypt]]", "[[Estonia]]", "[[Finland]]", "[[France]]", "[[Georgia]]", "[[Germany]]", "[[Iceland]]", "[[India]]", "[[Indonesia]]", "[[Ireland]]", "[[Malaysia]]", "[[Mexico]]", "[[Netherlands]]", "[[Nigeria]]", "[[Norway]]", "[[Panama]]", "[[Philippines]]", "[[Russia]]", "[[Singapore]]", "[[South Korea]]", "[[Sweden]]", "[[Tunisia]]", "[[Ukraine]]", "[[United Kingdom]]", "[[United States]]"]
+line_items: ["[[Line Item - Hate speech fines and political ad disclosure threshold (EUR 50 million) - Germany and United States]]"]
 compiled: "2026-11-27"
 universities: ["[[Duke University]]", "[[Harvard University]]", "[[Massachusetts Institute of Technology]]", "[[New York University]]", "[[Ohio State University]]", "[[Swedish Defence University]]", "[[University of Oxford]]", "[[University of Washington]]", "[[University of Wisconsin]]", "[[Yale University]]"]
 media: ["[[CNN]]", "[[Committee to Protect Journalists]]", "[[First Draft]]", "[[Foreign Affairs]]", "[[Foreign Policy]]", "[[Poynter Institute]]", "[[Reuters]]", "[[The Atlantic]]", "[[The Guardian]]", "[[The Moscow Times]]", "[[The New York Times]]", "[[The Times of India]]", "[[The Washington Post]]", "[[Vice News]]"]

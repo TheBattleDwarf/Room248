@@ -18,8 +18,8 @@ source_file: "_Sources/OIG Reports/District of Vermont _ Carleena Graham Sentenc
 source_url: "https://www.justice.gov/usao-vt/pr/carleena-graham-sentenced-defrauding-federal-program-funding-recipient"
 text_extraction: "Saved web page (MHTML), article text"
 tags: ["oig-reports", "oig/doj-graham-sentence"]
-line_items: ["[[Line Item - Carleena Graham fraud against World Learning (about USD 425,000) - United States]]"]
 countries_mentioned: ["[[United States]]"]
+line_items: ["[[Line Item - Carleena Graham fraud against World Learning (about USD 425,000) - United States]]"]
 compiled: "2026-11-29"
 ---
 

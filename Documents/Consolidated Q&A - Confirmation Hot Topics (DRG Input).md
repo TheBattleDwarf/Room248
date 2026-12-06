@@ -12,8 +12,8 @@ source_file: "consolidated-q-a-a8cbdb8346b0.pdf"
 pages: 14
 text_extraction: "OCR"
 tags: ["document", "talking-points"]
-line_items: ["[[Line Item - Northern Triangle assistance, FY 2013–2018 (about USD 2.4 billion) - Northern Triangle]]"]
 countries_mentioned: ["[[Albania]]", "[[Algeria]]", "[[Angola]]", "[[Bangladesh]]", "[[Brazil]]", "[[Burma]]", "[[China]]", "[[Ethiopia]]", "[[Georgia]]", "[[Ghana]]", "[[Haiti]]", "[[Iran]]", "[[Jordan]]", "[[Kosovo]]", "[[Nigeria]]", "[[Paraguay]]", "[[Philippines]]", "[[Russia]]", "[[Sri Lanka]]", "[[Ukraine]]", "[[United States]]"]
+line_items: ["[[Line Item - Northern Triangle assistance, FY 2013–2018 (about USD 2.4 billion) - Northern Triangle]]"]
 compiled: "2026-11-27"
 states: ["[[Washington, D.C.]]"]
 social_media: ["[[Facebook]]"]

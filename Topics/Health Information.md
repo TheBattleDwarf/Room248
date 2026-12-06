@@ -3,6 +3,7 @@ cssclasses: ["type-topic"]
 type: "topic"
 document_count: 6
 tags: ["topic"]
+usaid_notes: ["[[Web - Q and A with Outgoing USAID Administrator Rajiv Shah (Fogarty, Mar-Apr 2015)]]"]
 line_items: ["[[Line Item - Investing in Youth (India) (USD 10-15 million) - India]]", "[[Line Item - Kenya medical supply chain program (USD 549 million) - Kenya]]", "[[Line Item - UNICEF India COVID-19 risk communication and community engagement (USD 2 million) - India]]", "[[Line Item - USAID-Kosovo COVID-19 vaccine disinformation programming (USD 1,000,000) - Kosovo]]", "[[Line Item - Facebook ad credits for COVID-19 vaccine information (more than USD 30 million) - Global]]", "[[Line Item - Facebook and Merck contribution to the Alliance for Advancing Health Online (USD 40M) - Global]]", "[[Line Item - DRC Ebola response funding (USD 13 million) - Democratic Republic of the Congo]]", "[[Line Item - State health programs in Ukraine (USD 217 million) - Ukraine]]", "[[Line Item - Active former USAID awards by sector (USD 23.5 billion health) - Global]]", "[[Line Item - Family planning commodities stored in Belgium (USD 9.7 million) - Belgium]]", "[[Line Item - Cost of vaccine-preventable disease in U.S. adults (USD 9 billion) - United States]]"]
 compiled: "2026-11-27"
 ---
@@ -72,6 +73,11 @@ compiled: "2026-11-27"
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
 - [[Research & Monitoring|🟣 Research & Monitoring]] (1)
 - [[Gendered Disinformation|🟣 Gendered Disinformation]] (1)
+
+## USAID group
+Notes in the 🏛️ USAID group that concern Health Information.
+
+- [[Web - Q and A with Outgoing USAID Administrator Rajiv Shah (Fogarty, Mar-Apr 2015)|🏛️ Web - Q and A with Outgoing USAID Administrator Rajiv Shah (Fogarty, Mar-Apr 2015)]] — *Web page (saved .mhtml)*
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

@@ -19,8 +19,8 @@ source_file: "_Sources/OIG Reports/Situational Alert - Diversion and Material Su
 pages: 2
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/alert-gaza-diversion"]
-line_items: ["[[Line Item - U.S. humanitarian aid announced for Gaza and the West Bank (USD 100 million) - West Bank and Gaza]]", "[[Line Item - False Claims Act settlements over support to designated groups (over USD 2 million) - Multiple countries]]"]
 countries_mentioned: ["[[Iran]]", "[[United States]]"]
+line_items: ["[[Line Item - U.S. humanitarian aid announced for Gaza and the West Bank (USD 100 million) - West Bank and Gaza]]", "[[Line Item - False Claims Act settlements over support to designated groups (over USD 2 million) - Multiple countries]]"]
 compiled: "2026-11-29"
 ---
 

@@ -18,8 +18,8 @@ source_file: "_Sources/OIG Reports/Lead_IG_OES_Q3_Final_Report_0.pdf"
 pages: 26
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/oes-q3-2026"]
-line_items: ["[[Line Item - Afghan education programs (USD 50 million) - Afghanistan and Oman]]", "[[Line Item - Afghan relocation wind-down funds and repatriation payments (USD 490 million - USD 462 million) - Afghanistan and Qatar]]", "[[Line Item - Operation Enduring Sentinel funding (more than USD 4.2 billion) - Afghanistan]]", "[[Line Item - USAGM Afghanistan budget (USD 25 million) - Afghanistan]]", "[[Line Item - Fund for the Afghan People (more than USD 4.1 billion) - Afghanistan and Switzerland]]", "[[Line Item - Lead IG oversight sunset threshold (USD 100,000,000) - Global]]", "[[Line Item - Rewards for kidnapped U.S. citizen Paul Overby (USD 1 million) - Afghanistan]]"]
 countries_mentioned: ["[[China]]", "[[El Salvador]]", "[[France]]", "[[Germany]]", "[[Iraq]]", "[[Israel]]", "[[Qatar]]", "[[South Africa]]", "[[Syria]]", "[[Tajikistan]]", "[[Thailand]]", "[[United Arab Emirates]]", "[[United States]]", "[[Uzbekistan]]"]
+line_items: ["[[Line Item - Afghan education programs (USD 50 million) - Afghanistan and Oman]]", "[[Line Item - Afghan relocation wind-down funds and repatriation payments (USD 490 million - USD 462 million) - Afghanistan and Qatar]]", "[[Line Item - Operation Enduring Sentinel funding (more than USD 4.2 billion) - Afghanistan]]", "[[Line Item - USAGM Afghanistan budget (USD 25 million) - Afghanistan]]", "[[Line Item - Fund for the Afghan People (more than USD 4.1 billion) - Afghanistan and Switzerland]]", "[[Line Item - Lead IG oversight sunset threshold (USD 100,000,000) - Global]]", "[[Line Item - Rewards for kidnapped U.S. citizen Paul Overby (USD 1 million) - Afghanistan]]"]
 compiled: "2026-11-29"
 ---
 

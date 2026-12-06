@@ -18,8 +18,8 @@ source_file: "_Sources/OIG Reports/0-000-27-001-C.pdf"
 pages: 76
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/fs-2026"]
-line_items: ["[[Line Item - Israel loan guarantees (up to USD 9.23 billion in notes) - Israel]]", "[[Line Item - Ukraine Extraordinary Revenue Acceleration (ERA) loan guarantee (USD 20 billion loan) - Ukraine]]", "[[Line Item - USAID budgetary resources and undelivered orders, FY 2026 (USD 20.45 billion) - Global]]", "[[Line Item - FY 2026 financial statement audit- unsupported balances (USD 1.8 billion) - Global]]", "[[Line Item - USAID liabilities and contingent losses, FY 2026 (USD 21.9 million) - Global]]", "[[Line Item - FY 2026 financial statements (tables) (Net cost of operations USD 7,513,473 thousand) - Global]]"]
 countries_mentioned: ["[[Ethiopia]]", "[[Israel]]", "[[Ukraine]]", "[[United States]]"]
+line_items: ["[[Line Item - Israel loan guarantees (up to USD 9.23 billion in notes) - Israel]]", "[[Line Item - Ukraine Extraordinary Revenue Acceleration (ERA) loan guarantee (USD 20 billion loan) - Ukraine]]", "[[Line Item - USAID budgetary resources and undelivered orders, FY 2026 (USD 20.45 billion) - Global]]", "[[Line Item - FY 2026 financial statement audit- unsupported balances (USD 1.8 billion) - Global]]", "[[Line Item - USAID liabilities and contingent losses, FY 2026 (USD 21.9 million) - Global]]", "[[Line Item - FY 2026 financial statements (tables) (Net cost of operations USD 7,513,473 thousand) - Global]]"]
 compiled: "2026-11-29"
 ---
 

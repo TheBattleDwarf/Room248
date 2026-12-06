@@ -7,8 +7,8 @@ subject_count: 0
 mention_count: 4
 mentioned_in: ["[[Authoritarianism Reading List (Dec 2022)]]", "[[Draft - USAID-Meta Engagement Reset (Categories of Asks)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Justification Language - OTI Information Integrity and Resilience Funding Request]]"]
 tags: ["country", "sub-saharan-africa"]
-line_items: ["[[Line Item - Benin economy (GDP per capita USD 1,428.40) - Benin]]"]
 added: "2026-12-04"
+line_items: ["[[Line Item - Benin economy (GDP per capita USD 1,428.40) - Benin]]"]
 compiled: "2026-12-04"
 ---
 

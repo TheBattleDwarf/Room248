@@ -12,8 +12,8 @@ source_file: "agency-information-integrity-efforts-a434785e6ed2.pdf"
 pages: 18
 text_extraction: "PDF text layer"
 tags: ["document", "presentation"]
-line_items: ["[[Line Item - IIR OKR- communications training OE (additional USD 1.5M of OE) - Global]]", "[[Line Item - IIR OKR- crisis communications funding mechanism (USD 20 Million ceiling) - Global]]", "[[Line Item - IIR OKR- resourcing request of $2 million over two years (USD 2 Million) - Global]]"]
 countries_mentioned: ["[[Ethiopia]]", "[[France]]", "[[Germany]]", "[[Moldova]]", "[[Nepal]]", "[[Serbia]]", "[[Solomon Islands]]", "[[United Kingdom]]", "[[Uzbekistan]]"]
+line_items: ["[[Line Item - IIR OKR- communications training OE (additional USD 1.5M of OE) - Global]]", "[[Line Item - IIR OKR- crisis communications funding mechanism (USD 20 Million ceiling) - Global]]", "[[Line Item - IIR OKR- resourcing request of $2 million over two years (USD 2 Million) - Global]]"]
 compiled: "2026-11-27"
 states: ["[[Washington, D.C.]]"]
 ---

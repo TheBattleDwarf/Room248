@@ -18,8 +18,8 @@ source_file: "_Sources/OIG Reports/Investigative Summary 17-0186_0.pdf"
 pages: 1
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/inv-17-0186"]
-line_items: ["[[Line Item - USAID project in Africa under investigation (17-0186) (USD 4.7M) - Africa]]"]
 countries_mentioned: ["[[United States]]"]
+line_items: ["[[Line Item - USAID project in Africa under investigation (17-0186) (USD 4.7M) - Africa]]"]
 compiled: "2026-11-29"
 ---
 

@@ -7,8 +7,8 @@ subject_count: 0
 mention_count: 8
 mentioned_in: ["[[IRC Four Streams of Work (Talking Points on Countering Foreign Information Manipulation)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Trip Report - Counselor White to Brussels and the Middle East (May 2023)]]", "[[Referral Memo - Currency Exchange Arbitrage in Complex Emergencies, Sep 2023]]", "[[FMI Engagement Content for A-AID - Foreign Malign Influence Targeting USAID]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]]", "[[8-294-26-003-P - West Bank and Gaza Partner Vetting]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
 tags: ["country", "middle-east-north-africa"]
-line_items: ["[[Line Item - Currency exchange arbitrage gains (USD 461,340) - Yemen and Lebanon]]"]
 added: "2026-12-04"
+line_items: ["[[Line Item - Currency exchange arbitrage gains (USD 461,340) - Yemen and Lebanon]]"]
 compiled: "2026-12-04"
 ---
 

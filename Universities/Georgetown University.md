@@ -10,6 +10,7 @@ documents: ["[[Email - FB-USAID COVID Response Discussion (India)]]"]
 mind_maps: ["[[Solar Winds]]"]
 tags: ["university"]
 reports: ["[[SILVER LAKE Outline (Solar Winds Map Export)]]"]
+usaid_notes: ["[[Web - Rajiv J. Shah (Federal Reserve Bank of New York profile)]]", "[[Web - Rajiv J. Shah (American Academy of Arts and Sciences profile)]]", "[[Web - Rajiv Shah (National Geographic Society trustee profile)]]"]
 compiled: "2026-11-27"
 ---
 
@@ -19,8 +20,8 @@ compiled: "2026-11-27"
 
 | Field | Value |
 |---|---|
-| Country | [[United States|🟢 United States]] |
-| State | [[Washington, D.C.|🗽 Washington, D.C.]] |
+| Country | [[United States\|🟢 United States]] |
+| State | [[Washington, D.C.\|🗽 Washington, D.C.]] |
 | Documents | 1 |
 | Mind maps | 1 |
 | Reports | 1 |
@@ -38,3 +39,10 @@ Each entry shows the first matching passage. 📚 marks a citation of the univer
 ## Reports
 
 - Dec 2020 · [[SILVER LAKE Outline (Solar Winds Map Export)|📑 SILVER LAKE Outline (Solar Winds Map Export)]] — 2 mentions; p. 4: *…Kinney holds a Bachelor of Arts degree from Iona College. Ms. Kinney has also received honorary degrees from Georgetown University, Fordham University and Rosemont College. \https://investors.solarwinds.com/corporate-governance/board-of-di…*
+
+## USAID group
+Notes in the 🏛️ USAID group that concern Georgetown University.
+
+- [[Web - Rajiv J. Shah (Federal Reserve Bank of New York profile)|🏛️ Web - Rajiv J. Shah (Federal Reserve Bank of New York profile)]] — *Web page (saved .mhtml)*
+- [[Web - Rajiv J. Shah (American Academy of Arts and Sciences profile)|🏛️ Web - Rajiv J. Shah (American Academy of Arts and Sciences profile)]] — *Web page (saved .mhtml)*
+- [[Web - Rajiv Shah (National Geographic Society trustee profile)|🏛️ Web - Rajiv Shah (National Geographic Society trustee profile)]] — *Web page (saved .mhtml)*

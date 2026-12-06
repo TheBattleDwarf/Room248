@@ -7,8 +7,8 @@ subject_count: 0
 mention_count: 5
 mentioned_in: ["[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Jan-Mar 2026]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]]", "[[Lead IG Report - Operation Enduring Sentinel (Afghanistan), Apr-Jun 2026]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
 tags: ["country", "middle-east-north-africa"]
-line_items: ["[[Line Item - Afghan relocation wind-down funds and repatriation payments (USD 490 million - USD 462 million) - Afghanistan and Qatar]]"]
 added: "2026-12-04"
+line_items: ["[[Line Item - Afghan relocation wind-down funds and repatriation payments (USD 490 million - USD 462 million) - Afghanistan and Qatar]]"]
 compiled: "2026-12-04"
 ---
 

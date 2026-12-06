@@ -14,8 +14,8 @@ pages: 3
 text_extraction: "PDF text layer"
 tags: ["document", "policy-draft", "batch-2"]
 batch: 2
-line_items: ["[[Line Item - IIR monitoring capability costs (draft results framework) (USD 250k) - Global]]"]
 countries_mentioned: ["[[France]]", "[[Germany]]", "[[United Kingdom]]", "[[United States]]"]
+line_items: ["[[Line Item - IIR monitoring capability costs (draft results framework) (USD 250k) - Global]]"]
 compiled: "2026-12-03"
 ---
 

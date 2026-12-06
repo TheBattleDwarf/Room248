@@ -19,7 +19,7 @@ block that starts with "## <subject>" and has "key: value" lines:
     src:     <source note name> :: <text to find in it>   (the first and main source)
     also:    <source note name> :: <text to find in it>   (repeatable; other places the same item is mentioned)
 
-Source notes are looked up in Documents, OIG Reports, Maps and Reports. The quote shown for each source is the
+Source notes are looked up in Documents, OIG Reports, Maps, Reports and USAID. The quote shown for each source is the
 sentence (or nearby text) around the "text to find"; the script stops with an error if that text is missing, so
 every link is checked against the source.
 
@@ -42,11 +42,11 @@ INDEX = "Line Items Index"
 COMPILED = "2026-12-04"
 COLOR = "#ec4899"
 E = "💲"
-SOURCE_FOLDERS = ["Documents", "OIG Reports", "Maps", "Reports"]
+SOURCE_FOLDERS = ["Documents", "OIG Reports", "Maps", "Reports", "USAID"]
 ENTITY_FOLDERS = ["People", "Organizations", "Countries", "Topics", "Media", "States", "Social Media", "Financial Institutions", "Universities"]
 EMOJI = {"Documents": "🟠", "People": "🔴", "Organizations": "🔵", "Countries": "🟢", "Topics": "🟣", "Maps": "⚪",
          "Universities": "🎓", "Reports": "📑", "OIG Reports": "🔍", "Media": "📰", "States": "🗽",
-         "Financial Institutions": "🏦", "Social Media": "📱", FOLDER: E}
+         "Financial Institutions": "🏦", "Social Media": "📱", "USAID": "🏛️", FOLDER: E}
 KINDS = ["USAID program or award", "USAID budget, request or allocation", "USAID communications campaign",
          "Tech platform or private-sector funding", "U.S. government appropriation", "Other government or donor funding",
          "Oversight finding", "Fraud, settlement or recovery", "Table of figures", "Cost or price reference",
@@ -394,7 +394,7 @@ def readme_section(items, n_src, n_ent):
 - Each note's title gives the subject, the amount (with the currency written as a code, e.g. `USD 15 million`, because Obsidian reads `$...$` as math) and the place. The note gives the amount as written, its **status** (planned, requested, allocated, awarded, obligated, spent, estimated, reported, questioned, claimed and so on), its **kind**, who and where it concerns, the period, a short description, the source passage quoted, and "Also mentioned in" quotes from the other notes that give the same item.
 - Kinds:
 {kinds}
-- Scope: every currency amount (\\$, €, £, ¥, ₹, ₽, ₩, ₣/CHF, ₿, and USD/EUR/GBP written out) in the text of Documents, OIG Reports, Maps and Reports was read in context and catalogued. Amounts that the Media, Social Media, States and Financial Institutions notes quote from those sources are covered by the source's line item. Two OCR artifacts that only look like amounts ("\\$38 AM", "US£ 6l") are left out.
+- Scope: every currency amount (\\$, €, £, ¥, ₹, ₽, ₩, ₣/CHF, ₿, and USD/EUR/GBP written out) in the text of Documents, OIG Reports, Maps, Reports and the USAID group sources was read in context and catalogued. Amounts that the Media, Social Media, States and Financial Institutions notes quote from those sources are covered by the source's line item. Two OCR artifacts that only look like amounts ("\\$38 AM", "US£ 6l") are left out.
 - One line item per item, not per mention: where several documents give the same program or budget, they are listed under "Also mentioned in". Repeated amounts that are different items (two separate \\$6 million programs, say) get separate line items. Where sources disagree on a figure (a program given as \\$6.5 million in one memo and \\$7.5 million in another), both are quoted.
 - Large tables (financial statements, asset inventories, award lists by country) are catalogued as one "Table of figures" line item each, because text extraction lost most of their row and column labels. Use the original PDF for those.
 - Statuses and descriptions were written by Claude from the source passages and can contain mistakes; check the quoted passage and the original before relying on one.

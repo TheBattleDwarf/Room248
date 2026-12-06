@@ -12,8 +12,8 @@ source_file: "harmful-speech-monitoring-and-tracking-methodology-pilot-802c5191d
 pages: 26
 text_extraction: "PDF text layer"
 tags: ["document", "report"]
-line_items: ["[[Line Item - Social listening tool prices (USD 9,000–USD 9,600-year) - Global]]"]
 countries_mentioned: ["[[Greece]]", "[[India]]", "[[Kenya]]", "[[United States]]"]
+line_items: ["[[Line Item - Social listening tool prices (USD 9,000–USD 9,600-year) - Global]]"]
 compiled: "2026-11-27"
 universities: ["[[University of Oxford]]", "[[University of Sussex]]", "[[Yale University]]"]
 states: ["[[Washington, D.C.]]"]

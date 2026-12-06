@@ -14,8 +14,8 @@ pages: 11
 text_extraction: "PDF text layer"
 tags: ["document", "concept-note", "batch-2"]
 batch: 2
-line_items: ["[[Line Item - Mission communications BPA ceiling (USD 249K) - Candidate Missions]]", "[[Line Item - Mission digital ads through a media partner (roughly USD 5.5K monthly) - Iraq]]"]
 countries_mentioned: ["[[Armenia]]", "[[Bosnia and Herzegovina]]", "[[Fiji]]", "[[Georgia]]", "[[Guatemala]]", "[[Honduras]]", "[[Iran]]", "[[Iraq]]", "[[Kazakhstan]]", "[[Kosovo]]", "[[Kyrgyzstan]]", "[[Malawi]]", "[[Moldova]]", "[[Papua New Guinea]]", "[[Peru]]", "[[Russia]]", "[[Solomon Islands]]", "[[South Africa]]", "[[Syria]]", "[[Taiwan]]", "[[Ukraine]]", "[[United States]]", "[[Uzbekistan]]", "[[Zambia]]"]
+line_items: ["[[Line Item - Mission communications BPA ceiling (USD 249K) - Candidate Missions]]", "[[Line Item - Mission digital ads through a media partner (roughly USD 5.5K monthly) - Iraq]]"]
 compiled: "2026-12-03"
 social_media: ["[[Social Media Use Index]]"]
 ---

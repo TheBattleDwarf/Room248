@@ -12,8 +12,8 @@ source_file: "digital-threats-to-civic-space-a43c141b80b2.pdf"
 pages: 17
 text_extraction: "OCR"
 tags: ["document", "presentation"]
-line_items: ["[[Line Item - Keyboard army pay and troll farm budget (USD 10 per day) - Philippines and Russia]]"]
 countries_mentioned: ["[[Angola]]", "[[Australia]]", "[[Azerbaijan]]", "[[Bahrain]]", "[[Bangladesh]]", "[[Belarus]]", "[[Brazil]]", "[[Cambodia]]", "[[Colombia]]", "[[Cuba]]", "[[Ecuador]]", "[[Egypt]]", "[[Ethiopia]]", "[[France]]", "[[Georgia]]", "[[Germany]]", "[[Hungary]]", "[[India]]", "[[Indonesia]]", "[[Iran]]", "[[Mexico]]", "[[Philippines]]", "[[Turkey]]"]
+line_items: ["[[Line Item - Keyboard army pay and troll farm budget (USD 10 per day) - Philippines and Russia]]"]
 compiled: "2026-11-27"
 universities: ["[[University of Oxford]]"]
 social_media: ["[[Twitter]]", "[[Internet Research Agency]]", "[[Social Media Use Index]]"]

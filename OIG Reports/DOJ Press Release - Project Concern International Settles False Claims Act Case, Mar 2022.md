@@ -18,8 +18,8 @@ source_file: "_Sources/OIG Reports/DOJ Press Release Project Concern Internation
 pages: 2
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/doj-pci-settlement"]
-line_items: ["[[Line Item - Project Concern International False Claims Act settlement (USD 537,500) - United States]]"]
 countries_mentioned: ["[[United States]]"]
+line_items: ["[[Line Item - Project Concern International False Claims Act settlement (USD 537,500) - United States]]"]
 compiled: "2026-11-29"
 ---
 

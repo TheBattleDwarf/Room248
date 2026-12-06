@@ -17,8 +17,8 @@ source_file: "Reports/Cyber Espionage Through Botnets.pdf"
 pages: 21
 text_extraction: "PDF text layer"
 tags: ["reports", "reports/botnets"]
-line_items: ["[[Line Item - Cybercrime service prices (USD 0.50–USD 2.000) - Global]]"]
 countries_mentioned: ["[[China]]", "[[Czech Republic]]", "[[Hungary]]", "[[Poland]]"]
+line_items: ["[[Line Item - Cybercrime service prices (USD 0.50–USD 2.000) - Global]]"]
 compiled: "2026-11-28"
 states: ["[[Illinois]]", "[[Maryland]]", "[[Washington, D.C.]]"]
 ---

@@ -18,8 +18,8 @@ source_file: "_Sources/OIG Reports/Final Audit Report - West Bank and Gaza Partn
 pages: 19
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/wbg-vetting"]
-line_items: ["[[Line Item - West Bank and Gaza humanitarian awards (USD 650 million) - West Bank and Gaza]]", "[[Line Item - Partner vetting exemption thresholds (USD 1,000) - West Bank and Gaza]]"]
 countries_mentioned: ["[[Afghanistan]]", "[[Germany]]", "[[Iraq]]", "[[Israel]]", "[[Jordan]]", "[[Lebanon]]", "[[Pakistan]]", "[[Syria]]", "[[United States]]", "[[Yemen]]"]
+line_items: ["[[Line Item - West Bank and Gaza humanitarian awards (USD 650 million) - West Bank and Gaza]]", "[[Line Item - Partner vetting exemption thresholds (USD 1,000) - West Bank and Gaza]]"]
 compiled: "2026-11-29"
 ---
 

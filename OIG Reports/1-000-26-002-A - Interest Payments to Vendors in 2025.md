@@ -18,8 +18,8 @@ source_file: "_Sources/OIG Reports/USAID OIG Management Advisory - USAID's Inter
 pages: 3
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/interest-payments"]
-line_items: ["[[Line Item - Late-payment interest paid to vendors, 2025 (more than USD 8.9 million) - Global]]"]
 countries_mentioned: ["[[El Salvador]]", "[[United States]]"]
+line_items: ["[[Line Item - Late-payment interest paid to vendors, 2025 (more than USD 8.9 million) - Global]]"]
 compiled: "2026-11-29"
 ---
 

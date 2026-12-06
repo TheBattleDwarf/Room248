@@ -14,8 +14,8 @@ pages: 7
 text_extraction: "PDF text layer"
 tags: ["document", "report", "batch-2"]
 batch: 2
-line_items: ["[[Line Item - USAID investment in Serbia since 2001 (USD 935 million) - Serbia]]", "[[Line Item - USAID support to Kosovo over 25 years (more than USD 1 billion) - Kosovo]]", "[[Line Item - USAID-Kosovo annual budget (approximately USD 30 million) - Kosovo]]", "[[Line Item - Serbia -Connected- campaign (USD 80,000) - Serbia]]"]
 countries_mentioned: ["[[United States]]"]
+line_items: ["[[Line Item - USAID investment in Serbia since 2001 (USD 935 million) - Serbia]]", "[[Line Item - USAID support to Kosovo over 25 years (more than USD 1 billion) - Kosovo]]", "[[Line Item - USAID-Kosovo annual budget (approximately USD 30 million) - Kosovo]]", "[[Line Item - Serbia -Connected- campaign (USD 80,000) - Serbia]]"]
 compiled: "2026-12-03"
 media: ["[[International Press Institute]]", "[[RT]]"]
 social_media: ["[[Facebook]]", "[[Instagram]]", "[[Telegram]]", "[[Social Media Use Index]]"]

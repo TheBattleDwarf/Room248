@@ -14,8 +14,8 @@ pages: 4
 text_extraction: "PDF text layer"
 tags: ["document", "policy-draft", "batch-2"]
 batch: 2
-line_items: ["[[Line Item - Transform Digital Spaces (TFGBV) (USD 6 million) - Global]]", "[[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global]]"]
 countries_mentioned: ["[[Georgia]]", "[[Guatemala]]", "[[Kenya]]", "[[Kosovo]]", "[[United States]]"]
+line_items: ["[[Line Item - Transform Digital Spaces (TFGBV) (USD 6 million) - Global]]", "[[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global]]"]
 compiled: "2026-12-03"
 social_media: ["[[Social Media Use Index]]"]
 ---

@@ -14,8 +14,8 @@ pages: 3
 text_extraction: "PDF text layer"
 tags: ["document", "meeting-notes", "batch-2"]
 batch: 2
-line_items: ["[[Line Item - Teams able to run Kenya-style campaigns (USD 200k) - Global]]"]
 countries_mentioned: ["[[Germany]]", "[[Kenya]]", "[[Mali]]", "[[Philippines]]", "[[Syria]]", "[[United States]]"]
+line_items: ["[[Line Item - Teams able to run Kenya-style campaigns (USD 200k) - Global]]"]
 compiled: "2026-12-03"
 ---
 

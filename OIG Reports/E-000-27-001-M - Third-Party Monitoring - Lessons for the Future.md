@@ -17,8 +17,8 @@ source_file: "_Sources/OIG Reports/E-000-27-001-M.pdf"
 pages: 4
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/third-party-monitoring"]
-line_items: ["[[Line Item - Third-party monitoring of State's FY 2026 aid (USD 9.4 billion) - Global]]", "[[Line Item - Ukraine energy equipment (USD 695 million) - Ukraine]]", "[[Line Item - Unused equipment in Pakistan (USD 11.4 million) - Pakistan]]", "[[Line Item - Aid diverted to an al-Qaeda affiliate (over USD 9 million) - Syria]]"]
 countries_mentioned: ["[[Chad]]", "[[Somalia]]", "[[Syria]]", "[[United States]]"]
+line_items: ["[[Line Item - Third-party monitoring of State's FY 2026 aid (USD 9.4 billion) - Global]]", "[[Line Item - Ukraine energy equipment (USD 695 million) - Ukraine]]", "[[Line Item - Unused equipment in Pakistan (USD 11.4 million) - Pakistan]]", "[[Line Item - Aid diverted to an al-Qaeda affiliate (over USD 9 million) - Syria]]"]
 compiled: "2026-11-29"
 ---
 

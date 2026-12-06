@@ -6,6 +6,7 @@ document_count: 1
 first_seen: "2022-03"
 last_seen: "2022-03"
 tags: ["organization", "other"]
+usaid_notes: ["[[Web - Rajiv J. Shah (American Academy of Arts and Sciences profile)]]"]
 compiled: "2026-11-27"
 ---
 
@@ -47,3 +48,8 @@ compiled: "2026-11-27"
 - [[Platform Engagement|🟣 Platform Engagement]] (1)
 - [[Independent Media|🟣 Independent Media]] (1)
 - [[Summit for Democracy|🟣 Summit for Democracy]] (1)
+
+## USAID group
+Notes in the 🏛️ USAID group that concern International Rescue Committee.
+
+- [[Web - Rajiv J. Shah (American Academy of Arts and Sciences profile)|🏛️ Web - Rajiv J. Shah (American Academy of Arts and Sciences profile)]] — *Web page (saved .mhtml)*

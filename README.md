@@ -16,14 +16,27 @@ compiled: "2026-11-27"
 - `Organizations/`: companies, USAID offices, US government bodies, NGOs and implementers.
 - `Countries/`: every country named anywhere in the collection, grouped by region on [[Home]]. Each note splits its sources into "Subject of" and "Mentioned in" (see Countries group below).
 - `Topics/`: thematic notes with chronological document lists.
+- `USAID/`: the agency itself: hub note, administrators, and sources on its history (see USAID group below).
 - [[Timeline]]: every document in date order.
 
 ## Color key
-- 🟠 Documents · 🔴 People · 🔵 Organizations · 🟢 Countries · 🟣 Topics · ⚪ Maps · 🎓 Universities · 📑 Reports · 🔍 OIG reports · 💲 Line items · 📰 Media · 🗽 U.S. states · 🏦 Financial institutions · 📱 Social media
+- 🟠 Documents · 🔴 People · 🔵 Organizations · 🟢 Countries · 🟣 Topics · ⚪ Maps · 🎓 Universities · 📑 Reports · 🔍 OIG reports · 💲 Line items · 🏛️ USAID · 📰 Media · 🗽 U.S. states · 🏦 Financial institutions · 📱 Social media
 - The `type-colors` CSS snippet (enabled in `.obsidian/appearance.json`) colors headings and file-explorer entries. Graph color groups are set by folder.
 
+## USAID group
+- `USAID/` holds 🏛️ notes (amber, `#b45309`) about the agency itself, added on 5 Dec 2026. The group's graph path is `path:USAID`.
+    - [[USAID]]: hub note with the agency's status, timeline, mission, structure, money and oversight, and links to every USAID unit note.
+    - [[Administrators of USAID]]: all 19 confirmed and 9 acting administrators (1961–2026), the deputies and the inspectors general the sources name.
+    - Six source notes: [[USAID - A Meta History (Dec 2026)]] (`_Sources/PDFs/USAID A Meta History.pdf`, compiled 5 Dec 2026) and five saved web pages on Rajiv Shah, Administrator 2010–15, in `_Sources/External Sources/` (Rockefeller Foundation, Federal Reserve Bank of New York, American Academy of Arts and Sciences and National Geographic Society profiles, and a 2015 NIH Fogarty Q&A).
+- The Meta History marks facts taken from general knowledge as "(background)"; the hub keeps those marks. Its PDF text layer puts the administrators' tenures one row below their names, so the extracted text on its note re-aligns the table.
+- 55 new notes for people, organizations, universities, media and financial institutions the sources name: every administrator and acting administrator without a note, the 2025 deputies, the inspectors general, Rajiv Shah (with a sourced biography table), the USAID Office of Inspector General, the Bureau for Humanitarian Assistance, the U.S. Global Development Lab, GAO, CRS, DOGE, USDA, the Fogarty International Center, the Rockefeller Foundation, the National Geographic Society, the American Academy of Arts and Sciences, the Trilateral Commission, the University of Michigan, Texas A&M, Devex, UPI and Latitude Capital. They have an `added` property.
+- Each new note lists the USAID-group notes that tie it ("USAID group") and every document, OIG report, report and mind map whose text names it ("Mentioned in"), with the first mention quoted, under the same presence-of-name rule as Countries. For example, Eric Ueland's note lists the OIG reports addressed to him. Matches were checked by hand; Paul Martin-Rozumiłowicz doesn't count for Paul Martin.
+- 28 existing notes that a USAID source ties (State Department, US Congress, Samantha Power, Isobel Coleman, the Federal Reserve Bank of New York, Georgetown and others) have a `usaid_notes` property and a "USAID group" section.
+- The source notes count as sources for Countries and Line items: countries they name get "Mentioned in" entries, and their dollar figures are line items.
+- `_Sources/Scripts/add_usaid.py` builds all of this from the cleaned text in `_Sources/Scripts/usaid/` and is safe to re-run. Run it after the other `add_*.py` scripts and before add_countries.py and add_line_items.py. `--report` prints every mention of the new entities for checking.
+
 ## Countries group
-- Criterion: presence of the name. On 4 Dec 2026 the text of every Documents, OIG Reports, Reports and Maps note (524 notes: summaries, findings, extracted text and map outlines, not the generated link sections) was searched for every country's name and common aliases (Myanmar for Burma, Czechia for the Czech Republic, Türkiye for Turkey, U.S. for the United States, Britain and UK for the United Kingdom, and so on). 80 countries that were named but had no note got one (they have an `added` property), for 173 in all.
+- Criterion: presence of the name. On 4 Dec 2026 the text of every Documents, OIG Reports, Reports and Maps note (530 notes: summaries, findings, extracted text and map outlines, not the generated link sections) was searched for every country's name and common aliases (Myanmar for Burma, Czechia for the Czech Republic, Türkiye for Turkey, U.S. for the United States, Britain and UK for the United Kingdom, and so on). 80 countries that were named but had no note got one (they have an `added` property), for 173 in all.
 - Each country note has two sections:
     - **Subject of**: notes that are about the country. These are the notes tagged with it when they were compiled (`countries` on documents, OIG reports and reports; `tied_notes` on mind maps) and the notes whose title names it (this catches notes about countries that had no note to tag at the time, such as the OIG audits of West Bank and Gaza). They replace the old Documents, Mind maps, Reports and OIG reports sections on country notes.
     - **Mentioned in**: notes that name the country in their text but aren't tagged with it. Each entry gives the number of mentions and quotes the first one, with the name in bold.
@@ -79,26 +92,26 @@ compiled: "2026-11-27"
 - `_Sources/Scripts/add_oig.py` builds all of this and is safe to re-run. It also updates Home, this section, the color key, the CSS snippet and the graph color group. Run it after the other `add_*.py` scripts, because some of them rewrite the notes it adds sections to.
 
 ## Line items group
-- `Line Items/` holds 318 💲 line item notes (pink, `#ec4899`) and the [[Line Items Index]], added on 4 Dec 2026. A line item flags a passage that discusses money and says what that money is. It is a research aid for moving through the collection, not a financial record: amounts are copied as written, never converted or added up.
+- `Line Items/` holds 327 💲 line item notes (pink, `#ec4899`) and the [[Line Items Index]], added on 4 Dec 2026. A line item flags a passage that discusses money and says what that money is. It is a research aid for moving through the collection, not a financial record: amounts are copied as written, never converted or added up.
 - Each note's title gives the subject, the amount (with the currency written as a code, e.g. `USD 15 million`, because Obsidian reads `$...$` as math) and the place. The note gives the amount as written, its **status** (planned, requested, allocated, awarded, obligated, spent, estimated, reported, questioned, claimed and so on), its **kind**, who and where it concerns, the period, a short description, the source passage quoted, and "Also mentioned in" quotes from the other notes that give the same item.
 - Kinds:
     - USAID program or award (70): USAID activities, awards and initiatives, with their award or estimated value.
-    - USAID budget, request or allocation (34): Money USAID planned, requested, allocated or had available, including internal funding asks.
+    - USAID budget, request or allocation (36): Money USAID planned, requested, allocated or had available, including internal funding asks.
     - USAID communications campaign (13): Spending on USAID's own reputation and strategic communications campaigns (mostly Information Resilience Council work).
     - Tech platform or private-sector funding (13): Money from or through tech platforms and other companies: ad credits, grants, co-funding.
-    - U.S. government appropriation (49): Appropriations, budgets and program values of the U.S. Government as a whole, or of agencies other than USAID.
+    - U.S. government appropriation (53): Appropriations, budgets and program values of the U.S. Government as a whole, or of agencies other than USAID.
     - Other government or donor funding (9): Money from foreign governments, the EU, multilateral funds and other donors.
-    - Oversight finding (37): Amounts in OIG audit, evaluation and advisory findings: assets, questioned costs, unsupported balances, payments.
+    - Oversight finding (38): Amounts in OIG audit, evaluation and advisory findings: assets, questioned costs, unsupported balances, payments.
     - Fraud, settlement or recovery (19): Fraud losses, diversions, settlements, recoveries, suspensions and rewards.
     - Table of figures (12): A table of figures in one source, catalogued as a whole. Text extraction often lost the table's labels; check the original.
     - Cost or price reference (7): Prices, fees and regulatory dollar thresholds.
-    - Context figure (36): Figures that are not spending by USAID or the U.S. Government: economic data, research estimates, foreign-government spending.
+    - Context figure (38): Figures that are not spending by USAID or the U.S. Government: economic data, research estimates, foreign-government spending.
     - Claim in mind map or report (19): Figures in the mind maps and threat reports. These are the authors' claims or copied material; check them independently.
-- Scope: every currency amount (\$, €, £, ¥, ₹, ₽, ₩, ₣/CHF, ₿, and USD/EUR/GBP written out) in the text of Documents, OIG Reports, Maps and Reports was read in context and catalogued. Amounts that the Media, Social Media, States and Financial Institutions notes quote from those sources are covered by the source's line item. Two OCR artifacts that only look like amounts ("\$38 AM", "US£ 6l") are left out.
+- Scope: every currency amount (\$, €, £, ¥, ₹, ₽, ₩, ₣/CHF, ₿, and USD/EUR/GBP written out) in the text of Documents, OIG Reports, Maps, Reports and the USAID group sources was read in context and catalogued. Amounts that the Media, Social Media, States and Financial Institutions notes quote from those sources are covered by the source's line item. Two OCR artifacts that only look like amounts ("\$38 AM", "US£ 6l") are left out.
 - One line item per item, not per mention: where several documents give the same program or budget, they are listed under "Also mentioned in". Repeated amounts that are different items (two separate \$6 million programs, say) get separate line items. Where sources disagree on a figure (a program given as \$6.5 million in one memo and \$7.5 million in another), both are quoted.
 - Large tables (financial statements, asset inventories, award lists by country) are catalogued as one "Table of figures" line item each, because text extraction lost most of their row and column labels. Use the original PDF for those.
 - Statuses and descriptions were written by Claude from the source passages and can contain mistakes; check the quoted passage and the original before relying on one.
-- 139 source notes and 218 people, organization, country, topic, media, platform and institution notes have a `line_items` property and a "Line items" section. On source notes the section sits above the original document.
+- 142 source notes and 221 people, organization, country, topic, media, platform and institution notes have a `line_items` property and a "Line items" section. On source notes the section sits above the original document.
 - `_Sources/Scripts/add_line_items.py` builds all of this from the catalogue in `_Sources/Scripts/line_items/*.txt` and is safe to re-run. It checks that every quoted passage is still in its source. Run it after the other `add_*.py` scripts, which rewrite notes it adds sections to.
 
 ## Media group

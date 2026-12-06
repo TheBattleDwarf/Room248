@@ -7,6 +7,7 @@ document_count: 56
 first_seen: "2021-02"
 last_seen: "2024-11-22"
 tags: ["person", "usaid"]
+usaid_notes: ["[[USAID]]", "[[Administrators of USAID]]", "[[USAID - A Meta History (Dec 2026)]]"]
 line_items: ["[[Line Item - U.S. democracy directive and DRG funding (FY 2020) (USD 2.4 billion directive) - Global]]", "[[Line Item - Ethics cost of a YouTube dinner for the Administrator (USD 220 per person) - United States]]"]
 compiled: "2026-11-27"
 ---
@@ -117,6 +118,13 @@ compiled: "2026-11-27"
 - [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]] (6)
 - [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]] (5)
 - [[Summit for Democracy|🟣 Summit for Democracy]] (4)
+
+## USAID group
+Notes in the 🏛️ USAID group that concern Samantha Power.
+
+- [[USAID|🏛️ USAID]] — *Hub note*
+- [[Administrators of USAID|🏛️ Administrators of USAID]] — *Administrators, deputies and inspectors general*
+- [[USAID - A Meta History (Dec 2026)|🏛️ USAID - A Meta History (Dec 2026)]] — *Compiled history (PDF)*
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

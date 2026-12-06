@@ -6,6 +6,7 @@ document_count: 24
 first_seen: "2021-06-07"
 last_seen: "2024-11-22"
 tags: ["organization", "usaid-unit"]
+usaid_notes: ["[[USAID - A Meta History (Dec 2026)]]"]
 line_items: ["[[Line Item - IRC strategic communications campaigns, front-office total (USD 299,000) - Kenya, Serbia, Nepal and Solomon Islands]]"]
 compiled: "2026-11-27"
 ---
@@ -98,6 +99,11 @@ compiled: "2026-11-27"
 - [[Influencer & Creator Campaigns|🟣 Influencer & Creator Campaigns]] (2)
 - [[Hate Speech & Harmful Speech|🟣 Hate Speech & Harmful Speech]] (2)
 - [[Legal Guidance & Content Restrictions|🟣 Legal Guidance & Content Restrictions]] (2)
+
+## USAID group
+Notes in the 🏛️ USAID group that concern USAID Office of the Administrator.
+
+- [[USAID - A Meta History (Dec 2026)|🏛️ USAID - A Meta History (Dec 2026)]] — *Compiled history (PDF)*
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

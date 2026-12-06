@@ -7,8 +7,8 @@ subject_count: 0
 mention_count: 5
 mentioned_in: ["[[Disinformation Activity Data Sheet (Agency Inventory)]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]", "[[Authoritarianism Reading List (Dec 2022)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]"]
 tags: ["country", "europe-eurasia"]
-line_items: ["[[Line Item - Montenegro Belt and Road highway (USD 1 billion) - Montenegro]]"]
 added: "2026-12-04"
+line_items: ["[[Line Item - Montenegro Belt and Road highway (USD 1 billion) - Montenegro]]"]
 compiled: "2026-12-04"
 ---
 

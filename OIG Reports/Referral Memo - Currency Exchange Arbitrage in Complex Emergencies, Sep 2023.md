@@ -18,8 +18,8 @@ source_file: "_Sources/OIG Reports/Situation Alert - Currency Exchange Transacti
 pages: 4
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/alert-currency-arbitrage"]
-line_items: ["[[Line Item - Currency exchange arbitrage gains (USD 461,340) - Yemen and Lebanon]]"]
 countries_mentioned: ["[[Afghanistan]]", "[[Central African Republic]]", "[[Chad]]", "[[Democratic Republic of the Congo]]", "[[Ethiopia]]", "[[Iraq]]", "[[Lebanon]]", "[[Mali]]", "[[Pakistan]]", "[[Philippines]]", "[[South Sudan]]", "[[Sudan]]", "[[Syria]]", "[[Ukraine]]", "[[United States]]", "[[Yemen]]"]
+line_items: ["[[Line Item - Currency exchange arbitrage gains (USD 461,340) - Yemen and Lebanon]]"]
 compiled: "2026-11-29"
 ---
 

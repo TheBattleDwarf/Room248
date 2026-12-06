@@ -9,8 +9,8 @@ levels: 6
 nodes_with_notes: 24
 tied_notes: ["[[Google]]"]
 tags: ["map", "map/appen"]
-line_items: ["[[Line Item - Appen acquisition of Leapforce (U.S. USD 80M) - Australia]]"]
 countries_mentioned: ["[[Australia]]", "[[Canada]]", "[[China]]", "[[New Zealand]]", "[[Russia]]", "[[United Kingdom]]", "[[United States]]"]
+line_items: ["[[Line Item - Appen acquisition of Leapforce (U.S. USD 80M) - Australia]]"]
 compiled: "2026-11-27"
 universities: ["[[Columbia University]]", "[[London School of Economics]]", "[[Macquarie University]]", "[[University of Cambridge]]", "[[University of New South Wales]]", "[[University of Sydney]]"]
 states: ["[[California]]", "[[Connecticut]]", "[[Michigan]]", "[[Texas]]", "[[Washington (state)]]"]

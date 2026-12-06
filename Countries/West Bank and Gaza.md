@@ -4,17 +4,17 @@ type: "country"
 region: "Middle East & North Africa"
 document_count: 0
 subject_count: 4
-mention_count: 9
-mentioned_in: ["[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[DOJ Press Release - Former Souktel CEO Settles False Claims Act Case, Sep 2022]]", "[[Session Design - Democracy and Anticorruption- Backsliding and Opportunities (MD Conference)]]", "[[Possible Q&A - Kenya Ad Pilot and Strategic Comms IRC Presentation (Feb 2023)]]", "[[Email - Re- A-AID Feedback on IRC Comms Campaign Info Memo No. 2 (Oct 2023)]]", "[[Briefer - Administrator Power at IRC Senior-Level Meeting and IIR Guidance Launch (Jul 2024)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]]", "[[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
+mention_count: 10
+mentioned_in: ["[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[DOJ Press Release - Former Souktel CEO Settles False Claims Act Case, Sep 2022]]", "[[Session Design - Democracy and Anticorruption- Backsliding and Opportunities (MD Conference)]]", "[[Possible Q&A - Kenya Ad Pilot and Strategic Comms IRC Presentation (Feb 2023)]]", "[[Email - Re- A-AID Feedback on IRC Comms Campaign Info Memo No. 2 (Oct 2023)]]", "[[Briefer - Administrator Power at IRC Senior-Level Meeting and IIR Guidance Launch (Jul 2024)]]", "[[Lead IG Report - Operation Inherent Resolve (Iraq and Syria), Jan-Mar 2026]]", "[[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]", "[[USAID - A Meta History (Dec 2026)]]"]
 tags: ["country", "middle-east-north-africa"]
-line_items: ["[[Line Item - U.S. humanitarian aid announced for Gaza and the West Bank (USD 100 million) - West Bank and Gaza]]", "[[Line Item - West Bank and Gaza humanitarian awards (USD 650 million) - West Bank and Gaza]]", "[[Line Item - West Bank and Gaza multipurpose cash assistance (about USD 36 million) - West Bank and Gaza]]", "[[Line Item - False Claims Act settlements over support to designated groups (over USD 2 million) - Multiple countries]]", "[[Line Item - Active former USAID awards by country (table) (USD 785,779,425) - Multiple countries]]", "[[Line Item - Questioned costs by region and country (USD 26.1 million) - Multiple countries]]", "[[Line Item - Partner vetting exemption thresholds (USD 1,000) - West Bank and Gaza]]"]
 added: "2026-12-04"
+line_items: ["[[Line Item - U.S. humanitarian aid announced for Gaza and the West Bank (USD 100 million) - West Bank and Gaza]]", "[[Line Item - West Bank and Gaza humanitarian awards (USD 650 million) - West Bank and Gaza]]", "[[Line Item - West Bank and Gaza multipurpose cash assistance (about USD 36 million) - West Bank and Gaza]]", "[[Line Item - False Claims Act settlements over support to designated groups (over USD 2 million) - Multiple countries]]", "[[Line Item - Active former USAID awards by country (table) (USD 785,779,425) - Multiple countries]]", "[[Line Item - Questioned costs by region and country (USD 26.1 million) - Multiple countries]]", "[[Line Item - Partner vetting exemption thresholds (USD 1,000) - West Bank and Gaza]]"]
 compiled: "2026-12-04"
 ---
 
 # 🟢 West Bank and Gaza
 
-> Middle East & North Africa. Subject of 4 notes; mentioned in 9 others.
+> Middle East & North Africa. Subject of 4 notes; mentioned in 10 others.
 
 ## Subject of
 Notes that are about West Bank and Gaza: tagged with it when they were compiled, or named in the title.
@@ -55,6 +55,11 @@ Notes that name West Bank and Gaza in their text but are not about it. Each quot
     - …(\$14.8 million, 43% of audited funds), Egypt (\$13.2 million), Afghanistan (\$11.2 million), Kenya (\$3.9 million), **West Bank and Gaza** (\$1.7 million), Haiti (\$0.9 million). - Thirteen audits each found \$500,000 or more, in countries including Georgia,…
 - 3 Nov 2026 · [[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards|🔍 9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]] — *Evaluation* · 2 mentions
     - …and similar support. - Country programs total \$22.5 billion. The five largest recipients are Ukraine, Ethiopia, **West Bank and Gaza**, Sudan and the Democratic Republic of the Congo. Worldwide programs total \$17.1 billion. - Health totals \$23.5…
+
+**USAID sources (1)**
+
+- 5 Dec 2026 · [[USAID - A Meta History (Dec 2026)|🏛️ USAID: A Meta History]] — *Compiled history (PDF)* · 1 mention
+    - …sources are Semiannual Reports to Congress (back to 2009), annual Top Management Challenges, and the Ukraine, **Gaza** and Operation Atlantic Resolve oversight material. Sources - Wikipedia: Administrator of USAID (https://en.wikipedia.org/wiki/Administ…
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

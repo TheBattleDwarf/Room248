@@ -18,8 +18,8 @@ source_file: "_Sources/OIG Reports/Audit of USAID Cash Assistance to West Bank G
 pages: 18
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/wbg-cash"]
-line_items: ["[[Line Item - West Bank and Gaza multipurpose cash assistance (about USD 36 million) - West Bank and Gaza]]"]
 countries_mentioned: ["[[Israel]]", "[[United States]]", "[[Venezuela]]"]
+line_items: ["[[Line Item - West Bank and Gaza multipurpose cash assistance (about USD 36 million) - West Bank and Gaza]]"]
 compiled: "2026-11-29"
 ---
 

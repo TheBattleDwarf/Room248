@@ -14,8 +14,8 @@ pages: 6
 text_extraction: "PDF text layer"
 tags: ["document", "talking-points", "batch-2"]
 batch: 2
-line_items: ["[[Line Item - USAID seed capital for the International Fund for Public Interest Media (IFPIM) (USD 20 million) - Global]]", "[[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global]]", "[[Line Item - IFPIM grants pool (USD 50 million) - Global]]"]
 countries_mentioned: ["[[China]]", "[[Colombia]]", "[[Dominican Republic]]", "[[Gambia]]", "[[Indonesia]]", "[[Kenya]]", "[[North Macedonia]]", "[[Serbia]]", "[[United States]]", "[[Zambia]]"]
+line_items: ["[[Line Item - USAID seed capital for the International Fund for Public Interest Media (IFPIM) (USD 20 million) - Global]]", "[[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global]]", "[[Line Item - IFPIM grants pool (USD 50 million) - Global]]"]
 compiled: "2026-12-03"
 social_media: ["[[Facebook]]", "[[Instagram]]", "[[YouTube]]", "[[Social Media Use Index]]"]
 ---

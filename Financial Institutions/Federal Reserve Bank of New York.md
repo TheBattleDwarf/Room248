@@ -12,6 +12,7 @@ mind_maps: ["[[Dominion Software Systems 7]]", "[[GA VOTE FRAUD Update]]", "[[So
 reports: ["[[SILVER LAKE Outline (Solar Winds Map Export)]]"]
 tags: ["financial-institution", "finance/central-bank"]
 generated_by: "add_financial"
+usaid_notes: ["[[Web - Rajiv J. Shah (Federal Reserve Bank of New York profile)]]"]
 compiled: "2026-11-29"
 ---
 
@@ -22,7 +23,7 @@ compiled: "2026-11-29"
 | Field | Value |
 |---|---|
 | Kind | Central bank |
-| Country | [[United States|🟢 United States]] |
+| Country | [[United States\|🟢 United States]] |
 | Headquarters | New York |
 | Documents | 1 |
 | Mind maps | 3 |
@@ -49,3 +50,8 @@ Each entry shows the number of matches and the first matching passage. Matches u
 
 - Dec 2020 · [[SILVER LAKE Outline (Solar Winds Map Export)|📑 SILVER LAKE Outline (Solar Winds Map Export)]] — 1 match
     - *…ltics Basketball Team and the New York Presbyterian Hospital; and a board member of the Obama Foundation, the Federal Reserve Bank of New York and the Center for American Progress. He is also a member of the Investment Board of Singapore’s Government I…*
+
+## USAID group
+Notes in the 🏛️ USAID group that concern Federal Reserve Bank of New York.
+
+- [[Web - Rajiv J. Shah (Federal Reserve Bank of New York profile)|🏛️ Web - Rajiv J. Shah (Federal Reserve Bank of New York profile)]] — *Web page (saved .mhtml)*

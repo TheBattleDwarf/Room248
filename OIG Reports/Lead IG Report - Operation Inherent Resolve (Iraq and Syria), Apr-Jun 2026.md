@@ -18,8 +18,8 @@ source_file: "_Sources/OIG Reports/Lead_IG_OIR_Q3_Final_Report_0.pdf"
 pages: 32
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/oir-q3-2026"]
-line_items: ["[[Line Item - Foreign Military Financing for Iraq (USD 1.35 billion) - Iraq]]", "[[Line Item - Operation Inherent Resolve funding (approximately USD 15.9 billion enacted) - Iraq and Syria]]", "[[Line Item - State assistance awards in Iraq and Syria (USD 163.06 million) - Iraq and Syria]]", "[[Line Item - State security assistance in Iraq (USD 19 million) - Iraq]]", "[[Line Item - U.S. humanitarian assistance for Syria (USD 187 million) - Syria]]", "[[Line Item - State award tables for Iraq and Syria (Apr–Jun 2026) (USD 0.50M – USD 150.00M per award) - Iraq and Syria]]", "[[Line Item - Lead IG oversight sunset threshold (USD 100,000,000) - Global]]"]
 countries_mentioned: ["[[El Salvador]]", "[[Germany]]", "[[Israel]]", "[[Lebanon]]", "[[South Africa]]", "[[Thailand]]", "[[Turkey]]", "[[United States]]"]
+line_items: ["[[Line Item - Foreign Military Financing for Iraq (USD 1.35 billion) - Iraq]]", "[[Line Item - Operation Inherent Resolve funding (approximately USD 15.9 billion enacted) - Iraq and Syria]]", "[[Line Item - State assistance awards in Iraq and Syria (USD 163.06 million) - Iraq and Syria]]", "[[Line Item - State security assistance in Iraq (USD 19 million) - Iraq]]", "[[Line Item - U.S. humanitarian assistance for Syria (USD 187 million) - Syria]]", "[[Line Item - State award tables for Iraq and Syria (Apr–Jun 2026) (USD 0.50M – USD 150.00M per award) - Iraq and Syria]]", "[[Line Item - Lead IG oversight sunset threshold (USD 100,000,000) - Global]]"]
 compiled: "2026-11-29"
 ---
 

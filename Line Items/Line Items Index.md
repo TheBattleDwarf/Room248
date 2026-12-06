@@ -1,29 +1,29 @@
 ---
 cssclasses: ["type-line-item"]
 type: "line-item-index"
-line_item_count: 318
+line_item_count: 327
 tags: ["line-item", "index"]
 compiled: "2026-12-04"
 ---
 
 # 💲 Line Items Index
 
-> 318 line items: every passage in the collection that names an amount of money, catalogued by what the money is. They are drawn from 139 notes. Each line item says what state the money is in (planned, requested, awarded, spent, estimated and so on), who and where it concerns, and links to every note that mentions it.
+> 327 line items: every passage in the collection that names an amount of money, catalogued by what the money is. They are drawn from 142 notes. Each line item says what state the money is in (planned, requested, awarded, spent, estimated and so on), who and where it concerns, and links to every note that mentions it.
 
 Line items are a research aid for finding money in the collection. They are not financial records, and no totals are calculated. Amounts are copied as the sources write them.
 
 ## By kind
 - [[#USAID program or award]] (70): USAID activities, awards and initiatives, with their award or estimated value.
-- [[#USAID budget, request or allocation]] (34): Money USAID planned, requested, allocated or had available, including internal funding asks.
+- [[#USAID budget, request or allocation]] (36): Money USAID planned, requested, allocated or had available, including internal funding asks.
 - [[#USAID communications campaign]] (13): Spending on USAID's own reputation and strategic communications campaigns (mostly Information Resilience Council work).
 - [[#Tech platform or private-sector funding]] (13): Money from or through tech platforms and other companies: ad credits, grants, co-funding.
-- [[#U.S. government appropriation]] (49): Appropriations, budgets and program values of the U.S. Government as a whole, or of agencies other than USAID.
+- [[#U.S. government appropriation]] (53): Appropriations, budgets and program values of the U.S. Government as a whole, or of agencies other than USAID.
 - [[#Other government or donor funding]] (9): Money from foreign governments, the EU, multilateral funds and other donors.
-- [[#Oversight finding]] (37): Amounts in OIG audit, evaluation and advisory findings: assets, questioned costs, unsupported balances, payments.
+- [[#Oversight finding]] (38): Amounts in OIG audit, evaluation and advisory findings: assets, questioned costs, unsupported balances, payments.
 - [[#Fraud, settlement or recovery]] (19): Fraud losses, diversions, settlements, recoveries, suspensions and rewards.
 - [[#Table of figures]] (12): A table of figures in one source, catalogued as a whole. Text extraction often lost the table's labels; check the original.
 - [[#Cost or price reference]] (7): Prices, fees and regulatory dollar thresholds.
-- [[#Context figure]] (36): Figures that are not spending by USAID or the U.S. Government: economic data, research estimates, foreign-government spending.
+- [[#Context figure]] (38): Figures that are not spending by USAID or the U.S. Government: economic data, research estimates, foreign-government spending.
 - [[#Claim in mind map or report]] (19): Figures in the mind maps and threat reports. These are the authors' claims or copied material; check them independently.
 
 ## USAID program or award
@@ -236,6 +236,8 @@ Money USAID planned, requested, allocated or had available, including internal f
 - [[Line Item - Proposed expansion of Kenya-style campaigns (USD 2 million) - Global|💲 Proposed expansion of Kenya-style campaigns]]: \$2 million · Proposed (Q&A answer)
 - [[Line Item - Regional monitoring hub cost (USD 1 million per year) - Global|💲 Regional monitoring hub cost]]: \$1 million per year · Estimated (talking point, if asked)
 - [[Line Item - Teams able to run Kenya-style campaigns (USD 200k) - Global|💲 Teams able to run Kenya-style campaigns]]: \$200k · Proposed (under discussion)
+- [[Line Item - USAID disbursements, 2014–2022 (USD 18.6B) - Global|💲 USAID disbursements, 2014–2022]]: \$18.6B (2014); \$33.2B (2022) · Reported (disbursements, per Devex)
+- [[Line Item - USAID funding managed, FY2024 (over USD 35B) - Global|💲 USAID funding managed, FY2024]]: over \$35B · Managed (FY2024)
 
 
 ## USAID communications campaign
@@ -382,7 +384,11 @@ Appropriations, budgets and program values of the U.S. Government as a whole, or
 **Global**
 - [[Line Item - Countering Chinese Influence Fund (CCIF) (USD 300M) - Global|💲 Countering Chinese Influence Fund (CCIF)]]: \$300M · Appropriated (created by Congress, FY 2021)
 - [[Line Item - Development Finance Corporation budget (USD 205 billion) - Global|💲 Development Finance Corporation budget]]: \$205 billion · Budgeted (FY 2026, tripled)
+- [[Line Item - FY2026 foreign operations appropriations (P.L. 119-75) (USD 50.0B total) - Global|💲 FY2026 foreign operations appropriations (P.L. 119-75)]]: \$50.0B total; \$5.4B (new humanitarian account); \$1.2B (Food for Peace) · Enacted (3 Feb 2026)
+- [[Line Item - July 2025 rescission of foreign aid funds (USD 7.9B) - Global|💲 July 2025 rescission of foreign aid funds]]: \$7.9B · Rescinded (Congress, July 2025)
 - [[Line Item - Other U.S. DRG assistance actors' budgets (USD 300 million) - Global|💲 Other U.S. DRG assistance actors' budgets]]: \$300 million (NED); \$350 million (INL DRG); \$225 million (DRL) · Budgeted (annual)
+- [[Line Item - Oversight funding for foreign assistance now at State, FY2026 (USD 62.5M) - Global|💲 Oversight funding for foreign assistance now at State, FY2026]]: \$62.5M · Appropriated (FY2026 act)
+- [[Line Item - Proposed further rescission, August 2025 (USD 4.9B) - Global|💲 Proposed further rescission, August 2025]]: \$4.9B · Proposed (administration, 29 Aug 2025)
 - [[Line Item - Third-party monitoring of State's FY 2026 aid (USD 9.4 billion) - Global|💲 Third-party monitoring of State's FY 2026 aid]]: \$9.4 billion (global health); \$5.4 billion (humanitarian) · Appropriated to State (FY 2026)
 - [[Line Item - U.S. contribution to OCHA's humanitarian framework (USD 2 billion) - Global|💲 U.S. contribution to OCHA's humanitarian framework]]: \$2 billion · Contributed (Dec 2025)
 - [[Line Item - U.S. democracy directive and DRG funding (FY 2020) (USD 2.4 billion directive) - Global|💲 U.S. democracy directive and DRG funding (FY 2020)]]: \$2.4 billion directive; \$1.6 billion managed by USAID; \$130 million by the DRG Center · Appropriated directive and managed funds
@@ -487,6 +493,7 @@ Amounts in OIG audit, evaluation and advisory findings: assets, questioned costs
 - [[Line Item - Non-Federal audit program results (USD 2,921,366,511 audited) - Global|💲 Non-Federal audit program results]]: \$2,921,366,511 audited; \$50,627,731 questioned; about \$2.7 million recovered · Questioned costs (5% recovered)
 - [[Line Item - USAID award portfolio status after the 2025 terminations (USD 116.1 billion) - Global|💲 USAID award portfolio status after the 2025 terminations]]: \$116.1 billion (7,003 awards); \$73.3 billion terminated; \$2.1 billion expired; \$40.7 billion (\$40,740,886,536) active; \$39.5 million still with USAID · Active, terminated or expired (as of May 2026)
 - [[Line Item - USAID award terminations, 2025 (over USD 76.5 billion of USD 159 billion) - Global|💲 USAID award terminations, 2025]]: over \$76.5 billion of \$159 billion · Terminated (as of March 2025)
+- [[Line Item - USAID award terminations, Jan 2025 – Mar 2026 (USD 79.1B in obligations) - Global|💲 USAID award terminations, Jan 2025 – Mar 2026]]: \$79.1B in obligations; about \$52.1B in active awards at State · Terminated (about 6,780 of 7,510 awards); the rest moved to State
 - [[Line Item - USAID liabilities and contingent losses, FY 2026 (USD 21.9 million) - Global|💲 USAID liabilities and contingent losses, FY 2026]]: \$21.9 million (FECA); \$11.9 million–\$26.3 million (possible legal losses) · Estimated (liability and contingency)
 - [[Line Item - USAID travel card spending, FY 2024 (approximately USD 83.2 million) - Global|💲 USAID travel card spending, FY 2024]]: approximately \$83.2 million (\$83,181,141) · Spent (FY 2024)
 
@@ -595,6 +602,7 @@ Figures that are not spending by USAID or the U.S. Government: economic data, re
 - [[Line Item - Rewards for kidnapped U.S. citizen Paul Overby (USD 1 million) - Afghanistan|💲 Rewards for kidnapped U.S. citizen Paul Overby]]: \$1 million (DOJ); \$5 million (Rewards for Justice) · Offered
 
 **Africa**
+- [[Line Item - Africa's infrastructure deficit (Shah, 2015) (more than USD 1 trillion annually) - Africa|💲 Africa's infrastructure deficit (Shah, 2015)]]: more than \$1 trillion annually · Estimated (Shah's farewell remarks)
 - [[Line Item - Broadband financing gap in Africa (over USD 100 billion) - Africa|💲 Broadband financing gap in Africa]]: over \$100 billion · Estimated (World Bank)
 
 **Benin**
@@ -675,6 +683,7 @@ Figures that are not spending by USAID or the U.S. Government: economic data, re
 - [[Line Item - Global economic cost of disinformation (Prevency) (USD 78 billion per year) - Global|💲 Global economic cost of disinformation (Prevency)]]: \$78 billion per year · Estimated (research)
 - [[Line Item - Newspaper advertising revenue losses (about USD 23.8 billion) - Global|💲 Newspaper advertising revenue losses]]: about \$23.8 billion; around \$3 billion (local news) · Estimated (research)
 - [[Line Item - Spending on bot and amplification firms since 2009 (nearly USD 60 million) - Global|💲 Spending on bot and amplification firms since 2009]]: nearly \$60 million · Reported (research estimate)
+- [[Line Item - USAID's size under Administrator Shah (USD 20 billion) - Global|💲 USAID's size under Administrator Shah]]: \$20 billion · Described (size of the agency)
 
 
 ## Claim in mind map or report

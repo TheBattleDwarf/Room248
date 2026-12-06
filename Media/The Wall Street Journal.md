@@ -12,6 +12,7 @@ reports: ["[[SILVER LAKE Outline (Solar Winds Map Export)]]"]
 domains: ["wsj.com"]
 tags: ["media", "media/news-outlet"]
 generated_by: "add_media"
+usaid_notes: ["[[Web - Rajiv J. Shah (Rockefeller Foundation profile)]]"]
 compiled: "2026-11-28"
 ---
 
@@ -22,7 +23,7 @@ compiled: "2026-11-28"
 | Field | Value |
 |---|---|
 | Kind | News outlet |
-| Country | [[United States|🟢 United States]] |
+| Country | [[United States\|🟢 United States]] |
 | Web domains matched | `wsj.com` |
 | Documents | 2 |
 | Mind maps | 3 |
@@ -51,3 +52,8 @@ Each entry shows the number of matches and the first matching passage. Matches i
 
 - Dec 2020 · [[SILVER LAKE Outline (Solar Winds Map Export)|📑 SILVER LAKE Outline (Solar Winds Map Export)]] — 2 matches
     - *…the cause of chronic fatigue syndrome. Mr. Hutchins has published essays on economic and public policy in the Wall Street Journal, New York Times, Washington Post, Financial Times, Fortune, Foreign Affairs and New Republic. He is also a Fe…*
+
+## USAID group
+Notes in the 🏛️ USAID group that concern The Wall Street Journal.
+
+- [[Web - Rajiv J. Shah (Rockefeller Foundation profile)|🏛️ Web - Rajiv J. Shah (Rockefeller Foundation profile)]] — *Web page (saved .mhtml)*

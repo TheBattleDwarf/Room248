@@ -12,8 +12,8 @@ source_file: "fmi-engagement-content-a-aid-e40fd4113259.pdf"
 pages: 25
 text_extraction: "PDF text layer"
 tags: ["document", "talking-points"]
-line_items: ["[[Line Item - EU strategic communications budget (approximately USD 30 million) - European Union]]"]
 countries_mentioned: ["[[Bulgaria]]", "[[Burkina Faso]]", "[[Central African Republic]]", "[[Colombia]]", "[[France]]", "[[Georgia]]", "[[Indonesia]]", "[[Iran]]", "[[Israel]]", "[[Kenya]]", "[[Kyrgyzstan]]", "[[Libya]]", "[[Moldova]]", "[[Nigeria]]", "[[Papua New Guinea]]", "[[Peru]]", "[[Poland]]", "[[Solomon Islands]]", "[[Sudan]]", "[[Turkey]]", "[[Ukraine]]", "[[United States]]", "[[Uzbekistan]]", "[[Vanuatu]]", "[[Venezuela]]", "[[Yemen]]", "[[Zambia]]", "[[Zimbabwe]]"]
+line_items: ["[[Line Item - EU strategic communications budget (approximately USD 30 million) - European Union]]"]
 compiled: "2026-11-27"
 universities: ["[[National Defense University]]"]
 media: ["[[ABC News]]", "[[ABNA News]]", "[[Afghan Voice Agency]]", "[[Afrique Média]]", "[[China Daily]]", "[[CNN]]", "[[Global Times]]", "[[Islamic Republic News Agency]]", "[[Middle East Monitor]]", "[[Press TV]]", "[[RT]]", "[[Sputnik]]", "[[TASS]]", "[[The New York Times]]", "[[The Wall Street Journal]]", "[[The Washington Post]]", "[[VoxCheck]]", "[[Yemen Press]]"]

@@ -8,6 +8,7 @@ first_seen: "2023-06-16"
 last_seen: "2023-06-16"
 tags: ["person", "usaid"]
 batch: 2
+usaid_notes: ["[[Administrators of USAID]]", "[[USAID - A Meta History (Dec 2026)]]"]
 compiled: "2026-12-03"
 ---
 
@@ -45,3 +46,9 @@ compiled: "2026-12-03"
 - [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (1)
 - [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (1)
 - [[Mis-Dis-Malinformation (MDM)|🟣 Mis/Dis/Malinformation (MDM)]] (1)
+
+## USAID group
+Notes in the 🏛️ USAID group that concern Paloma Adams-Allen.
+
+- [[Administrators of USAID|🏛️ Administrators of USAID]] — *Administrators, deputies and inspectors general*
+- [[USAID - A Meta History (Dec 2026)|🏛️ USAID - A Meta History (Dec 2026)]] — *Compiled history (PDF)*

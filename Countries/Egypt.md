@@ -7,8 +7,8 @@ subject_count: 0
 mention_count: 17
 mentioned_in: ["[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2018]]", "[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Sep 2018]]", "[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Dec 2018]]", "[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Mar 2019]]", "[[USAID OIG Investigations Dashboard - Iraq-Syria Complex Crisis, Jan 2015-Jun 2019]]", "[[IFES Working Paper - Social Media, Disinformation and Electoral Integrity (2019)]]", "[[Presentation - Digital Threats to Civic Space]]", "[[Briefer - Information Resilience Council Agency Kick-Off]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Possible Q&A - Kenya Ad Pilot and Strategic Comms IRC Presentation (Feb 2023)]]", "[[Briefer - ATA Round Table on Belarusian Media and US Tech Platforms]]", "[[5-000-26-001-P - Philippines Asset Disposition for Terminated Awards]]", "[[5-000-26-002-P - Thailand Asset Disposition for Terminated Awards]]", "[[4-674-26-001-P - Southern Africa Asset Disposition for Terminated Awards]]", "[[Special IG Report - Operation Atlantic Resolve (Ukraine), Apr-Jun 2026]]", "[[8-000-26-002-A - Non-Federal Audits Identified Millions in Questioned Costs]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
 tags: ["country", "middle-east-north-africa"]
-line_items: ["[[Line Item - Questioned costs by region and country (USD 26.1 million) - Multiple countries]]"]
 added: "2026-12-04"
+line_items: ["[[Line Item - Questioned costs by region and country (USD 26.1 million) - Multiple countries]]"]
 compiled: "2026-12-04"
 ---
 

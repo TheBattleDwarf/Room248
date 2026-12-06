@@ -18,8 +18,8 @@ source_file: "_Sources/OIG Reports/Western District of Oklahoma _ Six Oklahomans
 source_url: "https://www.justice.gov/usao-wdok/pr/six-oklahomans-charged-cares-act-fraud"
 text_extraction: "Saved web page (MHTML), article text"
 tags: ["oig-reports", "oig/doj-oklahoma-ppp"]
-line_items: ["[[Line Item - Oklahoma Paycheck Protection Program fraud (nearly USD 1 million) - United States]]", "[[Line Item - U.S. COVID-19 relief spending (more than USD 2 trillion) - United States]]"]
 countries_mentioned: ["[[United States]]"]
+line_items: ["[[Line Item - Oklahoma Paycheck Protection Program fraud (nearly USD 1 million) - United States]]", "[[Line Item - U.S. COVID-19 relief spending (more than USD 2 trillion) - United States]]"]
 compiled: "2026-11-29"
 ---
 

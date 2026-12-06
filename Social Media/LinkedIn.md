@@ -11,6 +11,7 @@ mind_maps: ["[[China Entrepreneur Club AKA China Inc]]", "[[Dominion Software Sy
 reports: ["[[SILVER LAKE Outline (Solar Winds Map Export)]]"]
 tags: ["social-media", "social-media/platform", "social-media/professional-network"]
 generated_by: "add_social"
+usaid_notes: ["[[Web - Rajiv J. Shah (Rockefeller Foundation profile)]]"]
 compiled: "2026-11-29"
 ---
 
@@ -21,7 +22,7 @@ compiled: "2026-11-29"
 | Field | Value |
 |---|---|
 | Kind | Professional network |
-| Country | [[United States|🟢 United States]] |
+| Country | [[United States\|🟢 United States]] |
 | Documents | 7 |
 | Mind maps | 5 |
 | Reports | 1 |
@@ -63,3 +64,8 @@ Each entry shows the number of matches and the first matching passage.
 
 - Dec 2020 · [[SILVER LAKE Outline (Solar Winds Map Export)|📑 SILVER LAKE Outline (Solar Winds Map Export)]] — 1 match
     - *…ital has invested in over 1000 companies since 1972, including Apple, Google, Oracle, Nvidia, GitHub, PayPal, LinkedIn, Stripe, Bird, YouTube, Instagram, Yahoo!, PicsArt, Klarna and WhatsApp. The combined current public market v…*
+
+## USAID group
+Notes in the 🏛️ USAID group that concern LinkedIn.
+
+- [[Web - Rajiv J. Shah (Rockefeller Foundation profile)|🏛️ Web - Rajiv J. Shah (Rockefeller Foundation profile)]] — *Web page (saved .mhtml)*

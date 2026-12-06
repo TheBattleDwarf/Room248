@@ -6,6 +6,7 @@ document_count: 3
 first_seen: "2021-06-18"
 last_seen: "2024-05-08"
 tags: ["organization", "usaid-unit"]
+usaid_notes: ["[[USAID - A Meta History (Dec 2026)]]"]
 compiled: "2026-11-27"
 ---
 
@@ -61,3 +62,8 @@ compiled: "2026-11-27"
 - [[Research & Monitoring|🟣 Research & Monitoring]] (1)
 - [[Information Integrity & Resilience|🟣 Information Integrity & Resilience]] (1)
 - [[Prebunking & Counter-Messaging|🟣 Prebunking & Counter-Messaging]] (1)
+
+## USAID group
+Notes in the 🏛️ USAID group that concern USAID Global Health Bureau.
+
+- [[USAID - A Meta History (Dec 2026)|🏛️ USAID - A Meta History (Dec 2026)]] — *Compiled history (PDF)*

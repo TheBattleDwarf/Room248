@@ -14,8 +14,8 @@ pages: 8
 text_extraction: "PDF text layer"
 tags: ["document", "briefer", "batch-2"]
 batch: 2
-line_items: ["[[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global]]"]
 countries_mentioned: ["[[Canada]]", "[[China]]", "[[Côte d'Ivoire]]", "[[Kenya]]", "[[Kosovo]]", "[[Nepal]]", "[[Netherlands]]", "[[Russia]]", "[[Serbia]]", "[[Solomon Islands]]", "[[Ukraine]]", "[[United Kingdom]]", "[[United States]]"]
+line_items: ["[[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global]]"]
 compiled: "2026-12-03"
 universities: ["[[Columbia University]]", "[[London School of Economics]]"]
 states: ["[[New York]]", "[[Washington, D.C.]]"]

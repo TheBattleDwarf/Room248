@@ -6,6 +6,7 @@ document_count: 27
 first_seen: "2013-04-25"
 last_seen: "2024-03"
 tags: ["organization", "usaid-unit"]
+usaid_notes: ["[[USAID - A Meta History (Dec 2026)]]"]
 line_items: ["[[Line Item - Belarus Regional Initiative (OTI) (USD 2.1M) - Belarus]]", "[[Line Item - Iraq Community Resilience Initiative (ICRI) (USD 93,900,000) - Iraq]]", "[[Line Item - Libya Transition Initiative 3 (Approx. USD 631,350) - Libya]]", "[[Line Item - Malaysia Resilience Initiative (MARI) (Approx. USD 488,160) - Malaysia]]", "[[Line Item - Moldova Resilience Initiative (MRI) (USD 2.6M) - Moldova]]", "[[Line Item - OTI Ukraine program funding (USD 5.8 M) - Ukraine]]", "[[Line Item - Peace Support Initiative (PSI) (USD 464,368) - Afghanistan]]", "[[Line Item - Ukraine Confidence Building Initiative (OTI) (Approximately USD 14M since February 2022) - Ukraine]]", "[[Line Item - USAID-Ukraine and OTI obligations for existing media activities (USD 12 million) - Ukraine]]", "[[Line Item - OTI information integrity funding request (USD 10M USD) - Five OTI countries]]"]
 compiled: "2026-11-27"
 ---
@@ -101,6 +102,11 @@ compiled: "2026-11-27"
 - [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (4)
 - [[USAID Internal Strategy|🟣 USAID Internal Strategy]] (3)
 - [[Research & Monitoring|🟣 Research & Monitoring]] (3)
+
+## USAID group
+Notes in the 🏛️ USAID group that concern USAID OTI.
+
+- [[USAID - A Meta History (Dec 2026)|🏛️ USAID - A Meta History (Dec 2026)]] — *Compiled history (PDF)*
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

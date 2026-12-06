@@ -12,8 +12,8 @@ source_file: "re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf"
 pages: 2
 text_extraction: "OCR"
 tags: ["document", "email-thread"]
-line_items: ["[[Line Item - Facebook and Merck contribution to the Alliance for Advancing Health Online (USD 40M) - Global]]"]
 countries_mentioned: ["[[United States]]"]
+line_items: ["[[Line Item - Facebook and Merck contribution to the Alliance for Advancing Health Online (USD 40M) - Global]]"]
 compiled: "2026-11-27"
 universities: ["[[Massachusetts Institute of Technology]]"]
 financial_institutions: ["[[World Bank]]"]

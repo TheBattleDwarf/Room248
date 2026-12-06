@@ -12,8 +12,8 @@ source_file: "04-09-24-briefer-for-daa-guilarte-meeting-with-meta-cam-097544194b
 pages: 13
 text_extraction: "PDF text layer"
 tags: ["document", "briefer"]
-line_items: ["[[Line Item - Private-sector commitments for Central America (USD 1 billion) - Central America]]"]
 countries_mentioned: ["[[Costa Rica]]", "[[Dominican Republic]]", "[[Nicaragua]]", "[[United States]]", "[[Venezuela]]"]
+line_items: ["[[Line Item - Private-sector commitments for Central America (USD 1 billion) - Central America]]"]
 compiled: "2026-11-27"
 universities: ["[[Ibero-American University]]", "[[London School of Economics]]"]
 states: ["[[Colorado]]", "[[Missouri]]", "[[Washington, D.C.]]"]

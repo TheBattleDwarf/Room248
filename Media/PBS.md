@@ -12,6 +12,7 @@ reports: []
 domains: ["pbs.org"]
 tags: ["media", "media/broadcaster"]
 generated_by: "add_media"
+usaid_notes: ["[[USAID - A Meta History (Dec 2026)]]"]
 compiled: "2026-11-28"
 ---
 
@@ -22,7 +23,7 @@ compiled: "2026-11-28"
 | Field | Value |
 |---|---|
 | Kind | Broadcaster |
-| Country | [[United States|🟢 United States]] |
+| Country | [[United States\|🟢 United States]] |
 | Web domains matched | `pbs.org` |
 | Documents | 4 |
 | Mind maps | 1 |
@@ -46,3 +47,8 @@ Each entry shows the number of matches and the first matching passage. Matches i
 
 - [[ERIC|⚪ ERIC]] — 1 match
     - *…xpert, and his many appearances in the media include /The New York Times/, /The Washington Post/, CNN, MSNBC, PBS NewsHour, and NPR, and is frequently published on election issues. https://electioninnovation.org/events/prot…*
+
+## USAID group
+Notes in the 🏛️ USAID group that concern PBS.
+
+- [[USAID - A Meta History (Dec 2026)|🏛️ USAID - A Meta History (Dec 2026)]] — *Compiled history (PDF)*

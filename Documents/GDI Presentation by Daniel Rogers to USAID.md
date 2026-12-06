@@ -12,8 +12,8 @@ source_file: "gdi-d-rogers-usaid-1ea6d0865e8a.pdf"
 pages: 17
 text_extraction: "PDF text layer + OCR (15 pages)"
 tags: ["document", "presentation", "map/va-elections"]
-line_items: ["[[Line Item - GDI ad revenue redirected (nearly USD 100M) - Global]]"]
 countries_mentioned: ["[[Argentina]]", "[[Australia]]", "[[Brazil]]", "[[Canada]]", "[[Estonia]]", "[[France]]", "[[Georgia]]", "[[Germany]]", "[[India]]", "[[Italy]]", "[[Kenya]]", "[[Latvia]]", "[[Malaysia]]", "[[Mexico]]", "[[Nigeria]]", "[[Russia]]", "[[South Africa]]", "[[Spain]]"]
+line_items: ["[[Line Item - GDI ad revenue redirected (nearly USD 100M) - Global]]"]
 compiled: "2026-11-27"
 mind_maps: ["[[VA Elections]]"]
 states: ["[[California]]", "[[Florida]]", "[[Michigan]]", "[[Texas]]"]

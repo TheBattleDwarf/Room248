@@ -14,8 +14,8 @@ pages: 15
 text_extraction: "PDF text layer"
 tags: ["document", "presentation", "batch-2"]
 batch: 2
-line_items: ["[[Line Item - IRC strategic communications campaigns, front-office total (USD 299,000) - Kenya, Serbia, Nepal and Solomon Islands]]", "[[Line Item - EU vs USAID communications budget comparison (EUR 2.5 million) - Nigeria and Kenya]]"]
 countries_mentioned: ["[[Papua New Guinea]]", "[[United States]]", "[[Vanuatu]]"]
+line_items: ["[[Line Item - IRC strategic communications campaigns, front-office total (USD 299,000) - Kenya, Serbia, Nepal and Solomon Islands]]", "[[Line Item - EU vs USAID communications budget comparison (EUR 2.5 million) - Nigeria and Kenya]]"]
 compiled: "2026-12-03"
 social_media: ["[[Facebook]]", "[[Social Media Use Index]]"]
 ---

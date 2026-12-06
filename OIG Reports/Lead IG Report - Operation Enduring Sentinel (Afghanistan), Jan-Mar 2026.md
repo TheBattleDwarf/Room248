@@ -18,8 +18,8 @@ source_file: "_Sources/OIG Reports/Lead_IG_OES_Q2_Final_Report.pdf"
 pages: 26
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/oes-q2-2026"]
-line_items: ["[[Line Item - Afghan education programs (USD 50 million) - Afghanistan and Oman]]", "[[Line Item - Afghan relocation wind-down funds and repatriation payments (USD 490 million - USD 462 million) - Afghanistan and Qatar]]", "[[Line Item - Operation Enduring Sentinel funding (more than USD 4.2 billion) - Afghanistan]]", "[[Line Item - USAGM Afghanistan budget (USD 25 million) - Afghanistan]]", "[[Line Item - Fund for the Afghan People (more than USD 4.1 billion) - Afghanistan and Switzerland]]", "[[Line Item - Lead IG oversight sunset threshold (USD 100,000,000) - Global]]", "[[Line Item - Afghanistan humanitarian aid shortfall (USD 1 billion) - Afghanistan]]"]
 countries_mentioned: ["[[Bahrain]]", "[[El Salvador]]", "[[Germany]]", "[[India]]", "[[Iraq]]", "[[Israel]]", "[[Kuwait]]", "[[New Zealand]]", "[[Oman]]", "[[Qatar]]", "[[South Africa]]", "[[Suriname]]", "[[Switzerland]]", "[[Syria]]", "[[Tajikistan]]", "[[Thailand]]", "[[United States]]", "[[Uzbekistan]]"]
+line_items: ["[[Line Item - Afghan education programs (USD 50 million) - Afghanistan and Oman]]", "[[Line Item - Afghan relocation wind-down funds and repatriation payments (USD 490 million - USD 462 million) - Afghanistan and Qatar]]", "[[Line Item - Operation Enduring Sentinel funding (more than USD 4.2 billion) - Afghanistan]]", "[[Line Item - USAGM Afghanistan budget (USD 25 million) - Afghanistan]]", "[[Line Item - Fund for the Afghan People (more than USD 4.1 billion) - Afghanistan and Switzerland]]", "[[Line Item - Lead IG oversight sunset threshold (USD 100,000,000) - Global]]", "[[Line Item - Afghanistan humanitarian aid shortfall (USD 1 billion) - Afghanistan]]"]
 compiled: "2026-11-29"
 ---
 

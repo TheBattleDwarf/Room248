@@ -14,8 +14,8 @@ pages: 21
 text_extraction: "PDF text layer"
 tags: ["document", "report", "batch-2"]
 batch: 2
-line_items: ["[[Line Item - USAID-Jordan economic growth campaign ads (USD 2,000) - Jordan]]", "[[Line Item - Jordan cash transfer (USD 845.1 million) - Jordan]]"]
 countries_mentioned: ["[[Iraq]]", "[[Japan]]", "[[Morocco]]", "[[Russia]]", "[[Saudi Arabia]]", "[[Seychelles]]", "[[Syria]]", "[[Ukraine]]", "[[United States]]", "[[Yemen]]"]
+line_items: ["[[Line Item - USAID-Jordan economic growth campaign ads (USD 2,000) - Jordan]]", "[[Line Item - Jordan cash transfer (USD 845.1 million) - Jordan]]"]
 compiled: "2026-12-03"
 universities: ["[[University of Cambridge]]"]
 states: ["[[Washington, D.C.]]"]

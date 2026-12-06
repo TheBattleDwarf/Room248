@@ -16,6 +16,7 @@ universities: ["[[Barnard College]]", "[[Columbia University]]", "[[Cornell Univ
 tags: ["us-state", "us-state/northeast", "oig/doj-ms13-arrest"]
 generated_by: "add_states"
 oig_reports: ["[[DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023]]"]
+usaid_notes: ["[[Web - Rajiv J. Shah (Federal Reserve Bank of New York profile)]]"]
 compiled: "2026-11-28"
 ---
 
@@ -25,7 +26,7 @@ compiled: "2026-11-28"
 
 | Field | Value |
 |---|---|
-| Country | [[United States|🟢 United States]] |
+| Country | [[United States\|🟢 United States]] |
 | Kind | U.S. state |
 | Census region | Northeast |
 | Postal code | NY |
@@ -75,3 +76,8 @@ Each entry shows the number of matches and the first matching passage. Matches i
 ## OIG reports
 
 - 15 Nov 2023 · [[DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023|🔍 DOJ Press Release - MS-13 Leader Elmer Canales-Rivera Arrested on Terrorism Charges, Nov 2023]] — DOJ press release (arrest)
+
+## USAID group
+Notes in the 🏛️ USAID group that concern New York.
+
+- [[Web - Rajiv J. Shah (Federal Reserve Bank of New York profile)|🏛️ Web - Rajiv J. Shah (Federal Reserve Bank of New York profile)]] — *Web page (saved .mhtml)*

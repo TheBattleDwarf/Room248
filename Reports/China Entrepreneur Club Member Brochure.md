@@ -16,8 +16,8 @@ source_file: "Reports/China Entrepreneur Club Brochure.pdf"
 pages: 53
 text_extraction: "PDF text layer"
 tags: ["reports", "reports/cec-brochure"]
-line_items: ["[[Line Item - China Entrepreneur Club brochure fund figures (USD 4.2 billion) - China]]"]
 countries_mentioned: ["[[Belgium]]", "[[Finland]]", "[[France]]", "[[Germany]]", "[[Greece]]", "[[Japan]]", "[[Netherlands]]", "[[Peru]]", "[[Romania]]", "[[Singapore]]", "[[South Africa]]", "[[South Korea]]", "[[Switzerland]]", "[[United Kingdom]]", "[[United States]]", "[[Zimbabwe]]"]
+line_items: ["[[Line Item - China Entrepreneur Club brochure fund figures (USD 4.2 billion) - China]]"]
 compiled: "2026-11-28"
 states: ["[[California]]", "[[Massachusetts]]", "[[New York]]", "[[Washington, D.C.]]"]
 media: ["[[Ai Feng]]", "[[China Entrepreneur Magazine]]", "[[CNN]]", "[[Forbes]]", "[[Fortune]]", "[[Green Companies]]", "[[Huayi Brothers Media]]", "[[Liu Donghua]]", "[[Maggie Cheng]]", "[[News Corporation]]", "[[SINA]]"]

@@ -14,8 +14,8 @@ pages: 9
 text_extraction: "PDF text layer"
 tags: ["document", "report", "batch-2"]
 batch: 2
-line_items: ["[[Line Item - Kenya ad pilot, digital ad buys (USD 20,000) - Kenya]]", "[[Line Item - Kenya ad pilot, first week of Facebook ads (USD 2,000) - Kenya]]", "[[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya]]", "[[Line Item - Nepal strategic communications campaign (USD 207,638) - Nepal]]", "[[Line Item - Serbia -Connected- campaign (USD 80,000) - Serbia]]"]
 countries_mentioned: ["[[China]]", "[[Russia]]", "[[Ukraine]]", "[[United States]]"]
+line_items: ["[[Line Item - Kenya ad pilot, digital ad buys (USD 20,000) - Kenya]]", "[[Line Item - Kenya ad pilot, first week of Facebook ads (USD 2,000) - Kenya]]", "[[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya]]", "[[Line Item - Nepal strategic communications campaign (USD 207,638) - Nepal]]", "[[Line Item - Serbia -Connected- campaign (USD 80,000) - Serbia]]"]
 compiled: "2026-12-03"
 social_media: ["[[Facebook]]", "[[Instagram]]", "[[WhatsApp]]", "[[Social Media Use Index]]"]
 ---

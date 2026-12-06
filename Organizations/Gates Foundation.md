@@ -6,6 +6,7 @@ document_count: 1
 first_seen: "2021-06-18"
 last_seen: "2021-06-18"
 tags: ["organization", "other"]
+usaid_notes: ["[[Web - Rajiv J. Shah (Rockefeller Foundation profile)]]", "[[Web - Rajiv J. Shah (Federal Reserve Bank of New York profile)]]", "[[Web - Rajiv J. Shah (American Academy of Arts and Sciences profile)]]", "[[Web - Rajiv Shah (National Geographic Society trustee profile)]]", "[[Web - Q and A with Outgoing USAID Administrator Rajiv Shah (Fogarty, Mar-Apr 2015)]]"]
 compiled: "2026-11-27"
 ---
 
@@ -38,3 +39,12 @@ compiled: "2026-11-27"
 ## Topics
 - [[COVID-19 Information|🟣 COVID-19 Information]] (1)
 - [[Platform Engagement|🟣 Platform Engagement]] (1)
+
+## USAID group
+Notes in the 🏛️ USAID group that concern Gates Foundation.
+
+- [[Web - Rajiv J. Shah (Rockefeller Foundation profile)|🏛️ Web - Rajiv J. Shah (Rockefeller Foundation profile)]] — *Web page (saved .mhtml)*
+- [[Web - Rajiv J. Shah (Federal Reserve Bank of New York profile)|🏛️ Web - Rajiv J. Shah (Federal Reserve Bank of New York profile)]] — *Web page (saved .mhtml)*
+- [[Web - Rajiv J. Shah (American Academy of Arts and Sciences profile)|🏛️ Web - Rajiv J. Shah (American Academy of Arts and Sciences profile)]] — *Web page (saved .mhtml)*
+- [[Web - Rajiv Shah (National Geographic Society trustee profile)|🏛️ Web - Rajiv Shah (National Geographic Society trustee profile)]] — *Web page (saved .mhtml)*
+- [[Web - Q and A with Outgoing USAID Administrator Rajiv Shah (Fogarty, Mar-Apr 2015)|🏛️ Web - Q and A with Outgoing USAID Administrator Rajiv Shah (Fogarty, Mar-Apr 2015)]] — *Web page (saved .mhtml)*

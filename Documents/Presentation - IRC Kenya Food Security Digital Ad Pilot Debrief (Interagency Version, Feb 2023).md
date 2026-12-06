@@ -14,8 +14,8 @@ pages: 18
 text_extraction: "PDF text layer"
 tags: ["document", "presentation", "batch-2"]
 batch: 2
-line_items: ["[[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya]]", "[[Line Item - Kenya ad pilot cost metrics by platform (USD 4,990) - Kenya]]"]
 countries_mentioned: ["[[United States]]"]
+line_items: ["[[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya]]", "[[Line Item - Kenya ad pilot cost metrics by platform (USD 4,990) - Kenya]]"]
 compiled: "2026-12-03"
 social_media: ["[[Facebook]]", "[[Instagram]]", "[[YouTube]]", "[[Social Media Use Index]]"]
 ---

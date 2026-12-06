@@ -18,8 +18,8 @@ source_file: "_Sources/OIG Reports/Canales-Rivera MS-13 Arrest Press Release.pdf
 pages: 5
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/doj-ms13-arrest"]
-line_items: ["[[Line Item - Reward for MS-13 fugitives (USD 20,000) - United States and El Salvador]]"]
 countries_mentioned: ["[[United States]]"]
+line_items: ["[[Line Item - Reward for MS-13 fugitives (USD 20,000) - United States and El Salvador]]"]
 compiled: "2026-11-29"
 ---
 

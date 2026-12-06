@@ -18,8 +18,8 @@ source_file: "_Sources/OIG Reports/USAID FY24 Travel Card Audit Report.pdf"
 pages: 11
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/travel-card"]
-line_items: ["[[Line Item - USAID travel card spending, FY 2024 (approximately USD 83.2 million) - Global]]"]
 countries_mentioned: ["[[United States]]"]
+line_items: ["[[Line Item - USAID travel card spending, FY 2024 (approximately USD 83.2 million) - Global]]"]
 compiled: "2026-11-29"
 ---
 

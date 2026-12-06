@@ -12,8 +12,8 @@ source_file: "fbs-5i-mdm-response-to-feb-2022-disinfo-im-november-7-2022-eebcf5c
 pages: 5
 text_extraction: "PDF text layer"
 tags: ["document", "memo"]
-line_items: ["[[Line Item - Disinformation fund for the Presidential Initiative for Democratic Renewal (~USD 8 to 10M annually) - Global]]", "[[Line Item - E&E investment in media, civil society and MDM work (2021) (approximately USD 358 million) - Europe and Eurasia]]"]
 countries_mentioned: ["[[Ethiopia]]", "[[Georgia]]", "[[Kenya]]", "[[United States]]"]
+line_items: ["[[Line Item - Disinformation fund for the Presidential Initiative for Democratic Renewal (~USD 8 to 10M annually) - Global]]", "[[Line Item - E&E investment in media, civil society and MDM work (2021) (approximately USD 358 million) - Europe and Eurasia]]"]
 compiled: "2026-11-27"
 social_media: ["[[Facebook]]", "[[Twitter]]", "[[WhatsApp]]", "[[YouTube]]", "[[Social Media Use Index]]"]
 ---

@@ -17,8 +17,8 @@ source_file: "_Sources/OIG Reports/8-000-26-002-A.pdf"
 pages: 4
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/nfa-questioned-costs"]
-line_items: ["[[Line Item - Kenya medical supply chain program (USD 549 million) - Kenya]]", "[[Line Item - Kenya supply chain program audit findings (USD 7.5 million audited) - Kenya]]", "[[Line Item - Non-Federal audit program results (USD 2,921,366,511 audited) - Global]]", "[[Line Item - Questioned costs by region and country (USD 26.1 million) - Multiple countries]]"]
 countries_mentioned: ["[[Egypt]]", "[[El Salvador]]", "[[South Africa]]", "[[South Sudan]]", "[[Thailand]]", "[[United States]]", "[[West Bank and Gaza]]"]
+line_items: ["[[Line Item - Kenya medical supply chain program (USD 549 million) - Kenya]]", "[[Line Item - Kenya supply chain program audit findings (USD 7.5 million audited) - Kenya]]", "[[Line Item - Non-Federal audit program results (USD 2,921,366,511 audited) - Global]]", "[[Line Item - Questioned costs by region and country (USD 26.1 million) - Multiple countries]]"]
 compiled: "2026-11-29"
 ---
 

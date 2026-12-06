@@ -12,8 +12,8 @@ source_file: "university-challenge-final-df88371d332b.pdf"
 pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "letter"]
-line_items: ["[[Line Item - Meta contribution to We Think Digital Indonesia (USD 250k per year) - Indonesia]]"]
 countries_mentioned: ["[[Singapore]]"]
+line_items: ["[[Line Item - Meta contribution to We Think Digital Indonesia (USD 250k per year) - Indonesia]]"]
 compiled: "2026-11-27"
 social_media: ["[[Meta University Challenge (Saring Daring)]]", "[[We Think Digital]]"]
 ---

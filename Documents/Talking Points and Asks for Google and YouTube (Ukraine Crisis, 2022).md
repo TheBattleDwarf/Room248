@@ -12,8 +12,8 @@ source_file: "talking-points-and-asks-for-google-and-youtube-e0c2dabe86a6.pdf"
 pages: 9
 text_extraction: "PDF text layer"
 tags: ["document", "talking-points"]
-line_items: ["[[Line Item - Google for Startups Ukraine Support Fund (USD 5 million) - Ukraine]]", "[[Line Item - Google misinformation research and fact-checking funding (Ukraine crisis) (USD 10 million) - Ukraine]]"]
 countries_mentioned: ["[[Burkina Faso]]", "[[Central African Republic]]", "[[Mali]]", "[[United States]]"]
+line_items: ["[[Line Item - Google for Startups Ukraine Support Fund (USD 5 million) - Ukraine]]", "[[Line Item - Google misinformation research and fact-checking funding (Ukraine crisis) (USD 10 million) - Ukraine]]"]
 compiled: "2026-11-27"
 media: ["[[Financial Times]]", "[[International Fact-Checking Network]]", "[[Poynter Institute]]", "[[RT]]", "[[Sputnik]]"]
 financial_institutions: ["[[International Monetary Fund]]", "[[World Bank]]"]

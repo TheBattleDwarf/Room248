@@ -14,8 +14,8 @@ pages: 15
 text_extraction: "PDF text layer"
 tags: ["document", "talking-points", "batch-2"]
 batch: 2
-line_items: ["[[Line Item - Cleared staffing for monitoring hubs (USD 500,000) - Global]]", "[[Line Item - IIR OKR- crisis communications funding mechanism (USD 20 Million ceiling) - Global]]", "[[Line Item - Regional monitoring hub cost (USD 1 million per year) - Global]]"]
 countries_mentioned: ["[[Canada]]", "[[El Salvador]]", "[[Georgia]]", "[[Kenya]]", "[[Nepal]]", "[[Netherlands]]", "[[Serbia]]", "[[Solomon Islands]]", "[[United Kingdom]]", "[[United States]]"]
+line_items: ["[[Line Item - Cleared staffing for monitoring hubs (USD 500,000) - Global]]", "[[Line Item - IIR OKR- crisis communications funding mechanism (USD 20 Million ceiling) - Global]]", "[[Line Item - Regional monitoring hub cost (USD 1 million per year) - Global]]"]
 compiled: "2026-12-03"
 universities: ["[[University of Chicago]]"]
 states: ["[[Washington, D.C.]]"]

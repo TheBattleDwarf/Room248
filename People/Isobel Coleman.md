@@ -7,6 +7,7 @@ document_count: 52
 first_seen: "2021-11-19"
 last_seen: "2024-12-20"
 tags: ["person", "usaid"]
+usaid_notes: ["[[Administrators of USAID]]", "[[USAID - A Meta History (Dec 2026)]]"]
 line_items: ["[[Line Item - USAID information integrity programs in over 40 countries (approximately USD 150 million) - Global]]", "[[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya]]"]
 compiled: "2026-11-27"
 ---
@@ -113,6 +114,12 @@ compiled: "2026-11-27"
 - [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (3)
 - [[Platform Engagement|🟣 Platform Engagement]] (3)
 - [[Research & Monitoring|🟣 Research & Monitoring]] (3)
+
+## USAID group
+Notes in the 🏛️ USAID group that concern Isobel Coleman.
+
+- [[Administrators of USAID|🏛️ Administrators of USAID]] — *Administrators, deputies and inspectors general*
+- [[USAID - A Meta History (Dec 2026)|🏛️ USAID - A Meta History (Dec 2026)]] — *Compiled history (PDF)*
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

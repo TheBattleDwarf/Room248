@@ -14,8 +14,8 @@ pages: 12
 text_extraction: "PDF text layer"
 tags: ["document", "policy-draft", "batch-2"]
 batch: 2
-line_items: ["[[Line Item - Initiative for Media Freedom (Philippines) (USD 7 million) - Philippines]]"]
 countries_mentioned: ["[[China]]", "[[Ecuador]]", "[[Indonesia]]", "[[Israel]]", "[[Kyrgyzstan]]", "[[Libya]]", "[[Mali]]", "[[Nepal]]", "[[Nicaragua]]", "[[Philippines]]", "[[Syria]]", "[[Tanzania]]", "[[Tunisia]]", "[[United States]]"]
+line_items: ["[[Line Item - Initiative for Media Freedom (Philippines) (USD 7 million) - Philippines]]"]
 compiled: "2026-12-03"
 universities: ["[[University of Cambridge]]", "[[University of Notre Dame]]"]
 media: ["[[MAFINDO]]", "[[Suspilne (UA-PBC)]]"]

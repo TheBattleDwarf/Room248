@@ -18,8 +18,8 @@ source_file: "_Sources/OIG Reports/5-000-26-001-P_0.pdf"
 pages: 15
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/philippines-assets"]
-line_items: ["[[Line Item - Philippines terminated-award assets (about USD 1.5 million) - Philippines]]", "[[Line Item - USAID award terminations, 2025 (over USD 76.5 billion of USD 159 billion) - Global]]", "[[Line Item - USAID Philippines portfolio and terminations (about USD 600 million) - Philippines]]"]
 countries_mentioned: ["[[Egypt]]", "[[El Salvador]]", "[[Haiti]]", "[[Pakistan]]", "[[Thailand]]", "[[Ukraine]]", "[[United States]]"]
+line_items: ["[[Line Item - Philippines terminated-award assets (about USD 1.5 million) - Philippines]]", "[[Line Item - USAID award terminations, 2025 (over USD 76.5 billion of USD 159 billion) - Global]]", "[[Line Item - USAID Philippines portfolio and terminations (about USD 600 million) - Philippines]]"]
 compiled: "2026-11-29"
 ---
 

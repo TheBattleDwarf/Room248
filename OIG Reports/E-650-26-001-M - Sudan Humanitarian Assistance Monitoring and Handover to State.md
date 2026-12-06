@@ -18,8 +18,8 @@ source_file: "_Sources/OIG Reports/Final Evaluation Report - Sudan USAID Did Not
 pages: 19
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/sudan"]
-line_items: ["[[Line Item - U.S. humanitarian aid to Sudan, 2024 (USD 880.3 million) - Sudan]]", "[[Line Item - Sudan humanitarian awards and monitoring (USD 1.04 billion) - Sudan]]", "[[Line Item - Looting and diversion losses in Sudan (USD 244,000) - Sudan]]"]
 countries_mentioned: ["[[Kenya]]", "[[Senegal]]", "[[South Africa]]", "[[United States]]"]
+line_items: ["[[Line Item - U.S. humanitarian aid to Sudan, 2024 (USD 880.3 million) - Sudan]]", "[[Line Item - Sudan humanitarian awards and monitoring (USD 1.04 billion) - Sudan]]", "[[Line Item - Looting and diversion losses in Sudan (USD 244,000) - Sudan]]"]
 compiled: "2026-11-29"
 ---
 

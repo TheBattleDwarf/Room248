@@ -14,8 +14,8 @@ pages: 12
 text_extraction: "PDF text layer"
 tags: ["document", "presentation", "batch-2"]
 batch: 2
-line_items: ["[[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya]]", "[[Line Item - Serbia -Connected- campaign (USD 80,000) - Serbia]]"]
 countries_mentioned: ["[[Papua New Guinea]]", "[[United States]]", "[[Vanuatu]]"]
+line_items: ["[[Line Item - Kenya food security digital ad pilot, total budget (USD 50,000) - Kenya]]", "[[Line Item - Serbia -Connected- campaign (USD 80,000) - Serbia]]"]
 compiled: "2026-12-03"
 social_media: ["[[Facebook]]", "[[Instagram]]", "[[YouTube]]"]
 ---

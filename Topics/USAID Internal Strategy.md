@@ -3,6 +3,7 @@ cssclasses: ["type-topic"]
 type: "topic"
 document_count: 90
 tags: ["topic"]
+usaid_notes: ["[[USAID - A Meta History (Dec 2026)]]", "[[Web - Q and A with Outgoing USAID Administrator Rajiv Shah (Fogarty, Mar-Apr 2015)]]"]
 line_items: ["[[Line Item - Other U.S. DRG assistance actors' budgets (USD 300 million) - Global]]", "[[Line Item - U.S. democracy directive and DRG funding (FY 2020) (USD 2.4 billion directive) - Global]]", "[[Line Item - FY 2020 DRG funding by region and program area (USD 1.6 billion total) - Global]]"]
 compiled: "2026-11-27"
 ---
@@ -156,6 +157,12 @@ compiled: "2026-11-27"
 - [[Digital Democracy|🟣 Digital Democracy]] (7)
 - [[Foreign Malign Influence|🟣 Foreign Malign Influence]] (5)
 - [[Platform Engagement|🟣 Platform Engagement]] (5)
+
+## USAID group
+Notes in the 🏛️ USAID group that concern USAID Internal Strategy.
+
+- [[USAID - A Meta History (Dec 2026)|🏛️ USAID - A Meta History (Dec 2026)]] — *Compiled history (PDF)*
+- [[Web - Q and A with Outgoing USAID Administrator Rajiv Shah (Fogarty, Mar-Apr 2015)|🏛️ Web - Q and A with Outgoing USAID Administrator Rajiv Shah (Fogarty, Mar-Apr 2015)]] — *Web page (saved .mhtml)*
 
 ## Line items
 Line items (amounts of money in the collection) that concern this note.

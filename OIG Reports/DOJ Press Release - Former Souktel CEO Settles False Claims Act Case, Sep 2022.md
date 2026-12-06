@@ -18,8 +18,8 @@ source_file: "_Sources/OIG Reports/DOJ Press Release Souktel False Claims Act 9-
 pages: 2
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/doj-souktel-settlement"]
-line_items: ["[[Line Item - Souktel CEO False Claims Act settlement (USD 100,000) - United States]]"]
 countries_mentioned: ["[[Canada]]", "[[United States]]", "[[West Bank and Gaza]]"]
+line_items: ["[[Line Item - Souktel CEO False Claims Act settlement (USD 100,000) - United States]]"]
 compiled: "2026-11-29"
 ---
 

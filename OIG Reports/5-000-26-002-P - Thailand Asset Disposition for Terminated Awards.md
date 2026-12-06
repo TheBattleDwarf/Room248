@@ -18,8 +18,8 @@ source_file: "_Sources/OIG Reports/5-000-26-002-P_1.pdf"
 pages: 15
 text_extraction: "PDF text layer (pdftotext)"
 tags: ["oig-reports", "oig/thailand-assets"]
-line_items: ["[[Line Item - Thailand terminated-award assets (USD 215,059.52) - Thailand]]", "[[Line Item - USAID award terminations, 2025 (over USD 76.5 billion of USD 159 billion) - Global]]", "[[Line Item - USAID-RDMA portfolio and Thailand terminations (about USD 666 million) - Thailand]]", "[[Line Item - Asset disposition thresholds (USD 500) - Global]]"]
 countries_mentioned: ["[[Egypt]]", "[[El Salvador]]", "[[Haiti]]", "[[Pakistan]]", "[[Philippines]]", "[[Ukraine]]", "[[United States]]"]
+line_items: ["[[Line Item - Thailand terminated-award assets (USD 215,059.52) - Thailand]]", "[[Line Item - USAID award terminations, 2025 (over USD 76.5 billion of USD 159 billion) - Global]]", "[[Line Item - USAID-RDMA portfolio and Thailand terminations (about USD 666 million) - Thailand]]", "[[Line Item - Asset disposition thresholds (USD 500) - Global]]"]
 compiled: "2026-11-29"
 ---
 

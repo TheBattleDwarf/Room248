@@ -14,8 +14,8 @@ pages: 18
 text_extraction: "PDF text layer + OCR (5 pages)"
 tags: ["document", "presentation", "batch-2"]
 batch: 2
-line_items: ["[[Line Item - Mission communications budget range (from a few USD 1,000 to several million dollars) - Global]]"]
 countries_mentioned: ["[[Afghanistan]]", "[[Brazil]]", "[[United States]]", "[[Zimbabwe]]"]
+line_items: ["[[Line Item - Mission communications budget range (from a few USD 1,000 to several million dollars) - Global]]"]
 compiled: "2026-12-03"
 universities: ["[[University of Maryland]]"]
 states: ["[[Washington, D.C.]]"]

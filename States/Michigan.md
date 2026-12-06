@@ -15,6 +15,7 @@ reports: []
 universities: []
 tags: ["us-state", "us-state/midwest"]
 generated_by: "add_states"
+usaid_notes: ["[[Web - Rajiv J. Shah (Rockefeller Foundation profile)]]", "[[Web - Rajiv Shah (National Geographic Society trustee profile)]]"]
 compiled: "2026-11-28"
 ---
 
@@ -24,7 +25,7 @@ compiled: "2026-11-28"
 
 | Field | Value |
 |---|---|
-| Country | [[United States|🟢 United States]] |
+| Country | [[United States\|🟢 United States]] |
 | Kind | U.S. state |
 | Census region | Midwest |
 | Postal code | MI |
@@ -48,3 +49,9 @@ Each entry shows the number of matches and the first matching passage. Matches i
     - *…a, Arizona, Colorado, Connecticut, Delaware, Florida, Georgia, Illinois, Iowa, Kentucky, Louisiana, Maryland, Michigan, Minnesota, Missouri, Nevada, New Mexico, Ohio, Oregon, Pennsylvania, Rhode Island, South Carolina, Utah, Ver…*
 - [[GA VOTE FRAUD Update|⚪ GA VOTE FRAUD Update]] — 1 match
     - *…SVP, Client Services for Appen Company - Roc Tian - 📝 SVP, China - Office Locations - San Francisco, CA - Detroit, MI - Kirkland, WA - Plano, TX - Chris Vonwiller - 📝 Non-Executive Chairman Chris is the Non-Executive Chairman…*
+
+## USAID group
+Notes in the 🏛️ USAID group that concern Michigan.
+
+- [[Web - Rajiv J. Shah (Rockefeller Foundation profile)|🏛️ Web - Rajiv J. Shah (Rockefeller Foundation profile)]] — *Web page (saved .mhtml)*
+- [[Web - Rajiv Shah (National Geographic Society trustee profile)|🏛️ Web - Rajiv Shah (National Geographic Society trustee profile)]] — *Web page (saved .mhtml)*

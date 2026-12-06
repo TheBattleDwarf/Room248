@@ -12,8 +12,8 @@ source_file: "follow-up-questions-for-google-54f10aa3c388.pdf"
 pages: 2
 text_extraction: "PDF text layer"
 tags: ["document", "talking-points"]
-line_items: ["[[Line Item - Google for Startups Ukraine Support Fund (USD 5 million) - Ukraine]]"]
 countries_mentioned: ["[[Belarus]]", "[[Moldova]]", "[[United States]]"]
+line_items: ["[[Line Item - Google for Startups Ukraine Support Fund (USD 5 million) - Ukraine]]"]
 compiled: "2026-11-27"
 social_media: ["[[YouTube]]", "[[Social Media Use Index]]"]
 ---

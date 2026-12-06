@@ -8,6 +8,7 @@ map_count: 0
 documents: ["[[USAID Disinformation Primer (Feb 2021, Public)]]", "[[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]]"]
 mind_maps: []
 tags: ["university"]
+usaid_notes: ["[[Web - Rajiv J. Shah (American Academy of Arts and Sciences profile)]]"]
 compiled: "2026-11-27"
 ---
 
@@ -17,8 +18,8 @@ compiled: "2026-11-27"
 
 | Field | Value |
 |---|---|
-| Country | [[United States|🟢 United States]] |
-| State | [[Virginia|🗽 Virginia]] |
+| Country | [[United States\|🟢 United States]] |
+| State | [[Virginia\|🗽 Virginia]] |
 | Documents | 2 |
 | Mind maps | 0 |
 
@@ -30,3 +31,7 @@ Each entry shows the first matching passage. 📚 marks a citation of the univer
 - 2022-02-22 · [[Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)|🟠 Info Memo - USAID's Response to Disinformation Across Bureaus (Feb 2022)]] — 1 mention
     - *…lem of Fake News in Africa: Democracy in Danger; produced by the Deliberative Media Lab with support from the UVA Democracy Initiative and the College of Arts and Sciences: Demystifying Media at the University of Oregon, Ep…*
 
+## USAID group
+Notes in the 🏛️ USAID group that concern University of Virginia.
+
+- [[Web - Rajiv J. Shah (American Academy of Arts and Sciences profile)|🏛️ Web - Rajiv J. Shah (American Academy of Arts and Sciences profile)]] — *Web page (saved .mhtml)*

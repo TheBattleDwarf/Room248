@@ -1,0 +1,89 @@
+# Line items: the USAID group (USAID: A Meta History, and the web pages on Rajiv Shah).
+
+## USAID disbursements, 2014–2022
+amount: $18.6B (2014); $33.2B (2022)
+status: Reported (disbursements, per Devex)
+kind: USAID budget, request or allocation
+where: Global
+who: Devex
+when: 2014–2022
+what: USAID's disbursements by year, as the Meta History gives them from Devex. The author notes that no clean historical series exists because some USAID accounts were co-managed with State.
+src: USAID - A Meta History (Dec 2026) :: Disbursements rose from $18.6B (2014) to $33.2B (2022)
+
+## USAID funding managed, FY2024
+amount: over $35B
+status: Managed (FY2024)
+kind: USAID budget, request or allocation
+where: Global
+when: FY2024
+what: Money USAID managed in FY2024, more than one-third of combined SFOPS and food-aid funding. Aid reached about 130 countries that year.
+src: USAID - A Meta History (Dec 2026) :: In FY2024 USAID managed over $35B
+
+## July 2025 rescission of foreign aid funds
+amount: $7.9B
+status: Rescinded (Congress, July 2025)
+kind: U.S. government appropriation
+where: Global
+who: US Congress
+when: FY2025 (July 2025)
+what: Congress kept FY2025 funding at FY2024 levels in March 2025, then rescinded $7.9B in July 2025, mostly USAID-administered money. The Meta History calls this one of the two ways Congress ratified the dismantlement indirectly.
+src: USAID - A Meta History (Dec 2026) :: It then rescinded $7.9B in July 2025
+
+## Proposed further rescission, August 2025
+amount: $4.9B
+status: Proposed (administration, 29 Aug 2025)
+kind: U.S. government appropriation
+where: Global
+when: 29 Aug 2025
+what: A further rescission the administration proposed on 29 Aug 2025, the day Russ Vought became acting administrator.
+src: USAID - A Meta History (Dec 2026) :: proposed a further $4.9B rescission
+
+## FY2026 foreign operations appropriations (P.L. 119-75)
+amount: $50.0B total; $5.4B (new humanitarian account); $1.2B (Food for Peace)
+status: Enacted (3 Feb 2026)
+kind: U.S. government appropriation
+where: Global
+who: US Congress; State Department
+when: FY2026
+what: The FY2026 act, 16% below FY2025, routes former USAID accounts to the State Department. The administration's request had cut foreign operations accounts 47.1% below FY2025; Senate appropriators described the bill as rejecting the deepest cuts.
+src: USAID - A Meta History (Dec 2026) :: $50.0B total, 16% below FY2025
+
+## Oversight funding for foreign assistance now at State, FY2026
+amount: $62.5M
+status: Appropriated (FY2026 act)
+kind: U.S. government appropriation
+where: Global
+who: US Congress; State Department
+when: FY2026
+what: Money in the FY2026 act to oversee foreign assistance programs that moved from USAID to State.
+src: USAID - A Meta History (Dec 2026) :: provides $62.5M to oversee
+
+## USAID award terminations, Jan 2025 – Mar 2026
+amount: $79.1B in obligations; about $52.1B in active awards at State
+status: Terminated (about 6,780 of 7,510 awards); the rest moved to State
+kind: Oversight finding
+where: Global
+who: Government Accountability Office; State Department
+when: Jan 2025 – Mar 2026
+what: GAO-26-108607, as the Meta History reports it: USAID terminated about 6,780 of its 7,510 awards, covering $79.1B in obligations; about $52.1B in active awards now sit at State. Senate appropriators later demanded the list of roughly 5,600 terminated contracts.
+src: USAID - A Meta History (Dec 2026) :: covering $79.1B in obligations
+
+## USAID's size under Administrator Shah
+amount: $20 billion
+status: Described (size of the agency)
+kind: Context figure
+where: Global
+who: Rajiv Shah
+when: 2010–2015
+what: The National Geographic Society profile describes USAID under Shah as "the $20 billion agency," operating in more than 70 countries.
+src: Web - Rajiv Shah (National Geographic Society trustee profile) :: reshaped the $20 billion agency
+
+## Africa's infrastructure deficit (Shah, 2015)
+amount: more than $1 trillion annually
+status: Estimated (Shah's farewell remarks)
+kind: Context figure
+where: Africa
+who: Rajiv Shah
+when: Feb 2015
+what: In his last lesson as Administrator, Shah called infrastructure the area where American leadership falls furthest short, with a deficit of more than $1 trillion a year in Africa alone.
+src: Web - Q and A with Outgoing USAID Administrator Rajiv Shah (Fogarty, Mar-Apr 2015) :: there is a more than $1 trillion deficit annually

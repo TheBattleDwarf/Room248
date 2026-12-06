@@ -12,8 +12,8 @@ source_file: "re-potential-synergies-with-youtube-e1880c92fa92.pdf"
 pages: 6
 text_extraction: "PDF text layer + OCR (1 page)"
 tags: ["document", "email-thread"]
-line_items: ["[[Line Item - YouTube funding for the Internews-RDMA concept (approximately USD 170K) - Asia]]"]
 countries_mentioned: ["[[United States]]"]
+line_items: ["[[Line Item - YouTube funding for the Internews-RDMA concept (approximately USD 170K) - Asia]]"]
 compiled: "2026-11-27"
 states: ["[[Washington, D.C.]]"]
 social_media: ["[[Facebook]]", "[[YouTube]]"]

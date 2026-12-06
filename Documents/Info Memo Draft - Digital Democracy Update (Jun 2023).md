@@ -14,8 +14,8 @@ pages: 6
 text_extraction: "PDF text layer"
 tags: ["document", "memo", "batch-2"]
 batch: 2
-line_items: ["[[Line Item - Advancing Digital Democracy five-year mechanism (USD 165 million) - Global]]", "[[Line Item - Transform Digital Spaces (TFGBV) (USD 6 million) - Global]]", "[[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions]]", "[[Line Item - Counter PRC Influence Fund support for Zambia telecommunications (USD 6 million) - Zambia]]", "[[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global]]", "[[Line Item - Targeted private telecommunications investment in Zambia (USD 100 million) - Zambia]]"]
 countries_mentioned: ["[[Canada]]", "[[China]]", "[[Colombia]]", "[[Denmark]]", "[[Dominican Republic]]", "[[Estonia]]", "[[Gambia]]", "[[Georgia]]", "[[Guatemala]]", "[[Kenya]]", "[[Kyrgyzstan]]", "[[Moldova]]", "[[Netherlands]]", "[[North Macedonia]]", "[[Slovakia]]", "[[Solomon Islands]]"]
+line_items: ["[[Line Item - Advancing Digital Democracy five-year mechanism (USD 165 million) - Global]]", "[[Line Item - Transform Digital Spaces (TFGBV) (USD 6 million) - Global]]", "[[Line Item - Advancing Digital Democracy field allowances (USD 12 million) - Nine Missions]]", "[[Line Item - Counter PRC Influence Fund support for Zambia telecommunications (USD 6 million) - Zambia]]", "[[Line Item - Pro-Info (Promoting Information Integrity and Resilience) initiative (USD 16 million) - Global]]", "[[Line Item - Targeted private telecommunications investment in Zambia (USD 100 million) - Zambia]]"]
 compiled: "2026-12-03"
 social_media: ["[[WhatsApp]]", "[[Social Media Use Index]]"]
 ---

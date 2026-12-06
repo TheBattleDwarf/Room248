@@ -30,8 +30,8 @@ DRY = "--dry" in sys.argv
 REPORT = "--report" in sys.argv
 COMPILED = "2026-12-04"
 E = "🟢"
-SOURCES = [("Documents", "🟠"), ("OIG Reports", "🔍"), ("Reports", "📑"), ("Maps", "⚪")]
-GROUP_LABEL = {"Documents": "Documents", "OIG Reports": "OIG reports", "Reports": "Reports", "Maps": "Mind maps"}
+SOURCES = [("Documents", "🟠"), ("OIG Reports", "🔍"), ("Reports", "📑"), ("Maps", "⚪"), ("USAID", "🏛️")]
+GROUP_LABEL = {"Documents": "Documents", "OIG Reports": "OIG reports", "Reports": "Reports", "Maps": "Mind maps", "USAID": "USAID sources"}
 REGIONS = ["Latin America & Caribbean", "Europe & Eurasia", "Asia", "Middle East & North Africa", "Sub-Saharan Africa", "North America"]
 
 LAC, EE, AS, ME, AF, NA = REGIONS
@@ -229,16 +229,20 @@ def load_sources():
     out = []
     for folder, emoji in SOURCES:
         d = os.path.join(VAULT, folder)
+        if not os.path.isdir(d):
+            continue
         for f in sorted(os.listdir(d)):
             if not f.endswith(".md"):
                 continue
             name = f[:-3]
             text = open(os.path.join(d, f), encoding="utf-8").read()
             fm, body = split_note(text)
+            if folder == "USAID" and fm_get(fm, "type") != "usaid-source":
+                continue  # hub and list notes aren't sources
             tags = fm_get(fm, "tied_notes" if folder == "Maps" else "countries") or []
             subj = {re.sub(r"^\[\[|\]\]$", "", x).split("|")[0] for x in tags}
             out.append(dict(name=name, folder=folder, emoji=emoji, title=fm_get(fm, "title") or name, date=fm_get(fm, "date") or "",
-                            kind=fm_get(fm, "doc_type") or fm_get(fm, "report_type") or ("Mind map" if folder == "Maps" else ""),
+                            kind=fm_get(fm, "doc_type") or fm_get(fm, "report_type") or fm_get(fm, "source_kind") or ("Mind map" if folder == "Maps" else ""),
                             subject=subj, text=scan_text(body)))
     return out
 

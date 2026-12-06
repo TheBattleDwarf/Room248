@@ -7,8 +7,8 @@ subject_count: 0
 mention_count: 6
 mentioned_in: ["[[Draft - USAID-Meta Engagement Reset (Categories of Asks)]]", "[[Democratic Openings FY23 Country List (SEGA Work Order 3)]]", "[[Transcript - IRC Programming Committee, Information Ecosystems Infographic (TAI, Aug 2023)]]", "[[Planning and Run of Show - DRI Tuesday Group Talk on IIR Stocktaking Review (Nov 2023)]]", "[[1-000-26-004-A - Severance Payments to Terminated Locally Employed Staff]]", "[[9-000-27-001-M - Foreign Assistance - Key Lessons for Managing Awards]]"]
 tags: ["country", "sub-saharan-africa"]
-line_items: ["[[Line Item - Severance paid to terminated local staff (approximately USD 10 million) - Mozambique and Philippines]]"]
 added: "2026-12-04"
+line_items: ["[[Line Item - Severance paid to terminated local staff (approximately USD 10 million) - Mozambique and Philippines]]"]
 compiled: "2026-12-04"
 ---
 

@@ -14,8 +14,8 @@ pages: 17
 text_extraction: "PDF text layer"
 tags: ["document", "presentation", "batch-2"]
 batch: 2
-line_items: ["[[Line Item - Disinformation fund for the Presidential Initiative for Democratic Renewal (~USD 8 to 10M annually) - Global]]"]
 countries_mentioned: ["[[Georgia]]", "[[Indonesia]]", "[[Kenya]]", "[[Moldova]]", "[[Serbia]]", "[[Ukraine]]"]
+line_items: ["[[Line Item - Disinformation fund for the Presidential Initiative for Democratic Renewal (~USD 8 to 10M annually) - Global]]"]
 compiled: "2026-12-03"
 ---
 
